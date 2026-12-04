@@ -1,0 +1,156 @@
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Telepon dari Kampung",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Patok di Halaman",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Nama yang Tak Ada di Silsilah",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Rohani, 1961",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Dua Cabang, Satu Meja",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Foto yang Disobek",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Mak Lina di Warung Surau",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Dititipkan, 1963",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Wasiat yang Dibacakan",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Petunjuk di Al-Qur'an Hijau",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Pernikahan dari Kejauhan, 1979",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Peti Ukiran Buyuang",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Tawaran Terakhir Pengembang",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Pemakaman Buyuang, 1998",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Mak Uniang Buka Suara",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Surat Tanpa Alamat",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Surat-Surat yang Tak Terkirim",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Empat Puluh Surat",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Bawa Aku Pulang",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Surat untuk Amak",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Wasiat Terakhir Dibacakan",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Malam Pengakuan",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Kepergian Bundo",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Tanah yang Tak Dijual",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Keputusan Nadia",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Songket untuk Marlina",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Rumah yang Hidup Lagi",
+      "nomor": 27
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Keluarga",
+    "Sejarah",
+    "Drama"
+  ],
+  "judul": "Nenek, Rumah Gadang, dan Wasiat Terakhir",
+  "jumlah_bab": 27,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Nadia pulang dari Jakarta karena neneknya, Bundo Rohani — bundo kanduang terakhir kaum mereka di Agam — jatuh sakit, dan mendapati halaman rumah gadang sudah dipatok pengembang: anak-anak sang nenek diam-diam berencana menjual tanah pusaka untuk hotel. Bersama dua sepupunya, Nadia menemukan jejak wasiat baru yang ditulis ulang diam-diam oleh nenek, berisi syarat aneh bahwa rumah gadang hanya boleh dijaga oleh yang bersedia tinggal dan merawatnya setahun penuh — serta satu nama yang dihapus dari silsilah selama enam puluh tahun: Marlina, anak sulung nenek yang dulu dibuang dari keluarga. Drama keluarga lintas generasi tentang pusaka, pengampunan, dan arti pulang, dalam 27 bab dan tamat.",
+  "slug": "nenek-rumah-gadang-dan-wasiat-terakhir",
+  "status": "tamat",
+  "unggulan": false
+}

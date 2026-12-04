@@ -313,6 +313,74 @@
           "slug": "perpustakaan-yang-hanya-buka-tengah-malam",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Keluarga",
+            "Sejarah",
+            "Drama"
+          ],
+          "judul": "Nenek, Rumah Gadang, dan Wasiat Terakhir",
+          "jumlah_bab": 27,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Nadia pulang dari Jakarta karena neneknya, Bundo Rohani — bundo kanduang terakhir kaum mereka di Agam — jatuh sakit, dan mendapati halaman rumah gadang sudah dipatok pengembang: anak-anak sang nenek diam-diam berencana menjual tanah pusaka untuk hotel. Bersama dua sepupunya, Nadia menemukan jejak wasiat baru yang ditulis ulang diam-diam oleh nenek, berisi syarat aneh bahwa rumah gadang hanya boleh dijaga oleh yang bersedia tinggal dan merawatnya setahun penuh — serta satu nama yang dihapus dari silsilah selama enam puluh tahun: Marlina, anak sulung nenek yang dulu dibuang dari keluarga. Drama keluarga lintas generasi tentang pusaka, pengampunan, dan arti pulang, dalam 27 bab dan tamat.",
+          "slug": "nenek-rumah-gadang-dan-wasiat-terakhir",
+          "status": "tamat",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Petualangan",
+            "Romansa",
+            "Misteri & Thriller"
+          ],
+          "judul": "Pilot Muda dan Penerbangan Terakhir",
+          "jumlah_bab": 46,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Raka Pradana, kapten muda maskapai perintis Saireri Air di Nabire, ditugaskan menerbangkan penerbangan terakhir rute Nabire–Enarotali sebelum rute itu ditutup — rute yang sama tempat ayahnya, Kapten Danu Pradana, hilang bersama pesawat SRA 112 dua puluh tahun lalu. Di manifest penerbangan terakhir itu tercantum nama penumpang yang mustahil: Danu Pradana. Dibantu Sinta Maharani, teknisi yang menyimpan logbook lama pesawat ayahnya, Raka menelusuri bukti yang selama ini dikubur: cuaca hari itu sebenarnya cerah, pesawat disabotase, dan ada saksi hidup yang bersembunyi dua dekade. Novel ringan pola miniseri: 46 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "pilot-muda-dan-penerbangan-terakhir",
+          "status": "tamat",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Terlahir Kembali",
+            "Sekolah",
+            "Inspiratif"
+          ],
+          "judul": "Kembali ke Kelas 12",
+          "jumlah_bab": 33,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Bimo Prasetyo, pria 35 tahun yang hidupnya berantakan — karier runtuh, rumah tangga kandas, ibunya meninggal tanpa sempat ia mintai maaf, dan sahabat terbaiknya tewas 17 tahun lalu akibat diamnya — terbangun sebagai dirinya yang berusia 17 tahun di hari pertama kelas 12 di Yogyakarta. Dengan ingatan masa depan yang utuh, ia bertekad menebus tiga penyesalan terbesarnya: menyelamatkan Danu dari fitnah dan malam kecelakaan 20 Juni 2009, membuat ibunya memeriksakan kanker sejak dini, dan berani memilih jalan hidupnya sendiri. Namun Danu ternyata juga kembali — dengan ingatan versi berbeda yang menempatkan Bimo sebagai pengkhianatnya, dan rencana yang berlawanan. Novel ringan pola miniseri: 33 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "kembali-ke-kelas-12",
+          "status": "tamat",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Komedi",
+            "Sejarah",
+            "Romansa"
+          ],
+          "judul": "Tawa Terakhir di Panggung Sandiwara",
+          "jumlah_bab": 52,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Jaka Pramudya, pemain muda rombongan sandiwara keliling Sinar Panggung, jatuh cinta pada Sekar Ayu, primadona Bintang Timur — rombongan saingan yang dipimpin ayah Sekar. Pada musim kemarau 1976 di Jawa, kedua rombongan yang nyaris bubar ditelan zaman televisi berebut satu panggung perayaan kemerdekaan di alun-alun kabupaten, dan harus membawakan lakon legendaris \"Purnama di Atas Bengawan\" yang naskahnya terbelah dua. Tak satu pun dari mereka tahu rahasia terbesarnya: lakon itu ditulis bersama oleh kedua pemilik rombongan saat masih bersahabat, sebelum kesalahpahaman 21 tahun memisahkan mereka. Novel ringan pola miniseri: 52 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "tawa-terakhir-di-panggung-sandiwara",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"
