@@ -109,6 +109,23 @@
           "slug": "dokter-muda-dan-pasien-tanpa-nama",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Horor",
+            "Sekolah",
+            "Religi"
+          ],
+          "judul": "Rumah di Ujung Gang Itu Tidak Kosong",
+          "jumlah_bab": 18,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Empat siswa SMP Tunas Bangsa Semarang — Raka, Sinta, Dimas, dan Nadia — memilih rumah kosong nomor 13 di ujung Gang Melati sebagai topik tugas video dokumenter mereka. Rumah itu terkunci 22 tahun, tetapi setiap malam Jumat terdengar suara orang mengaji dari dalamnya, dan kamera mereka menangkap sosok di jendela lantai dua. Penyelidikan mereka membuka kisah lama yang disembunyikan warga gang: janji wakaf almarhum Haji Wiryo untuk musala gang yang tidak pernah ditepati — dan fakta bahwa wali kelas mereka sendiri adalah cucu pemilik rumah itu. Novel ringan pola miniseri: 18 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "rumah-di-ujung-gang-itu-tidak-kosong",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"

@@ -1,0 +1,111 @@
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Tugas Video Terlarang",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Gang Melati dan Rumah Nomor Tiga Belas",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Suara di Waktu Magrib",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Wali Kelas yang Berubah Wajah",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Musala di Garasi",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Malam Jumat Pertama",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Jejak di Kebun Pisang",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Nadia Demam",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Pengakuan Bu Laras",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Surat yang Hilang",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Orang di Dalam Rumah",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Suara Mbah Wiryo",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Masuk Rumah Nomor Tiga Belas",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Lelaki di Lantai Dua",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Suara Ayah",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Gotong Royong",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Video Terakhir",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Rumah yang Tidak Pernah Kosong",
+      "nomor": 18
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Horor",
+    "Sekolah",
+    "Religi"
+  ],
+  "judul": "Rumah di Ujung Gang Itu Tidak Kosong",
+  "jumlah_bab": 18,
+  "penulis": "Redaksi NovelKu",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Empat siswa SMP Tunas Bangsa Semarang — Raka, Sinta, Dimas, dan Nadia — memilih rumah kosong nomor 13 di ujung Gang Melati sebagai topik tugas video dokumenter mereka. Rumah itu terkunci 22 tahun, tetapi setiap malam Jumat terdengar suara orang mengaji dari dalamnya, dan kamera mereka menangkap sosok di jendela lantai dua. Penyelidikan mereka membuka kisah lama yang disembunyikan warga gang: janji wakaf almarhum Haji Wiryo untuk musala gang yang tidak pernah ditepati — dan fakta bahwa wali kelas mereka sendiri adalah cucu pemilik rumah itu. Novel ringan pola miniseri: 18 bab, setiap bab berakhir gantungan, tamat.",
+  "slug": "rumah-di-ujung-gang-itu-tidak-kosong",
+  "status": "tamat",
+  "unggulan": false
+}
