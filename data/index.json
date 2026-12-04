@@ -1,6 +1,6 @@
 {
   "aplikasi": "NovelKu",
-  "diperbarui": "2026-12-04",
+  "diperbarui": "2026-12-05",
   "penulis": [
     {
       "avatar": "",
@@ -41,6 +41,40 @@
           "slug": "suami-kontrakku-ternyata-ceo",
           "status": "tamat",
           "unggulan": true
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Sejarah",
+            "Fantasi",
+            "Terlahir Kembali"
+          ],
+          "judul": "Pangeran yang Terlahir Kembali di Majapahit",
+          "jumlah_bab": 48,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Pangeran Bhre Arkananta mati diracun pada Jamuan Panen Raya di usia dua puluh satu tahun — dan cawan perak bermotif garuda itu diserahkan oleh gurunya sendiri, Empu Wirasakti, orang yang paling ia hormati. Ia terbangun kembali sebagai dirinya yang berusia delapan belas tahun, tiga tahun sebelum kematiannya, dengan seluruh ingatan kehidupan pertama utuh dan catatan rahasia yang ia sebut Lontar Takdir. Kali ini Arka menahan kesombongannya, menyelidiki dalang sebenarnya di balik racun upas lirih, dan mengumpulkan sekutu dari tabib muda Sekar Arum sampai Patih Nalendra. Namun mengubah satu kejadian mengubah kejadian berikutnya — dan sang guru ternyata menyimpan rahasia yang jauh lebih menyakitkan daripada pengkhianatan itu sendiri. Novel ringan pola miniseri skala epik kerajaan: 48 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "pangeran-yang-terlahir-kembali-di-majapahit",
+          "status": "tamat",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Fiksi Ilmiah",
+            "Misteri & Thriller",
+            "Remaja"
+          ],
+          "judul": "Jam yang Berhenti di Tahun 1998",
+          "jumlah_bab": 36,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Bima Aditya (17) menemukan jam saku kuningan milik kakeknya, Mbah Wirya, yang jarumnya berhenti di pukul 23.47 — saat Toko Sinar Jaya, toko keluarga mereka, terbakar pada 13 Mei 1998. Setiap jam itu diputar dengan cara tertentu, Bima terlempar ke hari yang sama di tahun 1998, dan pulang otomatis tepat pukul 23.47. Keluarga selama ini percaya kebakaran itu kecelakaan dan kakek adalah korbannya; Bima menemukan kebakaran itu disengaja, ada nyawa yang hilang karenanya, dan kakeknya memegang kunci penyebabnya — secara harfiah, tersembunyi di balik tutup jam. Dalam kunjungan terakhirnya, Bima tidak berusaha menghapus kebakaran itu, melainkan menyelamatkan orang yang dulu tidak selamat dan bukti yang dulu hilang. Novel ringan pola miniseri: 36 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "jam-yang-berhenti-di-tahun-1998",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"

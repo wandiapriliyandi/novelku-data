@@ -1,0 +1,201 @@
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Jam yang Berdetak Mundur",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Toko yang Sudah Hangus",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Pria Bernama Wirya",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Empat Puluh Tujuh Menit",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Mahkota Jam dan Tiga Putaran",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Nama di Buku Utang",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Pegawai Kepercayaan",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Foto yang Berubah",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Tawaran dari Masa Kini",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Bu Lastri Tidak Mau Bicara",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Kunjungan Kedua, Luka Pertama",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Darmawan Muda",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Ayah Ingin Menjual",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Kira dan Berkas Tanah",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Malam Tanpa Jam",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Saksi di Balik Jendela",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Rencana Membakar Ketakutan",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Jam Hampir Dirampas",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Pengakuan untuk Wirya Muda",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Marto, Penjaga Malam",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Kotak Besi di Bawah Lantai",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Buku yang Harus Terbakar",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Darmawan Mulai Curiga",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Perangkap di Gudang Belakang",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Hari Terakhir Sebelum Api",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Bensin di Botol Sirup",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Malam Kebakaran — Rencana yang Retak",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Menyelamatkan Marto",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Api Tidak Bisa Ditawar",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Dua Belas Menit Terakhir",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Dunia yang Sedikit Berbeda",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Kakek Akhirnya Bicara",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Kunci di Balik Tutup Jam",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Kotak Besi Dibuka",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Tanah Itu Milik Keluarga",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Sinar Jaya Menyala Lagi",
+      "nomor": 36
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Fiksi Ilmiah",
+    "Misteri & Thriller",
+    "Remaja"
+  ],
+  "judul": "Jam yang Berhenti di Tahun 1998",
+  "jumlah_bab": 36,
+  "penulis": "Redaksi NovelKu",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Bima Aditya (17) menemukan jam saku kuningan milik kakeknya, Mbah Wirya, yang jarumnya berhenti di pukul 23.47 — saat Toko Sinar Jaya, toko keluarga mereka, terbakar pada 13 Mei 1998. Setiap jam itu diputar dengan cara tertentu, Bima terlempar ke hari yang sama di tahun 1998, dan pulang otomatis tepat pukul 23.47. Keluarga selama ini percaya kebakaran itu kecelakaan dan kakek adalah korbannya; Bima menemukan kebakaran itu disengaja, ada nyawa yang hilang karenanya, dan kakeknya memegang kunci penyebabnya — secara harfiah, tersembunyi di balik tutup jam. Dalam kunjungan terakhirnya, Bima tidak berusaha menghapus kebakaran itu, melainkan menyelamatkan orang yang dulu tidak selamat dan bukti yang dulu hilang. Novel ringan pola miniseri: 36 bab, setiap bab berakhir gantungan, tamat.",
+  "slug": "jam-yang-berhenti-di-tahun-1998",
+  "status": "tamat",
+  "unggulan": false
+}
