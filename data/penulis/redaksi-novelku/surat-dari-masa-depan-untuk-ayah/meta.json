@@ -1,0 +1,121 @@
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Amplop Tanpa Perangko",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Tulisan Tangan Ayah",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Tanggal Dua Puluh Lima",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Surat Kedua",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Utang yang Disembunyikan",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Bram Datang Lagi",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Kotak Pos Tengah Malam",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Kertas dari Gudang",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Jaga Dara",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Bayi Perempuan",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Surat Keempat",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Tiket ke Kalimantan",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Surat yang Memudar",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Rahasia Mbah Sastro",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Tanggal Tiga",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Badai Terakhir",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Rumah Ini Tidak Dijual",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Surat Terakhir",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Kotak Pos yang Sepi",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Surat untuk Masa Depan",
+      "nomor": 20
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Fiksi Ilmiah",
+    "Keluarga",
+    "Inspiratif"
+  ],
+  "judul": "Surat dari Masa Depan untuk Ayah",
+  "jumlah_bab": 20,
+  "penulis": "Redaksi NovelKu",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Setiap tanggal 17, sebuah surat dari tahun 2045 muncul di kotak pos tua rumah keluarga Prasetyo di Malang, ditujukan kepada Danu — ayah Bima — dan ditandatangani hanya dengan inisial \"D.P.\", persis inisial dan tulisan tangan Ayah sendiri. Surat-surat itu memperingatkan satu keputusan yang akan menghancurkan keluarga: kontrak investasi Bram, teman lama yang ternyata penipu, dengan jaminan rumah mereka. Di tengah utang Rp78 juta yang disembunyikan Ayah, kehamilan Ibu yang berisiko, dan PHK yang menimpa Ayah, Bima menjaga surat-surat itu sambil menebak siapa pengirimnya — tanpa tahu bahwa pengirimnya adalah adik perempuannya yang di garis waktu asal tidak pernah lahir. Novel ringan pola miniseri: 20 bab, setiap bab berakhir gantungan, tamat.",
+  "slug": "surat-dari-masa-depan-untuk-ayah",
+  "status": "tamat",
+  "unggulan": false
+}
