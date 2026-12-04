@@ -1,0 +1,38 @@
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Gerbang yang Asing",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Hafalan yang Tak Kunjung Hafal",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Surat untuk Ibu",
+      "nomor": 3
+    }
+  ],
+  "contoh": true,
+  "cover": "",
+  "gambar": [
+    "gambar/ilus-01.jpg"
+  ],
+  "genre": [
+    "Remaja",
+    "Religi"
+  ],
+  "judul": "Senja di Serambi",
+  "jumlah_bab": 3,
+  "penulis": "Redaksi NovelKu",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-03",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Nadia, santri baru yang pemalu, tiba di pesantren dengan hati berat dan hafalan yang tak kunjung hafal. Bersama Zahra dan teman-teman sekamarnya, ia belajar bahwa rumah bisa bertambah tanpa mengurangi yang lama — satu ayat, satu surat, dan satu senja dalam satu waktu. (Novel contoh pembuka NovelKu, karangan original.)",
+  "slug": "senja-di-serambi",
+  "status": "berlanjut",
+  "unggulan": true
+}

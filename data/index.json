@@ -1,0 +1,32 @@
+{
+  "aplikasi": "NovelKu",
+  "diperbarui": "2026-12-03",
+  "penulis": [
+    {
+      "avatar": "",
+      "bio": "Tim redaksi NovelKu — menulis novel contoh pembuka dan mengelola kurasi katalog NovelKu.",
+      "nama": "Redaksi NovelKu",
+      "novels": [
+        {
+          "contoh": true,
+          "cover": "sampul.jpg",
+          "genre": [
+            "Remaja",
+            "Religi"
+          ],
+          "judul": "Senja di Serambi",
+          "jumlah_bab": 3,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-03",
+          "sinopsis": "Nadia, santri baru yang pemalu, tiba di pesantren dengan hati berat dan hafalan yang tak kunjung hafal. Bersama Zahra dan teman-teman sekamarnya, ia belajar bahwa rumah bisa bertambah tanpa mengurangi yang lama — satu ayat, satu surat, dan satu senja dalam satu waktu. (Novel contoh pembuka NovelKu, karangan original.)",
+          "slug": "senja-di-serambi",
+          "status": "berlanjut",
+          "unggulan": true
+        }
+      ],
+      "slug": "redaksi-novelku"
+    }
+  ],
+  "versi_data": 2
+}
