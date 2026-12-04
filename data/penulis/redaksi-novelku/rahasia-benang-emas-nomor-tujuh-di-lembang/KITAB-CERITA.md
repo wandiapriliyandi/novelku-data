@@ -1,6 +1,6 @@
-# Kitab Cerita — Rahasia Benang Emas Nomor Tujuh di Lembang
+# Kitab Cerita — Rahasia Benang Emas Nomor Tujuh
 
-- **Judul:** Rahasia Benang Emas Nomor Tujuh di Lembang
+- **Judul:** Rahasia Benang Emas Nomor Tujuh
 - **Genre:** Religi; Sejarah; Fiksi Ilmiah
 - **Penulis:** nSjxwt
 - **Target bab final:** 16 bab (klimaks bab 12–14)
