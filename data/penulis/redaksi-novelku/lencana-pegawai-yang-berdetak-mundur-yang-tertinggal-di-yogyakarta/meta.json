@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Jam yang Berdetak Mundur","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Balas Dendam","Fantasi","Fiksi Ilmiah"],"judul":"Lencana pegawai yang Berdetak Mundur yang Tertinggal di Yogyakarta","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Dian Damayanti, penyiar radio Yogyakarta yang gagap di dunia nyata, menemukan jam saku perak yang berdetak mundur di gudang sanggar tari yang sedang disengketakan dua keluarga pendirinya. Dengan ilmu membaca awan dan angin warisan kakeknya yang nelayan, ia membatalkan keberangkatan perahu rombongan sanggar dan menyelamatkan mereka dari badai — lalu menerima telepon yang membuka rahasia: jam itu milik anak yang dihapus dari silsilah sanggar, dan anak itu adalah kakeknya sendiri. Novel ringan pola miniseri: target 43 bab, berlanjut — baru bab 1 yang terbit.","slug":"lencana-pegawai-yang-berdetak-mundur-yang-tertinggal-di-yogyakarta","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Jam yang Berdetak Mundur",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Balas Dendam",
+    "Fantasi",
+    "Fiksi Ilmiah"
+  ],
+  "judul": "Jam yang Berdetak Mundur",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Dian Damayanti, penyiar radio Yogyakarta yang gagap di dunia nyata, menemukan jam saku perak yang berdetak mundur di gudang sanggar tari yang sedang disengketakan dua keluarga pendirinya. Dengan ilmu membaca awan dan angin warisan kakeknya yang nelayan, ia membatalkan keberangkatan perahu rombongan sanggar dan menyelamatkan mereka dari badai — lalu menerima telepon yang membuka rahasia: jam itu milik anak yang dihapus dari silsilah sanggar, dan anak itu adalah kakeknya sendiri. Novel ringan pola miniseri: target 43 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "lencana-pegawai-yang-berdetak-mundur-yang-tertinggal-di-yogyakarta",
+  "status": "berlanjut",
+  "unggulan": false
+}

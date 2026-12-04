@@ -1,6 +1,6 @@
 # Kitab Cerita — Lencana Pegawai yang Berdetak Mundur yang Tertinggal di Yogyakarta
 
-- **Judul:** Lencana pegawai yang Berdetak Mundur yang Tertinggal di Yogyakarta
+- **Judul:** Jam yang Berdetak Mundur
 - **Genre:** ["Balas Dendam", "Fantasi", "Fiksi Ilmiah"]
 - **Penulis:** nSjxwt
 - **Target bab final:** 43 bab (klimaks bab 32–37)

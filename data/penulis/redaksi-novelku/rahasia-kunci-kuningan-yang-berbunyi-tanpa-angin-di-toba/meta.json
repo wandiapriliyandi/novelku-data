@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Amplop untuk Tahun Depan","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Religi","Sejarah","Petualangan"],"judul":"Rahasia Kunci kuningan yang Berbunyi Tanpa Angin di Toba","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Utami Hastuti, pengacara baru yang kalah pada sidang pertamanya karena lalai membaca dokumen sampai tuntas, pulang ke tepian Danau Toba dan menerima amplop cokelat bertuliskan 'tahun depan' — amplop asli yang dua puluh tahun lalu ditukar diam-diam. Untuk menebus kesalahannya, ia mulai dari memeriksa buku koperasi simpan pinjam desanya dan menemukan koperasi itu tidak pernah mengadakan rapat anggota dan tidak pernah membagikan SHU, sementara total simpanan warga yang tak pernah dilaporkan berkaitan dengan kejadian lama yang ditutup-tutupi. Novel ringan pola miniseri: target 59 bab, berlanjut — baru bab 1 yang terbit.","slug":"rahasia-kunci-kuningan-yang-berbunyi-tanpa-angin-di-toba","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Amplop untuk Tahun Depan",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Religi",
+    "Sejarah",
+    "Petualangan"
+  ],
+  "judul": "Kenapa Kunci Itu Berbunyi Sendiri?",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Utami Hastuti, pengacara baru yang kalah pada sidang pertamanya karena lalai membaca dokumen sampai tuntas, pulang ke tepian Danau Toba dan menerima amplop cokelat bertuliskan 'tahun depan' — amplop asli yang dua puluh tahun lalu ditukar diam-diam. Untuk menebus kesalahannya, ia mulai dari memeriksa buku koperasi simpan pinjam desanya dan menemukan koperasi itu tidak pernah mengadakan rapat anggota dan tidak pernah membagikan SHU, sementara total simpanan warga yang tak pernah dilaporkan berkaitan dengan kejadian lama yang ditutup-tutupi. Novel ringan pola miniseri: target 59 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "rahasia-kunci-kuningan-yang-berbunyi-tanpa-angin-di-toba",
+  "status": "berlanjut",
+  "unggulan": false
+}

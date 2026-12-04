@@ -1,6 +1,6 @@
-# Kitab Cerita — Amplop cokelat dari Radio Esok Hari: Kisah Bagas di Semarang
+# Kitab Cerita — Tawaran yang Terlalu Bagus
 
-- **Judul:** Amplop cokelat dari Radio Esok Hari: Kisah Bagas di Semarang
+- **Judul:** Tawaran yang Terlalu Bagus
 - **Genre:** Misteri & Thriller; Fiksi Ilmiah
 - **Penulis:** nSjxwt
 - **Target bab final:** 20 bab (klimaks bab 15–17)

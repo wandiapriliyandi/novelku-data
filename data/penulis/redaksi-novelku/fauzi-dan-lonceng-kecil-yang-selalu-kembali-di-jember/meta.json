@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Siaran Esok Hari","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Miliarder & CEO","Fantasi","Sejarah"],"judul":"Fauzi dan Lonceng Kecil yang Selalu Kembali di Jember","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Fauzi Firmansyah, wartawan magang yang selalu datang paling dulu, meliput rumah sakit kabupaten di Jember ketika sebuah paket tanpa pengirim tiba berisi radio tua yang menangkap siaran esok hari. Siaran pertama memperingatkannya tentang kabar bohong soal imunisasi yang akan menggegerkan kampung sebelah — dan Fauzi memakai penjelasan sederhana tentang cara kerja vaksin untuk meluruskannya sebelum terlambat. Tetapi radio itu juga membawa kabar tentang lonceng kecil rumah sakit yang selalu kembali ke tempatnya dan tradisi lama yang tidak pernah boleh dihentikan, yang tahun ini terancam berhenti selamanya. Novel ringan pola miniseri: target 55 bab, berlanjut — baru bab 1 yang terbit.","slug":"fauzi-dan-lonceng-kecil-yang-selalu-kembali-di-jember","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Siaran Esok Hari",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Miliarder & CEO",
+    "Fantasi",
+    "Sejarah"
+  ],
+  "judul": "Radio Esok Hari",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Fauzi Firmansyah, wartawan magang yang selalu datang paling dulu, meliput rumah sakit kabupaten di Jember ketika sebuah paket tanpa pengirim tiba berisi radio tua yang menangkap siaran esok hari. Siaran pertama memperingatkannya tentang kabar bohong soal imunisasi yang akan menggegerkan kampung sebelah — dan Fauzi memakai penjelasan sederhana tentang cara kerja vaksin untuk meluruskannya sebelum terlambat. Tetapi radio itu juga membawa kabar tentang lonceng kecil rumah sakit yang selalu kembali ke tempatnya dan tradisi lama yang tidak pernah boleh dihentikan, yang tahun ini terancam berhenti selamanya. Novel ringan pola miniseri: target 55 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "fauzi-dan-lonceng-kecil-yang-selalu-kembali-di-jember",
+  "status": "berlanjut",
+  "unggulan": false
+}

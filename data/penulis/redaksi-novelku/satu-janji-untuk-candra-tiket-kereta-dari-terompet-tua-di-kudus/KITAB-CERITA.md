@@ -1,6 +1,6 @@
-# Kitab Cerita — Satu Janji untuk Candra: Tiket Kereta dari Terompet Tua di Kudus
+# Kitab Cerita — Piala Tanpa Nama Pemenang
 
-- **Judul:** Satu Janji untuk Candra: Tiket Kereta dari Terompet Tua di Kudus
+- **Judul:** Piala Tanpa Nama Pemenang
 - **Genre:** ["Miliarder & CEO", "Sekolah", "Inspiratif"]
 - **Penulis:** nSjxwt
 - **Target bab final:** 55 bab (klimaks bab 41–47)

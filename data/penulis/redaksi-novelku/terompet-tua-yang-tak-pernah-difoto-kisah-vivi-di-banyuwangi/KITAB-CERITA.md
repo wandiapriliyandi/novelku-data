@@ -1,6 +1,6 @@
-# Kitab Cerita — Terompet Tua yang Tak Pernah Difoto: Kisah Vivi di Banyuwangi
+# Kitab Cerita — Nama yang Sama Setiap Tahun
 
-- **Judul:** Terompet Tua yang Tak Pernah Difoto: Kisah Vivi di Banyuwangi
+- **Judul:** Nama yang Sama Setiap Tahun
 - **Genre:** Miliarder & CEO; Horor; Petualangan
 - **Penulis:** nSjxwt
 - **Target bab final:** 19 bab (klimaks bab 14–16)

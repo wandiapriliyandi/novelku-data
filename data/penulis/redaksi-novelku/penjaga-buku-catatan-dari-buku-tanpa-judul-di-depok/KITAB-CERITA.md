@@ -1,6 +1,6 @@
-# KITAB CERITA — Penjaga Buku catatan dari Buku Tanpa Judul di Depok
+# KITAB CERITA — Kotak Bersegel Nomor Tujuh
 
-- **Judul:** Penjaga Buku catatan dari Buku Tanpa Judul di Depok
+- **Judul:** Kotak Bersegel Nomor Tujuh
 - **Genre:** Sekolah, Fantasi
 - **Penulis:** nSjxwt
 - **Target bab final:** 20 bab (klimaks bab 15–17)

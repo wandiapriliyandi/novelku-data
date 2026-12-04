@@ -1,6 +1,6 @@
-# Kitab Cerita — Indra dan Seragam lama dari Banjir Besar di Kepulauan Karimunjawa
+# Kitab Cerita — Satu Kesalahan Administrasi
 
-- **Judul:** Indra dan Seragam lama dari Banjir Besar di Kepulauan Karimunjawa
+- **Judul:** Satu Kesalahan Administrasi
 - **Genre:** Sekolah; Fantasi; Komedi
 - **Penulis:** nSjxwt
 - **Target bab final:** 21 bab (klimaks bab 16–18)

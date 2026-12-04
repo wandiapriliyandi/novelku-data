@@ -1,6 +1,6 @@
-# Kitab Cerita — Penjaga Buku Tamu dari Payung Tak Terbuka di Singaraja
+# Kitab Cerita — Lagu yang Dilarang Dinyanyikan
 
-- **Judul:** Penjaga Buku Tamu dari Payung Tak Terbuka di Singaraja
+- **Judul:** Lagu yang Dilarang Dinyanyikan
 - **Genre:** Pernikahan Kontrak; Terlahir Kembali; Religi
 - **Penulis:** nSjxwt
 - **Target bab final:** 32 bab (klimaks bab 24–27)

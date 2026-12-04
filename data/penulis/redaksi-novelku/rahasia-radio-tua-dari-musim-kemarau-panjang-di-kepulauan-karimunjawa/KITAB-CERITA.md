@@ -1,6 +1,6 @@
-# KITAB CERITA — Rahasia Radio tua dari Musim Kemarau Panjang di Kepulauan Karimunjawa
+# KITAB CERITA — Kembali ke Sekolah yang Membuangku
 
-- **Judul:** Rahasia Radio tua dari Musim Kemarau Panjang di Kepulauan Karimunjawa
+- **Judul:** Kembali ke Sekolah yang Membuangku
 - **Genre:** Balas Dendam, Terlahir Kembali, Fantasi
 - **Penulis:** nSjxwt
 - **Target bab final:** 48 bab (klimaks bab 36–41)

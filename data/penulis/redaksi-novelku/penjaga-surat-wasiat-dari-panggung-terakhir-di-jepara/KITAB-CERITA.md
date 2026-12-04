@@ -1,6 +1,6 @@
-# Kitab Cerita — Penjaga Surat Wasiat dari Panggung Terakhir di Jepara
+# Kitab Cerita — Pemadam yang Takut Api
 
-- **Judul:** Penjaga Surat Wasiat dari Panggung Terakhir di Jepara
+- **Judul:** Pemadam yang Takut Api
 - **Genre:** ["Keluarga", "Fantasi"]
 - **Penulis:** nSjxwt
 - **Target bab final:** 55 bab (klimaks bab 41–47)

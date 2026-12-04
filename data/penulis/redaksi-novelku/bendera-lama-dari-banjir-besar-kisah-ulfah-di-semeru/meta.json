@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Foto dari Rak Arsip","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Romansa","Drama","Inspiratif"],"judul":"Bendera lama dari Banjir Besar: Kisah Ulfah di Semeru","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Ulfah Wijaya, akuntan perfeksionis pengelola keuangan basecamp pendakian Semeru, menerima kabar adiknya terjerat pinjaman online ilegal: tiga juta yang membengkak jadi tujuh juta lebih disertai teror ke seluruh keluarga. Dengan buku catatan bersampul kain peninggalan ayahnya, ia menghitung ulang utang itu, membuktikan pinjolnya tidak berizin OJK, dan memimpin keluarganya melapor — sementara buku yang sama menyimpan kesaksian tentang pendaki kedelapan yang hilang pada malam banjir besar. Novel ringan pola miniseri: target 49 bab, berlanjut — baru bab 1 yang terbit.","slug":"bendera-lama-dari-banjir-besar-kisah-ulfah-di-semeru","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Foto dari Rak Arsip",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Romansa",
+    "Drama",
+    "Inspiratif"
+  ],
+  "judul": "Takut Angka Tiga Belas",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Ulfah Wijaya, akuntan perfeksionis pengelola keuangan basecamp pendakian Semeru, menerima kabar adiknya terjerat pinjaman online ilegal: tiga juta yang membengkak jadi tujuh juta lebih disertai teror ke seluruh keluarga. Dengan buku catatan bersampul kain peninggalan ayahnya, ia menghitung ulang utang itu, membuktikan pinjolnya tidak berizin OJK, dan memimpin keluarganya melapor — sementara buku yang sama menyimpan kesaksian tentang pendaki kedelapan yang hilang pada malam banjir besar. Novel ringan pola miniseri: target 49 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "bendera-lama-dari-banjir-besar-kisah-ulfah-di-semeru",
+  "status": "berlanjut",
+  "unggulan": false
+}

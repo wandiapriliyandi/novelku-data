@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Payung Hitam di Depan Pintu","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Misteri & Thriller","Komedi","Sejarah"],"judul":"Rekaman siaran yang Hilang Separuh yang Tertinggal di Wae Rebo","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Zaki Gunawan, bendahara Koperasi Adat Wae Rebo yang sejak SMA dicap menghilangkan uang kas kelas, kedatangan penagih paling tak terduga: Mama Fina, apoteker tua dari Labuan Bajo, yang menagih hutang koperasi dari tahun 1978. Bersamaan dengan hujan pertama, payung hitam dari kapal yang tak pernah tercatat muncul di depan pintu rumah adat, dan satu-satunya petunjuk adalah kaset rekaman siaran radio yang hilang separuh serta surat wasiat tetua yang belum pernah dibacakan. Novel ringan pola miniseri: target 20 bab, berlanjut — baru bab 1 yang terbit.","slug":"rekaman-siaran-yang-hilang-separuh-yang-tertinggal-di-wae-rebo","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Payung Hitam di Depan Pintu",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Misteri & Thriller",
+    "Komedi",
+    "Sejarah"
+  ],
+  "judul": "Kehilangan Uang Kas di Hari Pertama",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Zaki Gunawan, bendahara Koperasi Adat Wae Rebo yang sejak SMA dicap menghilangkan uang kas kelas, kedatangan penagih paling tak terduga: Mama Fina, apoteker tua dari Labuan Bajo, yang menagih hutang koperasi dari tahun 1978. Bersamaan dengan hujan pertama, payung hitam dari kapal yang tak pernah tercatat muncul di depan pintu rumah adat, dan satu-satunya petunjuk adalah kaset rekaman siaran radio yang hilang separuh serta surat wasiat tetua yang belum pernah dibacakan. Novel ringan pola miniseri: target 20 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "rekaman-siaran-yang-hilang-separuh-yang-tertinggal-di-wae-rebo",
+  "status": "berlanjut",
+  "unggulan": false
+}

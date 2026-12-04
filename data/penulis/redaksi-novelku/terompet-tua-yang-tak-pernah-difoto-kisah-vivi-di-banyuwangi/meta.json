@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Nama yang Sama di Buku Tamu","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Miliarder & CEO","Horor","Petualangan"],"judul":"Terompet Tua yang Tak Pernah Difoto: Kisah Vivi di Banyuwangi","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Vivi Basuki, mantan pelari yang kariernya berhenti karena cedera lutut, kini melatih kru di galangan kapal milik keluarga konglomerat Aditama di Banyuwangi. Pada malam peluncuran kapal, buku tamu pendiri galangan yang terkunci tiga lapis dibuka di hadapan semua pekerja — dan satu nama yang sama telah tertulis untuk tahun ini, seperti dua puluh enam tahun terakhir, padahal pemilik nama itu lama menghilang. Nama itu adalah nama pelatih pertama Vivi, orang yang selama ini ia cari ke mana-mana, yang ternyata berada paling dekat dengannya. Dengan separuh jurnal pendiri galangan di tangannya dan terompet tua yang tidak pernah bisa difoto sebagai penanda, Vivi menelusuri rahasia yang dijaga keluarga sang CEO. Novel ringan pola miniseri: target 19 bab, berlanjut — baru bab 1 yang terbit.","slug":"terompet-tua-yang-tak-pernah-difoto-kisah-vivi-di-banyuwangi","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Nama yang Sama di Buku Tamu",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Miliarder & CEO",
+    "Horor",
+    "Petualangan"
+  ],
+  "judul": "Nama yang Sama Setiap Tahun",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Vivi Basuki, mantan pelari yang kariernya berhenti karena cedera lutut, kini melatih kru di galangan kapal milik keluarga konglomerat Aditama di Banyuwangi. Pada malam peluncuran kapal, buku tamu pendiri galangan yang terkunci tiga lapis dibuka di hadapan semua pekerja — dan satu nama yang sama telah tertulis untuk tahun ini, seperti dua puluh enam tahun terakhir, padahal pemilik nama itu lama menghilang. Nama itu adalah nama pelatih pertama Vivi, orang yang selama ini ia cari ke mana-mana, yang ternyata berada paling dekat dengannya. Dengan separuh jurnal pendiri galangan di tangannya dan terompet tua yang tidak pernah bisa difoto sebagai penanda, Vivi menelusuri rahasia yang dijaga keluarga sang CEO. Novel ringan pola miniseri: target 19 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "terompet-tua-yang-tak-pernah-difoto-kisah-vivi-di-banyuwangi",
+  "status": "berlanjut",
+  "unggulan": false
+}

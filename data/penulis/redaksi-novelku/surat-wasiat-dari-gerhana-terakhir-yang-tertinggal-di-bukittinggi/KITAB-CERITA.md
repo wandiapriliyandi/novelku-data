@@ -1,6 +1,6 @@
-# Kitab Cerita — Surat Wasiat dari Gerhana Terakhir yang Tertinggal di Bukittinggi
+# Kitab Cerita — Pesan Terakhir
 
-- **Judul:** Surat Wasiat dari Gerhana Terakhir yang Tertinggal di Bukittinggi
+- **Judul:** Pesan Terakhir
 - **Genre:** Pernikahan Kontrak; Keluarga; Sekolah
 - **Penulis:** nSjxwt
 - **Target bab final:** 25 bab (klimaks bab 19–21)

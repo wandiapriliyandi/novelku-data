@@ -1,6 +1,6 @@
-# Kitab Cerita — Bendera Lama dari Pasar Malam Terakhir yang Tertinggal di Cepu
+# Kitab Cerita — Motif yang Berubah Sendiri
 
-- **Judul:** Bendera Lama dari Pasar Malam Terakhir yang Tertinggal di Cepu
+- **Judul:** Motif yang Berubah Sendiri
 - **Genre:** Religi; Sejarah; Inspiratif
 - **Penulis:** nSjxwt
 - **Target bab final:** 40 bab (klimaks bab 30–34)

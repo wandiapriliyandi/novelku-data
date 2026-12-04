@@ -1,6 +1,6 @@
-# Kitab Cerita — Rahasia Surat wasiat dari Naskah Tak Selesai di Lembang
+# Kitab Cerita — Teknisi yang Takut Ketinggian
 
-- **Judul:** Rahasia Surat wasiat dari Naskah Tak Selesai di Lembang
+- **Judul:** Teknisi yang Takut Ketinggian
 - **Genre:** Komedi; Inspiratif
 - **Penulis:** nSjxwt
 - **Target bab final:** 55 bab (klimaks bab 41–47)

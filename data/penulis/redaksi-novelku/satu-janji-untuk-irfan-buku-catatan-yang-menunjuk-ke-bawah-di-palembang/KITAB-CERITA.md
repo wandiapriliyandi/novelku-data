@@ -1,6 +1,6 @@
-# Kitab Cerita — Satu Janji untuk Irfan: Buku Catatan yang Menunjuk ke Bawah di Palembang
+# Kitab Cerita — Pengganti yang Tak Kusukai
 
-- **Judul:** Satu Janji untuk Irfan: Buku Catatan yang Menunjuk ke Bawah di Palembang
+- **Judul:** Pengganti yang Tak Kusukai
 - **Genre:** Miliarder & CEO; Terlahir Kembali; Sejarah
 - **Penulis:** nSjxwt
 - **Target bab final:** 23 bab (klimaks bab 17–20)

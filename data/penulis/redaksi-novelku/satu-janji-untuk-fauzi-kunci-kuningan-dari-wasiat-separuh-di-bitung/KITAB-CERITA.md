@@ -1,6 +1,6 @@
 # Kitab Cerita — Satu Janji untuk Fauzi: Kunci Kuningan dari Wasiat Separuh di Bitung
 
-- **Judul:** Satu Janji untuk Fauzi: Kunci kuningan dari Wasiat Separuh di Bitung
+- **Judul:** Fauzi dan Buku-Buku yang Kembali
 - **Genre:** ["Remaja", "Fantasi", "Sejarah"]
 - **Penulis:** nSjxwt
 - **Target bab final:** 37 bab (klimaks bab 28–31)

@@ -1,6 +1,6 @@
-# Kitab Cerita — Edo dan Naskah Lakon yang Dikunci Tiga Lapis di Bogor
+# Kitab Cerita — Kebun Warisan Utang
 
-- **Judul:** Edo dan Naskah Lakon yang Dikunci Tiga Lapis di Bogor
+- **Judul:** Kebun Warisan Utang
 - **Genre:** Religi; Fantasi; Misteri & Thriller
 - **Penulis:** nSjxwt
 - **Target bab final:** 29 bab (klimaks bab 22–25)

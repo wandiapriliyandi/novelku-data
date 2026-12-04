@@ -1,6 +1,6 @@
 # Kitab Cerita — Rahasia Kunci Kuningan yang Berbunyi Tanpa Angin di Toba
 
-- **Judul:** Rahasia Kunci kuningan yang Berbunyi Tanpa Angin di Toba
+- **Judul:** Kenapa Kunci Itu Berbunyi Sendiri?
 - **Genre:** ["Religi", "Sejarah", "Petualangan"]
 - **Penulis:** nSjxwt
 - **Target bab final:** 59 bab (klimaks bab 44–50)

@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Kunci Kuningan dari Hujan Pertama","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Balas Dendam","Terlahir Kembali","Fantasi"],"judul":"Rahasia Radio tua dari Musim Kemarau Panjang di Kepulauan Karimunjawa","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Wulan Indraswari, guru yang dulu dikeluarkan dari satu-satunya sekolah di pulau kecil tanpa sinyal di Kepulauan Karimunjawa, kembali untuk mengajar di sana. Hujan pertama membawa kunci kuningan tanpa gantungan ke depan pintu sekolah, membuka lemari peta tua yang di baliknya tersimpan petunjuk beraksara Jawa — hanya Wulan yang masih bisa membacanya, dan baris pertamanya mengungkap nama asli pendiri sekolah yang selama ini dilarang disebut. Novel ringan pola miniseri: target 48 bab, berlanjut — baru bab 1 yang terbit.","slug":"rahasia-radio-tua-dari-musim-kemarau-panjang-di-kepulauan-karimunjawa","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Kunci Kuningan dari Hujan Pertama",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Balas Dendam",
+    "Terlahir Kembali",
+    "Fantasi"
+  ],
+  "judul": "Kembali ke Sekolah yang Membuangku",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Wulan Indraswari, guru yang dulu dikeluarkan dari satu-satunya sekolah di pulau kecil tanpa sinyal di Kepulauan Karimunjawa, kembali untuk mengajar di sana. Hujan pertama membawa kunci kuningan tanpa gantungan ke depan pintu sekolah, membuka lemari peta tua yang di baliknya tersimpan petunjuk beraksara Jawa — hanya Wulan yang masih bisa membacanya, dan baris pertamanya mengungkap nama asli pendiri sekolah yang selama ini dilarang disebut. Novel ringan pola miniseri: target 48 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "rahasia-radio-tua-dari-musim-kemarau-panjang-di-kepulauan-karimunjawa",
+  "status": "berlanjut",
+  "unggulan": false
+}

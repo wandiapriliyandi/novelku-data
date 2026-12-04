@@ -1,6 +1,6 @@
-# Kitab Cerita — Satu Janji untuk Udin: Kunci kuningan dari Kapal Terakhir di Jepara
+# Kitab Cerita — Penjual Bunga yang Tahu Semua Kabar
 
-- **Judul:** Satu Janji untuk Udin: Kunci kuningan dari Kapal Terakhir di Jepara
+- **Judul:** Penjual Bunga yang Tahu Semua Kabar
 - **Genre:** Pernikahan Kontrak; Terlahir Kembali; Misteri & Thriller
 - **Penulis:** nSjxwt
 - **Target bab final:** 36 bab (klimaks bab 27–31)

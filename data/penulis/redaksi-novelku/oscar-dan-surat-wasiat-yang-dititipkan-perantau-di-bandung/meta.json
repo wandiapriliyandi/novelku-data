@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Nama di Saku Seragam","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Terlahir Kembali","Sekolah","Inspiratif"],"judul":"Oscar dan Surat wasiat yang Dititipkan Perantau di Bandung","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Oscar Paramitha, siswa SMA di Bandung yang seumur hidupnya hanya dikenal sebagai pemain sandiwara pengganti, mendapat kesempatan kedua: setelah kecelakaan panggung di pentas kelulusannya, ia terbangun kembali di awal tahun ajaran terakhirnya. Pengumuman pembongkaran gudang properti membuatnya menjadi orang terakhir yang memegang seragam lama teater — seragam dengan nama yang dijahit ulang, tersimpan dalam peti terkunci tiga lapis, yang sakunya menyimpan surat wasiat pendiri sekolah yang ditujukan kepadanya secara pribadi. Untuk membacanya, ia harus melatih Bima, pemeran utama yang paling tidak ia sukai, untuk menggantikan posisinya. Novel ringan pola miniseri: target 18 bab, berlanjut — baru bab 1 yang terbit.","slug":"oscar-dan-surat-wasiat-yang-dititipkan-perantau-di-bandung","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Nama di Saku Seragam",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Terlahir Kembali",
+    "Sekolah",
+    "Inspiratif"
+  ],
+  "judul": "Selalu Jadi Pengganti",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Oscar Paramitha, siswa SMA di Bandung yang seumur hidupnya hanya dikenal sebagai pemain sandiwara pengganti, mendapat kesempatan kedua: setelah kecelakaan panggung di pentas kelulusannya, ia terbangun kembali di awal tahun ajaran terakhirnya. Pengumuman pembongkaran gudang properti membuatnya menjadi orang terakhir yang memegang seragam lama teater — seragam dengan nama yang dijahit ulang, tersimpan dalam peti terkunci tiga lapis, yang sakunya menyimpan surat wasiat pendiri sekolah yang ditujukan kepadanya secara pribadi. Untuk membacanya, ia harus melatih Bima, pemeran utama yang paling tidak ia sukai, untuk menggantikan posisinya. Novel ringan pola miniseri: target 18 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "oscar-dan-surat-wasiat-yang-dititipkan-perantau-di-bandung",
+  "status": "berlanjut",
+  "unggulan": false
+}

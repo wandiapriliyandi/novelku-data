@@ -1,6 +1,6 @@
-# Kitab Cerita — Rahasia Buku catatan yang Tercoret Tinta Merah di Magelang
+# Kitab Cerita — Kali Ini Terekam Kamera
 
-- **Judul:** Rahasia Buku catatan yang Tercoret Tinta Merah di Magelang
+- **Judul:** Kali Ini Terekam Kamera
 - **Genre:** Remaja; Horor; Drama
 - **Penulis:** nSjxwt
 - **Target bab final:** 44 bab (klimaks bab 33–37)

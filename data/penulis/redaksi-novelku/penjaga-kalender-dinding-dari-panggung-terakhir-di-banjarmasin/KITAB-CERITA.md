@@ -1,6 +1,6 @@
-# Kitab Cerita — Penjaga Kalender dinding dari Panggung Terakhir di Banjarmasin
+# Kitab Cerita — Penjaga Mercusuar
 
-- **Judul:** Penjaga Kalender dinding dari Panggung Terakhir di Banjarmasin
+- **Judul:** Penjaga Mercusuar
 - **Genre:** Miliarder & CEO; Misteri & Thriller; Komedi
 - **Penulis:** nSjxwt
 - **Target bab final:** 37 bab (klimaks bab 28–31)

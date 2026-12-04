@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Kaset yang Menyebut Namaku","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Romansa","Horor","Fiksi Ilmiah"],"judul":"Satu Janji untuk Prasetyo: Rekaman Siaran Berbungkus Kain Batik di Merak","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Prasetyo Danendra, dosen muda yang pulang membina Festival Dermaga di Merak, menyimpan satu kebohongan kecil: wasiat lisan pendiri festival yang ia umumkan tahun lalu adalah karangannya sendiri. Pada malam pembukaan, kaset siaran lama milik wasit lomba yang menghilang tahun 1998 diputar di depan seluruh kota — dan suara dari masa lalu itu membacakan syarat asli wasiat, lalu menyebut nama Prasetyo yang saat kaset direkam masih balita. Bersama Laras, mantan muridnya yang kini menjadi atasannya, ia harus menelusuri syarat-syarat wasiat sebelum kebohongannya dikembalikan kepadanya di malam terakhir festival. Novel ringan pola miniseri: target 43 bab, berlanjut — baru bab 1 yang terbit.","slug":"satu-janji-untuk-prasetyo-rekaman-siaran-berbungkus-kain-batik-di-merak","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Kaset yang Menyebut Namaku",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Romansa",
+    "Horor",
+    "Fiksi Ilmiah"
+  ],
+  "judul": "Kebohongan Kecilku",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Prasetyo Danendra, dosen muda yang pulang membina Festival Dermaga di Merak, menyimpan satu kebohongan kecil: wasiat lisan pendiri festival yang ia umumkan tahun lalu adalah karangannya sendiri. Pada malam pembukaan, kaset siaran lama milik wasit lomba yang menghilang tahun 1998 diputar di depan seluruh kota — dan suara dari masa lalu itu membacakan syarat asli wasiat, lalu menyebut nama Prasetyo yang saat kaset direkam masih balita. Bersama Laras, mantan muridnya yang kini menjadi atasannya, ia harus menelusuri syarat-syarat wasiat sebelum kebohongannya dikembalikan kepadanya di malam terakhir festival. Novel ringan pola miniseri: target 43 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "satu-janji-untuk-prasetyo-rekaman-siaran-berbungkus-kain-batik-di-merak",
+  "status": "berlanjut",
+  "unggulan": false
+}

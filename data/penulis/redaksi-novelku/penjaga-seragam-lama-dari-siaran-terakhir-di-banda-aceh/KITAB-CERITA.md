@@ -1,6 +1,6 @@
-# Kitab Cerita — Penjaga Seragam Lama dari Siaran Terakhir di Banda Aceh
+# Kitab Cerita — Kirana dan Pelanggan Tetapnya
 
-- **Judul:** Penjaga Seragam Lama dari Siaran Terakhir di Banda Aceh
+- **Judul:** Kirana dan Pelanggan Tetapnya
 - **Genre:** Pernikahan Kontrak; Terlahir Kembali; Horor
 - **Penulis:** nSjxwt
 - **Target bab final:** 25 bab (klimaks bab 19–21)

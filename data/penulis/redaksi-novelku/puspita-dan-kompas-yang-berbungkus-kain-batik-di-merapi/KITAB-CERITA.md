@@ -1,6 +1,6 @@
-# KITAB CERITA — Puspita dan Kompas yang Berbungkus Kain Batik di Merapi
+# KITAB CERITA — Semua Alamat di Kepala
 
-- **Judul:** Puspita dan Kompas yang Berbungkus Kain Batik di Merapi
+- **Judul:** Semua Alamat di Kepala
 - **Genre:** Religi, Misteri & Thriller, Inspiratif
 - **Penulis:** nSjxwt
 - **Target bab final:** 25 bab (klimaks bab 19–21)

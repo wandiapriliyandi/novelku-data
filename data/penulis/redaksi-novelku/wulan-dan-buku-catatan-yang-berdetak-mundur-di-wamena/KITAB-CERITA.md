@@ -1,6 +1,6 @@
 # Kitab Cerita — Wulan dan Buku Catatan yang Berdetak Mundur di Wamena
 
-- **Judul:** Wulan dan Buku catatan yang Berdetak Mundur di Wamena
+- **Judul:** Ruang yang Tak Ada di Denah
 - **Genre:** ["Pernikahan Kontrak", "Misteri & Thriller", "Petualangan"]
 - **Penulis:** nSjxwt
 - **Target bab final:** 31 bab (klimaks bab 23–26)

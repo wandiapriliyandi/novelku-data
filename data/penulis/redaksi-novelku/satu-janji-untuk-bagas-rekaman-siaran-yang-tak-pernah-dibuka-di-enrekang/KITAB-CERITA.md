@@ -1,6 +1,6 @@
-# KITAB CERITA — Satu Janji untuk Bagas: Rekaman siaran yang Tak Pernah Dibuka di Enrekang
+# KITAB CERITA — Nama yang Dihapus
 
-- **Judul:** Satu Janji untuk Bagas: Rekaman siaran yang Tak Pernah Dibuka di Enrekang
+- **Judul:** Nama yang Dihapus
 - **Genre:** Fantasi, Misteri & Thriller, Komedi
 - **Penulis:** nSjxwt
 - **Target bab final:** 31 bab (klimaks bab 23–26)

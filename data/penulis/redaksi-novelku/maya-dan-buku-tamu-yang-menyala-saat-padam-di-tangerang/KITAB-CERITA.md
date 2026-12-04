@@ -1,6 +1,6 @@
-# Kitab Cerita — Maya dan Buku Tamu yang Menyala Saat Padam di Tangerang
+# Kitab Cerita — Penjaga yang Tak Pernah Tercatat
 
-- **Judul:** Maya dan Buku Tamu yang Menyala Saat Padam di Tangerang
+- **Judul:** Penjaga yang Tak Pernah Tercatat
 - **Genre:** Misteri & Thriller; Horor
 - **Penulis:** nSjxwt
 - **Target bab final:** 19 bab (klimaks bab 14–16)

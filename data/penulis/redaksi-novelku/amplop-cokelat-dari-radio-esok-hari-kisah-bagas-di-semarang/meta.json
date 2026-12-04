@@ -1,1 +1,25 @@
-{"bab":[{"file":"bab-01.md","judul":"Buku yang Diserahkan Seorang Anak","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Misteri & Thriller","Fiksi Ilmiah"],"judul":"Amplop cokelat dari Radio Esok Hari: Kisah Bagas di Semarang","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Bagas Effendi, akuntan perfeksionis yang takut pada angka 13, menerima buku catatan bersampul kain batik dari seorang anak misterius di Gedung Arsip Daerah Semarang — catatan bantuan banjir besar puluhan tahun lalu yang halaman terakhirnya memuat daftar nama tanpa tanda tangan. Di saat yang sama, saingan lamanya kembali dengan tawaran membeli berkas lama sebelum dimusnahkan, dan radio tua gedung itu mulai menyiarkan berita dari esok hari menjelang gerhana. Dengan keyakinan bahwa dokumen tertulis dan tanda tangan adalah bukti yang tidak bisa dibantah, Bagas memburu nama penulis catatan itu sebelum tenggat pemusnahan arsip berakhir. Novel ringan pola miniseri: target 20 bab, berlanjut — baru bab 1 yang terbit.","slug":"amplop-cokelat-dari-radio-esok-hari-kisah-bagas-di-semarang","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Buku yang Diserahkan Seorang Anak",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Misteri & Thriller",
+    "Fiksi Ilmiah"
+  ],
+  "judul": "Tawaran yang Terlalu Bagus",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Bagas Effendi, akuntan perfeksionis yang takut pada angka 13, menerima buku catatan bersampul kain batik dari seorang anak misterius di Gedung Arsip Daerah Semarang — catatan bantuan banjir besar puluhan tahun lalu yang halaman terakhirnya memuat daftar nama tanpa tanda tangan. Di saat yang sama, saingan lamanya kembali dengan tawaran membeli berkas lama sebelum dimusnahkan, dan radio tua gedung itu mulai menyiarkan berita dari esok hari menjelang gerhana. Dengan keyakinan bahwa dokumen tertulis dan tanda tangan adalah bukti yang tidak bisa dibantah, Bagas memburu nama penulis catatan itu sebelum tenggat pemusnahan arsip berakhir. Novel ringan pola miniseri: target 20 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "amplop-cokelat-dari-radio-esok-hari-kisah-bagas-di-semarang",
+  "status": "berlanjut",
+  "unggulan": false
+}

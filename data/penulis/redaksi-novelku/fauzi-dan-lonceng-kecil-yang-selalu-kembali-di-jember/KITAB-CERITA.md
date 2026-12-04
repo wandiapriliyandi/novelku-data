@@ -1,6 +1,6 @@
-# Kitab Cerita — Fauzi dan Lonceng Kecil yang Selalu Kembali di Jember
+# Kitab Cerita — Radio Esok Hari
 
-- **Judul:** Fauzi dan Lonceng Kecil yang Selalu Kembali di Jember
+- **Judul:** Radio Esok Hari
 - **Genre:** Miliarder & CEO; Fantasi; Sejarah
 - **Penulis:** nSjxwt
 - **Target bab final:** 55 bab (klimaks bab 41–47)

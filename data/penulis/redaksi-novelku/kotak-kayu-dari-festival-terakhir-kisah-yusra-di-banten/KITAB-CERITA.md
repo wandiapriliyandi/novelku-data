@@ -1,6 +1,6 @@
-# Kitab Cerita — Kotak Kayu dari Festival Terakhir: Kisah Yusra di Banten
+# Kitab Cerita — Pintu yang Selalu Dikunci
 
-- **Judul:** Kotak Kayu dari Festival Terakhir: Kisah Yusra di Banten
+- **Judul:** Pintu yang Selalu Dikunci
 - **Genre:** Miliarder & CEO; Terlahir Kembali; Sekolah
 - **Penulis:** nSjxwt
 - **Target bab final:** 24 bab (klimaks bab 18–20)

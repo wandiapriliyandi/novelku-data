@@ -1,6 +1,6 @@
-# Kitab Cerita — Rahasia Kalender Dinding di Balik Papan Nama di Jakarta Pusat
+# Kitab Cerita — Aditya dan Kolektor Anonim
 
-- **Judul:** Rahasia Kalender Dinding di Balik Papan Nama di Jakarta Pusat
+- **Judul:** Aditya dan Kolektor Anonim
 - **Genre:** ["Sejarah", "Fiksi Ilmiah", "Inspiratif"]
 - **Penulis:** nSjxwt
 - **Target bab final:** 18 bab (klimaks bab 14–15)

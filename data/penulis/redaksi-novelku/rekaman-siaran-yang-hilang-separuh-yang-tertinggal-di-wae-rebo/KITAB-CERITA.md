@@ -1,6 +1,6 @@
 # Kitab Cerita — Rekaman Siaran yang Hilang Separuh yang Tertinggal di Wae Rebo
 
-- **Judul:** Rekaman siaran yang Hilang Separuh yang Tertinggal di Wae Rebo
+- **Judul:** Kehilangan Uang Kas di Hari Pertama
 - **Genre:** ["Misteri & Thriller", "Komedi", "Sejarah"]
 - **Penulis:** nSjxwt
 - **Target bab final:** 20 bab (klimaks bab 15–17)

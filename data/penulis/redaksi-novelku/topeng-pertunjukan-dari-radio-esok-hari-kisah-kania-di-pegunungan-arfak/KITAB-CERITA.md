@@ -1,6 +1,6 @@
-# Kitab Cerita — Topeng Pertunjukan dari Radio Esok Hari: Kisah Kania di Pegunungan Arfak
+# Kitab Cerita — Perawat Malam yang Penakut
 
-- **Judul:** Topeng Pertunjukan dari Radio Esok Hari: Kisah Kania di Pegunungan Arfak
+- **Judul:** Perawat Malam yang Penakut
 - **Genre:** Terlahir Kembali; Komedi; Drama
 - **Penulis:** nSjxwt
 - **Target bab final:** 41 bab (klimaks bab 31–35)

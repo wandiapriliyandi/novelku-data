@@ -1,6 +1,6 @@
-# KITAB CERITA — Seragam lama yang Dikunci Tiga Lapis: Kisah Surya di Pecinan Semarang
+# KITAB CERITA — Penjahit yang Menyimpan Ukuran Pelanggan Lama
 
-- **Judul:** Seragam lama yang Dikunci Tiga Lapis: Kisah Surya di Pecinan Semarang
+- **Judul:** Penjahit yang Menyimpan Ukuran Pelanggan Lama
 - **Genre:** Miliarder & CEO, Fantasi, Horor
 - **Penulis:** nSjxwt
 - **Target bab final:** 16 bab (klimaks bab 12–14)

@@ -1,6 +1,6 @@
-# Kitab Cerita — Penjaga Cermin kecil yang Tak Pernah Difoto di Kudus
+# Kitab Cerita — Koki yang Hafal Semua Alergi
 
-- **Judul:** Penjaga Cermin kecil yang Tak Pernah Difoto di Kudus
+- **Judul:** Koki yang Hafal Semua Alergi
 - **Genre:** Balas Dendam; Sekolah; Fantasi
 - **Penulis:** nSjxwt
 - **Target bab final:** 52 bab (klimaks bab 39–44)

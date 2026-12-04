@@ -1,6 +1,6 @@
-# Kitab Cerita — Topeng pertunjukan dari Kapal Terakhir yang Tertinggal di Ambon
+# Kitab Cerita — Topeng yang Menangis Saat Hujan
 
-- **Judul:** Topeng pertunjukan dari Kapal Terakhir yang Tertinggal di Ambon
+- **Judul:** Topeng yang Menangis Saat Hujan
 - **Genre:** Romansa; Religi; Fiksi Ilmiah
 - **Penulis:** nSjxwt
 - **Target bab final:** 20 bab (klimaks bab 15–17)

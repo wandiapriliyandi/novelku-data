@@ -1,6 +1,6 @@
-# Kitab Cerita — Kotak musik dari Pasar Malam Terakhir: Kisah Aisyah di Bukittinggi
+# Kitab Cerita — Penyelam Barang Hilang
 
-- **Judul:** Kotak musik dari Pasar Malam Terakhir: Kisah Aisyah di Bukittinggi
+- **Judul:** Penyelam Barang Hilang
 - **Genre:** Miliarder & CEO; Komedi; Drama
 - **Penulis:** nSjxwt
 - **Target bab final:** 28 bab (klimaks bab 21–24)

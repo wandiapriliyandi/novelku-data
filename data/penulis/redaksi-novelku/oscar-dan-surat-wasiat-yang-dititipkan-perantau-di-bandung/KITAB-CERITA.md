@@ -1,6 +1,6 @@
-# Kitab Cerita — Oscar dan Surat wasiat yang Dititipkan Perantau di Bandung
+# Kitab Cerita — Selalu Jadi Pengganti
 
-- **Judul:** Oscar dan Surat wasiat yang Dititipkan Perantau di Bandung
+- **Judul:** Selalu Jadi Pengganti
 - **Genre:** Terlahir Kembali; Sekolah; Inspiratif
 - **Penulis:** nSjxwt
 - **Target bab final:** 18 bab (klimaks bab 14–15)

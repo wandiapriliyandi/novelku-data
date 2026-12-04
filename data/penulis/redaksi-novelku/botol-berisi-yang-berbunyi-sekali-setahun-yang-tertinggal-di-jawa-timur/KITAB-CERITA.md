@@ -1,6 +1,6 @@
-# KITAB CERITA — Botol berisi yang Berbunyi Sekali Setahun yang Tertinggal di Jawa Timur
+# KITAB CERITA — Kepala Desa Paling Muda
 
-- **Judul:** Botol berisi yang Berbunyi Sekali Setahun yang Tertinggal di Jawa Timur
+- **Judul:** Kepala Desa Paling Muda
 - **Genre:** Remaja, Sejarah
 - **Penulis:** nSjxwt
 - **Target bab final:** 47 bab (klimaks bab 35–40)

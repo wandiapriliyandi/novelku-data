@@ -1,6 +1,6 @@
-# Kitab Cerita — Cinta dan Topeng Pertunjukan yang Berisi Gulungan Kertas di Bogor
+# Kitab Cerita — Sejarah Versi yang Kalah
 
-- **Judul:** Cinta dan Topeng Pertunjukan yang Berisi Gulungan Kertas di Bogor
+- **Judul:** Sejarah Versi yang Kalah
 - **Genre:** ["Pernikahan Kontrak", "Remaja", "Petualangan"]
 - **Penulis:** nSjxwt
 - **Target bab final:** 33 bab (klimaks bab 25–28)

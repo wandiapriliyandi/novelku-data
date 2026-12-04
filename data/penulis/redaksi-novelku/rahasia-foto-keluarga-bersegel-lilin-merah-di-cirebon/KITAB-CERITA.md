@@ -1,6 +1,6 @@
-# Kitab Cerita — Rahasia Foto Keluarga Bersegel Lilin Merah di Cirebon
+# Kitab Cerita — Terompet Sekali Setahun
 
-- **Judul:** Rahasia Foto Keluarga Bersegel Lilin Merah di Cirebon
+- **Judul:** Terompet Sekali Setahun
 - **Genre:** Balas Dendam; Terlahir Kembali
 - **Penulis:** nSjxwt
 - **Target bab final:** 23 bab (klimaks bab 17–20)

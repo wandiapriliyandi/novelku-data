@@ -1,6 +1,6 @@
-# Kitab Cerita — Zahra dan Bendera Lama yang Wajahnya Disobek di Jawa Timur
+# Kitab Cerita — Penelpon Tengah Malam
 
-- **Judul:** Zahra dan Bendera Lama yang Wajahnya Disobek di Jawa Timur
+- **Judul:** Penelpon Tengah Malam
 - **Genre:** Terlahir Kembali; Drama; Petualangan
 - **Penulis:** nSjxwt
 - **Target bab final:** 50 bab (klimaks bab 38–42)

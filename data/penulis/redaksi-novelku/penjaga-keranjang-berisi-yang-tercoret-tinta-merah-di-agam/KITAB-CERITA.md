@@ -1,6 +1,6 @@
-# Kitab Cerita — Penjaga Keranjang Berisi yang Tercoret Tinta Merah di Agam
+# Kitab Cerita — Siaran Nomor Tujuh
 
-- **Judul:** Penjaga Keranjang Berisi yang Tercoret Tinta Merah di Agam
+- **Judul:** Siaran Nomor Tujuh
 - **Genre:** Balas Dendam; Misteri & Thriller; Petualangan
 - **Penulis:** nSjxwt
 - **Target bab final:** 22 bab (klimaks bab 16–19)

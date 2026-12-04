@@ -1,6 +1,6 @@
-# Kitab Cerita — Satu Janji untuk Prasetyo: Rekaman Siaran Berbungkus Kain Batik di Merak
+# Kitab Cerita — Kebohongan Kecilku
 
-- **Judul:** Satu Janji untuk Prasetyo: Rekaman Siaran Berbungkus Kain Batik di Merak
+- **Judul:** Kebohongan Kecilku
 - **Genre:** Romansa; Horor; Fiksi Ilmiah
 - **Penulis:** nSjxwt
 - **Target bab final:** 43 bab (klimaks bab 32–37)

@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Besi Jatuh Pukul Empat","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Miliarder & CEO","Sekolah","Drama"],"judul":"Kotak Musik yang Dijahit Ulang yang Tertinggal di Magelang","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Lukman Yuwono, pemandu wisata Magelang yang hafal semua legenda tetapi takut pada tempatnya sendiri, menerima payung hitam yang tidak pernah dibuka dari seorang anak kecil: tulisan tahun ini di gagangnya berbunyi 'Hari ini. Jam empat. Besi jatuh.' Dengan ilmu keselamatan kerja dari masa magangnya — jack stand, ganjal roda, kacamata pelindung — ia mencegah kecelakaan yang diramalkan itu di bengkel pamannya. Tetapi payung itu mulai menulis peringatan kedua tentang mata air yang diperebutkan perusahaan resor besar, dan kabar bengkelnya mulai beredar dalam versi yang jauh lebih buruk dari kenyataan. Novel ringan pola miniseri: target 18 bab, berlanjut — baru bab 1 yang terbit.","slug":"kotak-musik-yang-dijahit-ulang-yang-tertinggal-di-magelang","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Besi Jatuh Pukul Empat",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Miliarder & CEO",
+    "Sekolah",
+    "Drama"
+  ],
+  "judul": "Pemandu yang Takut Tempatnya Sendiri",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Lukman Yuwono, pemandu wisata Magelang yang hafal semua legenda tetapi takut pada tempatnya sendiri, menerima payung hitam yang tidak pernah dibuka dari seorang anak kecil: tulisan tahun ini di gagangnya berbunyi 'Hari ini. Jam empat. Besi jatuh.' Dengan ilmu keselamatan kerja dari masa magangnya — jack stand, ganjal roda, kacamata pelindung — ia mencegah kecelakaan yang diramalkan itu di bengkel pamannya. Tetapi payung itu mulai menulis peringatan kedua tentang mata air yang diperebutkan perusahaan resor besar, dan kabar bengkelnya mulai beredar dalam versi yang jauh lebih buruk dari kenyataan. Novel ringan pola miniseri: target 18 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "kotak-musik-yang-dijahit-ulang-yang-tertinggal-di-magelang",
+  "status": "berlanjut",
+  "unggulan": false
+}

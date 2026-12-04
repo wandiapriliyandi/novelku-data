@@ -1,6 +1,6 @@
-# KITAB CERITA — Satu Janji untuk Bimo: Cermin kecil yang Berbunyi Sekali Setahun di Jember
+# KITAB CERITA — Empat Puluh Hari Terakhir
 
-- **Judul:** Satu Janji untuk Bimo: Cermin kecil yang Berbunyi Sekali Setahun di Jember
+- **Judul:** Empat Puluh Hari Terakhir
 - **Genre:** Drama, Sejarah, Inspiratif
 - **Penulis:** nSjxwt
 - **Target bab final:** 17 bab (klimaks bab 13–14)

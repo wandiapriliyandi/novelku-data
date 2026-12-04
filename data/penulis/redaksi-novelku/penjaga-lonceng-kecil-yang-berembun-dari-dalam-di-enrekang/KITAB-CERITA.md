@@ -1,6 +1,6 @@
-# KITAB CERITA — Penjaga Lonceng kecil yang Berembun dari Dalam di Enrekang
+# KITAB CERITA — Pelatih Renang yang Takut Air
 
-- **Judul:** Penjaga Lonceng kecil yang Berembun dari Dalam di Enrekang
+- **Judul:** Pelatih Renang yang Takut Air
 - **Genre:** Miliarder & CEO, Keluarga, Horor
 - **Penulis:** nSjxwt
 - **Target bab final:** 50 bab (klimaks bab 38–42)

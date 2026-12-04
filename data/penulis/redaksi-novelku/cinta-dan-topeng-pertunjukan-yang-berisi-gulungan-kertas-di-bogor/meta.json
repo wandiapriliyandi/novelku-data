@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Botol yang Tidak Bisa Difoto","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Pernikahan Kontrak","Remaja","Petualangan"],"judul":"Cinta dan Topeng Pertunjukan yang Berisi Gulungan Kertas di Bogor","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Cinta Firmansyah, penyelam Sungai Ciliwung di Bogor, mengangkat botol kaca berisi gulungan kertas yang tidak pernah bisa difoto utuh pada acara bersih sungai di halaman klinik hewan tertua di kampungnya. Gulungan itu ternyata janji lama antara pendiri klinik dan nenek Cinta yang sudah tiada — janji yang menyebut pernikahan keturunan mereka dan membuktikan sejarah resmi kampung ditulis oleh pihak yang kalah. Novel ringan pola miniseri: target 33 bab, berlanjut — baru bab 1 yang terbit.","slug":"cinta-dan-topeng-pertunjukan-yang-berisi-gulungan-kertas-di-bogor","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Botol yang Tidak Bisa Difoto",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Pernikahan Kontrak",
+    "Remaja",
+    "Petualangan"
+  ],
+  "judul": "Sejarah Versi yang Kalah",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Cinta Firmansyah, penyelam Sungai Ciliwung di Bogor, mengangkat botol kaca berisi gulungan kertas yang tidak pernah bisa difoto utuh pada acara bersih sungai di halaman klinik hewan tertua di kampungnya. Gulungan itu ternyata janji lama antara pendiri klinik dan nenek Cinta yang sudah tiada — janji yang menyebut pernikahan keturunan mereka dan membuktikan sejarah resmi kampung ditulis oleh pihak yang kalah. Novel ringan pola miniseri: target 33 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "cinta-dan-topeng-pertunjukan-yang-berisi-gulungan-kertas-di-bogor",
+  "status": "berlanjut",
+  "unggulan": false
+}

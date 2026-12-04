@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Kotak Musik di Pagi Pengumuman","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Religi","Fantasi","Misteri & Thriller"],"judul":"Edo dan Naskah Lakon yang Dikunci Tiga Lapis di Bogor","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Edo Firmansyah, petani muda pewaris utang dan kebun yang bersekolah lewat beasiswa kerja di SMA berasrama Al-Ikhlas, Bogor, menghadapi penutupan sekolahnya dalam 40 hari — kecuali berkas pendirian asli ditemukan. Kepala sekolah menyerahkan kotak musik pendiri yang berbunyi sendiri, berukir petunjuk dalam aksara Sunda. Dengan kemampuan mengalihaksarakan aksara daerah warisan kakek nelayannya, Edo membaca petunjuk pertama — dan baris terakhirnya menyebut nama keluarganya sendiri, membuka rahasia hubungan keluarga yang disembunyikan dua generasi. Novel ringan pola miniseri: target 29 bab, berlanjut — baru bab 1 yang terbit.","slug":"edo-dan-naskah-lakon-yang-dikunci-tiga-lapis-di-bogor","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Kotak Musik di Pagi Pengumuman",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Religi",
+    "Fantasi",
+    "Misteri & Thriller"
+  ],
+  "judul": "Kebun Warisan Utang",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Edo Firmansyah, petani muda pewaris utang dan kebun yang bersekolah lewat beasiswa kerja di SMA berasrama Al-Ikhlas, Bogor, menghadapi penutupan sekolahnya dalam 40 hari — kecuali berkas pendirian asli ditemukan. Kepala sekolah menyerahkan kotak musik pendiri yang berbunyi sendiri, berukir petunjuk dalam aksara Sunda. Dengan kemampuan mengalihaksarakan aksara daerah warisan kakek nelayannya, Edo membaca petunjuk pertama — dan baris terakhirnya menyebut nama keluarganya sendiri, membuka rahasia hubungan keluarga yang disembunyikan dua generasi. Novel ringan pola miniseri: target 29 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "edo-dan-naskah-lakon-yang-dikunci-tiga-lapis-di-bogor",
+  "status": "berlanjut",
+  "unggulan": false
+}

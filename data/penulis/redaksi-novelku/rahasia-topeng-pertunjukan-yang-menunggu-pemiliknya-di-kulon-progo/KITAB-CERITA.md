@@ -1,6 +1,6 @@
-# Kitab Cerita — Rahasia Topeng Pertunjukan yang Menunggu Pemiliknya di Kulon Progo
+# Kitab Cerita — Kamar yang Tak Pernah Disewakan
 
-- **Judul:** Rahasia Topeng Pertunjukan yang Menunggu Pemiliknya di Kulon Progo
+- **Judul:** Kamar yang Tak Pernah Disewakan
 - **Genre:** Pernikahan Kontrak; Komedi; Fiksi Ilmiah
 - **Penulis:** nSjxwt
 - **Target bab final:** 16 bab (klimaks bab 12–14)

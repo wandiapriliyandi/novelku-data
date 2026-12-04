@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Nama yang Tidak Boleh Disebut","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Terlahir Kembali","Drama","Petualangan"],"judul":"Zahra dan Bendera Lama yang Wajahnya Disobek di Jawa Timur","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Zahra Jatmiko, bendahara kelas di hari pertamanya, kehilangan sebagian besar uang kas kelas dan tidak tahu siapa yang mengambilnya. Di rombongan pasar malam keliling tempat bibinya bekerja, ia menemukan foto lama dengan wajah yang disobek dan topeng pertunjukan yang menangis setiap hujan turun. Setiap tengah malam, telepon rumahnya berdering memanggil satu nama terlarang yang juga dilarang disebut di keluarganya. Untuk membersihkan namanya, Zahra harus menelusuri buku kain catatan kelahiran sang bidan desa dan rahasia rombongan pasar malam — sebelum keputusan yang ia ambil demi satu orang membahayakan semua orang. Novel ringan pola miniseri: target 50 bab, berlanjut — baru bab 1 yang terbit.","slug":"zahra-dan-bendera-lama-yang-wajahnya-disobek-di-jawa-timur","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Nama yang Tidak Boleh Disebut",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Terlahir Kembali",
+    "Drama",
+    "Petualangan"
+  ],
+  "judul": "Penelpon Tengah Malam",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Zahra Jatmiko, bendahara kelas di hari pertamanya, kehilangan sebagian besar uang kas kelas dan tidak tahu siapa yang mengambilnya. Di rombongan pasar malam keliling tempat bibinya bekerja, ia menemukan foto lama dengan wajah yang disobek dan topeng pertunjukan yang menangis setiap hujan turun. Setiap tengah malam, telepon rumahnya berdering memanggil satu nama terlarang yang juga dilarang disebut di keluarganya. Untuk membersihkan namanya, Zahra harus menelusuri buku kain catatan kelahiran sang bidan desa dan rahasia rombongan pasar malam — sebelum keputusan yang ia ambil demi satu orang membahayakan semua orang. Novel ringan pola miniseri: target 50 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "zahra-dan-bendera-lama-yang-wajahnya-disobek-di-jawa-timur",
+  "status": "berlanjut",
+  "unggulan": false
+}

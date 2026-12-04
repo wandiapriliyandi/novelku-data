@@ -1,6 +1,6 @@
 # Kitab Cerita — Cermin Kecil di Balik Papan Nama: Kisah Tiara di Pekalongan
 
-- **Judul:** Cermin kecil di Balik Papan Nama: Kisah Tiara di Pekalongan
+- **Judul:** Semua Bisa Diperbaiki, Kecuali Ayah
 - **Genre:** ["Romansa", "Komedi", "Drama"]
 - **Penulis:** nSjxwt
 - **Target bab final:** 31 bab (klimaks bab 23–26)

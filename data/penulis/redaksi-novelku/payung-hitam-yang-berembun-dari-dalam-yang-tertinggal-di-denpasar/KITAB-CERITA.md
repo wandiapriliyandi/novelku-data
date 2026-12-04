@@ -1,6 +1,6 @@
-# KITAB CERITA — Payung hitam yang Berembun dari Dalam yang Tertinggal di Denpasar
+# KITAB CERITA — Bus Malam Tanpa Rute
 
-- **Judul:** Payung hitam yang Berembun dari Dalam yang Tertinggal di Denpasar
+- **Judul:** Bus Malam Tanpa Rute
 - **Genre:** Balas Dendam, Misteri & Thriller, Horor
 - **Penulis:** nSjxwt
 - **Target bab final:** 46 bab (klimaks bab 34–39)

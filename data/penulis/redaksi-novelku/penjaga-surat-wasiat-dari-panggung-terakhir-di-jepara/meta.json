@@ -1,1 +1,25 @@
-{"bab":[{"file":"bab-01.md","judul":"Foto di Laci yang Terkunci","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Keluarga","Fantasi"],"judul":"Penjaga Surat Wasiat dari Panggung Terakhir di Jepara","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Gilang Hakim, petugas pemadam yang takut pada api kecil, pulang ke sentra tenun Troso di Jepara dan menemukan foto keluarga yang satu wajahnya disobek di laci kakeknya yang seharusnya terkunci — dengan peta dari ingatan tergambar di baliknya. Dengan ketenangan dan bukti transaksi yang rapi ia membela usaha tenun ibunya dari sengketa dagang, lalu mulai menelusuri wasiat keluarga yang hilang dan saksi tua yang hanya mau bicara di hadapan panggung terakhir. Novel ringan pola miniseri: target 55 bab, berlanjut — baru bab 1 yang terbit.","slug":"penjaga-surat-wasiat-dari-panggung-terakhir-di-jepara","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Foto di Laci yang Terkunci",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Keluarga",
+    "Fantasi"
+  ],
+  "judul": "Pemadam yang Takut Api",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Gilang Hakim, petugas pemadam yang takut pada api kecil, pulang ke sentra tenun Troso di Jepara dan menemukan foto keluarga yang satu wajahnya disobek di laci kakeknya yang seharusnya terkunci — dengan peta dari ingatan tergambar di baliknya. Dengan ketenangan dan bukti transaksi yang rapi ia membela usaha tenun ibunya dari sengketa dagang, lalu mulai menelusuri wasiat keluarga yang hilang dan saksi tua yang hanya mau bicara di hadapan panggung terakhir. Novel ringan pola miniseri: target 55 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "penjaga-surat-wasiat-dari-panggung-terakhir-di-jepara",
+  "status": "berlanjut",
+  "unggulan": false
+}

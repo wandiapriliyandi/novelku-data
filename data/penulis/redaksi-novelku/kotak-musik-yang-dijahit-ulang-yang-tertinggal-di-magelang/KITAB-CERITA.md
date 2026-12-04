@@ -1,6 +1,6 @@
-# Kitab Cerita — Kotak Musik yang Dijahit Ulang yang Tertinggal di Magelang
+# Kitab Cerita — Pemandu yang Takut Tempatnya Sendiri
 
-- **Judul:** Kotak Musik yang Dijahit Ulang yang Tertinggal di Magelang
+- **Judul:** Pemandu yang Takut Tempatnya Sendiri
 - **Genre:** Miliarder & CEO; Sekolah; Drama
 - **Penulis:** nSjxwt
 - **Target bab final:** 18 bab (klimaks bab 14–15)

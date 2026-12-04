@@ -1,1 +1,26 @@
-{"bab":[{"file":"bab-01.md","judul":"Nama yang Sama Setiap Tahun","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Romansa","Komedi","Drama"],"judul":"Cermin kecil di Balik Papan Nama: Kisah Tiara di Pekalongan","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Tiara Oktaviani, montir yang bisa memperbaiki apa pun kecuali hubungannya dengan ayahnya, pulang ke toko jam keluarga di kampung batik Pekalongan yang terancam dijual. Ia memberanikan diri membuka buku tamu tua yang tidak berani disentuh siapa pun dan menemukan nama yang sama tertulis setiap tahun pada tanggal yang sama — nama seorang anak yang ternyata dihapus dari silsilah keluarga, dan tahun ini namanya tertulis lebih dulu sebelum tanggalnya tiba. Novel ringan pola miniseri: target 31 bab, berlanjut — baru bab 1 yang terbit.","slug":"cermin-kecil-di-balik-papan-nama-kisah-tiara-di-pekalongan","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Nama yang Sama Setiap Tahun",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Romansa",
+    "Komedi",
+    "Drama"
+  ],
+  "judul": "Semua Bisa Diperbaiki, Kecuali Ayah",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Tiara Oktaviani, montir yang bisa memperbaiki apa pun kecuali hubungannya dengan ayahnya, pulang ke toko jam keluarga di kampung batik Pekalongan yang terancam dijual. Ia memberanikan diri membuka buku tamu tua yang tidak berani disentuh siapa pun dan menemukan nama yang sama tertulis setiap tahun pada tanggal yang sama — nama seorang anak yang ternyata dihapus dari silsilah keluarga, dan tahun ini namanya tertulis lebih dulu sebelum tanggalnya tiba. Novel ringan pola miniseri: target 31 bab, berlanjut — baru bab 1 yang terbit.",
+  "slug": "cermin-kecil-di-balik-papan-nama-kisah-tiara-di-pekalongan",
+  "status": "berlanjut",
+  "unggulan": false
+}

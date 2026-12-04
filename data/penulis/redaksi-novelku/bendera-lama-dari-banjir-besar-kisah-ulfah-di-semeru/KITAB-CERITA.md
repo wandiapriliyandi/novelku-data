@@ -1,6 +1,6 @@
-# KITAB CERITA — Bendera lama dari Banjir Besar: Kisah Ulfah di Semeru
+# KITAB CERITA — Takut Angka Tiga Belas
 
-- **Judul:** Bendera lama dari Banjir Besar: Kisah Ulfah di Semeru
+- **Judul:** Takut Angka Tiga Belas
 - **Genre:** Romansa, Drama, Inspiratif
 - **Penulis:** nSjxwt
 - **Target bab final:** 49 bab (klimaks bab 37–42)

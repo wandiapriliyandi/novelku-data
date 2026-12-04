@@ -1,6 +1,6 @@
-# Kitab Cerita — Rahasia Naskah Lakon yang Dititipkan Perantau di Padang
+# Kitab Cerita — Tak Suka Membaca
 
-- **Judul:** Rahasia Naskah Lakon yang Dititipkan Perantau di Padang
+- **Judul:** Tak Suka Membaca
 - **Genre:** Keluarga; Fantasi; Inspiratif
 - **Penulis:** nSjxwt
 - **Target bab final:** 28 bab (klimaks bab 21–24)

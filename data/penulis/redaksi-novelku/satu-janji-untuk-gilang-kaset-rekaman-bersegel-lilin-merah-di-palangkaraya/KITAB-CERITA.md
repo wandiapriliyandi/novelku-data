@@ -1,6 +1,6 @@
-# Kitab Cerita — Satu Janji untuk Gilang: Kaset Rekaman Bersegel Lilin Merah di Palangkaraya
+# Kitab Cerita — Suara yang Hilang Sebulan
 
-- **Judul:** Satu Janji untuk Gilang: Kaset Rekaman Bersegel Lilin Merah di Palangkaraya
+- **Judul:** Suara yang Hilang Sebulan
 - **Genre:** Horor; Komedi; Petualangan
 - **Penulis:** nSjxwt
 - **Target bab final:** 46 bab (klimaks bab 34–39)
