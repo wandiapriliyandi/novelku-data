@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri, **36 bab, TAMAT**. Genre baku: Fiksi Ilmiah, Misteri & Thriller, Remaja.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa. Setting: Karangreja, kota kecil fiktif di Jawa Tengah — masa kini (2026) dan 13 Mei 1998.
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata (target 550–750, bervariasi alami), bab 1 paragraf pertama langsung kejadian, setiap bab berakhir cliffhanger; gantungan terkuat di bab kelipatan 3; twist kecil tiap 2–3 bab; klimaks bab 27–30; bab 36 berakhir "— TAMAT —".
+Penulis: nSjxwt. Setiap bab 500–800 kata (target 550–750, bervariasi alami), bab 1 paragraf pertama langsung kejadian, setiap bab berakhir cliffhanger; gantungan terkuat di bab kelipatan 3; twist kecil tiap 2–3 bab; klimaks bab 27–30; bab 36 berakhir "— TAMAT —".
 
 ## Sinopsis
 

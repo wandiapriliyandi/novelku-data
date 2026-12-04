@@ -1,1 +1,101 @@
-{"bab":[{"file":"bab-01.md","judul":"Lima Nama yang Tidak Dipanggil","nomor":1},{"file":"bab-02.md","judul":"Ide dari Drum Bekas","nomor":2},{"file":"bab-03.md","judul":"Air yang Tidak Menetes","nomor":3},{"file":"bab-04.md","judul":"Foto yang Tersebar","nomor":4},{"file":"bab-05.md","judul":"Setetes Air Pertama","nomor":5},{"file":"bab-06.md","judul":"Jadwal Kontrol yang Disembunyikan","nomor":6},{"file":"bab-07.md","judul":"Tujuh Menit di Aula","nomor":7},{"file":"bab-08.md","judul":"Seribu Botol Bekas","nomor":8},{"file":"bab-09.md","judul":"Nama Terakhir yang Disebut","nomor":9},{"file":"bab-10.md","judul":"Rahasia di Balik Seragam","nomor":10},{"file":"bab-11.md","judul":"Telepon dari Ibu Fajar","nomor":11},{"file":"bab-12.md","judul":"Kursi yang Kosong","nomor":12},{"file":"bab-13.md","judul":"Suara dari Rumah Sakit","nomor":13},{"file":"bab-14.md","judul":"Surat untuk Tim","nomor":14},{"file":"bab-15.md","judul":"Telepon di Tengah Pengumuman","nomor":15},{"file":"bab-16.md","judul":"Piala dan Kursi Roda","nomor":16}],"cover":"sampul.jpg","gambar":[],"genre":["Sekolah","Inspiratif","Remaja"],"judul":"Tim Lomba yang Diremehkan","jumlah_bab":16,"penulis":"Redaksi NovelKu","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Lima siswa buangan SMA Tanjung Bunga di Makassar — anak nelayan, penulis pemalu, perakit otodidak, pencatat teliti, dan perancang pendiam — ditertawakan saat membentuk tim lomba karya ilmiah dari barang bekas. Dengan alat penyuling air laut tenaga surya bernama SULING PESISIR, mereka menantang tim resmi sekolah dan sekolah favorit demi membuktikan anak pinggiran bisa sampai ke panggung nasional. Namun di tengah lomba, satu rahasia terpaksa terbuka: sang perancang, Fajar, menyembunyikan kelainan katup jantung dan harus memilih antara panggung final dan ruang operasi. Novel ringan pola miniseri: 16 bab, setiap bab berakhir gantungan, tamat.","slug":"tim-lomba-yang-diremehkan","status":"tamat","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Lima Nama yang Tidak Dipanggil",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Ide dari Drum Bekas",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Air yang Tidak Menetes",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Foto yang Tersebar",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Setetes Air Pertama",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Jadwal Kontrol yang Disembunyikan",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Tujuh Menit di Aula",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Seribu Botol Bekas",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Nama Terakhir yang Disebut",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Rahasia di Balik Seragam",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Telepon dari Ibu Fajar",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Kursi yang Kosong",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Suara dari Rumah Sakit",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Surat untuk Tim",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Telepon di Tengah Pengumuman",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Piala dan Kursi Roda",
+      "nomor": 16
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Sekolah",
+    "Inspiratif",
+    "Remaja"
+  ],
+  "judul": "Tim Lomba yang Diremehkan",
+  "jumlah_bab": 16,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Lima siswa buangan SMA Tanjung Bunga di Makassar — anak nelayan, penulis pemalu, perakit otodidak, pencatat teliti, dan perancang pendiam — ditertawakan saat membentuk tim lomba karya ilmiah dari barang bekas. Dengan alat penyuling air laut tenaga surya bernama SULING PESISIR, mereka menantang tim resmi sekolah dan sekolah favorit demi membuktikan anak pinggiran bisa sampai ke panggung nasional. Namun di tengah lomba, satu rahasia terpaksa terbuka: sang perancang, Fajar, menyembunyikan kelainan katup jantung dan harus memilih antara panggung final dan ruang operasi. Novel ringan pola miniseri: 16 bab, setiap bab berakhir gantungan, tamat.",
+  "slug": "tim-lomba-yang-diremehkan",
+  "status": "tamat",
+  "unggulan": false
+}

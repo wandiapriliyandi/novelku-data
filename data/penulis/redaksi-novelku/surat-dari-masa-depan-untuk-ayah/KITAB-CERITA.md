@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri, 20 bab, TAMAT. Genre baku: Fiksi Ilmiah, Keluarga, Inspiratif.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa. Setting: Kota Malang, Jawa Timur, masa kini.
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata, paragraf pertama bab 1 langsung kejadian,
+Penulis: nSjxwt. Setiap bab 500–800 kata, paragraf pertama bab 1 langsung kejadian,
 setiap bab berakhir cliffhanger/gantungan, gantungan terkuat juga di bab kelipatan 3,
 klimaks di bab 15–17 (±75–85%), bab 20 berakhir "— TAMAT —".
 Sudut pandang: orang pertama — Bima, anak sulung berusia 16 tahun.

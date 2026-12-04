@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri TikTok, **42 bab, TAMAT**. Genre baku: Fantasi, Sekolah, Petualangan.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa. Setting: SMA Cendekia Nusantara, sekolah berasrama fiktif di Bogor, masa kini.
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata (target 550–750, bervariasi alami), paragraf pertama bab 1 langsung kejadian, setiap bab berakhir cliffhanger/gantungan, gantungan terkuat juga di bab kelipatan 3, twist tiap 2–3 bab, klimaks bab 31–35, bab 42 ditutup baris "— TAMAT —".
+Penulis: nSjxwt. Setiap bab 500–800 kata (target 550–750, bervariasi alami), paragraf pertama bab 1 langsung kejadian, setiap bab berakhir cliffhanger/gantungan, gantungan terkuat juga di bab kelipatan 3, twist tiap 2–3 bab, klimaks bab 31–35, bab 42 ditutup baris "— TAMAT —".
 
 ## Sinopsis
 

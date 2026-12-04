@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri, **26 bab**, TAMAT. Genre baku: Pernikahan Kontrak, Drama, Religi.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa; romansa halus. Setting: Nagari Koto Baru (fiktif), Sumatera Barat, masa kini — adat matrilineal Minangkabau.
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata (bervariasi alami, target 550–750), bab 1 langsung kejadian,
+Penulis: nSjxwt. Setiap bab 500–800 kata (bervariasi alami, target 550–750), bab 1 langsung kejadian,
 setiap bab berakhir cliffhanger; gantungan terkuat di bab kelipatan 3; twist kecil tiap 2–3 bab;
 klimaks bab 19–22 (±75–85%); bab 26 berakhir "— TAMAT —".
 

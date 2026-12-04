@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri, **40 bab**, TAMAT. Genre baku: Drama, Misteri & Thriller, Romansa.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa. Setting: RSUD Harapan Bangsa, rumah sakit kabupaten di Jawa Timur (kota fiktif: Kabupaten Sumberrejo), masa kini.
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata (bervariasi alami), bab 1 langsung kejadian,
+Penulis: nSjxwt. Setiap bab 500–800 kata (bervariasi alami), bab 1 langsung kejadian,
 setiap bab berakhir cliffhanger; gantungan terkuat di bab kelipatan 3; twist tiap 2–3 bab;
 klimaks bab 30–34 (±75–85%); bab 40 berakhir "— TAMAT —".
 

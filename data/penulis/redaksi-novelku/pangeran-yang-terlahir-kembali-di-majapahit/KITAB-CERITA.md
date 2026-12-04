@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri, **48 bab**, TAMAT. Genre baku: Sejarah, Fantasi, Terlahir Kembali.
 Bahasa Indonesia ringan dan bersih. Setting: Kerajaan Majapahit abad ke-14 versi FIKSI longgar — semua nama tokoh, kadipaten, dan peristiwa adalah karangan, bukan klaim fakta sejarah.
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata (target 550–750, bervariasi alami), bab 1 langsung kejadian, setiap bab berakhir cliffhanger, gantungan terkuat di bab kelipatan 3, twist tiap 2–3 bab, klimaks bab 36–40, bab 48 berakhir "— TAMAT —".
+Penulis: nSjxwt. Setiap bab 500–800 kata (target 550–750, bervariasi alami), bab 1 langsung kejadian, setiap bab berakhir cliffhanger, gantungan terkuat di bab kelipatan 3, twist tiap 2–3 bab, klimaks bab 36–40, bab 48 berakhir "— TAMAT —".
 
 ## Sinopsis
 Pangeran Bhre Arkananta mati diracun pada Jamuan Panen Raya di usia dua puluh satu tahun — dan cawan itu diserahkan oleh gurunya sendiri, Empu Wirasakti, orang yang paling ia hormati. Ia terbangun kembali sebagai dirinya yang berusia delapan belas tahun, tiga tahun sebelum kematiannya, dengan seluruh ingatan kehidupan pertama utuh. Kali ini Arka bertekad mengubah takdir: menahan kesombongannya, menyelidiki dalang sebenarnya, dan menghadapi gurunya — tanpa tahu bahwa sang guru menyimpan rahasia yang jauh lebih menyakitkan daripada pengkhianatan itu sendiri.

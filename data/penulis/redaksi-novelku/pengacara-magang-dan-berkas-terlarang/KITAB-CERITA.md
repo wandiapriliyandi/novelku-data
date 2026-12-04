@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri, **38 bab**, TAMAT. Genre baku: Drama, Misteri & Thriller, Balas Dendam.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa. Setting: Jakarta (kantor hukum di kawasan SCBD, Marunda, PN Jakarta Utara) & Bogor, masa kini (2025).
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata (bervariasi alami, target 550–750), bab 1 langsung kejadian,
+Penulis: nSjxwt. Setiap bab 500–800 kata (bervariasi alami, target 550–750), bab 1 langsung kejadian,
 setiap bab berakhir cliffhanger; gantungan terkuat di bab kelipatan 3; twist kecil tiap 2–3 bab;
 klimaks bab 28–32 (±75–85%); bab 38 berakhir "— TAMAT —".
 Tema: balas dendam paling elegan adalah kebenaran yang dibuktikan lewat proses hukum — bukan kekerasan, bukan fitnah balik.

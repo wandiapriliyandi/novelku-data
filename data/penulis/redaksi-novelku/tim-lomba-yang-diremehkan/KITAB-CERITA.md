@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri TikTok, 16 bab, TAMAT. Genre baku: Sekolah, Inspiratif, Remaja.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa. Setting: Makassar, Sulawesi Selatan, masa kini.
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata (target 550–750), paragraf pertama bab 1 langsung kejadian,
+Penulis: nSjxwt. Setiap bab 500–800 kata (target 550–750), paragraf pertama bab 1 langsung kejadian,
 setiap bab berakhir cliffhanger/gantungan, gantungan terkuat di bab kelipatan 3 (3, 6, 9, 12, 15),
 klimaks di bab 12–13 (±75–85%), bab 16 berakhir "— TAMAT —".
 

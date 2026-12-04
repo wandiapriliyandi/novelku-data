@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri TikTok, 24 bab, TAMAT. Genre baku: Religi, Horor, Sekolah.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa, tanpa gore. Horor secukupnya — menyeramkan dari suasana dan misteri, penyelesaian bernilai religi: amanah, wakaf, membersihkan nama orang yang difitnah.
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata, paragraf pertama bab 1 langsung kejadian, setiap bab berakhir cliffhanger/gantungan, gantungan terkuat di bab kelipatan 3, klimaks bab 18–20.
+Penulis: nSjxwt. Setiap bab 500–800 kata, paragraf pertama bab 1 langsung kejadian, setiap bab berakhir cliffhanger/gantungan, gantungan terkuat di bab kelipatan 3, klimaks bab 18–20.
 
 ## Bedanya dari novel lain (cek daftar terpakai)
 

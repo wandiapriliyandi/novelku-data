@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri TikTok, 30 bab, TAMAT. Genre baku: Sekolah, Remaja, Komedi.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa. Setting: SMA Negeri Arunika, Yogyakarta, satu tahun ajaran (Juli–Mei).
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata (bervariasi alami), paragraf pertama bab 1 langsung kejadian, setiap bab berakhir cliffhanger/gantungan, gantungan terkuat di bab kelipatan 3, klimaks bab 22–25.
+Penulis: nSjxwt. Setiap bab 500–800 kata (bervariasi alami), paragraf pertama bab 1 langsung kejadian, setiap bab berakhir cliffhanger/gantungan, gantungan terkuat di bab kelipatan 3, klimaks bab 22–25.
 
 ## Tokoh
 

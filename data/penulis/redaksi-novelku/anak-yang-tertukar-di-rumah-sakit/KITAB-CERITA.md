@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri TikTok, **44 bab, TAMAT**. Genre baku: Keluarga, Drama, Balas Dendam.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa. Setting: Kota Bandung, masa kini (dengan kilas balik 17 tahun lalu).
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata (bervariasi alami), bab 1 paragraf pertama langsung kejadian, setiap bab berakhir cliffhanger/gantungan; gantungan terkuat di bab kelipatan 3; klimaks besar di bab 33–37 (±75–85%).
+Penulis: nSjxwt. Setiap bab 500–800 kata (bervariasi alami), bab 1 paragraf pertama langsung kejadian, setiap bab berakhir cliffhanger/gantungan; gantungan terkuat di bab kelipatan 3; klimaks besar di bab 33–37 (±75–85%).
 
 ## Sinopsis
 

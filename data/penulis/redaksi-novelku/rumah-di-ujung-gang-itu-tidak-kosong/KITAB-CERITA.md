@@ -1,7 +1,7 @@
 # Kitab Cerita — Rumah di Ujung Gang Itu Tidak Kosong
 
 Novel ringan pola miniseri TikTok, **18 bab, TAMAT**. Genre baku: Horor, Sekolah, Religi.
-Penulis: Redaksi NovelKu. Bahasa Indonesia ringan dan bersih, tanpa gore, tanpa adegan dewasa.
+Penulis: nSjxwt. Bahasa Indonesia ringan dan bersih, tanpa gore, tanpa adegan dewasa.
 Setting: Gang Melati, sebuah gang kampung di Semarang, dan SMP Tunas Bangsa Semarang, masa kini.
 Horor dibangun dari suara, bayangan, dan janji lama yang belum ditepati — bukan dari makhluk atau kekerasan.
 Penyelesaian bernilai religi dan kemanusiaan: janji wakaf ditepati, keluarga berdamai, warga bergotong royong.

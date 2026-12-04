@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri, **22 bab**, TAMAT. Genre baku: Komedi, Keluarga, Inspiratif.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa. Setting: Desa Karangsewu (fiktif), lereng Dieng, Kabupaten Wonosobo, Jawa Tengah, masa kini.
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata (bervariasi alami, target 550–750), bab 1 langsung kejadian,
+Penulis: nSjxwt. Setiap bab 500–800 kata (bervariasi alami, target 550–750), bab 1 langsung kejadian,
 setiap bab berakhir cliffhanger; gantungan terkuat di bab kelipatan 3; twist kecil tiap 2–3 bab;
 klimaks bab 16–18 (±75–85%); bab 22 berakhir "— TAMAT —". Nuansa hangat dan lucu.
 

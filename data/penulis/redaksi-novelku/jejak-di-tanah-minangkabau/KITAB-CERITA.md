@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri TikTok, 32 bab, TAMAT. Genre baku: Petualangan, Sejarah, Keluarga.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa. Setting: Jakarta & Sumatera Barat (Bukittinggi dan Nagari Koto Baru, nagari fiktif), masa kini dengan kilas balik masa pergolakan yang disampaikan longgar sebagai kisah keluarga fiktif — BUKAN klaim fakta sejarah.
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata (target 550–750, bervariasi alami), paragraf pertama bab 1 langsung kejadian, setiap bab berakhir cliffhanger/gantungan, gantungan terkuat di bab kelipatan 3, klimaks besar bab 24–27 (±75–85%), bab 32 berakhir "— TAMAT —".
+Penulis: nSjxwt. Setiap bab 500–800 kata (target 550–750, bervariasi alami), paragraf pertama bab 1 langsung kejadian, setiap bab berakhir cliffhanger/gantungan, gantungan terkuat di bab kelipatan 3, klimaks besar bab 24–27 (±75–85%), bab 32 berakhir "— TAMAT —".
 
 ## Sinopsis
 

@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri TikTok, 24 bab, TAMAT. Genre baku: Romansa, Pernikahan Kontrak, Miliarder & CEO.
 Bahasa Indonesia ringan dan bersih, tanpa adegan dewasa. Setting: Jakarta & Bogor, masa kini.
-Penulis: Redaksi NovelKu. Setiap bab 600–800 kata, paragraf pertama bab 1 langsung kejadian,
+Penulis: nSjxwt. Setiap bab 600–800 kata, paragraf pertama bab 1 langsung kejadian,
 setiap bab berakhir cliffhanger/gantungan.
 
 ## Tokoh

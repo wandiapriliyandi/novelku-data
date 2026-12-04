@@ -2,7 +2,7 @@
 
 Novel ringan pola miniseri, 28 bab, TAMAT. Genre baku: Miliarder & CEO, Romansa, Komedi.
 Bahasa Indonesia ringan & bersih, tanpa adegan dewasa. Setting: Jakarta (kantor pusat, rumah sakit, gudang Cikarang), masa kini.
-Penulis: Redaksi NovelKu. Setiap bab 500–800 kata, paragraf pertama bab 1 langsung kejadian, setiap bab berakhir cliffhanger/gantungan, gantungan terkuat di bab kelipatan 3, klimaks bab 21–23.
+Penulis: nSjxwt. Setiap bab 500–800 kata, paragraf pertama bab 1 langsung kejadian, setiap bab berakhir cliffhanger/gantungan, gantungan terkuat di bab kelipatan 3, klimaks bab 21–23.
 
 ## Premis
 
