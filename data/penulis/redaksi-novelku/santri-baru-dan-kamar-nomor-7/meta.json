@@ -1,0 +1,141 @@
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Kamar di Sebelah Kamar Terkunci",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Malam Pertama di Al-Falah",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Nama yang Dihapus",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Pak Slamet yang Menghindar",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Tamu dari Jakarta",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Bekas Congkelan",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Buku Induk Tahun 2000",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Kiai yang Tidak Pernah Menuduh",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Suara dari Langgar Tua",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Orang di Kebun Belakang",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Donasi Bersyarat",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Dipanggil ke Ndalem",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Penjaga Makam",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Surat di Langgar Tua",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Kentongan di Gudang",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Pengakuan Pak Slamet",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Menjelang Haul",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Malam Haul",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Kamar Nomor 7 Dibuka",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Nama yang Dibersihkan",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Khataman di Malam Haul",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Kamar yang Tidak Lagi Terkunci",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Suara di Sepertiga Malam",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Penjaga Amanah",
+      "nomor": 24
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Religi",
+    "Horor",
+    "Sekolah"
+  ],
+  "judul": "Santri Baru dan Kamar Nomor 7",
+  "jumlah_bab": 24,
+  "penulis": "Redaksi NovelKu",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Fajar Ramadhan, santri baru dari Surabaya, menempati Kamar 6 Asrama Al-Falah di Pondok Pesantren Darul Huda, Kediri — tepat di sebelah Kamar 7 yang terkunci dan berantai selama 25 tahun. Pada malam pertama ia mendengar suara orang mengaji dari balik dinding kamar itu, padahal tidak ada siapa pun di dalamnya sejak tahun 2000. Bersama teman-teman sekamarnya, Fajar menelusuri jejak Ahmad Syauqi, santri lama yang hilang setelah difitnah mencuri, dan menemukan bahwa Kamar 7 menyimpan mushaf tulisan tangan pendiri pesantren yang kini diperebutkan pihak luar. Novel ringan pola miniseri: 24 bab, setiap bab berakhir gantungan, tamat.",
+  "slug": "santri-baru-dan-kamar-nomor-7",
+  "status": "tamat",
+  "unggulan": false
+}
