@@ -75,6 +75,23 @@
           "slug": "jam-yang-berhenti-di-tahun-1998",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Sekolah",
+            "Remaja",
+            "Komedi"
+          ],
+          "judul": "Ketua Tatib dan Pembuat Onar Terakhir",
+          "jumlah_bab": 30,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Kirana Maheswari, Ketua Tatib OSIS SMA Negeri Arunika di Yogyakarta yang kaku dan hafal seluruh tata tertib, harus mendisiplinkan Raka Pradana, siswa yang dijuluki pembuat onar terakhir — tetapi angka poin pelanggaran di sekolah itu ternyata dimanipulasi oknum guru demi akreditasi dan penghargaan Sekolah Tertib. Raka diam-diam merekam dan menyimpan bukti selama setahun karena kakaknya, Dimas, dulu dikeluarkan dari sekolah yang sama dengan tuduhan palsu. Musuh di gerbang sekolah itu perlahan menjadi sekutu: bersama Sekar, Fajar, Pak Bimo, dan Bu Lastri, mereka membongkar buku induk, rekaman lama, dan daftar nama yang dihapus, sampai kebenaran dibuka di sidang aula di depan tim akreditasi. Novel ringan pola miniseri: 30 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "ketua-tatib-dan-pembuat-onar-terakhir",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"
