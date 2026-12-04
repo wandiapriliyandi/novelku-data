@@ -92,6 +92,23 @@
           "slug": "ketua-tatib-dan-pembuat-onar-terakhir",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Drama",
+            "Misteri & Thriller",
+            "Romansa"
+          ],
+          "judul": "Dokter Muda dan Pasien Tanpa Nama",
+          "jumlah_bab": 40,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "dr. Nadia Prameswari, dokter IGD RSUD Harapan Bangsa di Jawa Timur, menerima pasien tabrak lari tanpa identitas yang hanya membawa liontin perak berisi microSD terenkripsi. Pasien itu ternyata Bagas Wirayudha, auditor yang menjadi saksi kunci penggelapan dana obat — kasus yang delapan tahun lalu menghancurkan nama ayah Nadia, dr. Harjono, yang dituduh dan meninggal sebelum terbukti tidak bersalah. Ada pihak di dalam rumah sakit yang tidak ingin Bagas sadar, mulai dari keluarga gadungan, rekaman CCTV yang hilang, sampai label obat yang hampir tertukar. Bersama dr. Bimo Aditama, Nadia menjaga saksi kunci itu, membuka isi liontin, dan membuktikan kebenaran yang tertunda delapan tahun. Novel ringan pola miniseri: 40 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "dokter-muda-dan-pasien-tanpa-nama",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"

@@ -1,0 +1,221 @@
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Pasien Tanpa Nama",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Denyut yang Kembali",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Telepon Tengah Malam",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Satu Kata dari Koma",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Keluarga yang Tiba-tiba Datang",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Nama yang Belum Diumumkan",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Saksi di Warung Kopi",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Rekaman yang Hilang",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Nama di Papan",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Faktur dari Masa Lalu",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Sidik Jari Itu Punya Nama",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Audit yang Terhenti",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Jadwal Jaga yang Bocor",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Botol yang Tertukar",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Printer di Lantai Dua",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Perusahaan yang Sudah Mati",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Liontin yang Terbuka",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Langkah di Depan Tirai",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Operasi Kecil di Malam Hari",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Diskors Sehari",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Kotak Surat Ayah",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Mata yang Terbuka",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Loker yang Dibobol",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Tangisan di Tangga Farmasi",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Saksi yang Menghilang",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Tanggal yang Dilupakan",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Isi Sebuah Liontin",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Peringatan dari Ranjang",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Pintu yang Dikunci",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Saksi Kunci Sadar",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Gelap di ICU",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Kesaksian dalam Gelap",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Api di Gudang Kedua",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Brankas di Tengah Api",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Nama Terakhir di Daftar",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Direktur Berbicara",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Nama Ayahku",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Papan Nama yang Baru",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Bukan Urusan Pasien",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Pasien yang Pulang",
+      "nomor": 40
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Drama",
+    "Misteri & Thriller",
+    "Romansa"
+  ],
+  "judul": "Dokter Muda dan Pasien Tanpa Nama",
+  "jumlah_bab": 40,
+  "penulis": "Redaksi NovelKu",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "dr. Nadia Prameswari, dokter IGD RSUD Harapan Bangsa di Jawa Timur, menerima pasien tabrak lari tanpa identitas yang hanya membawa liontin perak berisi microSD terenkripsi. Pasien itu ternyata Bagas Wirayudha, auditor yang menjadi saksi kunci penggelapan dana obat — kasus yang delapan tahun lalu menghancurkan nama ayah Nadia, dr. Harjono, yang dituduh dan meninggal sebelum terbukti tidak bersalah. Ada pihak di dalam rumah sakit yang tidak ingin Bagas sadar, mulai dari keluarga gadungan, rekaman CCTV yang hilang, sampai label obat yang hampir tertukar. Bersama dr. Bimo Aditama, Nadia menjaga saksi kunci itu, membuka isi liontin, dan membuktikan kebenaran yang tertunda delapan tahun. Novel ringan pola miniseri: 40 bab, setiap bab berakhir gantungan, tamat.",
+  "slug": "dokter-muda-dan-pasien-tanpa-nama",
+  "status": "tamat",
+  "unggulan": false
+}
