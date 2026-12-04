@@ -1,0 +1,181 @@
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Telepon Pukul Dua Pagi",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Songket yang Dijahit",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Plang di Pagar Rumah Gadang",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Rumah Gadang yang Sunyi",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Amplop Tebal untuk Mamak",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Peta di Lipatan Songket",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Orang yang Dianggap Sudah Mati",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Perjalanan ke Nagari Sebelah",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Cerita Masa Pergolakan",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Satu Huruf yang Berbeda",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Tamu dari Padang",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Tenggat Empat Belas Hari",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Abu yang Menunggu",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Kamar Pusaka Dibobol",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Foto Orang Ketiga",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Kuitansi Pak Ilyas",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Patok di Sekeliling Beringin",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Surat yang Tak Pernah Dibuka",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Pulang untuk Pulang Lagi",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Dua Separuh Peta",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Rantai Baru di Kolong Rumah",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Pengukuran Terakhir",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Galian di Tengah Malam",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Pengakuan Mamak",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Isi Peti Pusaka",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Surat Kakek Rudi",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Musyawarah Nagari",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Tabungan Pak Ilyas",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Utang yang Lunas",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Pemakaman Nek Ros",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Wasiat Terakhir",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Rumah yang Menyala Lagi",
+      "nomor": 32
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Petualangan",
+    "Sejarah",
+    "Keluarga"
+  ],
+  "judul": "Jejak di Tanah Minangkabau",
+  "jumlah_bab": 32,
+  "penulis": "Redaksi NovelKu",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Raka Pradipta, perantau muda di Jakarta, harus mengantar abu neneknya, Nek Rosmaini, pulang ke Bukittinggi sesuai wasiat — dan mendapati rumah gadang keluarga sudah dipasangi plang akan dijual. Mamaknya yang terlilit utang diam-diam menandatangani perjanjian dengan pengusaha properti, dan tanah ulayat kaum terancam berpindah tangan dalam tenggat empat belas hari. Berbekal peta pusaka yang terjahit di lipatan songket neneknya — yang ternyata hanya separuh — Raka menelusuri jejak keluarga sampai ke masa pergolakan, mengumpulkan kesaksian para sesepuh, dan memperjuangkan tanah kaum dalam musyawarah nagari. Novel ringan pola miniseri: 32 bab, setiap bab berakhir gantungan, tamat.",
+  "slug": "jejak-di-tanah-minangkabau",
+  "status": "tamat",
+  "unggulan": false
+}

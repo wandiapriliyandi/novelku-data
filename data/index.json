@@ -126,6 +126,23 @@
           "slug": "rumah-di-ujung-gang-itu-tidak-kosong",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Petualangan",
+            "Sejarah",
+            "Keluarga"
+          ],
+          "judul": "Jejak di Tanah Minangkabau",
+          "jumlah_bab": 32,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Raka Pradipta, perantau muda di Jakarta, harus mengantar abu neneknya, Nek Rosmaini, pulang ke Bukittinggi sesuai wasiat — dan mendapati rumah gadang keluarga sudah dipasangi plang akan dijual. Mamaknya yang terlilit utang diam-diam menandatangani perjanjian dengan pengusaha properti, dan tanah ulayat kaum terancam berpindah tangan dalam tenggat empat belas hari. Berbekal peta pusaka yang terjahit di lipatan songket neneknya — yang ternyata hanya separuh — Raka menelusuri jejak keluarga sampai ke masa pergolakan, mengumpulkan kesaksian para sesepuh, dan memperjuangkan tanah kaum dalam musyawarah nagari. Novel ringan pola miniseri: 32 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "jejak-di-tanah-minangkabau",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"
