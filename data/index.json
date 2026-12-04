@@ -296,6 +296,23 @@
           "slug": "santri-baru-dan-kamar-nomor-7",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Fantasi",
+            "Sekolah",
+            "Petualangan"
+          ],
+          "judul": "Perpustakaan yang Hanya Buka Tengah Malam",
+          "jumlah_bab": 42,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Saka Adiwangsa, siswa kelas 11 SMA Cendekia Nusantara di Bogor, tidak bisa mengingat masa kecilnya di sekolah itu — padahal setiap malam ia bermimpi tentang api dan suara seorang gadis yang membacakan cerita. Pukul 00.00, di ujung lorong perpustakaan lama, ia menemukan pintu yang tidak ada di denah: Perpustakaan Malam, tempat setiap buku meminjamkan ingatan orang lain, dijaga Laras — kakak kelas yang tercatat hilang lima tahun lalu pada malam kebakaran. Di Rak Terkunci tersimpan satu buku dengan nama Saka sendiri di punggungnya, dan gedung lama akan dibongkar 40 hari lagi. Novel ringan pola miniseri: 42 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "perpustakaan-yang-hanya-buka-tengah-malam",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"
