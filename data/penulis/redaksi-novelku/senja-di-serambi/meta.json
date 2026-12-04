@@ -14,9 +14,119 @@
       "file": "bab-03.md",
       "judul": "Surat untuk Ibu",
       "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Jumat yang Ditunggu",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Target yang Lebih Besar",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Simulasi Pertama",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Surat yang Disembunyikan",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Serambi Tengah Malam",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Tahap Pertama",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Anak Baru di Kamar Sebelah",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Dua Gelas Teh",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Telepon Jumat",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Hafalan yang Berantakan",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Dua Rahasia",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Rencana di Serambi",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Kue Pertama",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Kabar dari Kampung Zahra",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Surat Kedua",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Panggung Seleksi",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Pengumuman",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Surat yang Tidak Diserahkan",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Musim Santri Baru",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Yang Dulu Adalah Aku",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Nama di Daftar Kamar",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Senja di Serambi",
+      "nomor": 25
     }
   ],
-  "contoh": true,
+  "contoh": false,
   "cover": "",
   "gambar": [
     "gambar/ilus-01.jpg"
@@ -27,13 +137,13 @@
     "Religi"
   ],
   "judul": "Senja di Serambi",
-  "jumlah_bab": 3,
+  "jumlah_bab": 25,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-03",
   "sampul": "sampul.jpg",
-  "sinopsis": "Nadia, santri baru yang pemalu, tiba di pesantren dengan hati berat dan hafalan yang tak kunjung hafal. Bersama Zahra dan teman-teman sekamarnya, ia belajar bahwa rumah bisa bertambah tanpa mengurangi yang lama — satu ayat, satu surat, dan satu senja dalam satu waktu. (Novel contoh pembuka NovelKu, karangan original.)",
+  "sinopsis": "Nadia Prameswari, santri baru yang pemalu, akhirnya menemukan rumah kedua di pesantren — lewat hafalan yang tumbuh karena ditemani, persahabatan sekamar yang hangat, dan surat terima kasih untuk Ibu yang memenangkan lomba. Tetapi ketika ayahnya kehilangan pekerjaan dan sahabat terdekatnya, Zahra, diam-diam berencana berhenti mondok demi ibunya yang sakit, Nadia dihadapkan pada pilihan terberat: pulang dan berhenti, atau bertahan dan berjuang. Dengan target lomba tahfidz antar-pesantren, titip-jual kue Bu Ratna di koperasi, dan keberanian untuk tidak lagi memikul beban sendirian, Nadia belajar bahwa rumah bisa bertambah tanpa mengurangi yang lama — sampai tiba gilirannya menyambut santri baru di serambi yang sama.",
   "slug": "senja-di-serambi",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": true
 }

@@ -37,5 +37,3 @@ Malam itu, dari serambi masjid — tempat yang sama dengan sore pertamanya — N
 "Siap, Bu," kata Nadia, tersenyum menatap langit senja yang mulai turun di atas lapangan. "Kali ini tidak pakai gengsi."
 
 Di sampingnya, Zahra menyodorkan segelas teh manis hangat — seperti hari pertama. Nadia menerimanya, dan berpikir bahwa rumah ternyata bisa bertambah tanpa mengurangi yang lama. Rumah yang satu ada di seberang telepon itu. Rumah yang satu lagi ada di sini, di serambi ini, pada senja yang sama.
-
-*(Bersambung — novel contoh pembuka NovelKu.)*
