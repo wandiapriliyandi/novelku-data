@@ -92,7 +92,7 @@ Prasetyo Indra, penenun muda dari Cepu yang kainnya selalu berubah motif sendiri
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | frasa relasi |
-| gaya_visual_kover | tipografi dominan |
+| gaya_visual_kover | tokoh + benda status |
 | unsur_mendidik | hidup sehat |
 | unsur_ilmu_sisipan | psikologi |
 | nilai_akhlak_diusung | rasa syukur |

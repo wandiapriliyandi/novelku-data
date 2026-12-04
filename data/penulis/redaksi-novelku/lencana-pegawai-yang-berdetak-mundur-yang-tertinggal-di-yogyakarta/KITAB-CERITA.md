@@ -88,7 +88,7 @@ Dian Damayanti, penyiar radio bersuara merdu yang gagap di dunia nyata, menemuka
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | nama tempat/konsep |
-| gaya_visual_kover | ilustrasi tempat/latar |
+| gaya_visual_kover | tokoh + benda status |
 | unsur_mendidik | kejujuran |
 | unsur_ilmu_sisipan | kelautan |
 | nilai_akhlak_diusung | kejujuran |

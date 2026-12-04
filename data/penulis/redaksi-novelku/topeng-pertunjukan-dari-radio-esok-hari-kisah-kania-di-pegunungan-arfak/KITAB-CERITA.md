@@ -87,7 +87,7 @@ Kania Lestari, perawat malam yang penakut tapi teliti, ditugaskan ke pos kesehat
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | dua tokoh berhadapan |
+| gaya_visual_kover | kolase adegan |
 | unsur_mendidik | hidup sehat |
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | rasa syukur |

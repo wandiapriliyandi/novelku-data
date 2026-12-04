@@ -88,7 +88,7 @@ Candra Indrawati, perias pengantin yang terbiasa mendengar cerita terakhir setia
 | pola_twist | tinggi (1 per 2-3 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | simbol/benda tunggal |
+| gaya_visual_kover | tipografi dominan |
 | unsur_mendidik | tanggung jawab pribadi |
 | unsur_ilmu_sisipan | keuangan dan usaha |
 | nilai_akhlak_diusung | amanah/tanggung jawab |

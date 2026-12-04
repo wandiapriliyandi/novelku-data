@@ -91,7 +91,7 @@ Seno Elang, kepala desa termuda di desanya di Jawa Timur — terpilih hanya kare
 | pola_twist | rendah (1 per 8-10 bab) |
 | target_usia_pembaca | remaja awal (13-15) |
 | gaya_judul | nama tempat/konsep |
-| gaya_visual_kover | kolase adegan |
+| gaya_visual_kover | tokoh + benda status |
 | unsur_mendidik | persahabatan setia |
 | unsur_ilmu_sisipan | pertanian |
 | nilai_akhlak_diusung | kesetiaan |

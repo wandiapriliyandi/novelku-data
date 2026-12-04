@@ -91,7 +91,7 @@ Ilham Lestari, guru pengganti yang terlalu jujur untuk berbohong soal apa pun â€
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | remaja awal (13-15) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | siluet tokoh |
+| gaya_visual_kover | ilustrasi tempat/latar |
 | unsur_mendidik | kerja keras dan mimpi pendidikan |
 | unsur_ilmu_sisipan | matematika dan logika |
 | nilai_akhlak_diusung | kesabaran |

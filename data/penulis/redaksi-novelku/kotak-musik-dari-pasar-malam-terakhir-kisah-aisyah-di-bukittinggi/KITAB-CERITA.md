@@ -92,7 +92,7 @@ Dalam cerita, pengetahuan inilah yang dipakai Aisyah menyelesaikan konflik nelay
 | pola_twist | tinggi (1 per 2-3 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | dua tokoh berhadapan |
+| gaya_visual_kover | kolase adegan |
 | unsur_mendidik | kejujuran |
 | unsur_ilmu_sisipan | kelautan |
 | nilai_akhlak_diusung | kejujuran |

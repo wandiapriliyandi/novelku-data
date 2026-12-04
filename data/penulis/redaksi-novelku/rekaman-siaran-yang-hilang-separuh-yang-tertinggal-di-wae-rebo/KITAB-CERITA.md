@@ -88,7 +88,7 @@ Zaki Gunawan, bendahara Koperasi Adat Wae Rebo yang sejak SMA terkenal karena pe
 | pola_twist | rendah (1 per 8-10 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul profesi + rahasia |
-| gaya_visual_kover | kolase adegan |
+| gaya_visual_kover | tipografi dominan |
 | unsur_mendidik | toleransi dan empati |
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | sifat pemaaf |

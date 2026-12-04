@@ -87,7 +87,7 @@ Maya Adiwangsa adalah petugas pemadam kebakaran yang diam-diam takut pada api ke
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | siluet tokoh |
+| gaya_visual_kover | simbol/benda tunggal |
 | unsur_mendidik | cinta lingkungan |
 | unsur_ilmu_sisipan | kelautan |
 | nilai_akhlak_diusung | rasa syukur |

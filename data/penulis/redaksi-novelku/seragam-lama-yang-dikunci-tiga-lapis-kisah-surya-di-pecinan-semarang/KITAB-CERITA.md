@@ -90,7 +90,7 @@ Surya Teguh, penjahit tua di Pecinan Semarang yang hafal ukuran semua pelanggan 
 | pola_twist | tinggi (1 per 2-3 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | siluet tokoh |
+| gaya_visual_kover | kolase adegan |
 | unsur_mendidik | tanggung jawab pribadi |
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | amanah/tanggung jawab |

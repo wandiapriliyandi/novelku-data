@@ -85,7 +85,7 @@ Fitri Anindita adalah alumni yang dulu dikeluarkan dari SMA Nurul Falah karena d
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | premis satu frasa |
-| gaya_visual_kover | potret tokoh tunggal |
+| gaya_visual_kover | ilustrasi tempat/latar |
 | unsur_mendidik | bakti dan tanggung jawab keluarga |
 | unsur_ilmu_sisipan | matematika dan logika |
 | nilai_akhlak_diusung | bakti |

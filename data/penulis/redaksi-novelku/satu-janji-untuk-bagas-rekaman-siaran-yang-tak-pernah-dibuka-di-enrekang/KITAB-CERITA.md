@@ -91,7 +91,7 @@ Bagas Hastuti, apoteker yang meracik obat sambil bernyanyi dan tinggal bersama k
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | frasa relasi |
-| gaya_visual_kover | simbol/benda tunggal |
+| gaya_visual_kover | ilustrasi tempat/latar |
 | unsur_mendidik | hidup sehat |
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | rasa syukur |

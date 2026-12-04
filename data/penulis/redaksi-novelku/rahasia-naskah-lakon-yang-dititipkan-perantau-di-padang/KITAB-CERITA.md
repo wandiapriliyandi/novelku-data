@@ -87,7 +87,7 @@ Dian Puspita adalah penjaga toko buku yang tidak suka membaca — dan karena sat
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | semua umur/keluarga |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | kolase adegan |
+| gaya_visual_kover | siluet tokoh |
 | unsur_mendidik | literasi keuangan |
 | unsur_ilmu_sisipan | geografi dan alam |
 | nilai_akhlak_diusung | amanah/tanggung jawab |

@@ -92,7 +92,7 @@ Ulfah Wijaya, akuntan perfeksionis yang takut pada angka 13, mengelola keuangan 
 | pola_twist | tinggi (1 per 2-3 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | frasa relasi |
-| gaya_visual_kover | ilustrasi tempat/latar |
+| gaya_visual_kover | kolase adegan |
 | unsur_mendidik | bakti dan tanggung jawab keluarga |
 | unsur_ilmu_sisipan | keuangan dan usaha |
 | nilai_akhlak_diusung | bakti |
