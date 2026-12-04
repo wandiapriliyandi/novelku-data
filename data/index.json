@@ -228,6 +228,23 @@
           "slug": "surat-dari-masa-depan-untuk-ayah",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Drama",
+            "Misteri & Thriller",
+            "Balas Dendam"
+          ],
+          "judul": "Pengacara Magang dan Berkas Terlarang",
+          "jumlah_bab": 38,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Anya Pradipta, pengacara magang di kantor hukum Wirasena & Rekan, membela Bu Sarmilah, penjual nasi uduk Marunda yang tanahnya digugat PT Graha Cipta Propertindo dengan sertifikat SHM 2147 — nomor yang sama dengan perkara 2010 yang membuat ayahnya, Hakim Bramantyo, difitnah menerima suap Rp500 juta dan dipecat dengan tidak hormat. Penyelidikan Anya membawanya ke Berkas B-17 di arsip kantornya sendiri, berlabel 'DILARANG DIBUKA', yang menyimpan bukti bahwa suap itu rekayasa — disembunyikan oleh pendiri kantor, mentor yang paling ia kagumi. Dengan surat pengakuan seorang kurir, risalah panitera tua, dan surat ukur yang tidur di bawah lantai, Anya memilih balas dendam paling elegan: membuktikan kebenaran di ruang sidang terbuka. Novel ringan pola miniseri: 38 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "pengacara-magang-dan-berkas-terlarang",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"
