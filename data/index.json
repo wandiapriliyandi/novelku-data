@@ -262,6 +262,40 @@
           "slug": "tim-lomba-yang-diremehkan",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Balas Dendam",
+            "Miliarder & CEO",
+            "Drama"
+          ],
+          "judul": "Dendam di Balik Dapur Hotel",
+          "jumlah_bab": 34,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Enam tahun lalu Bara Mahesa, koki muda Hotel Arunika Grand di Surabaya, dipecat dan namanya dihitamkan karena dituduh mencuri resep Iga Arunika, hidangan legendaris hotel bintang lima itu. Kini ia kembali sebagai konsultan anonim bernama Bima Aditama untuk menilai Kompetisi Dapur Arunika yang digelar Kirana Wijanarko, CEO muda Arunika Group. Lewat karya dan bukti — bukan kekerasan — Bara memburu kebenaran bahwa Iga Arunika adalah ciptaan ibunya, Sekar Larasati, koki pertama hotel itu, dan bahwa orang yang memfitnahnya adalah Chef Hendra Kusumo yang dulu mencuri buku resep ibunya. Di babak final, di depan direksi dan keluarga Wijanarko, Bara harus membuktikan rasa tidak pernah berbohong. Novel ringan pola miniseri: 34 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "dendam-di-balik-dapur-hotel",
+          "status": "tamat",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Religi",
+            "Horor",
+            "Sekolah"
+          ],
+          "judul": "Santri Baru dan Kamar Nomor 7",
+          "jumlah_bab": 24,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Fajar Ramadhan, santri baru dari Surabaya, menempati Kamar 6 Asrama Al-Falah di Pondok Pesantren Darul Huda, Kediri — tepat di sebelah Kamar 7 yang terkunci dan berantai selama 25 tahun. Pada malam pertama ia mendengar suara orang mengaji dari balik dinding kamar itu, padahal tidak ada siapa pun di dalamnya sejak tahun 2000. Bersama teman-teman sekamarnya, Fajar menelusuri jejak Ahmad Syauqi, santri lama yang hilang setelah difitnah mencuri, dan menemukan bahwa Kamar 7 menyimpan mushaf tulisan tangan pendiri pesantren yang kini diperebutkan pihak luar. Novel ringan pola miniseri: 24 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "santri-baru-dan-kamar-nomor-7",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"
