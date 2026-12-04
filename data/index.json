@@ -194,6 +194,40 @@
           "slug": "ceo-yang-kehilangan-ingatan",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Pernikahan Kontrak",
+            "Drama",
+            "Religi"
+          ],
+          "judul": "Nikah Kontrak di Rumah Gadang",
+          "jumlah_bab": 26,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Rahmat Hidayat, mamak muda perantau dari Jakarta, hanya bisa menerima pusaka rumah gadang dan sawah kaumnya bila menikah sah dalam tiga puluh hari dan tinggal enam bulan di kampung — syarat wasiat Datuk Marajo yang membuat Mak Bahar, mamak lain yang mengincar pusaka, tersenyum yakin ia akan gagal. Demi mengalahkan tenggat, Rahmat sepakat menikah kontrak enam bulan dengan Nurbaiti, guru ngaji yang disegani di nagari, lewat akad yang sungguh sah tetapi dijalani dengan kamar terpisah dan perjanjian tertulis. Yang tidak Rahmat tahu, Baiti adalah penulis surat wasiat pendamping yang didiktekan Datuk Marajo: syarat sebenarnya bukanlah pernikahan, melainkan kejujuran — siapa menyembunyikan kontraknya sampai akhir akan kehilangan haknya, dan hanya pengakuan terbuka yang bisa menyelamatkannya. Di antara kelas ngaji sore, sawah pusaka, dan intrik Mak Bahar bersama pengusaha Jefri, Rahmat harus memilih antara kebohongan yang nyaman dan kejujuran yang bisa merenggut segalanya. Novel ringan pola miniseri: 26 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "nikah-kontrak-di-rumah-gadang",
+          "status": "tamat",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Fiksi Ilmiah",
+            "Keluarga",
+            "Inspiratif"
+          ],
+          "judul": "Surat dari Masa Depan untuk Ayah",
+          "jumlah_bab": 20,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Setiap tanggal 17, sebuah surat dari tahun 2045 muncul di kotak pos tua rumah keluarga Prasetyo di Malang, ditujukan kepada Danu — ayah Bima — dan ditandatangani hanya dengan inisial \"D.P.\", persis inisial dan tulisan tangan Ayah sendiri. Surat-surat itu memperingatkan satu keputusan yang akan menghancurkan keluarga: kontrak investasi Bram, teman lama yang ternyata penipu, dengan jaminan rumah mereka. Di tengah utang Rp78 juta yang disembunyikan Ayah, kehamilan Ibu yang berisiko, dan PHK yang menimpa Ayah, Bima menjaga surat-surat itu sambil menebak siapa pengirimnya — tanpa tahu bahwa pengirimnya adalah adik perempuannya yang di garis waktu asal tidak pernah lahir. Novel ringan pola miniseri: 20 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "surat-dari-masa-depan-untuk-ayah",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"
