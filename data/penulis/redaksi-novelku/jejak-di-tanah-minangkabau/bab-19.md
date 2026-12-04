@@ -1,4 +1,4 @@
-# Bab 19 — Pulang untuk Pulang Lagi
+# Bab 19: Pulang untuk Pulang Lagi
 
 Pesawat pagi itu terasa terlalu lambat bagi Raka. Sepanjang penerbangan dari Padang ke Jakarta, di pangkuannya hanya ada map plastik berisi fotokopi separuh peta dari songket Nek Ros, dan di kepalanya berputar kalimat ibunya semalam.
 
@@ -24,7 +24,7 @@ Raka tidak menyela. Ia tahu kalimat itu bukan minta dihibur, melainkan minta did
 
 Dengan tangan bergetar, Ratna membuka lembar-lembar kitab itu perlahan. Di antara halaman tengah dan belakang, terselip selembar kertas kulit yang sudah menguning. Lipatannya rapi. Ujung sobekannya tidak rata, persis seperti separuh peta yang selama ini Raka simpan.
 
-Raka menahan napas. Ia mengeluarkan fotokopi separuhnya — yang asli masih tersimpan aman di kampung bersama Sinta. Dari fotokopi itu saja sudah terlihat: garis sungai yang terputus di separuh pertama berlanjut mulus di separuh kedua. Sobekannya cocok seperti dua potong kain yang memang pernah menjadi satu.
+Raka menahan napas. Ia mengeluarkan fotokopi separuhnya, yang asli masih tersimpan aman di kampung bersama Sinta. Dari fotokopi itu saja sudah terlihat: garis sungai yang terputus di separuh pertama berlanjut mulus di separuh kedua. Sobekannya cocok seperti dua potong kain yang memang pernah menjadi satu.
 
 "Ini dia," bisik Raka. "Ini separuhnya."
 

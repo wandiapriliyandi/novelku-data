@@ -1,4 +1,4 @@
-# Bab 33 — Lampu Hijau dari Jakarta
+# Bab 33: Lampu Hijau dari Jakarta
 
 Pagi itu apron Bandara Nabire terasa seperti ruang sidang yang belum selesai. Di depan tangga pesawat, petugas bandara memegang map berisi surat perintah yang dibawa orang-orang Bram Wijaya semalam. Di belakang Raka Pradana, Yohanis Kogoya berdiri tegak dengan kemeja bersih dan tas kecil di tangan. Untuk pertama kalinya setelah dua puluh tahun, namanya tercetak jelas di daftar penumpang: Yohanis Kogoya, penumpang SRA 112 yang dinyatakan hilang.
 
@@ -52,4 +52,4 @@ Raka mengenali polanya seketika, pola yang selama dua puluh tahun hanya menjadi 
 
 D. A. N. U.
 
-Ketukan itu berulang, jelas, dari frekuensi darurat lama — seolah seseorang di balik pegunungan sedang memanggil mereka untuk segera datang.
+Ketukan itu berulang, jelas, dari frekuensi darurat lama, seolah seseorang di balik pegunungan sedang memanggil mereka untuk segera datang.

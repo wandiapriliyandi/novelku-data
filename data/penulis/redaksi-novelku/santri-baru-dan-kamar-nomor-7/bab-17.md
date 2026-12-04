@@ -1,4 +1,4 @@
-# Bab 17 — Menjelang Haul
+# Bab 17: Menjelang Haul
 
 Dua hari menjelang haul, Pondok Pesantren Darul Huda berubah sibuk. Santri senior memasang tenda besar di halaman. Ibu-ibu dapur menyiapkan panci-panci raksasa. Karpet masjid digulung dan diganti yang bersih. Di mana-mana terdengar suara palu, sapu, dan santri yang berlatih membaca Al-Qur'an untuk acara.
 
@@ -16,7 +16,7 @@ Rizki Maulana mengangguk mantap. "Kami siap bantu apa pun, Ustaz."
 
 Persiapan berjalan cepat. Haji Bakri Sutrisno dikabari secara resmi sebagai keluarga pendiri dan diundang hadir. Menurut kabar dari kantor, ia menjawab akan datang. Tidak ada kabar dari Fandi Wijaya, dan justru ketiadaan kabar itu yang membuat Fajar waspada.
 
-"Orang seperti Fandi tidak akan menyerah hanya karena diundang baik-baik," kata Ilham Saputra sambil menulis. "Dia sudah menyewa orang untuk mencongkel gembok. Kalau Kamar Tujuh dibuka di depan umum dan wasiat dibacakan, rencananya hancur. Malam haul adalah kesempatan terakhirnya, sekaligus kesempatan terbaiknya — ramai, gelap di beberapa sudut, semua orang sibuk."
+"Orang seperti Fandi tidak akan menyerah hanya karena diundang baik-baik," kata Ilham Saputra sambil menulis. "Dia sudah menyewa orang untuk mencongkel gembok. Kalau Kamar Tujuh dibuka di depan umum dan wasiat dibacakan, rencananya hancur. Malam haul adalah kesempatan terakhirnya, sekaligus kesempatan terbaiknya, ramai, gelap di beberapa sudut, semua orang sibuk."
 
 Dimas Prasetyo menelan ludah. "Jadi menurutmu dia akan mencoba mencuri di tengah keramaian?"
 
@@ -32,6 +32,6 @@ Pukul sembilan lebih sedikit, saat sebagian santri baru saja memejamkan mata, se
 
 "Jangan panik!" seru Rizki dari kegelapan. "Tetap di tempat!"
 
-Fajar meraba dinding dan berdiri perlahan. Jantungnya berdegup keras. Dalam gelap itu, dari arah lorong yang sangat ia kenal, terdengar bunyi yang membuat bulu kuduknya berdiri — bunyi yang sudah pernah ia dengar dan tidak akan pernah ia salah kenali.
+Fajar meraba dinding dan berdiri perlahan. Jantungnya berdegup keras. Dalam gelap itu, dari arah lorong yang sangat ia kenal, terdengar bunyi yang membuat bulu kuduknya berdiri, bunyi yang sudah pernah ia dengar dan tidak akan pernah ia salah kenali.
 
 Malam sebelum haul, listrik asrama padam dan terdengar suara congkelan dari arah Kamar 7.

@@ -1,4 +1,4 @@
-# Bab 40 — Pulang dengan Nama yang Bersih
+# Bab 40: Pulang dengan Nama yang Bersih
 
 Pagi di Kampung Arowe dimulai bukan dengan lonceng, melainkan dengan bunyi palu kecil, obeng, dan suara warga yang bergantian memanggil nama perkakas. PK-SRA terparkir di lapangan rumput dengan hidung menghadap lembah, baling-balingnya diam, dan satu panel di sisi mesin terbuka lebar.
 
@@ -68,4 +68,4 @@ Di tepi apron, di antara petugas dan Sinta yang masih memegang radio, berdiri se
 
 Raka menelan ludah. Ia tidak menelepon ibunya. Sinta menggeleng kecil, sama bingungnya.
 
-Seseorang telah menelepon Ratna lebih dulu — dan mengatakan bahwa lelaki dari langit itu benar-benar pulang hari ini.
+Seseorang telah menelepon Ratna lebih dulu, dan mengatakan bahwa lelaki dari langit itu benar-benar pulang hari ini.

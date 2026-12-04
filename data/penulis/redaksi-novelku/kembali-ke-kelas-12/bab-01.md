@@ -1,4 +1,4 @@
-# Bab 1 — Terbangun di Kamar Lama
+# Bab 1: Terbangun di Kamar Lama
 
 Bimo Prasetyo terbangun dengan napas tersengal di kamar lamanya, dan hal pertama yang ia lihat adalah kalender dinding bergambar pantai dengan angka besar: Senin, 14 Juli 2008.
 
@@ -6,7 +6,7 @@ Ia langsung duduk. Jantungnya berdegup sampai telinganya berdengung. Poster band
 
 Tangannya gemetar saat meraih kalender itu. Kertasnya nyata. Baunya nyata. Tanggalnya tidak berubah meski ia berkedip berkali-kali.
 
-Kemarin — atau tujuh belas tahun dari sekarang — ia adalah pria 35 tahun yang pulang larut ke kontrakan sempit di Jakarta. Karier arsiteknya runtuh sebelum sempat naik. Rumah tangganya kandas. Ponselnya penuh tagihan dan pesan yang tidak ia balas. Ia tertidur di sofa dengan baju kerja masih melekat, sambil memikirkan semua hal yang terlambat ia perbaiki.
+Kemarin, atau tujuh belas tahun dari sekarang, ia adalah pria 35 tahun yang pulang larut ke kontrakan sempit di Jakarta. Karier arsiteknya runtuh sebelum sempat naik. Rumah tangganya kandas. Ponselnya penuh tagihan dan pesan yang tidak ia balas. Ia tertidur di sofa dengan baju kerja masih melekat, sambil memikirkan semua hal yang terlambat ia perbaiki.
 
 Sekarang tubuhnya ringan. Terlalu ringan. Ia berlari kecil ke cermin di balik pintu kamar dan hampir tersandung karpet lama.
 
@@ -32,7 +32,7 @@ Suara itu.
 
 Bimo membeku. Tangannya yang memegang tepi meja sampai memutih.
 
-Itu suara Ibu. Bukan rekaman lama. Bukan mimpi yang samar. Jelas, dekat, hidup, sedikit kesal karena anak lelakinya belum juga keluar kamar — persis seperti dulu.
+Itu suara Ibu. Bukan rekaman lama. Bukan mimpi yang samar. Jelas, dekat, hidup, sedikit kesal karena anak lelakinya belum juga keluar kamar, persis seperti dulu.
 
 Air mata Bimo jatuh sebelum ia sempat menahannya. Ia menghapusnya kasar dengan punggung tangan, lalu tertawa kecil dalam tangis. Ia tidak mengerti bagaimana ini bisa terjadi. Ia tidak peduli. Tidak ada mesin atau penjelasan yang ia butuhkan pagi ini.
 
@@ -44,10 +44,10 @@ Di luar, Ibu memanggil lagi, kali ini sambil mengetuk pintu. "Bimo? Kamu sakit?"
 
 Ia menarik napas panjang, berusaha menenangkan diri. Seragam putih abu-abu tergantung rapi di belakang pintu, sudah disetrika. Tas sekolah lama tergeletak di lantai. Di meja, buku-buku baru masih berbungkus plastik.
 
-Hari ini ia akan masuk sekolah lagi. Hari ini ia akan melihat teman-teman yang dalam ingatannya sudah dewasa, berpencar, sebagian hilang kabar. Hari ini — pikiran itu menghantamnya — ia mungkin akan melihat Danu. Danu yang masih hidup. Danu yang belum pergi ke Semarang dengan hati terluka. Danu yang belum naik motor pinjaman di malam hujan itu.
+Hari ini ia akan masuk sekolah lagi. Hari ini ia akan melihat teman-teman yang dalam ingatannya sudah dewasa, berpencar, sebagian hilang kabar. Hari ini, pikiran itu menghantamnya, ia mungkin akan melihat Danu. Danu yang masih hidup. Danu yang belum pergi ke Semarang dengan hati terluka. Danu yang belum naik motor pinjaman di malam hujan itu.
 
 Bimo mengepalkan tangan. Kali ini ia tidak boleh hanya diam. Tidak untuk Danu. Tidak untuk Ibu. Tidak untuk hidupnya sendiri.
 
 Ketukan di pintu berhenti. Engsel tua berderit pelan saat pintu dibuka dari luar karena Bimo terlalu lama menjawab.
 
-Ibu — yang di masa depannya sudah 6 tahun meninggal — berdiri hidup di ambang pintu sambil tersenyum.
+Ibu, yang di masa depannya sudah 6 tahun meninggal, berdiri hidup di ambang pintu sambil tersenyum.

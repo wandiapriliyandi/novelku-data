@@ -1,4 +1,4 @@
-# Bab 14 — Syarat Membaca Namaku
+# Bab 14: Syarat Membaca Namaku
 
 Malam berikutnya, Saka datang tepat pukul 00.00 dan langsung berdiri di depan meja penjaga.
 
@@ -32,7 +32,7 @@ Saka mengangguk.
 
 "Satu bab ingatan per malam. Tidak lebih. Sekuat apa pun kamu merasa sanggup."
 
-Saka mengerutkan kening. "Kenapa harus dicicil? Pembongkaran tinggal—"
+Saka mengerutkan kening. "Kenapa harus dicicil? Pembongkaran tinggal…"
 
 "Karena ingatan yang hilang lima tahun tidak kembali seperti air dituang." Laras mengetuk meja sekali. "Ia kembali seperti orang pulang ke rumah yang lama kosong. Satu ruangan dulu. Kalau semua pintu dibuka sekaligus, kamu bisa tersesat di dalam kepalamu sendiri."
 
@@ -50,7 +50,7 @@ Laras berhenti lebih lama sebelum menjawab yang terakhir.
 
 "Belum sekarang."
 
-"Laras—"
+"Laras…"
 
 "Belum, Ka." Suara Laras tetap tenang, tetapi tegas. "Harga itu hanya boleh kamu dengar setelah kamu tahu apa yang kamu buka. Kalau kusebutkan sekarang, kamu akan menyetujuinya karena merasa harus. Perpustakaan tidak menerima persetujuan seperti itu."
 
@@ -76,8 +76,8 @@ Ia membalik sampai halaman kosong berikutnya, lalu menyerahkan pena hitam kepada
 
 Tangan Saka bergetar saat menulis: Saka Adiwangsa. Huruf-hurufnya tidak serapi biasanya. Namun ketika pena menyelesaikan tanda tangannya, tinta itu berubah warna sesaat menjadi emas, lalu kembali hitam.
 
-Dari ruang terdalam terdengar bunyi logam kecil. Klik. Bukan gembok yang terbuka penuh — hanya pengait pertamanya yang terlepas.
+Dari ruang terdalam terdengar bunyi logam kecil. Klik. Bukan gembok yang terbuka penuh, hanya pengait pertamanya yang terlepas.
 
 Laras menutup buku daftar, tetapi sebelum buku itu tertutup sepenuhnya, mata Saka menangkap halaman sebelumnya.
 
-Di daftar itu, tepat di atas namanya, ada satu nama pembaca sebelumnya yang dicoret tebal — bertanggal lima tahun lalu.
+Di daftar itu, tepat di atas namanya, ada satu nama pembaca sebelumnya yang dicoret tebal, bertanggal lima tahun lalu.

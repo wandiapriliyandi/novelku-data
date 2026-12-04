@@ -1,4 +1,4 @@
-# Bab 9 — Tawaran dari Masa Kini
+# Bab 9: Tawaran dari Masa Kini
 
 Mobil hitam itu berhenti di depan rumah Bima pada Selasa sore, persis ketika Ayah baru pulang dari kantor koperasi.
 
@@ -6,7 +6,7 @@ Dua orang turun: seorang perempuan muda berblazer membawa map kulit, dan seorang
 
 "Kami datang membawa kabar baik, Pak Danu," kata perempuan itu setelah dipersilakan duduk. "Perusahaan kami menilai tanah bekas Toko Sinar Jaya memiliki prospek pengembangan. Kami ingin menawarkan pembelian dengan harga di atas nilai pasar."
 
-Ia membuka map dan menggeser selembar kertas ke hadapan Ayah. Bima, yang pura-pura menyapu halaman, mengintip dari pintu. Ia tidak bisa membaca angkanya dari jauh, tapi ia melihat mata Ayahnya membesar — dan tangannya yang memegang kertas itu sedikit bergetar.
+Ia membuka map dan menggeser selembar kertas ke hadapan Ayah. Bima, yang pura-pura menyapu halaman, mengintip dari pintu. Ia tidak bisa membaca angkanya dari jauh, tapi ia melihat mata Ayahnya membesar, dan tangannya yang memegang kertas itu sedikit bergetar.
 
 Angka itu pasti besar. Sangat besar untuk keluarga mereka.
 
@@ -18,7 +18,7 @@ Ibu Rina keluar membawa teh. Wajahnya tegang. "Tanah itu warisan ayah mertua say
 
 Hanya surat minat. Tidak mengikat. Kata-kata itu diucapkan seperti sudah dilatih ratusan kali.
 
-Bima melihat Ayahnya. Danu menatap kertas itu lama sekali. Bima tahu apa yang berputar di kepala ayahnya, karena Ayah pernah mengatakannya sambil lalu di meja makan: biaya kuliah Bima tahun depan, Nadia yang akan masuk SMP, cicilan motor, gaji koperasi yang pas-pasan. Tanah bekas toko itu selama dua puluh delapan tahun hanya jadi beban — tanah kosong bersengketa, ditumbuhi ilalang, tidak menghasilkan apa-apa selain kenangan buruk.
+Bima melihat Ayahnya. Danu menatap kertas itu lama sekali. Bima tahu apa yang berputar di kepala ayahnya, karena Ayah pernah mengatakannya sambil lalu di meja makan: biaya kuliah Bima tahun depan, Nadia yang akan masuk SMP, cicilan motor, gaji koperasi yang pas-pasan. Tanah bekas toko itu selama dua puluh delapan tahun hanya jadi beban, tanah kosong bersengketa, ditumbuhi ilalang, tidak menghasilkan apa-apa selain kenangan buruk.
 
 "Boleh saya pikir-pikir dulu?" kata Ayah akhirnya.
 

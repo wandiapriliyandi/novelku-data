@@ -1,8 +1,8 @@
-# Bab 31 — Kirana Menyusup ke Gudang Kain
+# Bab 31: Kirana Menyusup ke Gudang Kain
 
 Gudang kain istana adalah tempat yang paling disukai Dyah Ayu Kirana sejak kecil, dan sore itu ia memanfaatkannya tanpa ampun.
 
-Di sana kain-kain jamuan ditumpuk setinggi orang dewasa: kain upacara, kain pelapis singgasana, kain hadiah untuk para adipati. Baunya campuran kapur barus, bunga kering, dan kayu cendana. Para abdi gudang mengenal Kirana sebagai putri yang suka memilih kain untuk boneka dan selendang — tidak ada yang menganggap aneh bila ia masuk sambil membawa Sekar Arum dengan alasan mencari kain terbaik untuk membalut kotak obat.
+Di sana kain-kain jamuan ditumpuk setinggi orang dewasa: kain upacara, kain pelapis singgasana, kain hadiah untuk para adipati. Baunya campuran kapur barus, bunga kering, dan kayu cendana. Para abdi gudang mengenal Kirana sebagai putri yang suka memilih kain untuk boneka dan selendang, tidak ada yang menganggap aneh bila ia masuk sambil membawa Sekar Arum dengan alasan mencari kain terbaik untuk membalut kotak obat.
 
 Alasan itu disiapkan Arka, dan Arka pula yang hampir membatalkannya tiga kali.
 
@@ -18,7 +18,7 @@ Gudang kain sore itu sepi; sebagian besar abdi dipanggil menyiapkan jamuan kecil
 
 Tumpukan itu ada di sudut paling belakang, tertutup kain penutup berdebu.
 
-Di baliknya, Sekar menemukan sesuatu yang membuat langkahnya berhenti: dinding papan gudang di sudut itu tidak rata. Satu papan menonjol sejari, dan di lantainya ada bekas geseran memanjang — tanda sesuatu sering didorong dan ditarik.
+Di baliknya, Sekar menemukan sesuatu yang membuat langkahnya berhenti: dinding papan gudang di sudut itu tidak rata. Satu papan menonjol sejari, dan di lantainya ada bekas geseran memanjang, tanda sesuatu sering didorong dan ditarik.
 
 Mereka mendorong tumpukan kain itu bersama, sedikit demi sedikit, menahan bunyi.
 
@@ -26,7 +26,7 @@ Di balik papan yang menonjol ada ruang sempit selebar dua orang duduk. Bukan gud
 
 Itu ruang pesan.
 
-Ada meja rendah, lampu minyak yang masih hangat, gulungan lontar kecil-kecil, dan beberapa helai kain contoh dengan sulaman garis-garis aneh — sulaman yang sama polanya dengan kain yang tersangkut di pedang Lintang, dan mirip garis terputus pada tenunan di padepokan Empu Wirasakti. Ada pula cawan kecil bekas tuak dan dua alas duduk yang masih menyisakan kehangatan.
+Ada meja rendah, lampu minyak yang masih hangat, gulungan lontar kecil-kecil, dan beberapa helai kain contoh dengan sulaman garis-garis aneh, sulaman yang sama polanya dengan kain yang tersangkut di pedang Lintang, dan mirip garis terputus pada tenunan di padepokan Empu Wirasakti. Ada pula cawan kecil bekas tuak dan dua alas duduk yang masih menyisakan kehangatan.
 
 "Baru saja dipakai," bisik Sekar.
 
@@ -42,8 +42,8 @@ Sekar menarik Kirana masuk ke ruang sempit itu dan menutup papan dari dalam. Rua
 
 "Pangeran akan sibuk menjaga ayahnya. Panen kali ini tidak akan ada yang menjaga gerbang."
 
-Kirana menahan napas sampai dadanya sakit. Di sampingnya, Sekar menggenggam tangannya kuat-kuat — bukan untuk menenangkan, melainkan agar mereka berdua sama-sama tidak bergerak.
+Kirana menahan napas sampai dadanya sakit. Di sampingnya, Sekar menggenggam tangannya kuat-kuat, bukan untuk menenangkan, melainkan agar mereka berdua sama-sama tidak bergerak.
 
 Langkah-langkah itu menjauh. Lampu gudang dipadamkan satu per satu.
 
-Tetapi di dalam ruang pesan yang gelap itu, Kirana dan Sekar masih harus menunggu — sementara di luar, salah satu suara tadi berhenti, berbalik, dan berkata, "Tunggu. Tumpukan kain ini bergeser."
+Tetapi di dalam ruang pesan yang gelap itu, Kirana dan Sekar masih harus menunggu, sementara di luar, salah satu suara tadi berhenti, berbalik, dan berkata, "Tunggu. Tumpukan kain ini bergeser."

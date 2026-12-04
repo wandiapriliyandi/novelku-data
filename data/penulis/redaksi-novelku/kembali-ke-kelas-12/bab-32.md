@@ -1,12 +1,12 @@
-# Bab 32 — Surat untuk Diriku di 2025
+# Bab 32: Surat untuk Diriku di 2025
 
 Pertanyaan Mbak Laras mengikuti Bimo sampai ke kos malam itu. Kembali, atau tinggal?
 
-Di atas meja kecilnya tergeletak buku tulis berisi surat panjang yang ia tulis setelah malam perpisahan — surat untuk dirinya sendiri agar pelajaran hidup lama tidak hilang. Ia membacanya kembali perlahan. Halaman-halamannya berisi ketakutan seorang pria berusia tiga puluh lima tahun yang hidupnya berantakan, ditulis dengan tangan remaja tujuh belas tahun yang bertekad mengubahnya.
+Di atas meja kecilnya tergeletak buku tulis berisi surat panjang yang ia tulis setelah malam perpisahan, surat untuk dirinya sendiri agar pelajaran hidup lama tidak hilang. Ia membacanya kembali perlahan. Halaman-halamannya berisi ketakutan seorang pria berusia tiga puluh lima tahun yang hidupnya berantakan, ditulis dengan tangan remaja tujuh belas tahun yang bertekad mengubahnya.
 
-Bimo menyadari sesuatu: pertanyaan editor itu sebenarnya bukan soal cerita. Itu soal dirinya. Selama setahun lebih, diam-diam ia masih menyimpan ketakutan bahwa suatu hari ia akan terbangun kembali di 2025 yang lama — di kamar kontrakan yang sepi, dengan ibu yang sudah tiada dan sahabat yang hanya tinggal nama. Ketakutan itulah yang membuatnya ragu menulis akhir cerita.
+Bimo menyadari sesuatu: pertanyaan editor itu sebenarnya bukan soal cerita. Itu soal dirinya. Selama setahun lebih, diam-diam ia masih menyimpan ketakutan bahwa suatu hari ia akan terbangun kembali di 2025 yang lama, di kamar kontrakan yang sepi, dengan ibu yang sudah tiada dan sahabat yang hanya tinggal nama. Ketakutan itulah yang membuatnya ragu menulis akhir cerita.
 
-Tapi malam ini, sambil mendengar suara hujan di atap kos dan tawa Danu dari gang sebelah yang sedang menelepon ibunya, Bimo tahu jawabannya sudah lama ada. Ia tidak menunggu untuk dikembalikan. Ia tidak hidup di garis waktu ini sebagai tamu. Hidup ini — dengan Ibu yang sehat, Danu yang hidup, dan jalan Arsitektur yang ia pilih — adalah hidupnya sekarang, sepenuhnya.
+Tapi malam ini, sambil mendengar suara hujan di atap kos dan tawa Danu dari gang sebelah yang sedang menelepon ibunya, Bimo tahu jawabannya sudah lama ada. Ia tidak menunggu untuk dikembalikan. Ia tidak hidup di garis waktu ini sebagai tamu. Hidup ini, dengan Ibu yang sehat, Danu yang hidup, dan jalan Arsitektur yang ia pilih, adalah hidupnya sekarang, sepenuhnya.
 
 Ia mengambil pulpen dan menulis surat baru. Kali ini bukan untuk mengingatkan dirinya tentang penyesalan, melainkan untuk dirinya yang berusia tiga puluh lima tahun di garis waktu ini.
 
@@ -20,6 +20,6 @@ Keesokan harinya ia menjawab Mbak Laras di ruang redaksi. "Tokohnya tinggal, Mba
 
 Mbak Laras tersenyum dan mengangguk. "Akhir yang bagus."
 
-Kotak itu kemudian Bimo simpan di lemari rumah Kotagede, di belakang tumpukan buku-buku lama. Tahun-tahun berlalu, kotak itu berpindah tempat beberapa kali — dari lemari ke gudang, dari gudang ke rumah barunya kelak — tapi tidak pernah benar-benar dibuka. Hidup berjalan terlalu penuh untuk menengok ke belakang: kuliah selesai, pekerjaan dimulai, warung Ibu direnovasi sesuai janji, dan persahabatan yang dulu hampir hilang justru menguat oleh waktu.
+Kotak itu kemudian Bimo simpan di lemari rumah Kotagede, di belakang tumpukan buku-buku lama. Tahun-tahun berlalu, kotak itu berpindah tempat beberapa kali, dari lemari ke gudang, dari gudang ke rumah barunya kelak, tapi tidak pernah benar-benar dibuka. Hidup berjalan terlalu penuh untuk menengok ke belakang: kuliah selesai, pekerjaan dimulai, warung Ibu direnovasi sesuai janji, dan persahabatan yang dulu hampir hilang justru menguat oleh waktu.
 
-Kotak itu tidak dibuka selama 17 tahun — sampai suatu pagi di tahun 2025.
+Kotak itu tidak dibuka selama 17 tahun, sampai suatu pagi di tahun 2025.

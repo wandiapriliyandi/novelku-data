@@ -1,4 +1,4 @@
-# Bab 25 — Surat Penolakan Warisan
+# Bab 25: Surat Penolakan Warisan
 
 Bimo tidak tidur malam itu. Ancaman ayahnya berputar-putar di kepalanya, bersaing dengan bunyi mesin cuci darah yang masih terngiang dari sesi terakhirnya di rumah sakit. Dicabut dari kartu keluarga. Dicabut dari daftar waris. Kata-kata itu terdengar seperti vonis bahwa dirinya memang hanya kesalahan administrasi yang harus dihapus.
 
@@ -12,7 +12,7 @@ Tangannya berhenti di atas kalimat terakhir. Ia teringat Galih, yang bersedia me
 
 Ia mencetak surat itu, membacanya sekali lagi, lalu menandatanganinya dengan tinta hitam. Di bawah tanda tangan, ia menulis tanggal hari ini dengan rapi.
 
-Pagi harinya, Bimo meminta sopir mengantarnya — bukan ke rumah sakit, melainkan ke rumah Galih di Antapani. Lastri terkejut melihatnya datang dengan wajah pucat dan map biru di tangan.
+Pagi harinya, Bimo meminta sopir mengantarnya, bukan ke rumah sakit, melainkan ke rumah Galih di Antapani. Lastri terkejut melihatnya datang dengan wajah pucat dan map biru di tangan.
 
 "Nak Bimo, kamu baru pulang dari rumah sakit. Seharusnya istirahat."
 
@@ -20,7 +20,7 @@ Pagi harinya, Bimo meminta sopir mengantarnya — bukan ke rumah sakit, melainka
 
 Galih keluar dari kamar dengan rambut masih acak-acakan. Ia membaca surat yang disodorkan Bimo dua kali, dan ekspresinya berubah.
 
-"Bim, kamu yakin? Ini bukan main-main. Dengan surat ini, posisi kamu—"
+"Bim, kamu yakin? Ini bukan main-main. Dengan surat ini, posisi kamu…"
 
 "Justru itu tujuannya," potong Bimo. Ia tersenyum tipis, senyum lelah yang membuat Galih terdiam. "Selama ada warisan, aku jadi alasan Ayah mengancam Ibu. Aku jadi alasan Paman Bram menghasut semua orang. Aku jadi alasan kamu dituntut pindah rumah. Kalau warisannya tidak ada buatku, semua orang bisa berhenti bertengkar karenaku."
 
@@ -38,10 +38,10 @@ Bimo mengangguk. Siang itu, dengan bantuan Farhan yang dihubungi Galih, surat pe
 
 "Itu harapannya, Bang."
 
-Berita tentang surat penolakan warisan itu menyebar cepat di rumah besar. Ratna menangis membaca salinannya — bukan karena hartanya, melainkan karena anak yang dibesarkannya memilih kehilangan segalanya demi menghentikan pertengkaran orang dewasa. Hendra membaca surat itu tiga kali di ruang kerjanya tanpa berkata apa-apa, lalu menutup pintu seharian.
+Berita tentang surat penolakan warisan itu menyebar cepat di rumah besar. Ratna menangis membaca salinannya, bukan karena hartanya, melainkan karena anak yang dibesarkannya memilih kehilangan segalanya demi menghentikan pertengkaran orang dewasa. Hendra membaca surat itu tiga kali di ruang kerjanya tanpa berkata apa-apa, lalu menutup pintu seharian.
 
 Dan di ruangan lain di gedung Adinegoro Propertindo, seseorang membaca surat yang sama dengan perasaan yang sama sekali berbeda.
 
-Bram memutar salinan surat itu di tangannya perlahan. Dengan mundurnya Bimo dari daftar waris, dan Galih yang menolak pindah serta belum diakui secara hukum, garis kendali atas perusahaan tiba-tiba terbuka lebar — dan di ujung garis itu hanya ada satu nama tersisa yang siap mengambil alih: dirinya.
+Bram memutar salinan surat itu di tangannya perlahan. Dengan mundurnya Bimo dari daftar waris, dan Galih yang menolak pindah serta belum diakui secara hukum, garis kendali atas perusahaan tiba-tiba terbuka lebar, dan di ujung garis itu hanya ada satu nama tersisa yang siap mengambil alih: dirinya.
 
 Bram tersenyum. "Anak baik," gumamnya. "Kamu baru saja membuka pintunya untukku."

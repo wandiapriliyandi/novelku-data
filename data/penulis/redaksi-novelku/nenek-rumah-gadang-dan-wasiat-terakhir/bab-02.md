@@ -1,8 +1,8 @@
-# Bab 2 — Patok di Halaman
+# Bab 2: Patok di Halaman
 
 Menjelang magrib, rumah gadang itu penuh seperti sudah bertahun-tahun tidak pernah terjadi.
 
-Amak Yusniar, ibu Nadia, datang dari Padang dengan dua koper besar dan wajah yang dibuat setenang mungkin. Pak Etek Dani, adik bungsu Nenek Rohani — paman Nadia — tiba dari Jakarta dengan mobil sewaan dan map kulit di tangan. Pak Darman, mamak mereka, duduk di ujung ruang tengah dengan sarung dililitkan di leher, lebih banyak diam daripada bicara.
+Amak Yusniar, ibu Nadia, datang dari Padang dengan dua koper besar dan wajah yang dibuat setenang mungkin. Pak Etek Dani, adik bungsu Nenek Rohani, paman Nadia, tiba dari Jakarta dengan mobil sewaan dan map kulit di tangan. Pak Darman, mamak mereka, duduk di ujung ruang tengah dengan sarung dililitkan di leher, lebih banyak diam daripada bicara.
 
 Nadia memperhatikan mereka satu per satu. Di rumah sakit tadi, dokter Puspita sudah bicara terus terang: jantung Nenek lemah, keluarga harus siap untuk segala kemungkinan. Tetapi di rumah ini, yang dibicarakan malam pertama bukan doa dan bukan pula giliran menjaga.
 
@@ -20,11 +20,11 @@ Pak Darman akhirnya bersuara, pelan seperti biasa. "Kak Yus, Dani… Amak masih 
 
 "Tidak ada yang membagi sekarang," kata Dani. "Kita hanya menyiapkan. Justru selagi Amak masih ada, semua bisa ditandatangani dengan sah. Kalau beliau sudah tiada, urusannya jauh lebih rumit. Percaya sama Etek."
 
-Dani mengeluarkan lembar-lembar perhitungan dari map kulitnya: taksiran harga tanah per meter, perkiraan bagian untuk setiap anak dan cucu, bahkan contoh foto hotel yang akan dibangun — bangunan empat lantai berdinding kaca dengan atap gonjong plastik di puncaknya, seperti rumah gadang yang dijadikan topi. Sebagai arsitek, Nadia tahu angka-angka itu tidak bohong; tanah di tepi jalan lintas memang sedang melambung. Tetapi ada angka lain yang tidak tertulis di lembar itu: umur rumah gadang ini seratus dua puluh tahun, dibangun oleh datuk-datuk mereka dengan kayu surian yang ditebang dari hutan kaum sendiri, dirawat oleh lima generasi perempuan, dan di ruang tengahnya setiap keputusan besar keluarga ini diambil sejak zaman Belanda.
+Dani mengeluarkan lembar-lembar perhitungan dari map kulitnya: taksiran harga tanah per meter, perkiraan bagian untuk setiap anak dan cucu, bahkan contoh foto hotel yang akan dibangun, bangunan empat lantai berdinding kaca dengan atap gonjong plastik di puncaknya, seperti rumah gadang yang dijadikan topi. Sebagai arsitek, Nadia tahu angka-angka itu tidak bohong; tanah di tepi jalan lintas memang sedang melambung. Tetapi ada angka lain yang tidak tertulis di lembar itu: umur rumah gadang ini seratus dua puluh tahun, dibangun oleh datuk-datuk mereka dengan kayu surian yang ditebang dari hutan kaum sendiri, dirawat oleh lima generasi perempuan, dan di ruang tengahnya setiap keputusan besar keluarga ini diambil sejak zaman Belanda.
 
 "Bagian Nadia juga ada," kata Dani, meliriknya. "Cukup untuk uang muka apartemen yang lebih besar di Jakarta."
 
-Nadia tidak menjawab. Ia memandang foto-foto keluarga di dinding — hitam putih, berbingkai kayu — dan merasa semua mata di foto itu sedang menatap mereka malam ini.
+Nadia tidak menjawab. Ia memandang foto-foto keluarga di dinding, hitam putih, berbingkai kayu, dan merasa semua mata di foto itu sedang menatap mereka malam ini.
 
 Perdebatan itu berlangsung sampai larut malam, berputar-putar tanpa ujung. Nadia akhirnya pamit ke rumah sakit untuk giliran jaga malam. Di ruang perawatan yang sunyi, ia duduk di samping ranjang Nenek. Perempuan tua itu bernapas pelan dengan bantuan selang oksigen. Tangannya dingin ketika Nadia menggenggamnya.
 

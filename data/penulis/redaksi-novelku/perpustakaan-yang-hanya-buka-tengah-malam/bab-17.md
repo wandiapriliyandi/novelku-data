@@ -1,8 +1,8 @@
-# Bab 17 — Nenek yang Berhenti Bercerita
+# Bab 17: Nenek yang Berhenti Bercerita
 
 Tania datang ke Perpustakaan Malam malam itu dengan langkah lebih cepat daripada biasanya.
 
-Ia tidak menyapa Galih yang sedang menjaga jarak sopan dari rak masakan. Ia langsung menuju meja penjaga, meletakkan kartu tamunya — ia masuk malam ini karena kehilangan ingatannya tentang neneknya masih memanggilnya, dan karena Laras mengizinkannya melanjutkan buku yang pernah ia pinjam — lalu berkata, "Aku mau membaca ingatan Nenek lebih dalam."
+Ia tidak menyapa Galih yang sedang menjaga jarak sopan dari rak masakan. Ia langsung menuju meja penjaga, meletakkan kartu tamunya, ia masuk malam ini karena kehilangan ingatannya tentang neneknya masih memanggilnya, dan karena Laras mengizinkannya melanjutkan buku yang pernah ia pinjam, lalu berkata, "Aku mau membaca ingatan Nenek lebih dalam."
 
 Laras menatap buku yang dimaksud. Buku ingatan Bu Ratri muda itu sudah pernah dibuka Tania sebelumnya; dari sanalah Tania melihat neneknya berbicara dengan Laras sehari sebelum kebakaran.
 
@@ -16,15 +16,15 @@ Tania duduk di kursi baca. Saka dan Galih menunggu di dekat rak, tidak membaca, 
 
 Tania membuka buku neneknya.
 
-Ingatan itu membawanya ke perpustakaan lama sebelum kebakaran — tetapi kali ini lebih jauh, lebih dalam. Bu Ratri muda bukan hanya berbicara dengan Laras. Ia adalah pustakawan yang tahu ada pintu yang muncul tengah malam. Ia pernah masuk. Ia pernah membaca. Dan pada malam-malam menjelang kebakaran, Bu Ratri merasakan ada yang salah dengan gedung itu: bau kabel panas dari gudang, laporan yang belum juga ditindaklanjuti, dan ketakutan yang tidak bisa ia jelaskan kepada siapa pun yang belum pernah masuk.
+Ingatan itu membawanya ke perpustakaan lama sebelum kebakaran, tetapi kali ini lebih jauh, lebih dalam. Bu Ratri muda bukan hanya berbicara dengan Laras. Ia adalah pustakawan yang tahu ada pintu yang muncul tengah malam. Ia pernah masuk. Ia pernah membaca. Dan pada malam-malam menjelang kebakaran, Bu Ratri merasakan ada yang salah dengan gedung itu: bau kabel panas dari gudang, laporan yang belum juga ditindaklanjuti, dan ketakutan yang tidak bisa ia jelaskan kepada siapa pun yang belum pernah masuk.
 
 Dalam ingatan itu, Bu Ratri membuat keputusan.
 
 Ia menitipkan sesuatu ke Perpustakaan Malam.
 
-Bukan ingatan kecil seperti rasa sarapan atau nama jalan. Ia menitipkan ingatannya tentang malam kebakaran yang belum terjadi — lebih tepatnya, ingatan tentang semua tanda-tanda yang ia lihat, firasatnya, dan percakapannya dengan Laras tentang kemungkinan terburuk. Ia menitipkannya karena ia ingin bisa tidur. Ia ingin bisa menjalani hari-hari berikutnya tanpa membawa ketakutan itu setiap jam. Ia berniat mengambilnya kembali setelah semuanya jelas.
+Bukan ingatan kecil seperti rasa sarapan atau nama jalan. Ia menitipkan ingatannya tentang malam kebakaran yang belum terjadi, lebih tepatnya, ingatan tentang semua tanda-tanda yang ia lihat, firasatnya, dan percakapannya dengan Laras tentang kemungkinan terburuk. Ia menitipkannya karena ia ingin bisa tidur. Ia ingin bisa menjalani hari-hari berikutnya tanpa membawa ketakutan itu setiap jam. Ia berniat mengambilnya kembali setelah semuanya jelas.
 
-Tetapi malam kebakaran benar-benar datang. Laras hilang. Gedung ditutup. Dan Bu Ratri, dengan ingatan yang masih tertitip di rak, tidak pernah bisa menceritakan malam itu secara utuh lagi — karena bagian terpentingnya tidak ada di kepalanya.
+Tetapi malam kebakaran benar-benar datang. Laras hilang. Gedung ditutup. Dan Bu Ratri, dengan ingatan yang masih tertitip di rak, tidak pernah bisa menceritakan malam itu secara utuh lagi, karena bagian terpentingnya tidak ada di kepalanya.
 
 Ia tidak mengambilnya kembali. Tahun demi tahun berlalu, dan titipan yang tidak diambil berubah menjadi kebiasaan diam. Orang-orang di sekitarnya menyebutnya "Nenek berhenti bercerita", padahal Nenek sedang hidup dengan satu bab yang hilang dari dirinya sendiri.
 
@@ -36,7 +36,7 @@ Saka menatap Laras. "Ingatan itu masih di sini?"
 
 "Masih," kata Laras. "Titipan tidak membusuk. Ia menunggu pemiliknya."
 
-"Kalau begitu aku ambilkan," kata Tania segera. "Aku cucunya. Aku yang membawanya pulang. Nenek tidak bisa masuk ke sini — beliau bahkan mungkin tidak bisa melihat pintunya lagi setelah selama ini. Biar aku yang mengambilkan untuk beliau."
+"Kalau begitu aku ambilkan," kata Tania segera. "Aku cucunya. Aku yang membawanya pulang. Nenek tidak bisa masuk ke sini, beliau bahkan mungkin tidak bisa melihat pintunya lagi setelah selama ini. Biar aku yang mengambilkan untuk beliau."
 
 "Tidak," kata Laras.
 
@@ -44,7 +44,7 @@ Tania berdiri. "Kenapa tidak? Kamu sendiri bilang ingatan itu menunggu. Nenek su
 
 "Karena itu bukan milikmu."
 
-"Aku tidak akan membacanya! Aku hanya membawanya—"
+"Aku tidak akan membacanya! Aku hanya membawanya…"
 
 "Buku tidak boleh dibawa keluar, Tania. Dan titipan bukan barang titipan di loker yang bisa diambil dengan nota dari keluarga."
 

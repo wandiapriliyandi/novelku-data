@@ -1,4 +1,4 @@
-# Bab 15 — Video yang Tersebar
+# Bab 15: Video yang Tersebar
 
 Pagi itu Ayu masuk ke ruang Rakha sambil membawa dua hal: secangkir kopi dan wajah yang jauh lebih serius daripada biasanya.
 
@@ -54,7 +54,7 @@ Ferdi tertawa kecil. "Kamu masih tajam, ternyata. Bagus. Tapi publik tidak pedul
 
 Setelah Ferdi pergi, ruangan hening cukup lama. Ayu membereskan berkas yang sebenarnya tidak berantakan, kebiasaannya setiap kali gelisah.
 
-"Pak, kita bisa buat klarifikasi tertulis," usulnya. "Bahwa video itu kejadian lama, bahwa perusahaan sudah berubah, bahwa—"
+"Pak, kita bisa buat klarifikasi tertulis," usulnya. "Bahwa video itu kejadian lama, bahwa perusahaan sudah berubah, bahwa…"
 
 "Bahwa CEO-nya sekarang lebih sopan karena lupa ingatan?" potong Rakha sambil tersenyum tipis. "Kedengarannya seperti naskah sinetron."
 
@@ -68,7 +68,7 @@ Rakha membaca semua saran itu, lalu menatap Ayu. "Menurutmu?"
 
 Rakha mengangguk. Ia belum memutuskan ketika seorang wartawan televisi yang melakukan siaran langsung di depan gedung mengucapkan kalimat yang membuat seluruh ruangan membeku.
 
-"Pemirsa, hingga kini manajemen SigapKirim belum menjelaskan kondisi kesehatan sang CEO. Sejumlah sumber internal menyebut Rakha Aditama mengalami amnesia sejak kecelakaan di Tol Jagorawi beberapa waktu lalu—"
+"Pemirsa, hingga kini manajemen SigapKirim belum menjelaskan kondisi kesehatan sang CEO. Sejumlah sumber internal menyebut Rakha Aditama mengalami amnesia sejak kecelakaan di Tol Jagorawi beberapa waktu lalu…"
 
 Televisi di sudut ruangan memperdengarkan kata itu dengan sangat jelas. Amnesia.
 

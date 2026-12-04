@@ -1,4 +1,4 @@
-# Bab 11 — Surat yang Tidak Pernah Terkirim
+# Bab 11: Surat yang Tidak Pernah Terkirim
 
 Pesan dari Ibu masuk ketika Raka baru tiba di mes pilot malam itu. Sebuah foto, diambil agak miring, menampilkan selembar kertas yang sudah menguning di dalam plastik bening. Di bawah foto itu Ibu menulis pesan pendek: "Ibu menemukan ini di kotak jahitan lama. Sudah Ibu simpan bertahun-tahun. Mungkin sekarang waktunya kamu yang membaca."
 

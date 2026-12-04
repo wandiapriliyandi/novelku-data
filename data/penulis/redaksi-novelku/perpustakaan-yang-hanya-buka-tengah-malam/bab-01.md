@@ -1,4 +1,4 @@
-# Bab 1 — Pintu yang Tidak Ada di Denah
+# Bab 1: Pintu yang Tidak Ada di Denah
 
 Pukul 00.07, Saka terbangun karena mendengar suara halaman buku dibalik, pelan dan teratur, dari luar kamar Asrama Cempaka.
 
@@ -29,7 +29,7 @@ Ia menelan ludah. Siang tadi dinding ini kosong. Ia bersedia bersumpah. Ia bahka
 Saka mendekat perlahan. Plakat kuningan itu bertuliskan huruf yang rapi:
 
 **PERPUSTAKAAN MALAM**
-**BUKA 00.00 — 03.00**
+**BUKA 00.00-03.00**
 
 Di bawahnya ada tulisan lebih kecil: *Hanya untuk yang kehilangan.*
 
@@ -51,4 +51,4 @@ Saka berjongkok dan memungutnya dengan dua jari.
 
 Di kartu itu tertulis namanya sendiri:
 
-**SAKA ADIWANGSA — ANGGOTA**
+**SAKA ADIWANGSA, ANGGOTA**

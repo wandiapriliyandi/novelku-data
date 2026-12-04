@@ -1,4 +1,4 @@
-# Bab 28 — Tabungan Pak Ilyas
+# Bab 28: Tabungan Pak Ilyas
 
 Malam sesudah musyawarah, keluarga berkumpul di rumah gadang dengan sebuah buku tulis terbuka di tengah meja. Di halaman pertamanya tertulis satu angka besar: tiga ratus delapan puluh lima juta rupiah. Di bawahnya, Raka menulis baris demi baris semua jalan keluar yang bisa mereka pikirkan, sementara waktu tujuh hari terasa berjalan jauh lebih cepat daripada biasanya.
 

@@ -1,8 +1,8 @@
-# Bab 6 — Nama di Buku Utang
+# Bab 6: Nama di Buku Utang
 
 Telepon itu menghantui Bima semalaman. "Sampai kapan pun tanah ini tidak dijual, Darmawan." Kalau Darmawan yang dimaksud bukan pegawai toko itu, lalu siapa? Dan kenapa nada Wirya seperti orang yang mengusir ancaman, bukan menolak tawaran dagang biasa?
 
-Kesempatan untuk mencari jawaban datang keesokan paginya dalam kunjungan yang sama — hari di 1998 terasa membentang aneh setiap kali Bima datang, seolah hari itu sendiri menahan napas menunggu malam. Menjelang siang, toko ramai luar biasa. Wirya dipanggil ke kelurahan untuk urusan surat. Darmawan keluar mengantar barang ke pelanggan besar. Danu muda pergi ke sekolah untuk latihan upacara. Bima ditinggal berdua dengan pegawai kasir yang sibuk melayani antrean.
+Kesempatan untuk mencari jawaban datang keesokan paginya dalam kunjungan yang sama, hari di 1998 terasa membentang aneh setiap kali Bima datang, seolah hari itu sendiri menahan napas menunggu malam. Menjelang siang, toko ramai luar biasa. Wirya dipanggil ke kelurahan untuk urusan surat. Darmawan keluar mengantar barang ke pelanggan besar. Danu muda pergi ke sekolah untuk latihan upacara. Bima ditinggal berdua dengan pegawai kasir yang sibuk melayani antrean.
 
 "Bim, tolong ambilkan buku kas cadangan di ruang Pak Wirya," kata pegawai kasir itu tanpa menoleh. "Di laci meja. Yang sampulnya kain hijau."
 
@@ -22,15 +22,15 @@ Wirya tidak mencatat utang untuk menagih. Ia mencatatnya supaya bisa menghapusny
 
 Air mata Bima menggenang. Di masa kini, anak cucu orang-orang yang utangnya dihapus itu menggunjingkan Wirya sebagai orang yang lalai membakar tokonya sendiri.
 
-Bima membalik halaman-halaman berikutnya dengan lebih hati-hati, dan di bagian pembukuan stok ia menemukan sesuatu yang berbeda. Ada halaman-halaman dengan tulisan tangan lain — lebih kecil, lebih miring. Pasti tulisan Darmawan, pegawai yang dipercaya mengurus stok. Angka-angkanya rapi. Terlalu rapi.
+Bima membalik halaman-halaman berikutnya dengan lebih hati-hati, dan di bagian pembukuan stok ia menemukan sesuatu yang berbeda. Ada halaman-halaman dengan tulisan tangan lain, lebih kecil, lebih miring. Pasti tulisan Darmawan, pegawai yang dipercaya mengurus stok. Angka-angkanya rapi. Terlalu rapi.
 
-Bima memang bukan akuntan, tapi ia anak elektronik: ia peka pada pola. Ia membandingkan catatan stok radio di buku ini dengan jumlah radio yang ia hitung sendiri di rak kemarin ketika membantu menyusun barang. Selisihnya tujuh unit. Ia memeriksa halaman kipas angin. Selisih lagi. Baterai, televisi kecil, jam dinding — selalu selisih, selalu ke arah yang sama: catatan lebih banyak daripada barang yang ada.
+Bima memang bukan akuntan, tapi ia anak elektronik: ia peka pada pola. Ia membandingkan catatan stok radio di buku ini dengan jumlah radio yang ia hitung sendiri di rak kemarin ketika membantu menyusun barang. Selisihnya tujuh unit. Ia memeriksa halaman kipas angin. Selisih lagi. Baterai, televisi kecil, jam dinding, selalu selisih, selalu ke arah yang sama: catatan lebih banyak daripada barang yang ada.
 
 Uang dari barang-barang yang hilang itu pergi ke mana?
 
-Bima mengeluarkan kertas lipat dan bolpoin dari sakunya dan mencatat halaman-halamannya dengan cepat, nomor demi nomor. Tangannya gemetar bukan karena takut ketahuan — meski itu juga — tapi karena marah. Kakeknya memberi makan kota ini dengan kebaikannya, dan orang kepercayaannya sendiri menggerogoti toko ini dari dalam, angka demi angka.
+Bima mengeluarkan kertas lipat dan bolpoin dari sakunya dan mencatat halaman-halamannya dengan cepat, nomor demi nomor. Tangannya gemetar bukan karena takut ketahuan, meski itu juga, tapi karena marah. Kakeknya memberi makan kota ini dengan kebaikannya, dan orang kepercayaannya sendiri menggerogoti toko ini dari dalam, angka demi angka.
 
-Suara langkah di lorong! Bima buru-buru menutup buku dan memasukkannya kembali ke laci — tapi pada detik terakhir, karena terburu-buru, ia membuka halaman paling belakang buku itu, halaman yang biasanya kosong.
+Suara langkah di lorong! Bima buru-buru menutup buku dan memasukkannya kembali ke laci, tapi pada detik terakhir, karena terburu-buru, ia membuka halaman paling belakang buku itu, halaman yang biasanya kosong.
 
 Halaman itu tidak kosong.
 
@@ -42,13 +42,13 @@ Bima membaca kalimat itu tiga kali. Kulit lengannya meremang.
 
 Tanyakan pada jam. Bukan "tanyakan pada Danu". Bukan "tanyakan pada polisi". Pada jam.
 
-Kakeknya tahu. Entah sejak kapan, entah bagaimana caranya, Wirya Atmaja tahu bahwa jam saku kuningan itu adalah kunci dari segalanya — dan ia meninggalkan pesan ini untuk orang yang suatu hari akan memegang jam itu dan kembali ke hari ini.
+Kakeknya tahu. Entah sejak kapan, entah bagaimana caranya, Wirya Atmaja tahu bahwa jam saku kuningan itu adalah kunci dari segalanya, dan ia meninggalkan pesan ini untuk orang yang suatu hari akan memegang jam itu dan kembali ke hari ini.
 
 Orang itu adalah Bima.
 
 Langkah di lorong semakin dekat. Bima menutup laci tepat ketika pintu ruang terbuka dan Darmawan masuk sambil membawa map. Senyumnya yang sopan membeku sepersekian detik saat melihat Bima berdiri di samping meja Wirya.
 
-"Cari apa, Bim?" tanyanya ringan — terlalu ringan.
+"Cari apa, Bim?" tanyanya ringan, terlalu ringan.
 
 "Buku kas cadangan, Mas. Buat Bu Kasir." Bima mengangkat buku bersampul hijau yang sudah ia pegang kembali dengan wajah setenang yang ia bisa. "Baru saja ketemu."
 

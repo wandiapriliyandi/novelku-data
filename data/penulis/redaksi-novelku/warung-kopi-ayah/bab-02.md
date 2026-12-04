@@ -1,4 +1,4 @@
-# Bab 2 — Kopi Pahit, Kepala Batu
+# Bab 2: Kopi Pahit, Kepala Batu
 
 Kata "penandatanganan" itu berputar di kepala Sekar semalaman, bersaing dengan bunyi jangkrik dan dingin yang merembes lewat celah papan kamar lamanya. Kamar itu masih sama: kasur tipis, lemari kayu, dan poster band yang sudah pudar di dinding. Di atas meja kecil, ibunya dulu selalu meletakkan segelas air putih untuknya. Sekarang meja itu kosong.
 
@@ -24,11 +24,11 @@ Dulu, ingat Sekar, warung ini tidak pernah kosong. Anak-anak sekolah membeli es 
 
 "Modal kok setia. Setia tidak bisa buat beli gula."
 
-Sekar mencoba taktik lain. Ia mengeluarkan ponsel, menunjukkan foto-foto kafe di Jakarta. "Di kota, tempat kayak gini justru dicari, Pak. Kopi tubruk, tungku kayu, pemandangan ladang. Orang bayar mahal untuk yang begini. Tinggal dipoles sedikit, difoto yang bagus—"
+Sekar mencoba taktik lain. Ia mengeluarkan ponsel, menunjukkan foto-foto kafe di Jakarta. "Di kota, tempat kayak gini justru dicari, Pak. Kopi tubruk, tungku kayu, pemandangan ladang. Orang bayar mahal untuk yang begini. Tinggal dipoles sedikit, difoto yang bagus…"
 
 "Warung ini bukan untuk difoto," potong Pak Darmo. "Warung ini untuk orang minum kopi."
 
-"Tapi kalau tidak ada yang minum—"
+"Tapi kalau tidak ada yang minum…"
 
 "Ya sudah."
 
@@ -42,6 +42,6 @@ Sore hari, Mbah Painem datang membawa rantang berisi sayur lodeh. Perempuan tua 
 
 Mbah Painem melirik Pak Darmo, lalu berbisik cukup keras untuk didengar satu warung, "Bapakmu itu kerasnya sudah kayak kerak tungku. Tapi kerak itu tandanya tungkunya dipakai terus, Nduk. Bukan dibuang."
 
-Malamnya, Sekar membantu menutup warung. Ia menghitung uang di laci kasir: tidak sampai dua ratus ribu seharian. Sambil merapikan laci, tangannya menyentuh sesuatu yang keras di bagian belakang — sebuah map plastik bening yang diselipkan di bawah buku catatan.
+Malamnya, Sekar membantu menutup warung. Ia menghitung uang di laci kasir: tidak sampai dua ratus ribu seharian. Sambil merapikan laci, tangannya menyentuh sesuatu yang keras di bagian belakang, sebuah map plastik bening yang diselipkan di bawah buku catatan.
 
-Ia menariknya keluar. Map itu berisi kertas-kertas berlogo. Di halaman pertama, huruf besar-besar menyambutnya: PROPOSAL PENAWARAN PEMBELIAN — KOPICALA, dan di bawahnya tertulis alamat warung ayahnya sendiri.
+Ia menariknya keluar. Map itu berisi kertas-kertas berlogo. Di halaman pertama, huruf besar-besar menyambutnya: PROPOSAL PENAWARAN PEMBELIAN, KOPICALA, dan di bawahnya tertulis alamat warung ayahnya sendiri.

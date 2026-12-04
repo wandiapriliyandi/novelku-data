@@ -1,4 +1,4 @@
-# Bab 4 — Mata Orang Lain
+# Bab 4: Mata Orang Lain
 
 Saka menunggu malam itu dengan gelisah yang tidak bisa ia sembunyikan.
 
@@ -18,7 +18,7 @@ Saka duduk di seberang meja penjaga, menahan diri dengan susah payah.
 
 "Dengar baik-baik, karena ini aturan yang belum kusampaikan semua," kata Laras. "Titipan selalu ingatan kecil, dan selalu kembali utuh bila buku dikembalikan sebelum pukul 03.00. Kamu mengembalikan bukumu tepat waktu. Rasa sarapanmu kembali, bukan?"
 
-"Iya. Tapi wajah ibuku—"
+"Iya. Tapi wajah ibuku…"
 
 "Itu bukan titipan." Laras menatapnya lurus. "Wajah ibumu tidak diambil perpustakaan. Ia terselip."
 
@@ -42,7 +42,7 @@ Laras membawanya ke rak di bagian tengah, lalu menarik sebuah buku bersampul hij
 
 Saka duduk di kursi baca dan membuka halaman pertama.
 
-Dunia bergeser. Ia kini berdiri di belakang panggung aula sekolah, memegang naskah pidato yang tepinya sudah lecek karena diremas berkali-kali. Tangannya — tangan seorang siswi, dengan kuku yang digigit karena gugup — gemetar. Dari balik tirai terdengar suara pembawa acara menyebut namanya. Perutnya mulas. Di kepalanya berputar kalimat pertama pidato itu, lalu hilang, lalu muncul lagi.
+Dunia bergeser. Ia kini berdiri di belakang panggung aula sekolah, memegang naskah pidato yang tepinya sudah lecek karena diremas berkali-kali. Tangannya, tangan seorang siswi, dengan kuku yang digigit karena gugup, gemetar. Dari balik tirai terdengar suara pembawa acara menyebut namanya. Perutnya mulas. Di kepalanya berputar kalimat pertama pidato itu, lalu hilang, lalu muncul lagi.
 
 Ia melangkah ke panggung. Lampu aula menyilaukan. Barisan juri menatap tanpa senyum. Di bangku penonton, seorang nenek berkerudung biru duduk di baris kedua, mengangguk kecil dan mengangkat jempol dengan gerakan yang sangat pelan, seolah berkata: *lanjutkan saja, Nak.*
 
@@ -66,4 +66,4 @@ Saka membaca nama yang tertulis di sana, dan darahnya serasa berhenti mengalir s
 
 Laras menutup buku itu dan menyimpannya kembali ke rak dengan gerakan pelan.
 
-"Justru itu masalahnya," kata Laras. "Ingatan ini ada di sini karena pemiliknya meninggalkannya. Dan yang baru saja kamu alami itu adalah ingatan yang belum pernah Tania ceritakan kepada siapa pun — bahkan mungkin sudah tidak ia ingat lagi sebagai miliknya."
+"Justru itu masalahnya," kata Laras. "Ingatan ini ada di sini karena pemiliknya meninggalkannya. Dan yang baru saja kamu alami itu adalah ingatan yang belum pernah Tania ceritakan kepada siapa pun, bahkan mungkin sudah tidak ia ingat lagi sebagai miliknya."

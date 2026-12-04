@@ -1,4 +1,4 @@
-# Bab 4 — Pak Slamet yang Menghindar
+# Bab 4: Pak Slamet yang Menghindar
 
 Sejak menemukan tulisan di balik foto itu, Fajar tahu satu hal: kalau ada orang yang mungkin tahu kisah Ahmad Syauqi, orang itu adalah Pak Slamet Riyadi.
 
@@ -14,11 +14,11 @@ Pak Slamet tersenyum. Keriput di wajahnya dalam, tapi matanya baik. "Wa'alaikums
 
 Sapu di tangan Pak Slamet berhenti bergerak.
 
-Hanya sepersekian detik, tapi Fajar melihatnya. Wajah Pak Slamet berubah — senyumnya hilang, dan ada sesuatu yang melintas di matanya. Bukan marah. Lebih seperti... luka lama yang tersentuh.
+Hanya sepersekian detik, tapi Fajar melihatnya. Wajah Pak Slamet berubah, senyumnya hilang, dan ada sesuatu yang melintas di matanya. Bukan marah. Lebih seperti... luka lama yang tersentuh.
 
 "Wis, lama itu," jawab Pak Slamet akhirnya, kembali menyapu, tapi gerakannya kini lebih cepat, seperti ingin segera selesai. "Sudah dua puluh lima tahun. Tidak usah diungkit-ungkit."
 
-"Tapi, Pak, namanya di buku induk dicoret. Di foto juga. Kenapa—"
+"Tapi, Pak, namanya di buku induk dicoret. Di foto juga. Kenapa…"
 
 "Fajar." Pak Slamet menatapnya, dan kali ini tatapannya tajam. "Ada hal-hal yang tidak dibicarakan bukan karena tidak penting. Justru karena terlalu penting, dan terlalu menyakitkan. Kamu anak baru. Urusi hafalanmu saja."
 
@@ -32,7 +32,7 @@ Dimas menelan ludah. "Menjaga apa?"
 
 Tidak ada yang bisa menjawab.
 
-Dua hari kemudian, Fajar bertemu Pak Slamet lagi — kali ini di langgar tua di belakang asrama, tempat yang jarang dipakai sejak masjid utama diperbesar. Pak Slamet sedang membersihkan sajadah-sajadah lama di sana, sendirian, menjelang magrib.
+Dua hari kemudian, Fajar bertemu Pak Slamet lagi, kali ini di langgar tua di belakang asrama, tempat yang jarang dipakai sejak masjid utama diperbesar. Pak Slamet sedang membersihkan sajadah-sajadah lama di sana, sendirian, menjelang magrib.
 
 Fajar membantu tanpa banyak bicara. Ia tidak bertanya apa-apa lagi soal Kamar 7. Mungkin karena itulah, ketika pekerjaan selesai dan mereka berjalan pulang bersama, Pak Slamet justru yang membuka suara lebih dulu.
 

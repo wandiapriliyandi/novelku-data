@@ -1,14 +1,14 @@
-# Bab 11 — Hampir Ketahuan
+# Bab 11: Hampir Ketahuan
 
 Ruang server SigapKirim di lantai tiga selalu dingin, dan jam sembilan malam, dinginnya terasa seperti masuk ke kulkas raksasa yang berdengung.
 
-Ayu menyelinap masuk dengan kartu akses staf IT yang ia pinjam siang tadi—dengan alasan resmi memeriksa jadwal pemeliharaan, alasan yang disiapkan Tania tanpa tahu apa-apa. Ia hanya punya satu tujuan: log server lama tahun 2023, cadangan data yang menurut kabar petugas arsip masih tersimpan di rak server kedua, sebelum sistem dipindah ke awan.
+Ayu menyelinap masuk dengan kartu akses staf IT yang ia pinjam siang tadi, dengan alasan resmi memeriksa jadwal pemeliharaan, alasan yang disiapkan Tania tanpa tahu apa-apa. Ia hanya punya satu tujuan: log server lama tahun 2023, cadangan data yang menurut kabar petugas arsip masih tersimpan di rak server kedua, sebelum sistem dipindah ke awan.
 
 "Sepuluh menit," bisiknya pada diri sendiri. "Salin, keluar, selesai."
 
 Terminal cadangan itu menyala lambat. Ayu membuka direktori arsip, mengetik rentang tanggal yang sudah ia hafal di luar kepala: bulan pemecatannya. Jantungnya berdegup setiap kali bilah penyalinan bergerak.
 
-Daftar berkas yang muncul di layar membuat napasnya tercekat sesaat: ratusan baris log dari cabang-cabang, tersusun rapi menurut tanggal, termasuk baris-baris dari Semarang yang selama dua tahun hanya bisa ia bayangkan. Di suatu tempat di dalam tumpukan data inilah tersembunyi jawaban atas pertanyaan yang menghantuinya setiap malam—siapa yang sebenarnya membuka akses dana itu dengan namanya. Ia tidak berani berharap terlalu besar; ia hanya berani menyalin.
+Daftar berkas yang muncul di layar membuat napasnya tercekat sesaat: ratusan baris log dari cabang-cabang, tersusun rapi menurut tanggal, termasuk baris-baris dari Semarang yang selama dua tahun hanya bisa ia bayangkan. Di suatu tempat di dalam tumpukan data inilah tersembunyi jawaban atas pertanyaan yang menghantuinya setiap malam, siapa yang sebenarnya membuka akses dana itu dengan namanya. Ia tidak berani berharap terlalu besar; ia hanya berani menyalin.
 
 Delapan puluh persen.
 
@@ -28,11 +28,11 @@ Bambang menyipitkan mata. "Kamu ngapain di sini malam-malam, hah? Ini area terba
 
 "Saya disuruh Pak Rakha memeriksa jadwal pemeliharaan server, Pak. Beliau mau laporan kesiapan audit besok pagi." Ayu mengangkat tablet inventaris itu seperti perisai. "Kartu aksesnya saya pinjam dari IT, tercatat kok."
 
-Itu bohong yang tipis. Terlalu tipis. Bambang melangkah mendekat, matanya bergerak ke terminal yang gelap, lalu ke tas Ayu yang tergeletak di kursi—tas yang di dalamnya ada diska lepas berisi salinan log yang barusan selesai disalin, lampu indikatornya masih berkedip hijau kecil.
+Itu bohong yang tipis. Terlalu tipis. Bambang melangkah mendekat, matanya bergerak ke terminal yang gelap, lalu ke tas Ayu yang tergeletak di kursi, tas yang di dalamnya ada diska lepas berisi salinan log yang barusan selesai disalin, lampu indikatornya masih berkedip hijau kecil.
 
 Bambang melihat kedipan itu. Ayu melihat Bambang melihatnya.
 
-"Diska apa itu—"
+"Diska apa itu…"
 
 "Wah, ramai! Saya telat, ya?"
 

@@ -1,4 +1,4 @@
-# Bab 4 — Foto yang Tersebar
+# Bab 4: Foto yang Tersebar
 
 Keesokan harinya, SULING PESISIR dibongkar total di gudang belakang sekolah. Drum tergeletak miring, kaca dilepas dan disandarkan ke dinding, pipa tembaga digulung di atas meja. Tidak ada yang banyak bicara. Sisa waktu mereka enam hari.
 
@@ -16,7 +16,7 @@ Jawabannya datang dari luar rencana. Petugas bengkel dekat sekolah, yang mendeng
 
 Di sela pekerjaan, Bu Ratna datang membawa lima bungkus nasi dan teh manis dari kantin, lalu duduk sebentar di bangku kayu tanpa banyak bicara. "Tujuh hari itu bukan hukuman," katanya sebelum pulang. "Itu kesempatan yang tidak semua orang dapat dua kali. Pakai baik-baik, jangan dipakai untuk balas dendam."
 
-Mereka bekerja sampai sore. Raka memotong seng dengan gunting plat sampai telapak tangannya lecet. Dimas memasang ulang sensor dan membungkus drum dengan kain hitam. Putri mengukur sudut kaca tiga kali, mencatat, mengukur lagi. Bila menulis ulang bagian metode di makalah sambil sesekali mengangkat telepon genggamnya untuk memotret proses — untuk dokumentasi, katanya.
+Mereka bekerja sampai sore. Raka memotong seng dengan gunting plat sampai telapak tangannya lecet. Dimas memasang ulang sensor dan membungkus drum dengan kain hitam. Putri mengukur sudut kaca tiga kali, mencatat, mengukur lagi. Bila menulis ulang bagian metode di makalah sambil sesekali mengangkat telepon genggamnya untuk memotret proses, untuk dokumentasi, katanya.
 
 Tidak ada yang menyadari ada orang lain yang juga memotret.
 
@@ -26,8 +26,8 @@ Balasan di bawahnya berdatangan. Stiker tertawa. "Semangat, tim rongsokan!" "Nan
 
 Tangan Raka mengepal. Di grup itu, Bila tidak menulis apa-apa. Putri mengirim pesan pribadi kepadanya: "Jangan dibalas pakai emosi, Ka." Dimas hanya mengirim tangkapan layar catatan sensor tanpa komentar. Fajar mengirim satu baris: "Alatnya belum selesai. Biar hasil yang jawab."
 
-Raka menatap foto itu lama-lama. Gudang berantakan, bahan bekas berserakan — semua yang difoto itu memang benar. Yang tidak ada di foto itu adalah sudut kaca baru, talang seng yang mulai terpasang, dan enam hari yang masih tersisa.
+Raka menatap foto itu lama-lama. Gudang berantakan, bahan bekas berserakan, semua yang difoto itu memang benar. Yang tidak ada di foto itu adalah sudut kaca baru, talang seng yang mulai terpasang, dan enam hari yang masih tersisa.
 
 Ia membuka grup sekolah, mengetik perlahan, menghapus, mengetik lagi. Lalu ia mengirim satu kalimat yang membuat grup yang ramai itu mendadak senyap:
 
-"Kalau kami cuma tim rongsokan, buktikan di seleksi ulang. Tujuh hari dari kegagalan kemarin, kami tantang lomba ulang di depan seluruh sekolah, disiarkan di aula. Kalau kami kalah, kami mundur selamanya — dan tidak akan pernah mengajukan tim lagi."
+"Kalau kami cuma tim rongsokan, buktikan di seleksi ulang. Tujuh hari dari kegagalan kemarin, kami tantang lomba ulang di depan seluruh sekolah, disiarkan di aula. Kalau kami kalah, kami mundur selamanya, dan tidak akan pernah mengajukan tim lagi."

@@ -1,12 +1,12 @@
-# Bab 8 — Sabotase Pertama
+# Bab 8: Sabotase Pertama
 
-Tiga hari setelah babak penyisihan, dapur Arunika bersiap untuk sesi latihan resmi menjelang babak kedua. Setiap tim mendapat jatah bahan dari gudang hotel sesuai daftar yang diserahkan panitia — dan untuk latihan menu iga, Tim Raka memesan iga sapi pilihan dengan marbling lemak yang seimbang.
+Tiga hari setelah babak penyisihan, dapur Arunika bersiap untuk sesi latihan resmi menjelang babak kedua. Setiap tim mendapat jatah bahan dari gudang hotel sesuai daftar yang diserahkan panitia, dan untuk latihan menu iga, Tim Raka memesan iga sapi pilihan dengan marbling lemak yang seimbang.
 
 Raka membuka boks bahan yang baru diantar dan langsung mengernyit. "Chef Bima, coba lihat ini."
 
-Bima mendekat. Iga di dalam boks itu pucat, lemaknya kekuningan, dan potongannya tidak rata — sebagian tebal, sebagian tipis seperti sisa potongan. Ini bukan iga pilihan. Ini iga kelas dua, bahkan mungkin kelas tiga, jenis yang biasa dipakai untuk kaldu massal, bukan untuk dipanggang.
+Bima mendekat. Iga di dalam boks itu pucat, lemaknya kekuningan, dan potongannya tidak rata, sebagian tebal, sebagian tipis seperti sisa potongan. Ini bukan iga pilihan. Ini iga kelas dua, bahkan mungkin kelas tiga, jenis yang biasa dipakai untuk kaldu massal, bukan untuk dipanggang.
 
-"Jangan dimasak dulu," kata Bima. Ia mengangkat satu potong, membaliknya, lalu mengendus pangkal tulangnya. Aromanya asam tipis — tanda daging sudah disimpan terlalu lama di suhu yang salah.
+"Jangan dimasak dulu," kata Bima. Ia mengangkat satu potong, membaliknya, lalu mengendus pangkal tulangnya. Aromanya asam tipis, tanda daging sudah disimpan terlalu lama di suhu yang salah.
 
 "Dedi, ambil daftar pesanannya. Lala, foto label di boks ini, yang jelas."
 
@@ -32,7 +32,7 @@ Ia memutar rekaman itu. Lorong gudang yang remang, jam digital di sudut layar me
 
 "Staf gudang bilang tidak ada jadwal pengambilan bahan tengah malam," kata Nadia. "Dan seragam itu... seragam dapur utama, bukan seragam gudang."
 
-Bima menatap layar itu tanpa berkedip. Ia mengenali cara orang itu berjalan — langkah pendek, bahu kanan sedikit lebih rendah. Tetapi rekaman terlalu gelap untuk memastikan wajah, dan ia tidak akan menuduh siapa pun hanya dari cara berjalan.
+Bima menatap layar itu tanpa berkedip. Ia mengenali cara orang itu berjalan, langkah pendek, bahu kanan sedikit lebih rendah. Tetapi rekaman terlalu gelap untuk memastikan wajah, dan ia tidak akan menuduh siapa pun hanya dari cara berjalan.
 
 "Simpan rekaman ini," katanya pelan. "Jangan kirim ke siapa-siapa dulu. Termasuk ke panitia."
 
@@ -40,4 +40,4 @@ Bima menatap layar itu tanpa berkedip. Ia mengenali cara orang itu berjalan — 
 
 "Karena orang yang menukar bahan itu tahu persis kode gudang dan jadwal latihan kita. Dia orang dalam. Dan orang dalam selalu punya teman yang lebih dulu mendengar laporan."
 
-Nadia mengangguk pelan dan memeluk tabletnya. Di layar, sosok berseragam chef itu menghilang ke ujung lorong — tepat satu malam sebelum boks iga Tim Raka ditukar.
+Nadia mengangguk pelan dan memeluk tabletnya. Di layar, sosok berseragam chef itu menghilang ke ujung lorong, tepat satu malam sebelum boks iga Tim Raka ditukar.

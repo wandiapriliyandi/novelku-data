@@ -1,10 +1,10 @@
-# Bab 5 — Utang yang Disembunyikan
+# Bab 5: Utang yang Disembunyikan
 
 Dua hari setelah surat kedua, aku tidak tahan lagi menyimpan semuanya sendiri. Malam itu, setelah Ibu masuk kamar dan Mbah pulang ke kamar belakang, aku menghampiri Ayah yang duduk sendirian di teras. Di tangannya ada gelas kopi yang sudah dingin. Di pangkuannya, surat kedua.
 
 "Yah," kataku, duduk di kursi rotan di sebelahnya. "Bima mohon. Cerita yang sebenarnya. Utang itu beneran ada, kan?"
 
-Ayah diam lama. Lampu teras berayun pelan tertiup angin Malang yang dingin. "Kamu masih kecil, Bim," katanya akhirnya. "Urusan begini bukan—"
+Ayah diam lama. Lampu teras berayun pelan tertiup angin Malang yang dingin. "Kamu masih kecil, Bim," katanya akhirnya. "Urusan begini bukan…"
 
 "Bima yang nemu suratnya, Yah. Bima yang lihat kontraknya. Di kontrak itu rumah kita jadi jaminan." Suaraku naik tanpa kusadari. "Kalau Bima masih kecil, kenapa Bima yang harus tahu duluan hal sebesar ini?"
 
@@ -12,7 +12,7 @@ Ayah menoleh, terkejut mendengar kata-kataku. Aku pun terkejut sendiri. Tapi kat
 
 "Berapa utangnya sebenarnya? Buat apa?"
 
-Pertengkaran itu akhirnya pecah juga. Ayah berdiri, berkata bahwa semua yang ia lakukan demi keluarga. Awalnya hanya kartu kredit untuk menutup kebutuhan saat gajinya terlambat. Lalu pinjaman daring untuk menutup kartu kredit. Lalu pinjaman lain untuk menutup pinjaman sebelumnya. Lubang digali untuk menutup lubang, persis seperti kata surat pertama. Angkanya membengkak sampai Rp78 juta tanpa ia berani memberi tahu siapa pun, karena malu — karena selama ini ia ingin terlihat sebagai kepala keluarga yang mampu.
+Pertengkaran itu akhirnya pecah juga. Ayah berdiri, berkata bahwa semua yang ia lakukan demi keluarga. Awalnya hanya kartu kredit untuk menutup kebutuhan saat gajinya terlambat. Lalu pinjaman daring untuk menutup kartu kredit. Lalu pinjaman lain untuk menutup pinjaman sebelumnya. Lubang digali untuk menutup lubang, persis seperti kata surat pertama. Angkanya membengkak sampai Rp78 juta tanpa ia berani memberi tahu siapa pun, karena malu, karena selama ini ia ingin terlihat sebagai kepala keluarga yang mampu.
 
 "Kalau Bapak cerita, Ibu akan kepikiran. Mbah akan kecewa," katanya dengan suara pecah. "Bapak pikir tawaran Bram bisa menyelesaikan semuanya sekaligus. Sekali tanda tangan, utang lunas, masih ada sisa buat modal. Bapak hampir... hampir mengorbankan rumah ini karena gengsi Bapak sendiri."
 
@@ -42,4 +42,4 @@ Keesokan paginya kami pergi ke puskesmas untuk memeriksakan kandungan Ibu. Bidan
 
 Ia menatap Ayah, lalu aku, bergantian.
 
-"Satu tekanan berat lagi," kata Bidan Wulan pelan, "bisa berbahaya bagi Ibu — dan bagi bayinya."
+"Satu tekanan berat lagi," kata Bidan Wulan pelan, "bisa berbahaya bagi Ibu, dan bagi bayinya."

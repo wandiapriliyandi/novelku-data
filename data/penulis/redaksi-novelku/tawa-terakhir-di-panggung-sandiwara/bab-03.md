@@ -1,6 +1,6 @@
-# Bab 3 — Gadis di Balik Layar
+# Bab 3: Gadis di Balik Layar
 
-Jaka datang ke lapangan timur ketika langit sudah gelap dan suara jangkrik bersaing dengan tabuhan gamelan dari tenda Bintang Timur. Ia tidak membeli karcis — bukan karena pelit, melainkan karena tugas mengintip terasa lebih resmi kalau dilakukan dari balik layar, begitu ia membela diri dalam hati. Ia menyelinap lewat celah kain di sisi tenda, membawa topi, catatan kecil, dan keberanian yang ternyata tertinggal separuh di jalan.
+Jaka datang ke lapangan timur ketika langit sudah gelap dan suara jangkrik bersaing dengan tabuhan gamelan dari tenda Bintang Timur. Ia tidak membeli karcis, bukan karena pelit, melainkan karena tugas mengintip terasa lebih resmi kalau dilakukan dari balik layar, begitu ia membela diri dalam hati. Ia menyelinap lewat celah kain di sisi tenda, membawa topi, catatan kecil, dan keberanian yang ternyata tertinggal separuh di jalan.
 
 Di dalam, latihan sedang berjalan. Lampu petromak Bintang Timur lebih terang, kostumnya lebih rapi, dan pemainnya bergerak dengan disiplin seperti barisan upacara. Jaka mencatat cepat-cepat: pemain raja tegas, pelawak mereka kaku, penari latar kompak. Lalu sinden mulai bernyanyi.
 
@@ -10,11 +10,11 @@ Gadis itu duduk di dekat gamelan, kebaya sederhana, rambut disanggul rapi, dan s
 
 “Itu Sekar,” bisik seorang penonton anak di dekat celah kain, bangga. “Putri Pak Danu. Primadona Bintang Timur.”
 
-Sekar Ayu Lestari. Jaka mengulang nama itu dalam hati, lalu buru-buru menulisnya — dan tanpa sadar menulisnya tiga kali, sementara nama pemain lain hanya sekali dan banyak yang salah eja.
+Sekar Ayu Lestari. Jaka mengulang nama itu dalam hati, lalu buru-buru menulisnya, dan tanpa sadar menulisnya tiga kali, sementara nama pemain lain hanya sekali dan banyak yang salah eja.
 
-Jaka berusaha mengalihkan perhatian dengan mencatat hal-hal teknis. Ia menulis bahwa Bintang Timur memakai dua petromak lebih banyak, bahwa penabuh gamelannya tidak pernah terlambat masuk, dan bahwa pemain pembantu mereka pun menghafal dialog sampai ke titik koma. Semua catatan itu benar, tetapi semuanya terasa tidak penting begitu Sekar menyanyikan tembang tentang sungai dan purnama — tembang yang liriknya menyebut dua sahabat yang berjanji tidak akan berpisah oleh jarak maupun zaman. Jaka merasa pernah mendengar nada itu entah di mana, mungkin dari Pak Wiryo yang kadang bersenandung sendiri ketika mengira tidak ada yang mendengar.
+Jaka berusaha mengalihkan perhatian dengan mencatat hal-hal teknis. Ia menulis bahwa Bintang Timur memakai dua petromak lebih banyak, bahwa penabuh gamelannya tidak pernah terlambat masuk, dan bahwa pemain pembantu mereka pun menghafal dialog sampai ke titik koma. Semua catatan itu benar, tetapi semuanya terasa tidak penting begitu Sekar menyanyikan tembang tentang sungai dan purnama, tembang yang liriknya menyebut dua sahabat yang berjanji tidak akan berpisah oleh jarak maupun zaman. Jaka merasa pernah mendengar nada itu entah di mana, mungkin dari Pak Wiryo yang kadang bersenandung sendiri ketika mengira tidak ada yang mendengar.
 
-Lagu selesai. Sekar bangkit untuk adegan berikutnya, memerankan putri yang menolak dijodohkan. Ia tegas, matanya tajam, dan ketika ia berkata, “Hati bukan barang dagangan yang bisa ditawar di pasar,” penonton latihan bertepuk tangan. Jaka ikut bertepuk tangan — keras sekali — lalu sadar bahwa di balik layar tidak seharusnya ada tepuk tangan.
+Lagu selesai. Sekar bangkit untuk adegan berikutnya, memerankan putri yang menolak dijodohkan. Ia tegas, matanya tajam, dan ketika ia berkata, “Hati bukan barang dagangan yang bisa ditawar di pasar,” penonton latihan bertepuk tangan. Jaka ikut bertepuk tangan, keras sekali, lalu sadar bahwa di balik layar tidak seharusnya ada tepuk tangan.
 
 Kain di depannya tersingkap.
 
@@ -32,7 +32,7 @@ Jawaban itu tidak menolong. Jaka berlari. Kejar-kejaran pun terjadi mengelilingi
 
 “Saya bukan maling!” seru Jaka sambil berlari. “Kalau maling, saya ambil yang bagus-bagus. Ini saya tidak ambil apa-apa kecuali kesan!”
 
-Sekar muncul di pintu tenda, menatap kejar-kejaran itu dengan alis terangkat. Untuk sesaat langkah Jaka melambat — kesalahan besar. Ia tersandung tali, jatuh berguling, dan bangkit tepat di depan pintu ruang ganti yang tertutup, dengan topinya hilang dan catatannya tercecer. Bagus menangkap kerah bajunya.
+Sekar muncul di pintu tenda, menatap kejar-kejaran itu dengan alis terangkat. Untuk sesaat langkah Jaka melambat, kesalahan besar. Ia tersandung tali, jatuh berguling, dan bangkit tepat di depan pintu ruang ganti yang tertutup, dengan topinya hilang dan catatannya tercecer. Bagus menangkap kerah bajunya.
 
 “Bawa ke Ayah,” kata Bagus dingin.
 
@@ -42,6 +42,6 @@ Jaka digiring masuk, tetapi Pak Danu sedang berada di ruang sebelah memberi peng
 
 Para pemain di dalam terdengar berbisik-bisik penuh semangat.
 
-Pak Danu melanjutkan, suaranya mantap dan penuh gengsi, seperti mengumumkan sesuatu di hadapan seluruh kabupaten, “Untuk seleksi malam 16 Agustus, Bintang Timur akan membawakan lakon pusaka kita — ‘Purnama di Atas Bengawan’.”
+Pak Danu melanjutkan, suaranya mantap dan penuh gengsi, seperti mengumumkan sesuatu di hadapan seluruh kabupaten, “Untuk seleksi malam 16 Agustus, Bintang Timur akan membawakan lakon pusaka kita, ‘Purnama di Atas Bengawan’.”
 
-Jantung Jaka seperti berhenti. Nama lakon itu — lakon yang tidak pernah boleh disebut di rumah Sinar Panggung, lakon yang membuat tangan Pak Wiryo gemetar hanya dengan membaca surat — kini diucapkan dengan bangga dari balik pintu, oleh musuh lamanya sendiri.
+Jantung Jaka seperti berhenti. Nama lakon itu, lakon yang tidak pernah boleh disebut di rumah Sinar Panggung, lakon yang membuat tangan Pak Wiryo gemetar hanya dengan membaca surat, kini diucapkan dengan bangga dari balik pintu, oleh musuh lamanya sendiri.

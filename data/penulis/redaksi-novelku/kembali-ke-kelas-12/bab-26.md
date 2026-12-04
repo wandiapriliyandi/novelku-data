@@ -1,4 +1,4 @@
-# Bab 26 — Truk yang Terguling
+# Bab 26: Truk yang Terguling
 
 Danu menempelkan ponsel ke telinga, wajahnya berubah pucat. "Di mana, Pakde? Jalur yang biasa?" Ia mendengarkan lama, lalu mengangguk-angguk meski orang di seberang sana tidak bisa melihatnya. "Iya. Iya, saya tidak jadi berangkat. Saya berteduh di warung Bu Painem."
 
@@ -6,7 +6,7 @@ Ketika telepon ditutup, tangannya masih gemetar.
 
 "Truk terguling menutup jalan," katanya pelan. "Ada longsor kecil juga. Beberapa motor terjebak. Pakde dengar dari sopir yang putar balik."
 
-Bimo merasakan lututnya lemas. Di garis waktu lama, malam 20 Juni 2009, Danu tewas tertabrak truk di Jalan Magelang. Sekarang tanggalnya memang belum 20 Juni — Danu memajukan keberangkatannya karena pertengkaran mereka — tapi polanya nyaris sama: hujan deras, malam gelap, hati yang terluka, dan jalan yang sama. Inersia peristiwa besar itu ternyata tidak terikat tanggal. Ia mencari bentuknya sendiri.
+Bimo merasakan lututnya lemas. Di garis waktu lama, malam 20 Juni 2009, Danu tewas tertabrak truk di Jalan Magelang. Sekarang tanggalnya memang belum 20 Juni, Danu memajukan keberangkatannya karena pertengkaran mereka, tapi polanya nyaris sama: hujan deras, malam gelap, hati yang terluka, dan jalan yang sama. Inersia peristiwa besar itu ternyata tidak terikat tanggal. Ia mencari bentuknya sendiri.
 
 Dan malam ini, kecelakaan itu tetap terjadi. Hanya saja Danu tidak ada di dalamnya.
 

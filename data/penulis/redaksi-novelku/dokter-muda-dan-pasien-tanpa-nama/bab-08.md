@@ -1,6 +1,6 @@
-# Bab 8 — Rekaman yang Hilang
+# Bab 8: Rekaman yang Hilang
 
-Pak Karso baik-baik saja — telepon itu hanya berisi diam, lalu putus. Tetapi diam kadang lebih menakutkan daripada ancaman, dan Danu memutuskan menempatkan seorang anggota berpakaian sipil di sekitar warung itu mulai malam ini juga. Nadia kembali ke rumah sakit dengan kepala penuh tiga huruf: F, C, M.
+Pak Karso baik-baik saja, telepon itu hanya berisi diam, lalu putus. Tetapi diam kadang lebih menakutkan daripada ancaman, dan Danu memutuskan menempatkan seorang anggota berpakaian sipil di sekitar warung itu mulai malam ini juga. Nadia kembali ke rumah sakit dengan kepala penuh tiga huruf: F, C, M.
 
 Ia langsung menuju ruang server kecil di samping ruang rekam medis, tempat Raka, staf IT muda rumah sakit, menyambutnya dengan wajah mengantuk.
 
@@ -12,7 +12,7 @@ Ia langsung menuju ruang server kecil di samping ruang rekam medis, tempat Raka,
 
 "Folder Selasa malam… ada, tapi isinya putus, Dok." Ia memutar garis waktu di layar. "Rekaman jalan normal sampai pukul dua puluh dua lewat empat puluh. Setelah itu kosong. Hitam. Sampai pukul dua puluh tiga lewat dua puluh baru jalan lagi. Empat puluh menit hilang, Dok. Pas jam pasien Tn. X masuk."
 
-Ruangan server yang sempit itu mendadak terasa pengap. Empat puluh menit — tepat sejak brankar Bagas memasuki pintu IGD sampai ia dipindahkan ke ICU. Tepat rentang waktu ketika seseorang bisa melihat liontin, melihat berkas, melihat siapa yang menangani.
+Ruangan server yang sempit itu mendadak terasa pengap. Empat puluh menit, tepat sejak brankar Bagas memasuki pintu IGD sampai ia dipindahkan ke ICU. Tepat rentang waktu ketika seseorang bisa melihat liontin, melihat berkas, melihat siapa yang menangani.
 
 "Bisakah rekaman yang dihapus dikembalikan?" tanya Nadia.
 

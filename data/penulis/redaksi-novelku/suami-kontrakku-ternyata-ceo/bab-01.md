@@ -1,4 +1,4 @@
-# Bab 1 — Tanda Tangan di Ruang IGD
+# Bab 1: Tanda Tangan di Ruang IGD
 
 "Seratus lima puluh juta, Mbak. Kalau tidak ada persetujuan operasi malam ini juga, kami tidak bisa menjamin apa-apa."
 
@@ -32,11 +32,11 @@ Untuk sesaat, bunyi monitor jantung dari dalam ruangan terdengar lebih keras dar
 
 "Kenapa harus saya? Kenapa harus menikah?"
 
-"Itu bagian yang tidak bisa saya ceritakan sekarang." Damar mengeluarkan map cokelat dari tas selempangnya. Bukan map lusuh — map kulit, rapi, berisi beberapa lembar dokumen yang sudah diketik dan diberi tanda di tempat-tempat yang harus ditandatangani. "Yang bisa saya janjikan: tidak ada yang melanggar batas. Kita tinggal serumah hanya untuk keperluan keluarga saya, kamar terpisah, aturan jelas. Dan uang operasi ibumu saya transfer sekarang juga, di depanmu, sebelum kamu tanda tangan."
+"Itu bagian yang tidak bisa saya ceritakan sekarang." Damar mengeluarkan map cokelat dari tas selempangnya. Bukan map lusuh, map kulit, rapi, berisi beberapa lembar dokumen yang sudah diketik dan diberi tanda di tempat-tempat yang harus ditandatangani. "Yang bisa saya janjikan: tidak ada yang melanggar batas. Kita tinggal serumah hanya untuk keperluan keluarga saya, kamar terpisah, aturan jelas. Dan uang operasi ibumu saya transfer sekarang juga, di depanmu, sebelum kamu tanda tangan."
 
-Laras memandang dokumen itu seperti memandang jurang. Di kepalanya, suara Bu Sari bergema — suara ibunya bertahun-tahun lalu, waktu Laras kecil: *Harga diri itu bukan untuk dijual, Nak.* Tetapi di balik tirai itu, ibunya sedang berjuang menarik napas.
+Laras memandang dokumen itu seperti memandang jurang. Di kepalanya, suara Bu Sari bergema, suara ibunya bertahun-tahun lalu, waktu Laras kecil: *Harga diri itu bukan untuk dijual, Nak.* Tetapi di balik tirai itu, ibunya sedang berjuang menarik napas.
 
-Ia teringat semua pintu yang sudah diketuknya seharian: saudara jauh yang hanya bisa membantu doa, atasan yang memberi kasbon dua juta dengan wajah iba, dan petugas administrasi yang menatapnya seperti angka yang belum lunas. Tidak ada pintu lain. Sementara pria di depannya ini — sopir yang selalu datang tepat waktu, yang tidak pernah menawar ongkos, yang tadi menggendong ibunya tanpa diminta — menawarkan satu-satunya pintu yang terbuka.
+Ia teringat semua pintu yang sudah diketuknya seharian: saudara jauh yang hanya bisa membantu doa, atasan yang memberi kasbon dua juta dengan wajah iba, dan petugas administrasi yang menatapnya seperti angka yang belum lunas. Tidak ada pintu lain. Sementara pria di depannya ini, sopir yang selalu datang tepat waktu, yang tidak pernah menawar ongkos, yang tadi menggendong ibunya tanpa diminta, menawarkan satu-satunya pintu yang terbuka.
 
 "Kalau saya tanda tangan," kata Laras pelan, "operasi Ibu jalan besok pagi?"
 

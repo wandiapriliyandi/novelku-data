@@ -1,4 +1,4 @@
-# Bab 6 — Saksi Pertama
+# Bab 6: Saksi Pertama
 
 Pesan tanpa nama itu tidak dibalas Bara, tetapi juga tidak dihapusnya. Ia menyimpannya sebagai pengingat: langkahnya sudah terlihat, jadi langkah berikutnya harus lebih hati-hati, bukan berhenti.
 

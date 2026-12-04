@@ -1,4 +1,4 @@
-# Bab 25 — Pengawal yang Hilang
+# Bab 25: Pengawal yang Hilang
 
 Tahun ketiga kehidupan kedua Arka dimulai bukan dengan bunyi gamelan latihan, melainkan dengan keheningan yang salah.
 
@@ -46,4 +46,4 @@ Di dalamnya ada pedang pendek Lintang. Bilahnya bersih, tetapi sarungnya tergore
 
 Arka mengenal sulaman itu. Ia pernah melihatnya pada ikat pinggang utusan-utusan yang datang dari Kadipaten Wengker.
 
-Pedang pendek Lintang ditemukan di tepi sungai — dan pada gagangnya tersangkut kain Wengker.
+Pedang pendek Lintang ditemukan di tepi sungai, dan pada gagangnya tersangkut kain Wengker.

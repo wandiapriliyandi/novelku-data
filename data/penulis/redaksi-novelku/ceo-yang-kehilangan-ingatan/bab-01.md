@@ -1,4 +1,4 @@
-# Bab 1 — Terbangun di Tahun yang Salah
+# Bab 1: Terbangun di Tahun yang Salah
 
 Rakha membuka mata dan langsung bertanya, "Rapat jam sembilan diundur, kan? Investor datang jam sepuluh."
 
@@ -58,6 +58,6 @@ Dimas menyerahkan ponsel dari laci. Rakha menyalakannya. Layar menunjukkan tangg
 
 "Karena memang kurang lebih begitu," kata Dimas.
 
-Rakha belum sempat menjawab ketika pintu kamar terbuka lagi. Seorang pria berjas rapi, berambut disisir licin, masuk sambil tersenyum lebar — senyum yang tidak sampai ke matanya.
+Rakha belum sempat menjawab ketika pintu kamar terbuka lagi. Seorang pria berjas rapi, berambut disisir licin, masuk sambil tersenyum lebar, senyum yang tidak sampai ke matanya.
 
 "Akhirnya Anda sadar, Pak CEO."

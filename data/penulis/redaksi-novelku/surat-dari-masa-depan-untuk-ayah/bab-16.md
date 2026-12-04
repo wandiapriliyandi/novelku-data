@@ -1,4 +1,4 @@
-# Bab 16 — Badai Terakhir
+# Bab 16: Badai Terakhir
 
 Mobil Bram belum benar-benar hilang dari parkiran rumah sakit ketika ponsel Ayah bergetar lagi. Bukan Bram. Nomor tak dikenal, lalu disusul pesan resmi dari bank: somasi pertama atas utang kartu kredit dan pinjaman daring Ayah yang selama ini disembunyikan. Aku membaca kalimat itu dari balik bahu Ayah. Jumlahnya tetap sama, Rp78 juta, tetapi sekarang ada kata yang membuat tanganku dingin: penyitaan.
 

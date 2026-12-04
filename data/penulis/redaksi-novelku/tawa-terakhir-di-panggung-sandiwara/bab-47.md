@@ -1,4 +1,4 @@
-# Bab 47 — Suara Sekar Hilang
+# Bab 47: Suara Sekar Hilang
 
 Alun-alun yang tadi riuh mendadak senyap. Sekar mencoba sekali lagi, menarik napas dalam-dalam di tengah panggung, dan kembali hanya desah serak yang keluar. Wajahnya pucat.
 

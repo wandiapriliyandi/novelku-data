@@ -1,4 +1,4 @@
-# Bab 11 — Proyek Laras
+# Bab 11: Proyek Laras
 
 Semua bermula dari keluhan Bu Haji Romlah di dapur, suatu pagi yang sibuk. "Bahan naik terus, Ras. Telur naik, ayam naik. Kalau begini terus, katering kecil seperti kita yang mati pelan-pelan."
 
@@ -6,7 +6,7 @@ Laras mengangguk sambil mencatat, tetapi kalimat itu menempel di kepalanya sampa
 
 Ia menamainya "Dapur Hemat, Rasa Tetap". Isinya bukan teori rumit, melainkan hal-hal yang setiap hari ia praktikkan di Dapur Larasati, ditulis rapi dengan angka. Pertama, pemetaan bahan sisa harian: setiap dapur mencatat bahan terbuang, lalu menu hari berikutnya disusun dari stok yang masih baik, bukan sebaliknya. Kedua, pembelian kolektif antarunit: dapur hotel, restoran, dan katering acara membeli dari pemasok yang sama dengan jadwal gabungan, sehingga harga turun karena volume naik. Ketiga, pelatihan juru masak soal takaran baku, karena menurut catatan Laras, perbedaan satu sendok sayur per porsi, dikali ribuan porsi sebulan, adalah uang yang hilang tanpa suara.
 
-Di halaman terakhir ia menulis perkiraan dampaknya untuk Hotel Arum Wijaya — ia tahu hotel itu dari brosur yang pernah Damar bawa pulang: penghematan biaya bahan lima belas sampai dua puluh persen per bulan, tanpa mengurangi satu pun item menu.
+Di halaman terakhir ia menulis perkiraan dampaknya untuk Hotel Arum Wijaya, ia tahu hotel itu dari brosur yang pernah Damar bawa pulang: penghematan biaya bahan lima belas sampai dua puluh persen per bulan, tanpa mengurangi satu pun item menu.
 
 "Belum tidur?" Damar berdiri di ambang pintu dengan gelas air. "Jam sebelas lewat."
 
@@ -22,13 +22,13 @@ Damar duduk di seberangnya dan, setelah Laras mengizinkan dengan anggukan ragu, 
 
 Laras tertawa kecil. "Orang kepercayaan CEO mau meneruskan usul staf katering ke CEO-nya? Silakan saja, Mas. Kalau ditolak juga aku tidak rugi apa-apa."
 
-Dua malam berikutnya Laras nyaris tidak menyentuh dokumen itu lagi. Kata-kata Rizky tempo hari, ditambah tatapan meremehkan Sinta setiap kali mereka bertemu di rumah besar, bergantian datang mengganggunya: *staf katering mengusulkan program untuk grup hotel — siapa yang akan mendengarkan?* Namun setiap kali keraguan itu datang, ia teringat catatan pembukuan Dapur Larasati yang ia susun sendiri selama empat bulan, baris demi baris, tanpa satu pun angka yang ia karang. Angka tidak peduli siapa yang menulisnya. Angka hanya peduli benar atau tidak.
+Dua malam berikutnya Laras nyaris tidak menyentuh dokumen itu lagi. Kata-kata Rizky tempo hari, ditambah tatapan meremehkan Sinta setiap kali mereka bertemu di rumah besar, bergantian datang mengganggunya: *staf katering mengusulkan program untuk grup hotel, siapa yang akan mendengarkan?* Namun setiap kali keraguan itu datang, ia teringat catatan pembukuan Dapur Larasati yang ia susun sendiri selama empat bulan, baris demi baris, tanpa satu pun angka yang ia karang. Angka tidak peduli siapa yang menulisnya. Angka hanya peduli benar atau tidak.
 
-Pada malam ketiga, ia membuka laptopnya lagi, merapikan huruf-hurufnya, menambahkan satu halaman penutup berisi kalimat sederhana: program ini tidak meminta dapur bekerja lebih keras, hanya meminta dapur berhenti kehilangan uang secara diam-diam. Ia membaca ulang halaman itu dua kali, lalu tersenyum sendiri. Kalimat itu, pikirnya, adalah dirinya: tidak berteriak, tidak menuntut — cukup menunjukkan bahwa yang selama ini dianggap remeh ternyata bernilai besar.
+Pada malam ketiga, ia membuka laptopnya lagi, merapikan huruf-hurufnya, menambahkan satu halaman penutup berisi kalimat sederhana: program ini tidak meminta dapur bekerja lebih keras, hanya meminta dapur berhenti kehilangan uang secara diam-diam. Ia membaca ulang halaman itu dua kali, lalu tersenyum sendiri. Kalimat itu, pikirnya, adalah dirinya: tidak berteriak, tidak menuntut, cukup menunjukkan bahwa yang selama ini dianggap remeh ternyata bernilai besar.
 
 Beberapa hari kemudian Damar pulang dengan kabar yang ia sampaikan sambil lalu, seolah tidak penting: usul itu "sedang dibaca-baca orang atas", dan Laras diminta menyiapkan salinan bersih. Laras menurut, mencetak dokumennya rapi-rapi, dan menyerahkan berkas itu dengan perasaan campur antara bangga dan tidak percaya.
 
-Ia tidak tahu bahwa berkas itu benar-benar dibahas. Ia tidak tahu pula bahwa di rumah besar Wijaya, Sinta sedang membuka-buka tumpukan dokumen di meja kerja yang bukan mejanya, mencari bahan presentasi untuk rapat program efisiensi minggu depan — rapat yang sejak lama membuatnya pusing karena ia tidak punya satu pun gagasan.
+Ia tidak tahu bahwa berkas itu benar-benar dibahas. Ia tidak tahu pula bahwa di rumah besar Wijaya, Sinta sedang membuka-buka tumpukan dokumen di meja kerja yang bukan mejanya, mencari bahan presentasi untuk rapat program efisiensi minggu depan, rapat yang sejak lama membuatnya pusing karena ia tidak punya satu pun gagasan.
 
 Satu minggu kemudian, Laras diundang ke rumah besar untuk makan malam keluarga biasa. Di tengah makan, Ratna berkata dengan nada bangga, "Sinta kita hebat. Program efisiensi dapurnya dipuji direksi. Besok ia presentasi resmi di depan Eyang dan para manajer Hotel Arum Wijaya."
 

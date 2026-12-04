@@ -1,4 +1,4 @@
-# Bab 16 — Ujian Pedang di Alun-Alun
+# Bab 16: Ujian Pedang di Alun-Alun
 
 Ujian pedang tahunan di alun-alun adalah hari ketika seluruh istana menonton, dan seluruh kota ikut mendengar hasilnya.
 

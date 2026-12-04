@@ -1,4 +1,4 @@
-# Bab 5 — Setetes Air Pertama
+# Bab 5: Setetes Air Pertama
 
 Pagi itu gudang belakang sekolah sudah ramai sebelum bel masuk berbunyi. Di tengah ruangan, SULING PESISIR berdiri dengan wajah baru: kaca penutupnya kini dipasang miring mengikuti hitungan Putri, dan saluran tetesannya diarahkan menurun ke botol penampung.
 
@@ -24,7 +24,7 @@ Tik.
 
 Putri langsung mencatat jamnya. Fajar tersenyum lebar, Raka tertawa sambil memukul meja kerja, dan Bila menutup mulutnya dengan kedua tangan, matanya berkaca-kaca.
 
-Mereka tidak bersorak lama. Pekerjaan justru dimulai: mencatat tetesan per jam, mengukur suhu, menjaga sudut drum tetap menghadap matahari. Menjelang sore, botol penampung terisi hampir satu liter — sesuai perkiraan awal mereka, sekitar satu liter per hari untuk satu unit.
+Mereka tidak bersorak lama. Pekerjaan justru dimulai: mencatat tetesan per jam, mengukur suhu, menjaga sudut drum tetap menghadap matahari. Menjelang sore, botol penampung terisi hampir satu liter, sesuai perkiraan awal mereka, sekitar satu liter per hari untuk satu unit.
 
 "Kita bawa ke kampungku," kata Raka tiba-tiba. "Biar warga yang menilai. Data tidak pernah berbohong, kata Bu Ratna. Tapi warga juga tidak bisa dibohongi lidahnya."
 
@@ -36,7 +36,7 @@ Seorang ibu yang setiap minggu membeli air jeriken ikut mencicipi dari gelas kec
 
 Raka menatap teman-temannya. Untuk pertama kalinya, alat rongsokan yang ditertawakan itu dibicarakan warga dengan mata berbinar.
 
-Namun kegembiraan itu tidak bertahan lama. Keesokan siangnya, matahari Makassar sedang terik-teriknya, tim kembali menguji alat di gudang — dan hasilnya justru menurun. Tetesan melambat jauh dibanding kemarin.
+Namun kegembiraan itu tidak bertahan lama. Keesokan siangnya, matahari Makassar sedang terik-teriknya, tim kembali menguji alat di gudang, dan hasilnya justru menurun. Tetesan melambat jauh dibanding kemarin.
 
 "Kok bisa?" Raka mengerutkan kening. "Matahari lebih panas, harusnya lebih banyak."
 
@@ -56,6 +56,6 @@ Tetapi satu orang belum datang.
 
 "Fajar mana?" tanya Bila.
 
-Raka menatap layar ponselnya. Pesan grup sejak semalam — "Besok datang subuh ya" — hanya dibaca tidak. Pesan pribadinya pun centang dua tanpa balasan. Ditelepon, tidak diangkat.
+Raka menatap layar ponselnya. Pesan grup sejak semalam, "Besok datang subuh ya", hanya dibaca tidak. Pesan pribadinya pun centang dua tanpa balasan. Ditelepon, tidak diangkat.
 
 Di luar, bel tanda seleksi ulang akan dimulai sebentar lagi. Di dalam gudang, empat orang saling berpandangan, dan kursi kelima mereka kosong.

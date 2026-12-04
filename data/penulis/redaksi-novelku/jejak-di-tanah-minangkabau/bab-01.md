@@ -1,4 +1,4 @@
-# Bab 1 — Telepon Pukul Dua Pagi
+# Bab 1: Telepon Pukul Dua Pagi
 
 Telepon di meja samping tempat tidur Raka berdering pukul dua pagi, dan sebelum ia sempat mengangkat, hatinya sudah tahu ada kabar yang tidak ingin ia dengar.
 

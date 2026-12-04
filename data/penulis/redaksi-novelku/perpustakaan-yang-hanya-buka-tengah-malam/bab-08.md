@@ -1,8 +1,8 @@
-# Bab 8 — Buku dengan Namaku
+# Bab 8: Buku dengan Namaku
 
 Saka mengikuti Laras melewati lorong rak ketiga untuk pertama kalinya.
 
-Raknya lebih tinggi dari rak-rak di ruang depan, dan buku-bukunya lebih tua — sampul kain yang pudar, punggung buku tanpa judul, hanya nomor-nomor kecil bertinta perak. Udara di lorong itu lebih dingin. Setiap langkah Saka terdengar terlalu keras, seolah lantai kayu ingin mengumumkan kedatangannya.
+Raknya lebih tinggi dari rak-rak di ruang depan, dan buku-bukunya lebih tua, sampul kain yang pudar, punggung buku tanpa judul, hanya nomor-nomor kecil bertinta perak. Udara di lorong itu lebih dingin. Setiap langkah Saka terdengar terlalu keras, seolah lantai kayu ingin mengumumkan kedatangannya.
 
 Di ujung lorong, ada pintu kaca kayu yang tidak pernah Saka lihat dari ruang depan. Di baliknya: ruangan yang persis seperti gambarnya semalam.
 
@@ -14,7 +14,7 @@ Denahnya benar. Semuanya.
 
 Laras tidak menjawab. Ia membuka pintu ruangan itu dengan kunci kecil dari saku seragam lamanya, lalu berdiri menyingkir, memberi jalan.
 
-Saka masuk perlahan. Rak Terkunci itu berisi sedikit buku — mungkin hanya belasan — dan semuanya berjauhan satu sama lain, seperti masing-masing diberi ruang untuk bernapas. Atau untuk tidak saling mendengar.
+Saka masuk perlahan. Rak Terkunci itu berisi sedikit buku, mungkin hanya belasan, dan semuanya berjauhan satu sama lain, seperti masing-masing diberi ruang untuk bernapas. Atau untuk tidak saling mendengar.
 
 Lalu ia melihatnya.
 
@@ -32,7 +32,7 @@ Dunia seperti berhenti sebentar. Saka mendengar jantungnya sendiri.
 
 "Ingatanmu yang tidak ada di kepalamu," kata Laras. "Yang hilang pada malam kebakaran, lima tahun lalu. Semuanya disimpan perpustakaan di sini. Di dalam buku itu."
 
-Tangan Saka terulur dengan sendirinya. Tinggal beberapa senti dari sampul polos itu —
+Tangan Saka terulur dengan sendirinya. Tinggal beberapa senti dari sampul polos itu …
 
 "Jangan."
 
@@ -56,7 +56,7 @@ Saka menatap punggung buku bertuliskan namanya. Huruf-huruf perak itu berkilau r
 
 "Saat kamu datang bukan untuk bertanya 'apa yang terjadi padaku', melainkan siap berkata 'aku akan mengingatnya, apa pun isinya'." Laras mengunci kembali pintu Rak Terkunci yang sebenarnya tidak pernah ia buka malam ini. "Perpustakaan bisa merasakan bedanya. Aku juga."
 
-Saka ingin membantah. Ia ingin mengatakan itu tidak adil — ingatan itu miliknya, dicuri oleh api dan malam dan waktu, dan sekarang penjaganya berdiri menghalangi seperti tembok.
+Saka ingin membantah. Ia ingin mengatakan itu tidak adil, ingatan itu miliknya, dicuri oleh api dan malam dan waktu, dan sekarang penjaganya berdiri menghalangi seperti tembok.
 
 Tetapi kata-kata itu tidak keluar. Karena jauh di dalam hati, ia tahu Laras benar. Sebagian dirinya masih berharap isi buku itu adalah jawaban yang melegakan. Bukan kebenaran yang harus ditanggung.
 
@@ -64,7 +64,7 @@ Tetapi kata-kata itu tidak keluar. Karena jauh di dalam hati, ia tahu Laras bena
 
 Laras mengangguk. Ada sesuatu yang melunak di wajahnya. "Kita pulang. Sebentar lagi pukul tiga."
 
-Mereka berbalik menuju pintu ruangan. Saka sempat menoleh sekali lagi ke Rak Terkunci — dan pada saat itulah ia mendengarnya.
+Mereka berbalik menuju pintu ruangan. Saka sempat menoleh sekali lagi ke Rak Terkunci, dan pada saat itulah ia mendengarnya.
 
 Tok.
 

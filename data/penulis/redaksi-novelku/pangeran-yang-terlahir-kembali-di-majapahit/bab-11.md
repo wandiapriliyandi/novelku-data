@@ -1,4 +1,4 @@
-# Bab 11 — Adipati Jayengrana Datang
+# Bab 11: Adipati Jayengrana Datang
 
 Adipati Jayengrana tiba di istana dengan iring-iringan yang membuat seluruh halaman menoleh.
 

@@ -1,8 +1,8 @@
-# Bab 9 — Nama Terakhir yang Disebut
+# Bab 9: Nama Terakhir yang Disebut
 
 Pagi itu SULING PESISIR berangkat ke lomba tingkat kota dengan kaca yang berbeda.
 
-Kaca utamanya retak semalam, saat latihan terakhir. Untungnya warga kampung Tanjung Bunga tidak membiarkan mereka menyerah. Pak Imam musala kampung melepas satu jendela bekas yang sudah lama disimpan di gudang musala, lalu Raka dan Dimas memotongnya pelan-pelan sampai pas dengan rangka drum. Kaca itu tidak sebening yang lama, tetapi bersih, kuat, dan — kata Bu Ratna — punya cerita.
+Kaca utamanya retak semalam, saat latihan terakhir. Untungnya warga kampung Tanjung Bunga tidak membiarkan mereka menyerah. Pak Imam musala kampung melepas satu jendela bekas yang sudah lama disimpan di gudang musala, lalu Raka dan Dimas memotongnya pelan-pelan sampai pas dengan rangka drum. Kaca itu tidak sebening yang lama, tetapi bersih, kuat, dan, kata Bu Ratna, punya cerita.
 
 "Alat kita memang dari barang bekas," kata Bu Ratna di halaman sekolah sebelum berangkat. "Yang penting datanya jujur. Data tidak pernah berbohong, orang saja yang kadang takut melihatnya."
 
@@ -34,7 +34,7 @@ Bila menggenggam ujung jilbabnya. Putri memeluk buku birunya. Raka menunduk, ber
 
 "Dan finalis terakhir tingkat provinsi, dari..." Pembawa acara berhenti sejenak, melihat kertasnya sekali lagi. "SMA Tanjung Bunga, dengan karya SULING PESISIR!"
 
-Ruangan meledak oleh suara mereka sendiri. Bila menangis sambil tertawa. Dimas sampai menjatuhkan pulpennya. Putri memeluk Bu Ratna. Raka memandang ke langit-langit gedung, tidak percaya nama sekolah pinggiran mereka disebut — paling akhir, tetapi disebut.
+Ruangan meledak oleh suara mereka sendiri. Bila menangis sambil tertawa. Dimas sampai menjatuhkan pulpennya. Putri memeluk Bu Ratna. Raka memandang ke langit-langit gedung, tidak percaya nama sekolah pinggiran mereka disebut, paling akhir, tetapi disebut.
 
 Kevin menghampiri sebelum mereka keluar. Kali ini tidak ada tawa di belakangnya.
 
@@ -44,7 +44,7 @@ Di tengah kegembiraan itu, Dimas baru sadar Fajar tidak ada di foto tim. Ia menc
 
 Di sana, di depan wastafel, Fajar terduduk pucat di lantai, satu tangan memegangi dadanya, tangan lain menggenggam botol kecil obat dari dokter.
 
-"Fajar!" Dimas berlutut. "Kamu kenapa? Aku panggil Bu Ratna—"
+"Fajar!" Dimas berlutut. "Kamu kenapa? Aku panggil Bu Ratna…"
 
 Tangan Fajar menahan pergelangan Dimas. Lemah, tetapi sungguh-sungguh.
 

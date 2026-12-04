@@ -1,4 +1,4 @@
-# Bab 14 — Sinta Membuka Suara
+# Bab 14: Sinta Membuka Suara
 
 Malam itu dapur pastry sudah sepi ketika Sinta menutup pintu dan menguncinya dari dalam.
 
@@ -18,7 +18,7 @@ Bima menghela napas, lalu untuk pertama kalinya sejak tiba di hotel ini, ia tida
 
 "Aku sudah yakin sejak babak penyisihan." Air mata menggenang di matanya, tetapi suaranya tegas. "Yang belum kupahami: kenapa kamu kembali dengan nama orang lain? Dan kenapa kamu tidak mengabariku sama sekali? Enam tahun, Bara. Enam tahun aku bertanya-tanya kamu di mana."
 
-"Karena kalau ada yang tahu aku kembali, orang yang memfitnahku akan bergerak lebih dulu," kata Bima — Bara — pelan. "Dan pagi ini dia sudah bergerak. Aku dituduh membocorkan soal kompetisi. Besok jam sembilan, kalau aku tidak bisa membuktikan diriku bersih, aku diusir untuk kedua kalinya."
+"Karena kalau ada yang tahu aku kembali, orang yang memfitnahku akan bergerak lebih dulu," kata Bima, Bara, pelan. "Dan pagi ini dia sudah bergerak. Aku dituduh membocorkan soal kompetisi. Besok jam sembilan, kalau aku tidak bisa membuktikan diriku bersih, aku diusir untuk kedua kalinya."
 
 "Waktu kamu hilang, aku mencarimu," kata Sinta lirih. "Aku bertanya ke semua orang. Ada yang bilang kamu kabur karena malu. Ada yang bilang kamu memang mencuri. Tapi aku ingat wajah Chef Sekar waktu mengajariku dulu, dan aku ingat wajahmu waktu diantar satpam keluar. Orang bersalah tidak menatap dapur seperti orang yang ditinggalkan rumahnya."
 
@@ -38,12 +38,12 @@ Bara membaca perlahan. Itu potongan langkah-langkah Iga Arunika: marinasi air ke
 
 Sinta menatapnya. "Kamu juga melihatnya, kan? Baris terakhir itu."
 
-Bara mengangguk sangat pelan. Baris itu berbunyi tentang sesuatu yang harus dilakukan tepat sebelum iga diangkat dari api — satu langkah kecil, sederhana, dan menentukan.
+Bara mengangguk sangat pelan. Baris itu berbunyi tentang sesuatu yang harus dilakukan tepat sebelum iga diangkat dari api, satu langkah kecil, sederhana, dan menentukan.
 
 Masalahnya, langkah itu tidak pernah ada di resep resmi Iga Arunika milik hotel. Tidak di buku panduan dapur, tidak di kartu resep mana pun yang ditempel di dinding.
 
 "Janji ya," kata Sinta sebelum Bara beranjak. "Kali ini jangan menghilang lagi tanpa kabar. Kalau besok mereka mengusirmu untuk kedua kali, setidaknya aku tahu ke mana harus mencarimu."
 
-"Kali ini aku tidak akan diusir, Sinta," kata Bara sambil menyimpan amplop itu di saku dalam jasnya, dekat dadanya. "Kali ini aku yang akan menentukan kapan aku keluar dari dapur ini — dan dengan kepala tegak."
+"Kali ini aku tidak akan diusir, Sinta," kata Bara sambil menyimpan amplop itu di saku dalam jasnya, dekat dadanya. "Kali ini aku yang akan menentukan kapan aku keluar dari dapur ini, dan dengan kepala tegak."
 
-Hanya ada di kertas sobekan ini — dan di ingatan seorang anak yang dulu diajari langsung oleh ibunya.
+Hanya ada di kertas sobekan ini, dan di ingatan seorang anak yang dulu diajari langsung oleh ibunya.

@@ -1,4 +1,4 @@
-# Bab 9 — Perintah yang Tidak Pernah Ayah Berikan
+# Bab 9: Perintah yang Tidak Pernah Ayah Berikan
 
 Sandal putus itu masih tergeletak di dekat sumur dapur ketika kabar aneh datang dari gudang beras istana.
 

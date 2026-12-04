@@ -1,4 +1,4 @@
-# Bab 16 — Kuitansi Pak Ilyas
+# Bab 16: Kuitansi Pak Ilyas
 
 Foto orang ketiga itu belum bisa membuktikan apa-apa di atas kertas. Raka tahu itu. Maka pagi berikutnya, dengan sisa waktu tinggal sebelas hari, ia berjalan kaki menelusuri pematang menuju Sawah Gadang.
 
@@ -32,7 +32,7 @@ Ia membuka kaleng biskuit itu. Di dalamnya, gulungan-gulungan uang kertas terika
 
 "Semua. Tidak kurang satu rupiah pun yang menjadi hak pemilik." Pak Ilyas menutup kaleng itu kembali dengan hati-hati. "Uang ini bukan uangku, Nak. Aku hanya penggarap. Tanah ini memberi kami makan, tapi hak pemilik tetap hak pemilik. Kalau tanah ini benar pernah berpindah tangan, kuitansi-kuitansi ini tidak akan ada. Orang tidak membayar sewa pada tanah yang sudah dijual."
 
-Raka memegang salah satu kuitansi tertua, membacanya perlahan. Tulisan tangan ayah Pak Ilyas, tanggalnya puluhan tahun lalu, menyebut nama kaum dan nama Sawah Gadang dengan jelas. Bukti sederhana, dari orang sederhana, yang tidak pernah berniat membuktikan apa-apa — ia hanya jujur mencatat kewajibannya.
+Raka memegang salah satu kuitansi tertua, membacanya perlahan. Tulisan tangan ayah Pak Ilyas, tanggalnya puluhan tahun lalu, menyebut nama kaum dan nama Sawah Gadang dengan jelas. Bukti sederhana, dari orang sederhana, yang tidak pernah berniat membuktikan apa-apa, ia hanya jujur mencatat kewajibannya.
 
 "Pak," kata Raka, suaranya tercekat, "kuitansi-kuitansi ini bisa sangat berarti di musyawarah nanti. Boleh saya memotretnya? Aslinya tetap Bapak simpan yang aman."
 

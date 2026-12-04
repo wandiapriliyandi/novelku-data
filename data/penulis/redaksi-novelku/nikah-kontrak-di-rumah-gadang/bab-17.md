@@ -1,4 +1,4 @@
-# Bab 17 — Baiti Pergi
+# Bab 17: Baiti Pergi
 
 Baiti pulang ke rumah orang tuanya keesokan paginya, sebelum matahari naik.
 
@@ -8,7 +8,7 @@ Ia tidak membawa banyak barang: satu tas kain berisi pakaian, mushaf kecil, dan 
 
 "Ini tidak adil, Kak," kata Yusra dengan mata berkaca-kaca. "Kakak tidak mencuri apa-apa. Kenapa Kakak yang pergi?"
 
-"Karena kalau saya bertahan, fitnahnya akan semakin besar, dan yang rusak bukan cuma nama saya — tapi rumah gadang ini dan surau itu." Baiti tersenyum tipis. "Saya pergi untuk meredam, bukan untuk lari. Sampaikan itu ke Abangmu."
+"Karena kalau saya bertahan, fitnahnya akan semakin besar, dan yang rusak bukan cuma nama saya, tapi rumah gadang ini dan surau itu." Baiti tersenyum tipis. "Saya pergi untuk meredam, bukan untuk lari. Sampaikan itu ke Abangmu."
 
 Rahmat berdiri di beranda, tidak sanggup mencegah. Setiap kata yang ingin ia ucapkan terasa salah. Membela Baiti di depan semua orang justru bisa menyeret nama perempuan itu lebih jauh. Membiarkannya pergi terasa seperti pengecut. Akhirnya ia hanya berkata, "Hati-hati di jalan."
 
@@ -42,6 +42,6 @@ Rahmat berdiri di beranda surau yang kosong itu lama sekali.
 
 Selama ini, setiap kali memikirkan kemungkinan kehilangan Baiti, yang terlintas di kepalanya selalu hitungan wasiat: enam bulan belum selesai, syarat belum terpenuhi, pusaka bisa gugur. Dingin, rapi, seperti angka di laporan keuangan.
 
-Tetapi malam ini, di beranda yang sunyi itu, untuk pertama kalinya Rahmat menyebut yang hilang itu bukan "syarat wasiat" — melainkan Baiti. Guru ngaji anak-anak itu. Perempuan yang merawatnya ketika demam. Orang yang selama ini menjaga rumah ini jauh lebih baik daripada dirinya.
+Tetapi malam ini, di beranda yang sunyi itu, untuk pertama kalinya Rahmat menyebut yang hilang itu bukan "syarat wasiat", melainkan Baiti. Guru ngaji anak-anak itu. Perempuan yang merawatnya ketika demam. Orang yang selama ini menjaga rumah ini jauh lebih baik daripada dirinya.
 
 Dan ia sadar, pusaka bisa dicari jalan keluarnya. Adapun yang satu itu, kalau sampai hilang, tidak ada kerapatan yang bisa mengembalikannya.

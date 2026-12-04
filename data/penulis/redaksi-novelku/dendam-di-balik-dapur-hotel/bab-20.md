@@ -1,4 +1,4 @@
-# Bab 20 — Koki Tua dari Sidoarjo
+# Bab 20: Koki Tua dari Sidoarjo
 
 Telepon itu datang pagi-pagi, sebelum Bara sempat menyalakan kompor untuk latihan Tim Raka.
 

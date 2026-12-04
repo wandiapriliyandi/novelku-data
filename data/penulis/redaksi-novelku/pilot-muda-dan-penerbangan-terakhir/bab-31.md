@@ -1,4 +1,4 @@
-# Bab 31 — Janji Dua Puluh Tahun
+# Bab 31: Janji Dua Puluh Tahun
 
 Surat tulisan tangan Danu dari tahun 2020 itu dibaca Raka berulang-ulang sepanjang perjalanan pulang dari rumah kenalan Sinta. Isinya tidak panjang. Danu menulis bahwa ia dalam keadaan sehat pada tahun itu, bahwa warga Arowe telah menjadi keluarganya yang kedua, dan bahwa ia tidak pulang bukan karena tidak bisa, melainkan karena kepergiannya akan membuka jalan bagi orang-orang tambang untuk menekan kampung tanpa saksi yang mereka segani.
 

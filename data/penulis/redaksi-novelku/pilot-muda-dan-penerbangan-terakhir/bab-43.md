@@ -1,4 +1,4 @@
-# Bab 43 — Rute yang Hidup Lagi
+# Bab 43: Rute yang Hidup Lagi
 
 Kantor Saireri Air malam itu terang sampai larut. Maya Kusuma berdiri di depan papan rute, spidol di tangan, sementara Raka, Kapten Bara Nugroho, Dedi Saputra, dan Sinta duduk setengah lingkaran seperti kru yang menunggu arahan cuaca.
 
@@ -32,7 +32,7 @@ Danu, yang berdiri di pintu, tersenyum lebar. "Duapuluh tahun Bapak menjaga lemb
 
 Yohanis, yang ikut mendengar kabar itu, menepuk-nepuk lututnya dan tertawa lega. "Dulu saya naik pesawat itu sebagai penumpang yang hampir dilupakan sejarah," katanya. "Sekarang cucu saya bisa naik pesawat yang sama untuk berobat dan sekolah. Itu namanya cerita yang diputar balik ke arah baik." Danu mengangguk, setuju tanpa menambah kata, karena kadang kabar baik memang cukup didengar sampai selesai.
 
-Sore harinya, papan rute di kantor diganti. Garis Nabire–Enarotali yang kemarin dicoret merah kini digambar ulang dengan warna hijau. Di tengah garis itu, Maya sendiri menulis titik kecil bertuliskan: AROWE — DARURAT / KESEHATAN.
+Sore harinya, papan rute di kantor diganti. Garis Nabire–Enarotali yang kemarin dicoret merah kini digambar ulang dengan warna hijau. Di tengah garis itu, Maya sendiri menulis titik kecil bertuliskan: AROWE, DARURAT / KESEHATAN.
 
 "Ini bukan cuma rute," kata Maya. "Ini janji yang diperbarui."
 
@@ -46,4 +46,4 @@ Raka mengangguk cepat. "Siap, Bu. Terima kasih."
 
 "Dari siapa?"
 
-"Dari Sinta. Dan dia bilang, syarat itu hanya akan dia sampaikan sendiri kepadamu — malam ini, di hanggar."
+"Dari Sinta. Dan dia bilang, syarat itu hanya akan dia sampaikan sendiri kepadamu, malam ini, di hanggar."

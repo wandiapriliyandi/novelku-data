@@ -1,4 +1,4 @@
-# Bab 15 — Babak Kedua
+# Bab 15: Babak Kedua
 
 Tema semifinal diumumkan tiga hari sebelumnya: masakan Nusantara dengan bahan utama dari pasar tradisional, tanpa bahan impor, tanpa jalan pintas.
 
@@ -12,7 +12,7 @@ Hari pertandingan, ballroom kecil hotel dipenuhi aroma rempah dari empat stasiun
 
 Tim Raka tampil pertama. Paru dimasak perlahan hingga bumbu meresap pekat, santan pecah minyak dengan sempurna, dan sambalnya ditumbuk kasar persis seperti rencana. Para juri saling berpandangan sambil mengangguk. Salah satu chef tamu bahkan meminta tambahan nasi.
 
-Lalu tiba giliran Tim Hendra — tim unggulan yang dilatih langsung oleh eksekutif chef itu.
+Lalu tiba giliran Tim Hendra, tim unggulan yang dilatih langsung oleh eksekutif chef itu.
 
 Dedi yang pertama menyadarinya. "Chef," bisiknya pada Bima dengan wajah pucat, "itu... itu hidangan kita."
 
@@ -20,7 +20,7 @@ Di stasiun Tim Hendra, di atas piring putih yang sama, terhidang rendang paru ma
 
 Lala menggenggam lengan bajunya sendiri agar tangannya tidak gemetar. "Kami menulis resep itu tadi malam, Chef. Tadi malam. Tidak ada yang tahu selain kami berempat."
 
-Bima tidak menjawab. Ia memperhatikan meja Tim Hendra dengan saksama. Ada perbedaan kecil: warna rendang mereka sedikit lebih gelap, tanda gula kelapa ditambahkan lebih awal. Dan sambal mereka, meski ditumbuk kasar, aromanya berbeda — ada wangi yang seharusnya tidak ada di sana.
+Bima tidak menjawab. Ia memperhatikan meja Tim Hendra dengan saksama. Ada perbedaan kecil: warna rendang mereka sedikit lebih gelap, tanda gula kelapa ditambahkan lebih awal. Dan sambal mereka, meski ditumbuk kasar, aromanya berbeda, ada wangi yang seharusnya tidak ada di sana.
 
 Para juri mencicipi hidangan kedua dengan kening berkerut.
 

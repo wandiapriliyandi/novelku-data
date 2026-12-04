@@ -1,4 +1,4 @@
-# Bab 28 — Menyelamatkan Marto
+# Bab 28: Menyelamatkan Marto
 
 Bau bensin itu membawa Bima dan Danu sampai ke pintu gudang depan, tetapi apinya tidak mulai dari sana.
 
@@ -44,4 +44,4 @@ Ia berteriak sekuat sisa suaranya, "Pak Wirya masih di dalam!"
 
 Bima menoleh cepat. Wirya yang barusan berdiri di sampingnya sudah tidak ada di halaman. Hanya ember kosong yang tergeletak di tanah.
 
-Dari dalam toko, di antara asap yang kini mengepul dari celah atap dapur, terdengar suara Wirya memanggil nama Bima sekali — lalu bunyi benda berat jatuh.
+Dari dalam toko, di antara asap yang kini mengepul dari celah atap dapur, terdengar suara Wirya memanggil nama Bima sekali, lalu bunyi benda berat jatuh.

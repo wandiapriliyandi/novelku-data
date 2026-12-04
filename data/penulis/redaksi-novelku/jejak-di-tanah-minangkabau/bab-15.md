@@ -1,4 +1,4 @@
-# Bab 15 — Foto Orang Ketiga
+# Bab 15: Foto Orang Ketiga
 
 Keesokan paginya, Sinta datang ke rumah gadang dengan napas terengah dan mata yang kurang tidur.
 
@@ -20,7 +20,7 @@ Sinta membuka map itu dengan tangan gemetar. Lembar demi lembar foto hitam putih
 
 "Ini dia."
 
-Foto itu berukuran lebih besar dari yang lain, tepi-tepinya sudah menguning. Di dalamnya tampak Rumah Gadang Rosmaini puluhan tahun lalu — atap gonjongnya masih baru, halamannya dipenuhi orang dan beberapa karung beras bertumpuk di beranda. Di anak tangga paling depan berdiri tiga orang, berdampingan, menatap kamera.
+Foto itu berukuran lebih besar dari yang lain, tepi-tepinya sudah menguning. Di dalamnya tampak Rumah Gadang Rosmaini puluhan tahun lalu, atap gonjongnya masih baru, halamannya dipenuhi orang dan beberapa karung beras bertumpuk di beranda. Di anak tangga paling depan berdiri tiga orang, berdampingan, menatap kamera.
 
 Di sebelah kiri, seorang perempuan muda berkerudung sederhana, wajahnya tegas, tangannya menggenggam gulungan kertas. Raka langsung mengenalinya dari foto-foto keluarga di rumah.
 
@@ -30,7 +30,7 @@ Di tengah, lelaki muda berwajah kurus dengan sorot mata lelah. "Dan itu Datuk Ra
 
 Lalu mereka menatap orang ketiga.
 
-Lelaki itu berdiri di sebelah kanan, lebih tinggi dari Rajo Lelo, mengenakan kemeja rapi dan topi, dengan senyum tipis yang terasa dibuat-buat. Tangannya bertumpu pada sebuah tongkat atau pegangan — sulit dibedakan dari foto yang mulai pudar. Wajahnya tegas, hidungnya mancung, alisnya tebal.
+Lelaki itu berdiri di sebelah kanan, lebih tinggi dari Rajo Lelo, mengenakan kemeja rapi dan topi, dengan senyum tipis yang terasa dibuat-buat. Tangannya bertumpu pada sebuah tongkat atau pegangan, sulit dibedakan dari foto yang mulai pudar. Wajahnya tegas, hidungnya mancung, alisnya tebal.
 
 Raka mengerutkan kening. "Aku merasa pernah melihat wajah ini."
 
@@ -38,7 +38,7 @@ Sinta tidak menjawab. Ia menatap foto itu lama sekali, lalu perlahan mengeluarka
 
 "Beberapa minggu lalu," katanya pelan, "waktu ada acara di kantor perusahaan properti di Bukittinggi, aku ikut mendampingi warga yang diundang sosialisasi. Di dinding ruang tamu kantor itu ada foto keluarga besar pemilik perusahaan, dibingkai emas. Aku memotretnya diam-diam karena waktu itu aku penasaran siapa orang Padang yang mau membeli tanah kita."
 
-Ia memperbesar sebuah foto di layarnya. Foto keluarga berwarna, diambil di ruangan modern. Di barisan belakang berdiri Rudi Hartono, tersenyum lebar. Tetapi bukan Rudi yang ditunjuk Sinta. Jari telunjuknya berhenti pada sebuah foto kecil berbingkai yang tergantung di dinding di belakang keluarga itu — foto hitam putih seorang lelaki tua beralis tebal, yang wajah mudanya diabadikan dalam potret studio.
+Ia memperbesar sebuah foto di layarnya. Foto keluarga berwarna, diambil di ruangan modern. Di barisan belakang berdiri Rudi Hartono, tersenyum lebar. Tetapi bukan Rudi yang ditunjuk Sinta. Jari telunjuknya berhenti pada sebuah foto kecil berbingkai yang tergantung di dinding di belakang keluarga itu, foto hitam putih seorang lelaki tua beralis tebal, yang wajah mudanya diabadikan dalam potret studio.
 
 Alis tebal. Hidung mancung. Senyum tipis yang sama.
 

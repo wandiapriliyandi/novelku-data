@@ -1,4 +1,4 @@
-# Bab 13 — Penjaga Makam
+# Bab 13: Penjaga Makam
 
 Sehari setelah dipanggil ke ndalem, Fajar tidak bisa berhenti memikirkan kalimat Kiai Haji Mahmud Ghoni. Bukti wakaf itu ada di Kamar 7. Kuncinya hilang bersama Ahmad Syauqi. Dua kalimat itu seperti dua pintu yang sama-sama terkunci.
 

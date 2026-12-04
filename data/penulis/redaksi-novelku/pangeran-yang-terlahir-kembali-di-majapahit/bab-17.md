@@ -1,4 +1,4 @@
-# Bab 17 — Racun Kedua yang Gagal
+# Bab 17: Racun Kedua yang Gagal
 
 Pagi itu latihan pedang di alun-alun terasa lebih berat dari biasanya. Matahari baru naik, tetapi keringat sudah membasahi punggung Arka. Empu Wirasakti mengajar dengan suara tenang, membetulkan pegangan tangan murid-muridnya satu per satu, sementara Arka masih memikirkan bisikan Sengkala kemarin: *kau tidak akan sampai pada panen ketiga.*
 
@@ -16,7 +16,7 @@ Selesai latihan, seperti biasa, para murid padepokan disuguhi bubur kacang hijau
 
 "Jangan diminum dulu." Ki Suta menunduk, berpura-pura membetulkan letak mangkuk, lalu mengendus pelan. "Bau ini… pahit samar. Seperti kacang busuk, tapi bukan. Semalam-malam saya mengurus dapur, Den. Bubur kacang hijau tidak berbau begini."
 
-Jantung Arka berdegup. Bau pahit seperti almond — tanda upas lirih yang pernah dijelaskan Sekar kepadanya. Ia menahan wajahnya tetap biasa, sebab di sekelilingnya murid-murid lain sedang makan dan tertawa.
+Jantung Arka berdegup. Bau pahit seperti almond, tanda upas lirih yang pernah dijelaskan Sekar kepadanya. Ia menahan wajahnya tetap biasa, sebab di sekelilingnya murid-murid lain sedang makan dan tertawa.
 
 "Ki yakin?" tanyanya pelan.
 
@@ -28,7 +28,7 @@ Arka mengangguk. Di kehidupan pertama, ia mungkin sudah membentak pelayan yang b
 
 Sore harinya Sekar datang membawa kabar dengan wajah pucat. "Benar, Den. Bubur itu mengandung upas lirih, sedikit saja, tapi cukup membuat orang sakit berhari-hari dan tampak seperti demam biasa. Kalau Den memakannya tiga pagi berturut-turut…" Ia tidak menyelesaikan kalimatnya.
 
-Arka sudah paham. Racun kedua ini tidak dimaksudkan membunuh seketika. Ini racun yang melemahkan perlahan, membuat putra mahkota tampak sakit-sakitan — dan kelak, ketika ia benar-benar mati, semua orang akan mengira penyakit lamanya yang kambuh.
+Arka sudah paham. Racun kedua ini tidak dimaksudkan membunuh seketika. Ini racun yang melemahkan perlahan, membuat putra mahkota tampak sakit-sakitan, dan kelak, ketika ia benar-benar mati, semua orang akan mengira penyakit lamanya yang kambuh.
 
 "Siapa yang membawa bubur itu ke padepokan?" tanya Arka.
 
@@ -40,10 +40,10 @@ Lintang bergerak cepat. Menjelang senja, Jati ditemukan di dekat pintu belakang 
 
 "Siapa orang itu?" desak Arka, menahan suaranya tetap tenang.
 
-Jati membuka mulut. Matanya membelalak menatap sesuatu di belakang Arka — atau entah apa yang hanya ia sendiri lihat. "Orang itu… orang itu memakai—"
+Jati membuka mulut. Matanya membelalak menatap sesuatu di belakang Arka, atau entah apa yang hanya ia sendiri lihat. "Orang itu… orang itu memakai…"
 
 Kalimatnya terputus. Tubuh Jati lunglai, kepalanya terkulai ke samping, dan ia pingsan begitu saja di lantai. Sekar yang bergegas memeriksa urat lehernya mendongak dengan wajah berubah.
 
-"Dia masih hidup. Tapi lihat ini, Den." Sekar mengangkat tangan kanan Jati ke cahaya lampu minyak. Di kuku jari telunjuk pemuda itu ada noda hitam kecil — persis tanda yang mereka kenal. "Dia bukan peracik. Dia hanya perantara… dan sepertinya, dia sendiri sudah lama diberi racun dosis kecil supaya tidak bisa banyak bicara."
+"Dia masih hidup. Tapi lihat ini, Den." Sekar mengangkat tangan kanan Jati ke cahaya lampu minyak. Di kuku jari telunjuk pemuda itu ada noda hitam kecil, persis tanda yang mereka kenal. "Dia bukan peracik. Dia hanya perantara… dan sepertinya, dia sendiri sudah lama diberi racun dosis kecil supaya tidak bisa banyak bicara."
 
-Di luar, malam turun di atas istana. Dan Arka tahu, orang yang memberi perintah kepada Jati kini sedang mendengarkan kabar kegagalan ini — dari suatu tempat yang sangat dekat.
+Di luar, malam turun di atas istana. Dan Arka tahu, orang yang memberi perintah kepada Jati kini sedang mendengarkan kabar kegagalan ini, dari suatu tempat yang sangat dekat.

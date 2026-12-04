@@ -1,4 +1,4 @@
-# Bab 30 — Syarat Seorang Bara
+# Bab 30: Syarat Seorang Bara
 
 Ballroom masih ramai oleh tepuk tangan ketika Kirana Wijanarko meminta Bara naik ke panggung. Di layar besar, nama Sekar Larasati baru saja ditampilkan di bawah nama hidangan yang mulai hari itu resmi disebut Iga Sekar Arunika. Bara berdiri dengan apron yang masih terikat di pinggangnya, tidak seperti orang yang baru saja memenangkan apa pun, melainkan seperti orang yang akhirnya bisa pulang.
 

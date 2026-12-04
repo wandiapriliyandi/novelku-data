@@ -1,4 +1,4 @@
-# Bab 3 — Mekanik yang Menyimpan Sesuatu
+# Bab 3: Mekanik yang Menyimpan Sesuatu
 
 Pagi berikutnya Raka datang ke hanggar lebih awal dari jadwal pemeriksaan. Cessna 208B Grand Caravan PK-SRA berdiri diam di bawah lampu hanggar, hidungnya menghadap pintu besar yang terbuka. Di bawah sayapnya, Sinta Maharani sedang berlutut memeriksa roda pendarat, kunci pas di tangan dan rambut diikat rapi ke belakang.
 

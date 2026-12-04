@@ -1,4 +1,4 @@
-# Bab 36 — Kesepakatan Dua Keluarga
+# Bab 36: Kesepakatan Dua Keluarga
 
 Sesudah Bram dibawa keluar ruangan untuk pemeriksaan lanjutan, mediasi berjalan dengan cara yang sama sekali berbeda. Tidak ada lagi suara tinggi. Tidak ada lagi ancaman. Yang tersisa adalah dua keluarga yang lelah, seorang mediator yang sabar, dan satu pertanyaan besar: bagaimana hidup sesudah kebenaran terucap?
 
@@ -18,7 +18,7 @@ Hendra mengangkat tangan. Semua orang menahan napas, mengira bantahan akan datan
 
 Lastri menangis dan menggenggam tangan Ratna yang duduk di sebelahnya. Bambang berdiri, dan dengan canggung ia menepuk bahu Hendra. "Sudah, Pak. Yang penting anak-anak kita selamat. Dua-duanya."
 
-Ratna kemudian memeluk Lastri, dan dua ibu itu menangis bersama untuk kedua kalinya — tetapi kali ini bukan tangis kehilangan, melainkan tangis lega. Galih menatap Bimo. Bimo tersenyum kecil, senyum orang yang untuk pertama kalinya tidak merasa menjadi beban atau harga dari apa pun.
+Ratna kemudian memeluk Lastri, dan dua ibu itu menangis bersama untuk kedua kalinya, tetapi kali ini bukan tangis kehilangan, melainkan tangis lega. Galih menatap Bimo. Bimo tersenyum kecil, senyum orang yang untuk pertama kalinya tidak merasa menjadi beban atau harga dari apa pun.
 
 Kesepakatan ditandatangani. Pena berpindah dari tangan ke tangan: Hendra, Ratna, Bambang, Lastri, lalu Galih dan Bimo sebagai pihak yang menyatakan persetujuan mereka sendiri, karena masa depan yang dibicarakan adalah masa depan mereka.
 
@@ -26,6 +26,6 @@ dr. Sinta yang hadir sebagai pendamping medis kemudian membuka map terakhir. "Ka
 
 Formulir persetujuan transplantasi diletakkan di meja. Galih menandatanganinya lebih dulu, tanpa ragu, sebagai donor sukarela. Bambang dan Lastri menandatangani sebagai orang tua yang merelakan dengan doa. Hendra dan Ratna menandatangani sebagai penerima yang berjanji tidak akan pernah menjadikan nyawa ini sebagai utang.
 
-Mediator menutup map-nya dan menyampaikan kalimat penutup yang membuat seluruh ruangan kembali menahan napas — kali ini bukan karena takut, melainkan karena waktu yang tiba-tiba terasa begitu dekat.
+Mediator menutup map-nya dan menyampaikan kalimat penutup yang membuat seluruh ruangan kembali menahan napas, kali ini bukan karena takut, melainkan karena waktu yang tiba-tiba terasa begitu dekat.
 
 "Persetujuan transplantasi telah ditandatangani bersama. Operasi dijadwalkan besok pagi."

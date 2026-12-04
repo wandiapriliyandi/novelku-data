@@ -1,4 +1,4 @@
-# Bab 10 — Cuaca yang Dusta
+# Bab 10: Cuaca yang Dusta
 
 Kantor BMKG Nabire pagi itu sepi. Hanya ada bunyi kipas angin, tumpukan map arsip, dan seorang petugas muda yang menatap Raka dengan heran ketika ia menyebut tanggal yang dimintanya.
 

@@ -1,4 +1,4 @@
-# Bab 11 — Syarat Keluarga Adinegoro
+# Bab 11: Syarat Keluarga Adinegoro
 
 Pertemuan resmi pertama setelah hasil DNA diumumkan digelar di rumah besar keluarga Adinegoro pada Kamis sore. Keluarga Sutrisno datang dengan pakaian terbaik mereka, duduk tegak di ruang tamu yang luasnya mungkin sama dengan seluruh rumah kontrakan mereka. Bambang menolak tawaran minum dari pelayan dengan anggukan sopan. Ia datang untuk mendengar, bukan untuk terkesan.
 
@@ -26,4 +26,4 @@ Pertanyaan itu menggantung tanpa jawaban. Bambang menatap jalanan di depan dan b
 
 Pertemuan berakhir tanpa kesepakatan. Keluarga Sutrisno pamit dengan terhormat, dan mobil tua pinjaman tetangga membawa mereka pulang menembus sore Bandung yang mulai gelap.
 
-Yang tidak diketahui siapa pun di ruang tamu itu: sejak awal pertemuan, pintu ruang rawat kecil di lantai dua — tempat Bimo beristirahat sepulang dari rumah sakit — tidak tertutup rapat. Dan dari balik pintu itu, dengan tangan menggenggam kusen sampai bergetar, Bimo mendengar semuanya. Setiap kata. Termasuk namanya sendiri, yang dikeluarkan dari rumah dan dari warisan, disebut seperti barang yang sedang ditata ulang.
+Yang tidak diketahui siapa pun di ruang tamu itu: sejak awal pertemuan, pintu ruang rawat kecil di lantai dua, tempat Bimo beristirahat sepulang dari rumah sakit, tidak tertutup rapat. Dan dari balik pintu itu, dengan tangan menggenggam kusen sampai bergetar, Bimo mendengar semuanya. Setiap kata. Termasuk namanya sendiri, yang dikeluarkan dari rumah dan dari warisan, disebut seperti barang yang sedang ditata ulang.

@@ -1,10 +1,10 @@
-# Bab 3 — Asisten Baru di Hari Pertama
+# Bab 3: Asisten Baru di Hari Pertama
 
 Hari pertama Rakha resmi kembali bekerja bertepatan dengan hari pertama asisten eksekutif barunya.
 
 "Namanya Ningrum Ayu Larasati," kata Tania, manajer HR, sambil menyerahkan berkas. "Kami rekrut untuk menggantikan asisten Bapak yang lama. Pengalaman terakhirnya di perusahaan lain, catatannya bersih, referensinya bagus. Mulai hari ini."
 
-Ayu masuk dengan langkah tenang: blazer sederhana, rambut disanggul rapi, tablet di tangan. Ia mengangguk sopan. "Selamat pagi, Pak Rakha. Saya Ayu. Agenda Bapak hari ini ada tiga: cek kesehatan ringan jam sepuluh, rapat direksi jam satu, dan—"
+Ayu masuk dengan langkah tenang: blazer sederhana, rambut disanggul rapi, tablet di tangan. Ia mengangguk sopan. "Selamat pagi, Pak Rakha. Saya Ayu. Agenda Bapak hari ini ada tiga: cek kesehatan ringan jam sepuluh, rapat direksi jam satu, dan…"
 
 "Kamu tidak takut?" potong Rakha.
 
@@ -16,7 +16,7 @@ Ayu berkedip. "Perlu takut, Pak?"
 
 Dimas, yang duduk di sofa ruangan, menahan tawa dengan batuk palsu.
 
-Sepanjang pagi, Ayu bekerja seperti mesin yang sopan: mengingatkan obat, memilah dokumen mana yang mendesak dan mana yang bisa menunggu, menolak dua tamu tak terjadwal dengan kalimat halus yang entah bagaimana tidak bisa dibantah. Yang paling membuat Rakha heran: Ayu tidak pernah mengecilkan suara atau menunduk berlebihan. Ia memperlakukan Rakha seperti manusia biasa — yang sedang sakit, yang banyak tidak tahu, yang perlu dibantu tanpa perlu dijilat.
+Sepanjang pagi, Ayu bekerja seperti mesin yang sopan: mengingatkan obat, memilah dokumen mana yang mendesak dan mana yang bisa menunggu, menolak dua tamu tak terjadwal dengan kalimat halus yang entah bagaimana tidak bisa dibantah. Yang paling membuat Rakha heran: Ayu tidak pernah mengecilkan suara atau menunduk berlebihan. Ia memperlakukan Rakha seperti manusia biasa, yang sedang sakit, yang banyak tidak tahu, yang perlu dibantu tanpa perlu dijilat.
 
 "Kenapa kamu mau kerja untuk saya?" tanya Rakha saat makan siang. "Reputasi saya, kata Dimas, seperti cuaca buruk."
 
@@ -28,7 +28,7 @@ Sepanjang pagi, Ayu bekerja seperti mesin yang sopan: mengingatkan obat, memilah
 
 Rakha terdiam. Baru Ayu dan Dimas yang bicara sejujur itu kepadanya. Direksi bicara berputar-putar; karyawan bicara sambil menunduk. Perempuan ini bicara seperti... kawan lama yang tidak punya kepentingan.
 
-Menjelang rapat, Ayu melakukan sesuatu yang tidak pernah dilakukan siapa pun selama seminggu ini: ia mengoreksi Rakha di depan orang lain. Saat Rakha salah menyebut nama direktur operasional di lorong, Ayu berkata pelan namun jelas, "Pak Bambang, Pak. Bukan Pak Bambang yang di gudang — beliau manajer operasional di pusat." Bambang, yang kebetulan berdiri tidak jauh, tersenyum kaku dan mengangguk, sementara beberapa staf menahan napas menunggu ledakan yang tidak pernah datang.
+Menjelang rapat, Ayu melakukan sesuatu yang tidak pernah dilakukan siapa pun selama seminggu ini: ia mengoreksi Rakha di depan orang lain. Saat Rakha salah menyebut nama direktur operasional di lorong, Ayu berkata pelan namun jelas, "Pak Bambang, Pak. Bukan Pak Bambang yang di gudang, beliau manajer operasional di pusat." Bambang, yang kebetulan berdiri tidak jauh, tersenyum kaku dan mengangguk, sementara beberapa staf menahan napas menunggu ledakan yang tidak pernah datang.
 
 "Terima kasih," kata Rakha tulus. "Koreksi saya kapan pun. Saya ini seperti karyawan baru, cuma mejanya lebih besar."
 
@@ -40,10 +40,10 @@ Sore itu, Rakha membuat keputusan. Ia menyerahkan map "KEPUTUSAN DITUNDA" dan se
 
 "Mulai hari ini, agenda rahasia saya kamu yang pegang. Rapat tidak resmi, daftar pertanyaan saya, hal-hal yang belum boleh diketahui dewan. Saya tidak ingat siapa yang bisa dipercaya di gedung ini." Ia menatap Ayu. "Tapi entah kenapa, saya percaya kamu."
 
-Ayu menerima map itu dengan kedua tangan. Untuk sepersekian detik, ekspresinya berubah — sesuatu yang sulit dibaca, seperti terkejut, atau seperti menahan sesuatu yang jauh lebih tua dari hari ini.
+Ayu menerima map itu dengan kedua tangan. Untuk sepersekian detik, ekspresinya berubah, sesuatu yang sulit dibaca, seperti terkejut, atau seperti menahan sesuatu yang jauh lebih tua dari hari ini.
 
 "Baik, Pak. Saya jaga."
 
-Setelah Rakha keluar ruangan untuk pemeriksaan kesehatan, Ayu masih berdiri di tempatnya. Ia menatap name tag di dadanya sendiri — NINGRUM AYU LARASATI — lalu menyentuh map di tangannya dan berbisik sangat pelan, hanya untuk dirinya sendiri.
+Setelah Rakha keluar ruangan untuk pemeriksaan kesehatan, Ayu masih berdiri di tempatnya. Ia menatap name tag di dadanya sendiri, NINGRUM AYU LARASATI, lalu menyentuh map di tangannya dan berbisik sangat pelan, hanya untuk dirinya sendiri.
 
 "Kita pernah 'bertemu', Pak. Anda saja yang tidak ingat."

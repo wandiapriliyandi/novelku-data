@@ -1,4 +1,4 @@
-# Bab 29 — Api Tidak Bisa Ditawar
+# Bab 29: Api Tidak Bisa Ditawar
 
 Bima berlari kembali ke dalam sebelum Danu sempat menahannya.
 
@@ -36,10 +36,10 @@ Tepat di ambang lorong terakhir, Wirya berhenti menyeret. Ia mendorong kotak itu
 
 "Bawa," katanya dengan suara yang justru terdengar sangat tenang di tengah semua bunyi runtuhan itu. "Bawa kotak ini. Kuncinya bersama jam! Kau tahu harus menyembunyikannya di mana. Jangan biarkan kotak ini terbakar, dan jangan biarkan jatuh ke tangan Darmawan."
 
-"Pak, kita keluar sama-sama—"
+"Pak, kita keluar sama-sama…"
 
 Wirya mendorong bahu Bima dengan keras ke arah pintu, tepat ketika dari atas terdengar retakan paling keras malam itu.
 
 Sebuah balok kayu yang terbakar jatuh melintang di antara mereka, memercikkan bara ke lantai dan memutus lorong menjadi dua. Bima terlempar keluar ke halaman, jatuh bersama kotak besi yang menghantam tanah di sampingnya.
 
-Ketika ia menoleh ke belakang, yang ia lihat hanya dinding api dan asap di tempat Wirya barusan berdiri — dan tidak ada jalan untuk kembali masuk.
+Ketika ia menoleh ke belakang, yang ia lihat hanya dinding api dan asap di tempat Wirya barusan berdiri, dan tidak ada jalan untuk kembali masuk.

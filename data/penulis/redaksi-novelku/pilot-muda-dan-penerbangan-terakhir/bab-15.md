@@ -1,4 +1,4 @@
-# Bab 15 — Peta di Kepala Yohanis
+# Bab 15: Peta di Kepala Yohanis
 
 Pertemuan kedua mereka bukan di kafe. Yohanis meminta bertemu di tepi pantai dekat bandara, sore hari, jauh dari keramaian terminal. Angin laut membawa bau garam, dan beberapa anak bermain layangan di pasir. Lelaki itu datang membawa tas kain yang sama, tetapi kali ini langkahnya lebih berat.
 

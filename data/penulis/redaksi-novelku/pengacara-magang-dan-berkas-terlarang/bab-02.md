@@ -1,6 +1,6 @@
-# Bab 2 — Nasi Uduk dan Surat Somasi
+# Bab 2: Nasi Uduk dan Surat Somasi
 
-Warung nasi uduk Bu Sarmilah hanya selemparan batu dari jalan raya Marunda, berdiri di antara bengkel motor dan warung kelontong. Pagi itu, sebelum pukul enam, antrean pembeli sudah mengular: sopir truk, pekerja pabrik, anak sekolah. Anya duduk di bangku plastik di sudut, memperhatikan perempuan itu melayani semua orang dengan ingatan yang menakjubkan — siapa yang tidak pakai bawang goreng, siapa yang utangnya dicatat dulu di buku kecil di bawah meja.
+Warung nasi uduk Bu Sarmilah hanya selemparan batu dari jalan raya Marunda, berdiri di antara bengkel motor dan warung kelontong. Pagi itu, sebelum pukul enam, antrean pembeli sudah mengular: sopir truk, pekerja pabrik, anak sekolah. Anya duduk di bangku plastik di sudut, memperhatikan perempuan itu melayani semua orang dengan ingatan yang menakjubkan, siapa yang tidak pakai bawang goreng, siapa yang utangnya dicatat dulu di buku kecil di bawah meja.
 
 "Keluarga saya tinggal di sini sejak tahun tujuh puluhan, Mbak," kata Bu Sarmilah sambil membungkus pesanan. "Tanah ini warisan dari bapak saya. Suami saya dulu yang menguruskan giriknya. Rumah di belakang warung ini, itu rumah kami. Kalau tanah ini diambil, kami mau tinggal di mana?"
 
@@ -16,7 +16,7 @@ Raka, anak Bu Sarmilah, datang membawa galon air, keringat membasahi kaus ojek d
 
 Raka mendengus, tetapi mengangguk.
 
-Seusai sarapan — nasi uduk Bu Sarmilah memang pantas dibela, pikir Anya sambil tertawa kecil dalam hati — Bu Sarmilah mengajaknya masuk ke rumah di belakang warung. Rumah bata sederhana, bersih, dengan foto keluarga besar tergantung di ruang tengah. Ada foto pernikahan hitam-putih, foto anak-anak, dan satu foto yang membuat langkah Anya terhenti.
+Seusai sarapan, nasi uduk Bu Sarmilah memang pantas dibela, pikir Anya sambil tertawa kecil dalam hati, Bu Sarmilah mengajaknya masuk ke rumah di belakang warung. Rumah bata sederhana, bersih, dengan foto keluarga besar tergantung di ruang tengah. Ada foto pernikahan hitam-putih, foto anak-anak, dan satu foto yang membuat langkah Anya terhenti.
 
 Foto itu sudah menguning. Sekelompok orang berfoto di depan gedung pengadilan. Di tengah mereka, seorang pria muda berjas rapi tersenyum memegang map berkas. Di sebelahnya, pria lain yang lebih muda lagi, memakai seragam juru ukur.
 
@@ -30,7 +30,7 @@ Bu Sarmilah menoleh cepat, matanya membesar. Ia menutup mulut dengan tangan. "Ya
 
 Anya mengangguk. Perempuan tua itu tiba-tiba menggenggam kedua tangannya erat-erat, seperti seseorang yang baru menemukan kembali sesuatu yang lama hilang.
 
-"Suami saya selalu bilang, Mbak," katanya dengan suara bergetar, "kalau di dunia ini masih ada keadilan, itu karena ada hakim seperti ayahmu. Dia menolak tanda tangan palsu itu. Dan ayahmu menolak memenangkan mereka. Mereka berdua—" Bu Sarmilah berhenti, mengusap matanya. "Mereka berdua dihancurkan oleh perusahaan yang sama, Mbak."
+"Suami saya selalu bilang, Mbak," katanya dengan suara bergetar, "kalau di dunia ini masih ada keadilan, itu karena ada hakim seperti ayahmu. Dia menolak tanda tangan palsu itu. Dan ayahmu menolak memenangkan mereka. Mereka berdua…" Bu Sarmilah berhenti, mengusap matanya. "Mereka berdua dihancurkan oleh perusahaan yang sama, Mbak."
 
 Anya memandangi foto itu lama sekali. Ayahnya tersenyum dari masa lalu, seolah menitipkan sesuatu.
 

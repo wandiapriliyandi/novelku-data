@@ -1,4 +1,4 @@
-# Bab 13 — Tantangan Adu Lakon
+# Bab 13: Tantangan Adu Lakon
 
 Tantangan Pak Danu menyebar lebih cepat daripada pengumuman pasar malam. Pagi harinya, di warung kopi, di los pasar, bahkan di sumur desa, semua orang membicarakan adu lakon antara Sinar Panggung dan Bintang Timur. Yang kalah mundur dari seleksi malam enam belas Agustus. Yang menang melangkah lebih dekat ke honor dua puluh lima ribu rupiah dan Piala Bupati.
 

@@ -1,4 +1,4 @@
-# Bab 2 — Terbangun Tiga Tahun Sebelumnya
+# Bab 2: Terbangun Tiga Tahun Sebelumnya
 
 Arka membuka mata sambil tersentak, napasnya memburu seperti orang yang baru ditarik keluar dari air.
 
@@ -38,7 +38,7 @@ Arka menahan napas. Ia ingat hari ini. Tiga tahun sebelum kematiannya, pada pagi
 
 Ki Suta mengernyit heran, tetapi tetap menjawab dengan sabar. Ia menyebutkan tanggal dan musim dengan rinci, sama persis dengan ingatan Arka tentang tiga tahun yang lalu.
 
-Belum puas, Arka bergegas ke meja kecil tempat lontar kalender disimpan. Ia membuka gulungannya dengan tangan gemetar. Tanda hari, tanda musim panen, catatan upacara bulan ini — semuanya cocok. Bukan mimpi biasa. Tidak ada mimpi yang sedetail ini, sesakit ini, dan sejelas ini.
+Belum puas, Arka bergegas ke meja kecil tempat lontar kalender disimpan. Ia membuka gulungannya dengan tangan gemetar. Tanda hari, tanda musim panen, catatan upacara bulan ini, semuanya cocok. Bukan mimpi biasa. Tidak ada mimpi yang sedetail ini, sesakit ini, dan sejelas ini.
 
 Ia mati di Jamuan Panen Raya pada usia dua puluh satu tahun. Dan kini ia terbangun sebagai dirinya yang berusia delapan belas tahun, tiga tahun sebelum hari kematiannya, dengan seluruh ingatan kehidupan pertama utuh di kepalanya: cawan perak garuda, bau pahit seperti almond, tangan gurunya yang gemetar, dan bisikan maaf itu.
 
@@ -50,7 +50,7 @@ Tiga tahun untuk tidak mati dengan cara yang sama.
 
 Tiga tahun untuk mencari tahu siapa dalang sebenarnya, mengapa gurunya menyerahkan cawan itu, dan apa arti noda hitam yang ia lihat sekilas di pergelangan penyaji.
 
-Dan tiga tahun untuk menjadi orang yang berbeda dari Arka yang lama — yang sombong, cepat marah, dan haus pujian sampai tidak melihat bahaya di depan matanya sendiri.
+Dan tiga tahun untuk menjadi orang yang berbeda dari Arka yang lama, yang sombong, cepat marah, dan haus pujian sampai tidak melihat bahaya di depan matanya sendiri.
 
 Ia mengambil selembar lontar kosong dan alat tulis. Dengan hati-hati ia mulai mencatat hal-hal terpenting dari kehidupan pertama: jamuan, cawan, racun, tangan gemetar, bisikan itu. Lontar ini akan menjadi pegangannya. Ia akan menyebutnya Lontar Takdir, dan akan ia sembunyikan di bawah lantai padepokan, ditulis dengan sandi sederhana agar tidak mudah dibaca orang lain.
 
@@ -58,4 +58,4 @@ Setelah menulis, Arka kembali berdiri di depan cermin perunggu. Ia mengangkat ta
 
 Pergelangan itu bersih. Belum ada tanda hitam apa pun di kulitnya.
 
-Dari luar padepokan, terdengar suara berat yang membuat dadanya menegang — suara Empu Wirasakti memanggilnya untuk latihan.
+Dari luar padepokan, terdengar suara berat yang membuat dadanya menegang, suara Empu Wirasakti memanggilnya untuk latihan.

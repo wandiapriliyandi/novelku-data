@@ -1,4 +1,4 @@
-# Bab 34 — Kotak Besi Dibuka
+# Bab 34: Kotak Besi Dibuka
 
 Kotak itu tidak dibuka malam itu juga.
 
@@ -6,25 +6,25 @@ Danu yang memutuskan. "Ini bukan sekadar kotak keluarga," katanya sambil menatap
 
 Bima hampir tidak bisa tidur. Jam saku kuningan dan kunci kecil itu ia simpan di bawah bantalnya, dan berkali-kali ia terbangun hanya untuk memastikan keduanya masih ada.
 
-Pagi harinya, ruang tengah rumah keluarga Aditya menjadi saksi peristiwa yang tidak pernah dibayangkan siapa pun. Hadir Danu, Rina, Bima, dan Nadia. Bu Lastri duduk di samping Mbah Wirya. Kira datang dengan wajah pucat — Bima sudah memberitahunya semalam, dan ia bersikeras hadir. "Kalau ini soal ayahku," katanya, "aku harus melihatnya dengan mataku sendiri."
+Pagi harinya, ruang tengah rumah keluarga Aditya menjadi saksi peristiwa yang tidak pernah dibayangkan siapa pun. Hadir Danu, Rina, Bima, dan Nadia. Bu Lastri duduk di samping Mbah Wirya. Kira datang dengan wajah pucat, Bima sudah memberitahunya semalam, dan ia bersikeras hadir. "Kalau ini soal ayahku," katanya, "aku harus melihatnya dengan mataku sendiri."
 
 Seorang notaris dari kelurahan, Pak Handoko, duduk di kursi utama dengan map dan buku catatan. Dua perangkat kelurahan berdiri di dekat pintu.
 
 Kunci kecil itu dimasukkan ke gembok kotak besi.
 
-Awalnya tidak bergerak. Karat menahannya. Rina mengambil minyak dari dapur, meneteskan sedikit, dan Bima mencoba lagi — perlahan, tanpa memaksa.
+Awalnya tidak bergerak. Karat menahannya. Rina mengambil minyak dari dapur, meneteskan sedikit, dan Bima mencoba lagi, perlahan, tanpa memaksa.
 
-Terdengar bunyi klik yang kecil — tapi semua orang di ruangan itu menahan napas mendengarnya.
+Terdengar bunyi klik yang kecil, tapi semua orang di ruangan itu menahan napas mendengarnya.
 
 Tutup kotak terangkat. Di dalamnya, terbungkus kantong plastik tebal yang sudah menguning, ada dua benda.
 
-Yang pertama: selembar dokumen besar terlipat rapi, dengan segel dan cap yang masih terbaca jelas. Surat tanah asli Toko Sinar Jaya, atas nama Wirya Atmaja. Dokumen yang selama dua puluh delapan tahun tercatat "tidak ditemukan" — dokumen yang membuat tanah itu berstatus sengketa dan membuat keluarga ini nyaris menyerahkannya begitu saja.
+Yang pertama: selembar dokumen besar terlipat rapi, dengan segel dan cap yang masih terbaca jelas. Surat tanah asli Toko Sinar Jaya, atas nama Wirya Atmaja. Dokumen yang selama dua puluh delapan tahun tercatat "tidak ditemukan", dokumen yang membuat tanah itu berstatus sengketa dan membuat keluarga ini nyaris menyerahkannya begitu saja.
 
 Rina menutup mulutnya. Danu memegang dokumen itu dengan dua tangan, seperti memegang sesuatu yang bisa hancur.
 
 Yang kedua: sebuah buku tulis tebal bersampul batik, yang halaman-halamannya dipenuhi tulisan tangan rapi.
 
-Pak Handoko membacakan beberapa halaman dengan suara yang makin lama makin serius. Buku itu adalah catatan Wirya sendiri tahun 1998: tanggal-tanggal, jumlah-jumlah uang toko yang hilang, selisih pembukuan yang ia temukan — dan nama yang ditulis berulang kali dengan tinta ditekan kuat.
+Pak Handoko membacakan beberapa halaman dengan suara yang makin lama makin serius. Buku itu adalah catatan Wirya sendiri tahun 1998: tanggal-tanggal, jumlah-jumlah uang toko yang hilang, selisih pembukuan yang ia temukan, dan nama yang ditulis berulang kali dengan tinta ditekan kuat.
 
 Harso Darmawan.
 
@@ -46,7 +46,7 @@ Bu Lastri berdiri dan menggenggam lengan lelaki itu. "Sudah, Met. Sudah. Marto j
 
 Pak Handoko menulis semuanya. Berita acara ditandatangani. Surat tanah dan buku catatan difoto serta dicatat sebagai bukti, salinannya disimpan notaris.
 
-Sore harinya, berita penemuan kotak itu menyebar ke seluruh Karangreja lebih cepat dari kabar pasar malam. Telepon rumah berdering berkali-kali — tetangga, wartawan lokal, kenalan lama Danu di koperasi.
+Sore harinya, berita penemuan kotak itu menyebar ke seluruh Karangreja lebih cepat dari kabar pasar malam. Telepon rumah berdering berkali-kali, tetangga, wartawan lokal, kenalan lama Danu di koperasi.
 
 Menjelang magrib, telepon berdering sekali lagi. Danu mengangkatnya, mendengarkan sebentar, lalu menatap Bima dengan wajah yang sulit dibaca.
 

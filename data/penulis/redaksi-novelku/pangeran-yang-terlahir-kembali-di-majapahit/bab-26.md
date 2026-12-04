@@ -1,4 +1,4 @@
-# Bab 26 — Lintang Kembali dengan Luka
+# Bab 26: Lintang Kembali dengan Luka
 
 Lintang ditemukan menjelang tengah malam, bukan oleh prajurit, melainkan oleh penjual jamu tua yang pulang melewati rumpun bambu di tepi sungai.
 

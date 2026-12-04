@@ -1,4 +1,4 @@
-# Bab 37 — Malam Sebelum Operasi
+# Bab 37: Malam Sebelum Operasi
 
 Malam itu, untuk pertama kalinya, dua keluarga makan malam bersama di rumah kecil di Antapani. Tidak ada katering mewah, tidak ada pelayan. Di meja yang ditambah papan di ujungnya terhidang nasi kuning buatan Lastri, ayam goreng, telur balado, sambal, dan kerupuk dalam kaleng biskuit yang sama seperti hari-hari biasa.
 

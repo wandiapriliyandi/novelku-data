@@ -1,4 +1,4 @@
-# Bab 4 — Dapur Panas, Kepala Dingin
+# Bab 4: Dapur Panas, Kepala Dingin
 
 Bara menjawab pertanyaan Hendra dengan kalimat yang sudah ia siapkan sejak memutuskan kembali ke Surabaya: "Lidah saya, Chef. Ia belajar dari banyak dapur yang pernah menolak saya."
 

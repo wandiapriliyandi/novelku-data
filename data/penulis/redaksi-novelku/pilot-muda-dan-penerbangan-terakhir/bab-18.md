@@ -1,4 +1,4 @@
-# Bab 18 — Muatan Terlarang
+# Bab 18: Muatan Terlarang
 
 Malam itu Raka tidak bisa tidur. Kata-kata Maya berputar di kepalanya: minggu ini juga. Kalau Bram membeli Saireri Air, semua arsip lama bisa berpindah tangan, atau lebih buruk, lenyap atas nama peremajaan dokumen.
 
@@ -8,7 +8,7 @@ Pukul sembilan malam, ia kembali ke kantor arsip ditemani Sinta. Penjaga malam y
 
 "Manifest kargo SRA 112," jawab Raka. "Selama ini kita fokus pada penumpang dan logbook. Kita belum pernah memeriksa apa yang dibawa pesawat ayah hari itu."
 
-Lemari arsip tahun 2006 berada di baris paling belakang. Map-mapnya sudah menguning, sebagian dimakan rayap di sudut. Sinta menarik satu map bertuliskan tangan: SRA 112 — 14/03/2006. Di dalamnya, terselip lembar manifest kargo resmi dengan stempel perusahaan ekspedisi dan tanda tangan petugas gudang.
+Lemari arsip tahun 2006 berada di baris paling belakang. Map-mapnya sudah menguning, sebagian dimakan rayap di sudut. Sinta menarik satu map bertuliskan tangan: SRA 112: 14/03/2006. Di dalamnya, terselip lembar manifest kargo resmi dengan stempel perusahaan ekspedisi dan tanda tangan petugas gudang.
 
 Raka membaca baris demi baris dengan senter ponsel. Sembako untuk Enarotali. Obat-obatan puskesmas. Surat dan paket pos. Lalu di baris terakhir, matanya berhenti.
 
@@ -48,6 +48,6 @@ Sinta memeriksa lembar jadwal piket di map yang sama. Nama-nama petugas malam it
 
 Nama pengunjung itu membuat Sinta menahan napas dan menunjukkan lembarnya kepada Raka tanpa berkata apa-apa.
 
-Perwakilan PT Bramanta Sumber Mineral. Petrus — nama yang sama dengan orang yang akhir-akhir ini terlihat mengintai di sekitar hanggar mereka.
+Perwakilan PT Bramanta Sumber Mineral. Petrus, nama yang sama dengan orang yang akhir-akhir ini terlihat mengintai di sekitar hanggar mereka.
 
-Raka menatap selisih angka itu sekali lagi, dan rasa dingin menjalar di punggungnya. Peti itu memang ditukar sebelum terbang — dan orang yang menukarnya, dua puluh tahun kemudian, kini berkeliaran di bandara mereka.
+Raka menatap selisih angka itu sekali lagi, dan rasa dingin menjalar di punggungnya. Peti itu memang ditukar sebelum terbang, dan orang yang menukarnya, dua puluh tahun kemudian, kini berkeliaran di bandara mereka.

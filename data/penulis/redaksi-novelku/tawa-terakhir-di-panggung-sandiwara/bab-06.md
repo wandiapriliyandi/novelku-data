@@ -1,12 +1,12 @@
-# Bab 6 — Tulisan Dua Tangan
+# Bab 6: Tulisan Dua Tangan
 
-Jaka tidak memanggil Sekar. Itu kesalahan — atau kejujuran yang terlambat — yang akan ia pikirkan berhari-hari. Ia membawa kertas tua itu pulang dengan hati berdebar, menyembunyikannya di lipatan bajunya seperti menyimpan bara kecil, dan malam harinya, ketika rombongan sudah tidur, ia membukanya di bawah cahaya petromak gerobak perabot.
+Jaka tidak memanggil Sekar. Itu kesalahan, atau kejujuran yang terlambat, yang akan ia pikirkan berhari-hari. Ia membawa kertas tua itu pulang dengan hati berdebar, menyembunyikannya di lipatan bajunya seperti menyimpan bara kecil, dan malam harinya, ketika rombongan sudah tidur, ia membukanya di bawah cahaya petromak gerobak perabot.
 
 Kertas itu potongan sebuah babak. Dialog dua sahabat di tepi sungai Bengawan, ditulis dengan tinta yang sudah cokelat. Jaka membaca baris demi baris, dan semakin lama matanya semakin lebar.
 
 Tulisan itu ditulis oleh DUA tangan yang berbeda.
 
-Satu tangan hurufnya tegak dan rapi, kalimatnya panjang dan berbunga-bunga. Tangan yang lain hurufnya miring dan cepat, kalimatnya pendek, lucu, dan suka menyela. Dan yang membuat bulu kuduk Jaka berdiri: kedua tulisan itu SALING MENYAMBUNG KALIMAT. Satu kalimat dimulai dengan tulisan tegak, lalu — di tengah, tanpa jeda — dilanjutkan tulisan miring, seolah dua orang menulis bergantian sambil tertawa, satu menuangkan awal pikiran dan yang lain menangkap ujungnya.
+Satu tangan hurufnya tegak dan rapi, kalimatnya panjang dan berbunga-bunga. Tangan yang lain hurufnya miring dan cepat, kalimatnya pendek, lucu, dan suka menyela. Dan yang membuat bulu kuduk Jaka berdiri: kedua tulisan itu SALING MENYAMBUNG KALIMAT. Satu kalimat dimulai dengan tulisan tegak, lalu, di tengah, tanpa jeda, dilanjutkan tulisan miring, seolah dua orang menulis bergantian sambil tertawa, satu menuangkan awal pikiran dan yang lain menangkap ujungnya.
 
 “Ini bukan naskah satu orang,” bisik Jaka. “Ini naskah dua sahabat.”
 
@@ -26,7 +26,7 @@ Anak-anak yang biasanya memanjat pagar bambu sejak magrib tidak kelihatan. Bapak
 
 Bejo menengok dari balik layar, wajahnya pucat di bawah bedak. “Jak,” katanya, “aku sudah melawak di depan banyak orang. Di depan sedikit orang pernah. Di depan bangku… ini pengalaman baru.”
 
-Pak Wiryo berdiri lama memandangi lapangan yang lengang. Di kejauhan, dari arah rumah Pak Lurah, terdengar sorak warga dan suara televisi yang asing — suara dari kota, dari dunia lain yang masuk ke desa tanpa permisi. Konon satu pesawat televisi empat belas inci di toko Haji Somad harganya Rp85.000, lebih mahal dari seluruh perabot Sinar Panggung digabung jadi satu. Dan kotak ajaib itu, malam ini, menang tanpa perlu berlatih satu babak pun.
+Pak Wiryo berdiri lama memandangi lapangan yang lengang. Di kejauhan, dari arah rumah Pak Lurah, terdengar sorak warga dan suara televisi yang asing, suara dari kota, dari dunia lain yang masuk ke desa tanpa permisi. Konon satu pesawat televisi empat belas inci di toko Haji Somad harganya Rp85.000, lebih mahal dari seluruh perabot Sinar Panggung digabung jadi satu. Dan kotak ajaib itu, malam ini, menang tanpa perlu berlatih satu babak pun.
 
 “Kita tetap pentas,” kata Pak Wiryo akhirnya, suaranya berat tetapi tegak. “Siapkan babak pertama.”
 
@@ -36,6 +36,6 @@ Pak Wiryo berdiri lama memandangi lapangan yang lengang. Di kejauhan, dari arah 
 
 Jaka mengintip sekali lagi dari balik layar sebelum pentas dimulai. Ia menghitung tikar yang digelar panitia desa: lebih dari seratus, tersusun rapi menghadap panggung, menunggu orang-orang yang lebih memilih berkumpul di halaman rumah Pak Lurah untuk menatap kotak bercahaya. Bejo mengganti bedaknya yang luntur, Minul memanaskan suara dengan menirukan pengumuman dari radio, dan Pak Gepeng memakai jubah rajanya dengan upacara yang sama seperti ketika penonton penuh. Tidak ada satu pun dari mereka yang mengusulkan pentas dibatalkan. Di rombongan keliling, membatalkan pentas karena penonton sedikit rasanya lebih memalukan daripada panggung roboh.
 
-Satu per satu pemain naik ke panggung. Layar dibuka. Gamelan mengalun. Dan Sinar Panggung memulai pentasnya malam itu di hadapan bangku-bangku yang hampir kosong — hanya belasan penonton yang tersebar seperti pulau-pulau kecil di lautan tikar kosong.
+Satu per satu pemain naik ke panggung. Layar dibuka. Gamelan mengalun. Dan Sinar Panggung memulai pentasnya malam itu di hadapan bangku-bangku yang hampir kosong, hanya belasan penonton yang tersebar seperti pulau-pulau kecil di lautan tikar kosong.
 
-Di barisan paling depan, duduk sendirian dengan peti tuanya di samping kaki, hanya Mbah Karto — menatap panggung tanpa berkedip, seolah ia sedang menonton pentas paling penting dalam hidupnya.
+Di barisan paling depan, duduk sendirian dengan peti tuanya di samping kaki, hanya Mbah Karto, menatap panggung tanpa berkedip, seolah ia sedang menonton pentas paling penting dalam hidupnya.

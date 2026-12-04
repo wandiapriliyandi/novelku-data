@@ -1,4 +1,4 @@
-# Bab 8 — Dua Puluh Tahun Diam
+# Bab 8: Dua Puluh Tahun Diam
 
 Malam sebelum penerbangan terakhir SRA 214, Raka duduk sendirian di kamar kontrakannya di Nabire dengan ponsel tergeletak di meja. Besok pagi ia akan menerbangkan PK-SRA ke Enarotali, dan kursi 4A mungkin akan diduduki seseorang bernama Danu Pradana. Ia tahu ia tidak boleh terbang dengan kepala penuh tanya, maka ia melakukan hal yang selama ini ia tunda: menelepon ibunya.
 

@@ -1,4 +1,4 @@
-# Bab 15 — Latihan Tengah Malam
+# Bab 15: Latihan Tengah Malam
 
 Bisikan Pak Wiryo itu berputar-putar di kepala Jaka sampai lewat tengah malam. Semua pemain sudah tidur di serambi rumah singgah, tetapi Jaka masih duduk di halaman balai desa, memandangi naskah "Antre Beras" yang halamannya sudah lecek oleh keringat tangannya sendiri.
 
@@ -10,7 +10,7 @@ Jaka mencoba menulis ulang dialognya. Dicoret. Ditulis lagi. Dicoret lagi. Petro
 
 Karena kepalanya penat, Jaka berjalan ke sumur desa di belakang balai untuk membasuh muka. Malam itu bulan separuh menggantung di langit kemarau, dan suara jangkrik bersahutan dari pematang. Air sumur dinginnya menusuk, tetapi membuat pikirannya jernih.
 
-Baru saja ia selesai membasuh muka, terdengar langkah ringan dari arah jalan setapak. Jaka menoleh — dan jantungnya seperti berhenti sedetik.
+Baru saja ia selesai membasuh muka, terdengar langkah ringan dari arah jalan setapak. Jaka menoleh, dan jantungnya seperti berhenti sedetik.
 
 Sekar.
 
@@ -22,7 +22,7 @@ Gadis itu membawa ember kecil dan gayung, rupanya hendak mengambil air untuk rom
 
 "Latihannya selesai. Kepalanya yang belum," kata Jaka, dan Sekar tersenyum kecil mendengar kejujuran itu.
 
-Hening sebentar. Sekar menimba air, Jaka membantunya mengangkat ember — pekerjaan kecil yang membuat keduanya punya alasan untuk tidak buru-buru berpisah. Lalu, tanpa diduga, Sekar berkata pelan, "Adegan ketiga kalian masih macet, ya?"
+Hening sebentar. Sekar menimba air, Jaka membantunya mengangkat ember, pekerjaan kecil yang membuat keduanya punya alasan untuk tidak buru-buru berpisah. Lalu, tanpa diduga, Sekar berkata pelan, "Adegan ketiga kalian masih macet, ya?"
 
 Jaka terkejut. "Mbak Sekar tahu dari mana?"
 
@@ -40,6 +40,6 @@ Sekar tertawa kecil, lalu membalas dengan dagu terangkat, persis gengsi ayahnya.
 
 Mereka berpisah dengan tawa tertahan masing-masing. Jaka berjalan pulang dengan langkah ringan; adegan ketiga kini jelas di kepalanya. Sekar pulang membawa embernya, sesekali menoleh ke belakang.
 
-Namun baru beberapa langkah Jaka berjalan, dari gelap di balik pohon pisang di samping sumur, terdengar suara yang sangat dikenalnya — suara yang membuat darahnya serasa berhenti mengalir.
+Namun baru beberapa langkah Jaka berjalan, dari gelap di balik pohon pisang di samping sumur, terdengar suara yang sangat dikenalnya, suara yang membuat darahnya serasa berhenti mengalir.
 
 "Kak Jaka… sama Mbak Sekar, ya?"

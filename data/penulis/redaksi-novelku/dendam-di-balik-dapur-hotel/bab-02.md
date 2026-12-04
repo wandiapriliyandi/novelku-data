@@ -1,4 +1,4 @@
-# Bab 2 — Nama Baru, Luka Lama
+# Bab 2: Nama Baru, Luka Lama
 
 Orang yang memperhatikan Bima di dapur ternyata hanya seorang koki muda yang kagum melihat kecepatan tangannya memilah daun, tetapi kejadian kecil itu cukup membuat Bara berhati-hati sepanjang hari.
 

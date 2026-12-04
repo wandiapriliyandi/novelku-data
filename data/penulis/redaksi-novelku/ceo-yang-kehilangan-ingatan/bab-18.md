@@ -1,6 +1,6 @@
-# Bab 18 — Loker yang Dibongkar
+# Bab 18: Loker yang Dibongkar
 
-Ayu tidak menyentuh buku catatan itu. Ia mengambil mapnya, menutup pintu ruangan Rakha dengan sangat pelan, lalu berjalan ke toilet dan menangis tanpa suara selama tepat empat menit — batas yang ia izinkan untuk dirinya sendiri sejak memutuskan kembali ke perusahaan ini.
+Ayu tidak menyentuh buku catatan itu. Ia mengambil mapnya, menutup pintu ruangan Rakha dengan sangat pelan, lalu berjalan ke toilet dan menangis tanpa suara selama tepat empat menit, batas yang ia izinkan untuk dirinya sendiri sejak memutuskan kembali ke perusahaan ini.
 
 Setelah itu ia mencuci muka, merapikan kerah blus, dan kembali menjadi asisten eksekutif yang tenang.
 
@@ -14,7 +14,7 @@ Ia berlari kecil menuju deretan loker. Pintu lokernya memang menganga, engsel ke
 
 Amplop cokelat itu tidak ada di tempat biasanya.
 
-Dimas muncul dari ujung koridor, membaca situasi dalam dua detik. "Yu, jangan bilang—"
+Dimas muncul dari ujung koridor, membaca situasi dalam dua detik. "Yu, jangan bilang…"
 
 "Sudah jangan bicara dulu," potong Ayu cepat, matanya menyapu sekeliling. Tidak ada kamera di lorong loker; ia sudah tahu itu sejak minggu pertama, dan rupanya orang yang membongkar lokernya juga tahu.
 
@@ -22,7 +22,7 @@ Ayu berlutut, memeriksa setiap sudut loker dengan tangan yang dipaksa tetap stab
 
 "Dimas," katanya pelan, "minggu lalu, setelah kejadian di ruang arsip itu, aku belajar satu hal. Jangan pernah menaruh satu-satunya harapanmu di tempat yang diketahui semua orang."
 
-Ia membuka tas selempangnya dan menunjukkan sisi dalam yang memiliki kantong tersembunyi beritsleting. Dari sana ia mengeluarkan amplop cokelat lain, lebih tipis, berisi salinan cetak bukti yang sama — salinan yang ia buat diam-diam dan ia pindahkan tiga hari lalu, setelah perasaannya mengatakan ada mata yang mulai mengawasi gerak-geriknya.
+Ia membuka tas selempangnya dan menunjukkan sisi dalam yang memiliki kantong tersembunyi beritsleting. Dari sana ia mengeluarkan amplop cokelat lain, lebih tipis, berisi salinan cetak bukti yang sama, salinan yang ia buat diam-diam dan ia pindahkan tiga hari lalu, setelah perasaannya mengatakan ada mata yang mulai mengawasi gerak-geriknya.
 
 "Yang di loker itu salinan lama yang sudah kuberi tanda silang kecil dan catatan usang," jelasnya. "Sengaja kutinggalkan sebagai umpan. Kalau ada yang mengambilnya, aku jadi tahu mereka sudah sejauh apa."
 
@@ -34,7 +34,7 @@ Ayu tidak melaporkan pembongkaran itu secara resmi. Ia hanya meminta Tania menca
 
 Tetapi di lantai lain, pada jam yang sama, sebuah percakapan berlangsung tanpa sepengetahuan Ayu.
 
-Bambang berdiri di ruang kerja Ferdi dengan wajah pucat dan amplop cokelat hasil congkelan di tangannya. Ia sudah membuka isinya di perjalanan tadi dan menemukan lembar-lembar bertanda silang yang tidak berarti apa-apa — dan justru ketiadaan itulah yang membuatnya berkeringat.
+Bambang berdiri di ruang kerja Ferdi dengan wajah pucat dan amplop cokelat hasil congkelan di tangannya. Ia sudah membuka isinya di perjalanan tadi dan menemukan lembar-lembar bertanda silang yang tidak berarti apa-apa, dan justru ketiadaan itulah yang membuatnya berkeringat.
 
 "Isinya bukan yang asli, Pak," katanya. "Berarti gadis itu sudah memindahkan yang asli. Dia lebih siap dari yang kita kira."
 

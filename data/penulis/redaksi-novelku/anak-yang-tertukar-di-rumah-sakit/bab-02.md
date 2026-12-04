@@ -1,4 +1,4 @@
-# Bab 2 — Buku Register Lama
+# Bab 2: Buku Register Lama
 
 Kabar hasil tes DNA itu tidak keluar dari ruang konsultasi, tetapi ketegangan di dalamnya terbawa pulang ke rumah besar keluarga Adinegoro. Sepanjang perjalanan, tidak ada yang bicara. Bimo menatap keluar jendela mobil, melihat lampu-lampu Bandung berkelebat, sambil memikirkan satu kalimat yang terus berputar di kepalanya: bayi laki-laki lain, lahir hampir bersamaan.
 

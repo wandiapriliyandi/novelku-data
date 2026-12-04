@@ -1,4 +1,4 @@
-# Bab 50 — Dua Sahabat di Panggung
+# Bab 50: Dua Sahabat di Panggung
 
 Pak Wiryo berdiri di satu ujung jembatan panggung, Pak Danu di ujung lainnya. Hujan menetes dari pinggir atap, lampu petromak membuat wajah mereka berkilat, dan tidak seorang pun di alun-alun berani bersuara.
 
@@ -16,13 +16,13 @@ Penonton tertawa kecil di tengah haru, karena kalimat itu disampaikan Wiryo deng
 
 Wiryo memandang tangan itu lama. Di belakang panggung, Bu Lastri menggenggam tangan Bu Tien. Sekar menutup mulutnya. Jaka merasa matanya panas.
 
-Lalu Wiryo menyambut tangan itu. Mereka berjabat, lalu — seperti dua pemuda dalam foto tua di depan spanduk Panggung Bengawan — mereka berpelukan. Canggung sebentar, karena dua puluh satu tahun bukan waktu yang pendek, lalu pelukan itu menjadi sungguhan.
+Lalu Wiryo menyambut tangan itu. Mereka berjabat, lalu, seperti dua pemuda dalam foto tua di depan spanduk Panggung Bengawan, mereka berpelukan. Canggung sebentar, karena dua puluh satu tahun bukan waktu yang pendek, lalu pelukan itu menjadi sungguhan.
 
 Alun-alun meledak. Tepuk tangan terdengar lebih keras dari hujan. Orang-orang berdiri di bawah tenda, di bawah terpal warung, di bawah payung bersama. Anak-anak menepuk tangan di atas bahu ayahnya. Bejo menangis sambil tertawa, lalu menyeka mata dengan ujung kostumnya yang sudah basah.
 
 Di barisan penonton, Pak Sastro berdiri paling dulu, bertepuk tangan sambil mengangguk-angguk seperti orang yang akhirnya melihat teka-teki lama terjawab. Di samping tenda kehormatan, beberapa anggota panitia yang kemarin masih ragu dan lebih condong pada acara televisi kini ikut berdiri tanpa disuruh siapa-siapa.
 
-Haji Somad masih berdiri di tepi kerumunan. Bajunya basah, dagangannya di seberang sana sudah dimatikan layarnya, tetapi ia tidak beranjak pulang. Ia bertepuk tangan pelan, dengan wajah orang yang baru saja kalah oleh sesuatu yang tidak bisa ia beli, dan untuk pertama kalinya kekalahan itu tidak terasa memalukan baginya. Seorang warga menepuk bahunya dan berkata, "Besok-besok nonton sandiwara saja dulu, Ji. Televisinya bisa menunggu." Somad tertawa kecil mendengarnya — tawa yang jujur, yang sudah lama tidak keluar dari mulutnya.
+Haji Somad masih berdiri di tepi kerumunan. Bajunya basah, dagangannya di seberang sana sudah dimatikan layarnya, tetapi ia tidak beranjak pulang. Ia bertepuk tangan pelan, dengan wajah orang yang baru saja kalah oleh sesuatu yang tidak bisa ia beli, dan untuk pertama kalinya kekalahan itu tidak terasa memalukan baginya. Seorang warga menepuk bahunya dan berkata, "Besok-besok nonton sandiwara saja dulu, Ji. Televisinya bisa menunggu." Somad tertawa kecil mendengarnya, tawa yang jujur, yang sudah lama tidak keluar dari mulutnya.
 
 Anak-anak kampung yang sejak sore berlarian kini duduk tenang di pangkuan orang tua mereka, kelelahan dan bahagia. Bau tanah basah bercampur bau minyak petromak, dan di atas alun-alun, awan yang pecah tadi mulai membuka celah kecil tempat bulan mengintip, seperti purnama yang disebut dalam judul lakon itu akhirnya datang juga, terlambat sedikit, tetapi tetap datang.
 

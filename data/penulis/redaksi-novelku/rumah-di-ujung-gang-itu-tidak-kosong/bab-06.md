@@ -1,10 +1,10 @@
-# Bab 6 — Malam Jumat Pertama
+# Bab 6: Malam Jumat Pertama
 
 Malam Jumat itu, untuk pertama kalinya, kelompok Raka mengintai secara resmi. Bukan masuk rumah, bukan mendekati pagar, melainkan duduk di teras rumah Raka di nomor tujuh dengan izin kedua orang tuanya. Ibu Raka menyiapkan singkong rebus dan melarang mereka keluar pagar rumah setelah pukul enam. Ayah Raka duduk membaca koran di ruang tamu dengan pintu terbuka, mengawasi dari jauh.
 
 "Kita hanya mengamati dan mencatat," kata Raka membuka buku catatan Nadia. "Jam berapa suara mulai, dari arah mana, berapa lama. Data. Bukan uji nyali."
 
-Dimas memasang kamera di tripod, diarahkan miring ke ujung gang. Sinta duduk dengan tasbihnya. Nadia menyiapkan halaman baru berjudul: MALAM JUMAT PERTAMA — PENGAMATAN.
+Dimas memasang kamera di tripod, diarahkan miring ke ujung gang. Sinta duduk dengan tasbihnya. Nadia menyiapkan halaman baru berjudul: MALAM JUMAT PERTAMA, PENGAMATAN.
 
 Pukul enam lewat lima menit, azan magrib selesai. Gang mulai sepi. Satu per satu lampu teras warga menyala, kecuali di rumah nomor tiga belas yang tetap gelap seperti lubang di ujung gang.
 

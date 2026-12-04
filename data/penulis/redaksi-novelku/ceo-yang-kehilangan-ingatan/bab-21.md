@@ -1,4 +1,4 @@
-# Bab 21 — Nama Asli Sang Asisten
+# Bab 21: Nama Asli Sang Asisten
 
 Ballroom hotel itu biasanya dipakai SigapKirim untuk merayakan ulang tahun perusahaan, lengkap dengan balon dan tumpeng. Pagi ini tidak ada balon. Yang ada hanya deretan kursi menghadap panggung kecil, meja panjang untuk direksi, dan layar raksasa bertuliskan RAPAT UMUM PEMEGANG SAHAM LUAR BIASA.
 
@@ -26,15 +26,15 @@ Suara gempar meledak di seluruh ballroom. Pemegang saham saling berbisik keras. 
 
 "Kalau CEO kita dikelilingi orang seperti ini, wajar penilaiannya terganggu!" seru Bambang. "Dia kembali dengan nama lengkap dan riwayat yang disamarkan. Siapa yang tahu apa tujuannya sebenarnya?"
 
-Rakha tidak berkata apa-apa. Ia menatap Ayu — lama, diam, dengan ekspresi yang tidak bisa dibaca Ayu sama sekali. Di dalam tatapan itu ada keterkejutan, ada pengenalan yang setengah terbentuk, dan ada sesuatu yang menyerupai rasa sakit.
+Rakha tidak berkata apa-apa. Ia menatap Ayu, lama, diam, dengan ekspresi yang tidak bisa dibaca Ayu sama sekali. Di dalam tatapan itu ada keterkejutan, ada pengenalan yang setengah terbentuk, dan ada sesuatu yang menyerupai rasa sakit.
 
 Di sisi ruangan, Dimas mengepalkan tangan di atas lutut. Sinta menatap Bambang dengan sorot baru, seolah baru melihat sisi lelaki itu untuk pertama kali.
 
 Pimpinan sidang mengetuk palu berkali-kali, meminta ketertiban, tetapi kegaduhan tidak kunjung reda. Nama Ayu sudah terlanjur dilempar ke tengah ruangan seperti barang bukti.
 
-Maka Ayu menutup laptopnya perlahan. Ia mengambil amplop cokelat dari tasnya. Lalu, dengan langkah yang ia paksa tetap tegak meski lututnya gemetar, ia berdiri dari meja notulen dan berjalan ke tengah ruangan, ke tempat semua orang bisa melihat wajahnya dengan jelas — wajah yang sama dengan sketsa di buku catatan Rakha.
+Maka Ayu menutup laptopnya perlahan. Ia mengambil amplop cokelat dari tasnya. Lalu, dengan langkah yang ia paksa tetap tegak meski lututnya gemetar, ia berdiri dari meja notulen dan berjalan ke tengah ruangan, ke tempat semua orang bisa melihat wajahnya dengan jelas, wajah yang sama dengan sketsa di buku catatan Rakha.
 
-"Benar," katanya, dan suaranya, yang mengejutkan dirinya sendiri, terdengar jernih di seluruh ballroom. "Nama saya Ningrum Ayu Larasati. Saya memang staf cabang Semarang yang dipecat tahun dua ribu dua puluh tiga. Semua yang dikatakan Pak Bambang tentang siapa saya — benar."
+"Benar," katanya, dan suaranya, yang mengejutkan dirinya sendiri, terdengar jernih di seluruh ballroom. "Nama saya Ningrum Ayu Larasati. Saya memang staf cabang Semarang yang dipecat tahun dua ribu dua puluh tiga. Semua yang dikatakan Pak Bambang tentang siapa saya, benar."
 
 Ruangan kembali senyap, kali ini oleh kebingungan.
 

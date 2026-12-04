@@ -1,4 +1,4 @@
-# Bab 25 — Izin Terbang yang Ditahan
+# Bab 25: Izin Terbang yang Ditahan
 
 Pagi itu apron Bandara Nabire masih basah oleh embun ketika Raka Pradana menerima kabar yang tidak ia duga. Penerbangan SRA 214 rute Nabire menuju Enarotali, penerbangan terakhir yang sudah ia siapkan berminggu-minggu, resmi ditahan. Bukan karena cuaca. Bukan karena pesawat. Alasannya tertulis singkat di surat elektronik dari kantor regulator: penundaan izin atas pertimbangan keamanan operasional.
 

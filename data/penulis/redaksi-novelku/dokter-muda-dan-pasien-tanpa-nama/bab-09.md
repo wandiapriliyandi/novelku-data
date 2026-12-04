@@ -1,4 +1,4 @@
-# Bab 9 — Nama di Papan
+# Bab 9: Nama di Papan
 
 Mereka bicara di ruang jaga dokter yang kosong, pukul sepuluh malam, dengan dua gelas teh yang tidak diminum.
 
@@ -12,9 +12,9 @@ Bimo mendengarkan tanpa menyela. Itu keahliannya yang paling langka: mendengarka
 
 "Faktur. Faktur pengadaan obat dari perusahaan bernama PT Farma Cakra Medika." Nadia menatapnya. "Tiga hari lalu, saksi tabrak lari melihat stiker perusahaan berhuruf F, C, M di mobil yang membuntuti pasien kita. Saya tidak percaya kebetulan sebesar ini, Dok."
 
-Bimo diam lama. Lalu ia melakukan sesuatu yang tidak disangka Nadia: ia bangkit, menutup pintu ruang jaga rapat-rapat, dan duduk kembali dengan wajah yang berbeda — bukan lagi wajah dokter es, melainkan wajah seseorang yang menyimpan sesuatu terlalu lama.
+Bimo diam lama. Lalu ia melakukan sesuatu yang tidak disangka Nadia: ia bangkit, menutup pintu ruang jaga rapat-rapat, dan duduk kembali dengan wajah yang berbeda, bukan lagi wajah dokter es, melainkan wajah seseorang yang menyimpan sesuatu terlalu lama.
 
-"Sekarang giliran saya," katanya. "Ayah saya pensiunan jaksa. Namanya Aditama — sama seperti nama belakang saya, tentu saja. Tahun 2017, beliau yang pertama kali menerima berkas kasus ayahmu dari penyidik."
+"Sekarang giliran saya," katanya. "Ayah saya pensiunan jaksa. Namanya Aditama, sama seperti nama belakang saya, tentu saja. Tahun 2017, beliau yang pertama kali menerima berkas kasus ayahmu dari penyidik."
 
 Nadia merasakan ruangan itu berputar sedikit.
 
@@ -22,11 +22,11 @@ Nadia merasakan ruangan itu berputar sedikit.
 
 Ia berhenti, menatap lurus ke mata Nadia.
 
-"Beliau bilang: 'Kalau suatu hari kamu bertemu keluarga Harjono, katakan padanya berkas itu tidak pernah benar-benar ditutup. Ayahmu mungkin bukan orang yang paling bersih di ruangan itu — tapi dia jelas bukan pencurinya.' Dan selama tiga tahun saya bekerja sekantor denganmu, saya tidak pernah berani menyampaikan pesan itu, karena saya tidak yakin kamu mau mendengarnya."
+"Beliau bilang: 'Kalau suatu hari kamu bertemu keluarga Harjono, katakan padanya berkas itu tidak pernah benar-benar ditutup. Ayahmu mungkin bukan orang yang paling bersih di ruangan itu, tapi dia jelas bukan pencurinya.' Dan selama tiga tahun saya bekerja sekantor denganmu, saya tidak pernah berani menyampaikan pesan itu, karena saya tidak yakin kamu mau mendengarnya."
 
-Di luar ruang jaga, pengumuman malam memanggil dokter ke ruang bersalin, dan seseorang mengetuk pintu menanyakan berkas pasien — kehidupan rumah sakit yang biasa, yang berjalan terus seolah tidak ada pengakuan besar yang baru saja terjadi di ruangan sempit itu. Bimo menepuk meja pelan, memberi Nadia waktu. Ia tidak mendesak, tidak menghibur dengan kata-kata murah. Ia hanya menuangkan teh yang sudah dingin itu ke gelas Nadia dan mendorongnya mendekat, seperti cara orang-orang pendiam berkata: *saya di sini, lanjutkan kalau sudah siap.*
+Di luar ruang jaga, pengumuman malam memanggil dokter ke ruang bersalin, dan seseorang mengetuk pintu menanyakan berkas pasien, kehidupan rumah sakit yang biasa, yang berjalan terus seolah tidak ada pengakuan besar yang baru saja terjadi di ruangan sempit itu. Bimo menepuk meja pelan, memberi Nadia waktu. Ia tidak mendesak, tidak menghibur dengan kata-kata murah. Ia hanya menuangkan teh yang sudah dingin itu ke gelas Nadia dan mendorongnya mendekat, seperti cara orang-orang pendiam berkata: *saya di sini, lanjutkan kalau sudah siap.*
 
-Nadia tidak menjawab. Ia tidak bisa. Delapan tahun ia membawa nama itu seperti membawa koper berat yang tidak pernah ia buka di depan siapa pun. Malam ini, di ruang jaga yang berbau disinfektan dan teh basi, seseorang membukanya — dan isinya ternyata bukan aib. Isinya adalah sebuah berkas yang belum ditutup.
+Nadia tidak menjawab. Ia tidak bisa. Delapan tahun ia membawa nama itu seperti membawa koper berat yang tidak pernah ia buka di depan siapa pun. Malam ini, di ruang jaga yang berbau disinfektan dan teh basi, seseorang membukanya, dan isinya ternyata bukan aib. Isinya adalah sebuah berkas yang belum ditutup.
 
 "Kenapa baru sekarang, Dok?" tanyanya akhirnya, dengan suara serak.
 

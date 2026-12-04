@@ -1,4 +1,4 @@
-# Bab 3 — Plang di Pagar Rumah Gadang
+# Bab 3: Plang di Pagar Rumah Gadang
 
 Pesawat Raka mendarat di Padang menjelang siang, dan perjalanan darat ke Bukittinggi memakan waktu hampir tiga jam melewati jalan yang berkelok-kelok di antara perbukitan hijau.
 
@@ -32,7 +32,7 @@ Raka membaca tulisan itu dua kali, dan pada kali kedua tangannya mengepal.
 
 "TANAH DAN RUMAH INI AKAN DIJUAL. HUBUNGI KANTOR PEMASARAN."
 
-Di bawahnya ada tulisan lebih kecil: "Dalam proses perjanjian — PT Bukit Barisan Properti, Padang."
+Di bawahnya ada tulisan lebih kecil: "Dalam proses perjanjian, PT Bukit Barisan Properti, Padang."
 
 Raka berdiri mematung di depan pagar rumah neneknya, memeluk guci abu perempuan yang baru saja berpesan agar rumah itu jangan dijual sebelum ia tiba.
 

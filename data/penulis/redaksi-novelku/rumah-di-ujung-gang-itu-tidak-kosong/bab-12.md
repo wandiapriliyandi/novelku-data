@@ -1,4 +1,4 @@
-# Bab 12 — Suara Mbah Wiryo
+# Bab 12: Suara Mbah Wiryo
 
 Pesan ancaman itu membuat Raka tidak berangkat sekolah dengan tenang keesokan paginya. Ia menunjukkan tangkapan layar kepada Pak Slamet dan Bu Laras sebelum bel masuk, dan keduanya sepakat: penyelidikan anak-anak berhenti sampai di sini, sisanya urusan orang dewasa dan, bila perlu, pihak berwajib.
 

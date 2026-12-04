@@ -1,4 +1,4 @@
-# Bab 46 — Penerbangan Pertama
+# Bab 46: Penerbangan Pertama
 
 Pagi keberangkatan itu, Bandara Nabire terasa seperti hari raya kecil. Tidak ada panggung, tidak ada karpet merah, tetapi ada spanduk sederhana di terminal perintis bertuliskan: Selamat Terbang Kembali, Nabire–Enarotali. Anak-anak sekolah berdiri di pagar, melambaikan bendera kertas. Petugas apron memeriksa landasan dua kali, lebih karena bangga daripada karena ragu.
 
@@ -18,7 +18,7 @@ Sinta yang mendengar dari apron mengangkat jempol, lalu memberi isyarat putar me
 
 "SRA 214, Nabire–Enarotali, siap berangkat."
 
-Menara memberi izin. Pesawat bergerak, berlari, lalu terangkat meninggalkan landasan dengan ringan. Kota Nabire menyusut, laut berkilat sebentar, dan pegunungan hijau membuka jalan seperti biasa — jalan yang dulu pernah ditutup oleh kabut, kebohongan, dan ketakutan, kini terbuka lagi oleh bukti, keberanian, dan orang-orang yang tidak berhenti menunggu.
+Menara memberi izin. Pesawat bergerak, berlari, lalu terangkat meninggalkan landasan dengan ringan. Kota Nabire menyusut, laut berkilat sebentar, dan pegunungan hijau membuka jalan seperti biasa, jalan yang dulu pernah ditutup oleh kabut, kebohongan, dan ketakutan, kini terbuka lagi oleh bukti, keberanian, dan orang-orang yang tidak berhenti menunggu.
 
 Di kabin, Ratna memegang tangan Danu ketika pesawat melintasi awan tipis. "Dulu saya membayangkan pemandangan ini sambil takut," katanya.
 
@@ -28,7 +28,7 @@ Ketika pesawat mendekati lembah Sungai Aro, Raka menurunkan ketinggian secukupny
 
 "SRA 214, kami lihat! Kami lihat!"
 
-Raka menoleh sekilas ke arah lembah. Di lapangan rumput Arowe, warga berdiri berjajar. Anak-anak berlari mengikuti arah pesawat. Dan dari tengah lapangan, kain-kain putih diangkat tinggi-tinggi dan dilambaikan bersama — kain yang dulu dipakai sebagai tanda darurat, kini menjadi tanda sambutan.
+Raka menoleh sekilas ke arah lembah. Di lapangan rumput Arowe, warga berdiri berjajar. Anak-anak berlari mengikuti arah pesawat. Dan dari tengah lapangan, kain-kain putih diangkat tinggi-tinggi dan dilambaikan bersama, kain yang dulu dipakai sebagai tanda darurat, kini menjadi tanda sambutan.
 
 Danu bangkit setengah dari kursinya, menatap keluar jendela dengan mata basah. Ratna menahan lengannya agar tetap duduk aman, tetapi ia sendiri ikut melambaikan tangan ke arah jendela, ke arah orang-orang yang telah menjaga suaminya selama duapuluh tahun.
 
@@ -46,4 +46,4 @@ Ia menyentuh mikrofon kokpit, lalu berkata dengan suara tenang yang didengar sel
 
 "Ini bukan penerbangan terakhir. Ini penerbangan pertama."
 
-— TAMAT —
+**TAMAT**

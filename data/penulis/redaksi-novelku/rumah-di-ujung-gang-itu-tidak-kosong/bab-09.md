@@ -1,4 +1,4 @@
-# Bab 9 — Pengakuan Bu Laras
+# Bab 9: Pengakuan Bu Laras
 
 Keesokan harinya, Bu Laras meminta Raka, Sinta, dan Dimas datang ke ruang guru sepulang sekolah. Nadia masih di rumah, tetapi ia mengikuti lewat panggilan video dari ponsel Sinta, wajahnya bersandar di bantal, masih pucat namun matanya berbinar ingin mendengar.
 

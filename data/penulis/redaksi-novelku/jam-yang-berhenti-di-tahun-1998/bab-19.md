@@ -1,4 +1,4 @@
-# Bab 19 — Pengakuan untuk Wirya Muda
+# Bab 19: Pengakuan untuk Wirya Muda
 
 Pagi itu Bima tidak berputar-putar lagi. Begitu terbangun di depan Toko Sinar Jaya pukul tujuh, ia langsung masuk dan meminta bicara berdua dengan Pak Wirya di ruang belakang. Wirya muda menatapnya lama, lalu menutup pintu.
 
@@ -26,19 +26,19 @@ Tangan Wirya yang bertumpu di meja sedikit bergetar.
 
 Bima menjawab tanpa ragu, mengulang persis tulisan tangan yang ia baca di halaman terakhir buku kas itu: "Kalau sesuatu terjadi padaku, tanyakan pada jam."
 
-Wirya memejamkan mata. Napasnya keluar panjang, seperti orang yang baru saja meletakkan beban berat — atau justru baru menerima beban yang lebih berat lagi.
+Wirya memejamkan mata. Napasnya keluar panjang, seperti orang yang baru saja meletakkan beban berat, atau justru baru menerima beban yang lebih berat lagi.
 
-"Terakhir." Suaranya nyaris berbisik. "Ibumu — maksudku, nenekmu — sebelum meninggal, apa yang selalu dia katakan setiap aku pulang terlambat dari toko?"
+"Terakhir." Suaranya nyaris berbisik. "Ibumu, maksudku, nenekmu, sebelum meninggal, apa yang selalu dia katakan setiap aku pulang terlambat dari toko?"
 
 Bima tersenyum tipis. Kalimat itu masih sering diulang Mbah Wirya dalam gumamannya yang terbata, dan Ayah selalu menirukannya tiap lebaran. "Toko bisa menunggu, yang tidak bisa menunggu itu perutmu. Makan dulu, Wir."
 
-Wirya tertawa pendek. Tawa itu basah. Ia mengusap wajahnya dengan kedua tangan, lalu menatap Bima lama sekali, dari rambut sampai ke sepatu, seperti orang yang mencari-cari wajah anaknya pada wajah orang asing — dan menemukannya.
+Wirya tertawa pendek. Tawa itu basah. Ia mengusap wajahnya dengan kedua tangan, lalu menatap Bima lama sekali, dari rambut sampai ke sepatu, seperti orang yang mencari-cari wajah anaknya pada wajah orang asing, dan menemukannya.
 
 "Matamu mata Danu," katanya akhirnya. "Hidungmu hidung nenekmu. Kenapa aku tidak melihatnya dari awal?" Ia mengulurkan tangan, dan Bima menyambutnya. Genggaman tangan itu kuat dan hangat. "Cucuku."
 
 Dada Bima sesak. Dua puluh delapan tahun kakeknya membisu di kursi roda, dan sekarang pria yang sama berdiri tegak di depannya, memanggilnya cucu dengan suara jernih.
 
-"Maaf saya baru mengaku sekarang, Mbah— Pak." Bima mengoreksi cepat. "Di rumah, Bapak sudah tidak bisa bicara banyak. Stroke. Bapak cuma sering menggumam, jamnya berhenti, jamnya berhenti. Saya cuma ingin membuktikan Bapak bukan penyebab kebakaran itu. Dan saya ingin mengubah malam ini."
+"Maaf saya baru mengaku sekarang, Mbah, Pak." Bima mengoreksi cepat. "Di rumah, Bapak sudah tidak bisa bicara banyak. Stroke. Bapak cuma sering menggumam, jamnya berhenti, jamnya berhenti. Saya cuma ingin membuktikan Bapak bukan penyebab kebakaran itu. Dan saya ingin mengubah malam ini."
 
 Wajah Wirya berubah. Senyumnya hilang. Ia menoleh ke arah pintu, seolah memastikan tidak ada yang mendengar, lalu bangkit dan mengunci pintu ruang belakang.
 

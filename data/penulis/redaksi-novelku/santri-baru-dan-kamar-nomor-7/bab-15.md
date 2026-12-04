@@ -1,4 +1,4 @@
-# Bab 15 — Kentongan di Gudang
+# Bab 15: Kentongan di Gudang
 
 "Kentongan lama biasanya dibuang ke mana, Pak?" tanya Fajar cepat.
 

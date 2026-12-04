@@ -1,4 +1,4 @@
-# Bab 3 — Tangan Guru yang Gemetar
+# Bab 3: Tangan Guru yang Gemetar
 
 Lapangan latihan masih basah oleh embun ketika Arka tiba dengan pedang kayu di tangan.
 
@@ -26,7 +26,7 @@ Di kehidupan pertama, tangan itulah yang menyerahkan cawan perak garuda kepadany
 
 Apakah gemetar ini gemetar yang sama? Apakah sejak sekarang pun tangan itu sudah sakit? Kitab ingatannya berkata sang guru punya "sakit lama" yang membuat tangannya kadang gemetar. Dulu Arka tidak pernah benar-benar bertanya. Ia terlalu sibuk menganggap gurunya selalu kuat, selalu ada, selalu sempurna.
 
-Amarah naik perlahan di dada Arka. Bukan hanya amarah — ada duka, ada rasa dikhianati, ada keinginan untuk langsung menodongkan pedang kayu ini dan berteriak: Mengapa Guru membunuh saya?
+Amarah naik perlahan di dada Arka. Bukan hanya amarah, ada duka, ada rasa dikhianati, ada keinginan untuk langsung menodongkan pedang kayu ini dan berteriak: Mengapa Guru membunuh saya?
 
 Ia hampir melakukannya ketika serangan gurunya datang lebih cepat. Arka menangkis terlambat, pedang kayunya terlepas dan jatuh ke tanah basah.
 
@@ -48,8 +48,8 @@ Tanpa berpikir, Arka menahan tangan gurunya, membantu memegang pedang itu agar t
 
 Saat itulah ia merasakannya.
 
-Di telapak tangan kanan Empu Wirasakti, tepat di bawah jari-jari yang menggenggam gagang, ada permukaan kulit yang kasar dan tidak rata — bekas luka bakar lama yang telah mengering bertahun-tahun, tersembunyi di balik genggaman.
+Di telapak tangan kanan Empu Wirasakti, tepat di bawah jari-jari yang menggenggam gagang, ada permukaan kulit yang kasar dan tidak rata, bekas luka bakar lama yang telah mengering bertahun-tahun, tersembunyi di balik genggaman.
 
 Arka membeku.
 
-Ia mengenal tangan ini. Bukan hanya sebagai tangan gurunya. Ia mengenalnya sebagai tangan terakhir yang ia lihat dengan jelas sebelum gelap menelannya — tangan yang menyerahkan cawan perak bermotif garuda itu kepadanya, di malam kematiannya.
+Ia mengenal tangan ini. Bukan hanya sebagai tangan gurunya. Ia mengenalnya sebagai tangan terakhir yang ia lihat dengan jelas sebelum gelap menelannya, tangan yang menyerahkan cawan perak bermotif garuda itu kepadanya, di malam kematiannya.

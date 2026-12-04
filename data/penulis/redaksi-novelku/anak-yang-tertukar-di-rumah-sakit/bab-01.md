@@ -1,4 +1,4 @@
-# Bab 1 — Hasil Nol Persen
+# Bab 1: Hasil Nol Persen
 
 "Probabilitas hubungan ayah dan ibu dengan pasien: nol persen." Suara dr. Sinta Maharani terdengar pelan, tetapi setiap kata jatuh seperti batu ke dalam ruangan yang hening itu. "Pak Hendra, Bu Ratna… hasil tes DNA ini menyatakan Bimo bukan anak kandung Bapak dan Ibu."
 
@@ -20,16 +20,16 @@ Tes DNA itu sebenarnya tidak direncanakan untuk mencari siapa orang tua Bimo. Ti
 
 Bimo menelan ludah. Wajahnya pucat, sebagian karena penyakitnya, sebagian karena kalimat yang baru saja ia dengar. "Dok," katanya lirih, "kalau aku bukan anak mereka… lalu aku anak siapa?"
 
-Tidak ada yang menjawab. Hendra berdiri dan berjalan ke jendela ruang konsultasi, menatap halaman rumah sakit di bawah sana. Bahunya naik turun. "Kita rahasiakan ini," katanya keras. "Tidak boleh ada yang tahu. Citra keluarga ini—"
+Tidak ada yang menjawab. Hendra berdiri dan berjalan ke jendela ruang konsultasi, menatap halaman rumah sakit di bawah sana. Bahunya naik turun. "Kita rahasiakan ini," katanya keras. "Tidak boleh ada yang tahu. Citra keluarga ini…"
 
 "Citra?" Ratna menoleh tajam. Untuk pertama kalinya setelah sekian lama, suaranya meninggi di hadapan suaminya. "Anak kita baru saja mendengar hidupnya runtuh, dan Bapak bicara soal citra?"
 
 Bimo mengangkat tangan yang kurus, menghentikan pertengkaran itu sebelum membesar. "Ma, Pa. Sudah. Yang penting sekarang… aku tetap harus cari donor, kan?" Ia mencoba tersenyum, senyum yang membuat Ratna justru menangis lebih keras. Anak ini, yang menurut kertas bukan darah dagingnya, tetap berusaha menenangkan orang tuanya.
 
-dr. Sinta menarik napas panjang. Ia sudah menyampaikan banyak berita buruk selama menjadi dokter, tetapi yang satu ini berbeda. Ia menutup berkas di hadapannya, lalu membukanya lagi di halaman paling belakang — catatan kelahiran Bimo tujuh belas tahun lalu di rumah sakit ini juga, RSIA Kasih Bunda.
+dr. Sinta menarik napas panjang. Ia sudah menyampaikan banyak berita buruk selama menjadi dokter, tetapi yang satu ini berbeda. Ia menutup berkas di hadapannya, lalu membukanya lagi di halaman paling belakang, catatan kelahiran Bimo tujuh belas tahun lalu di rumah sakit ini juga, RSIA Kasih Bunda.
 
 "Pak, Bu, ada satu hal lagi yang perlu saya sampaikan," katanya hati-hati. "Saya memeriksa arsip kelahiran Bimo semalam. Tanggal 14 Maret, tujuh belas tahun lalu, malam itu Bandung banjir besar dan listrik di rumah sakit ini padam beberapa kali."
 
 Hendra berbalik dari jendela. "Maksud Dokter?"
 
-dr. Sinta menatap ketiganya satu per satu sebelum melanjutkan. "Malam kelahiran Bimo, di ruang bersalin yang sama, ada satu bayi laki-laki lain yang lahir hampir bersamaan — hanya berselang beberapa menit."
+dr. Sinta menatap ketiganya satu per satu sebelum melanjutkan. "Malam kelahiran Bimo, di ruang bersalin yang sama, ada satu bayi laki-laki lain yang lahir hampir bersamaan, hanya berselang beberapa menit."

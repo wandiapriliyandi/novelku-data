@@ -1,10 +1,10 @@
-# Bab 16 — Saksi di Balik Jendela
+# Bab 16: Saksi di Balik Jendela
 
 Berita lama itu mengubah segalanya, dan juga tidak mengubah apa-apa.
 
-Bima sudah tahu Marto tewas dalam kebakaran versi sejarah asli — Mbah Wirya menyuruhnya berjaga menggantikannya malam itu, dan rasa bersalah itulah yang membungkam kakeknya selama dua puluh delapan tahun. Tetapi membaca nama Marto tercetak di berita membuat semuanya terasa lebih nyata, dan lebih mendesak.
+Bima sudah tahu Marto tewas dalam kebakaran versi sejarah asli, Mbah Wirya menyuruhnya berjaga menggantikannya malam itu, dan rasa bersalah itulah yang membungkam kakeknya selama dua puluh delapan tahun. Tetapi membaca nama Marto tercetak di berita membuat semuanya terasa lebih nyata, dan lebih mendesak.
 
-Sejak malam itu, Fajar ikut memikul penyelidikan di masa kini. Tugas Bima tetap menyeberang; tugas Fajar mengorek arsip, peta lama, dan nama-nama yang muncul dari tahun 1998. Pembagian itu membuat Bima bisa bernapas sedikit — untuk pertama kalinya, ia tidak sendirian menjaga rahasia sebesar ini. "Kita ini seperti detektif," kata Fajar pagi tadi di kantin, "cuma yang satu detektifnya bisa jalan-jalan ke masa lalu, yang satu cuma bisa jalan-jalan ke perpustakaan." Bima tersenyum mendengarnya, tetapi di dalam hati ia bersyukur lebih dari yang bisa ia ucapkan.
+Sejak malam itu, Fajar ikut memikul penyelidikan di masa kini. Tugas Bima tetap menyeberang; tugas Fajar mengorek arsip, peta lama, dan nama-nama yang muncul dari tahun 1998. Pembagian itu membuat Bima bisa bernapas sedikit, untuk pertama kalinya, ia tidak sendirian menjaga rahasia sebesar ini. "Kita ini seperti detektif," kata Fajar pagi tadi di kantin, "cuma yang satu detektifnya bisa jalan-jalan ke masa lalu, yang satu cuma bisa jalan-jalan ke perpustakaan." Bima tersenyum mendengarnya, tetapi di dalam hati ia bersyukur lebih dari yang bisa ia ucapkan.
 
 Yang Bima butuhkan sekarang adalah saksi yang masih hidup di masa kini. Dan ada satu nama yang terus muncul di kepalanya: Slamet, sopir toko dulu, orang yang mengantar jeriken. Bu Lastri pernah menyebut namanya sekilas sebelum mengusir Bima. Fajar, yang kini resmi menjadi penjaga rahasia, membantu melacaknya lewat pangkalan taksi di dekat stasiun Karangreja.
 
@@ -22,7 +22,7 @@ Gerakan tangan Pak Slamet berhenti. Ia tidak menoleh. "Ya?"
 
 Nama itu membuat Pak Slamet akhirnya menoleh. Wajahnya, dari dekat, tampak jauh lebih tua dari usianya. "Marto orang baik," katanya pelan. "Sudah, Nak. Pulang saja. Kakekmu sudah tua, jangan diungkit-ungkit lagi."
 
-Bima mengambil napas. Ia memutuskan melempar satu nama — nama yang menjadi taruhan terakhirnya.
+Bima mengambil napas. Ia memutuskan melempar satu nama, nama yang menjadi taruhan terakhirnya.
 
 "Pak Darmawan juga kerja di sana waktu itu, ya, Pak?"
 
@@ -34,7 +34,7 @@ Efeknya seketika. Wajah Pak Slamet memucat. Lap di tangannya terjatuh ke tanah t
 
 Pak Slamet membungkuk mengambil lapnya dengan tangan gemetar. Ia menoleh ke kiri dan ke kanan, memastikan sopir-sopir lain tidak mendengar, lalu menggeleng berkali-kali.
 
-"Saya tidak tahu apa-apa. Saya cuma sopir. Saya cuma mengantar." Kalimat itu keluar terlalu cepat, seperti sudah dilatih bertahun-tahun — atau seperti doa yang diulang agar menjadi benar. "Mengantar barang, mengantar orang. Itu saja. Saya tidak ikut-ikut urusan mereka."
+"Saya tidak tahu apa-apa. Saya cuma sopir. Saya cuma mengantar." Kalimat itu keluar terlalu cepat, seperti sudah dilatih bertahun-tahun, atau seperti doa yang diulang agar menjadi benar. "Mengantar barang, mengantar orang. Itu saja. Saya tidak ikut-ikut urusan mereka."
 
 "Mengantar apa, Pak?" desak Bima lembut. "Malam itu?"
 
@@ -46,6 +46,6 @@ Ia baru berjalan lima langkah ketika suara itu menghentikannya.
 
 "Nak."
 
-Pak Slamet masih berdiri di samping taksinya, menatap tanah. Ketika Bima menoleh, pria itu berbisik — begitu pelan hingga Bima harus menajamkan telinga untuk menangkapnya di tengah bising stasiun.
+Pak Slamet masih berdiri di samping taksinya, menatap tanah. Ketika Bima menoleh, pria itu berbisik, begitu pelan hingga Bima harus menajamkan telinga untuk menangkapnya di tengah bising stasiun.
 
 "Jeriken itu… bukan untuk toko. Katanya cuma untuk menakut-nakuti."

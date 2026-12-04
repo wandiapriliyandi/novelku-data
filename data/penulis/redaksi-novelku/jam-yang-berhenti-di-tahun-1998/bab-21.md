@@ -1,4 +1,4 @@
-# Bab 21 — Kotak Besi di Bawah Lantai
+# Bab 21: Kotak Besi di Bawah Lantai
 
 Kata-kata Marto belum sempat dicerna Bima ketika Wirya memanggilnya ke gudang belakang. Pria itu menutup pintu gudang, menyingkirkan dua karung beras dari sudut ruangan, lalu berlutut dan mengetuk-ngetuk papan lantai dengan buku jarinya. Bunyi ketukan ketiga berbeda: kosong, berongga.
 
@@ -16,21 +16,21 @@ Mereka mengangkat papan itu bersama-sama. Di bawahnya, terbungkus kain terpal ya
 
 "Karena bukti ini pedang bermata dua. Kalau aku melapor tanpa persiapan, Wijanarko akan bilang aku mengarang, dan Darmawan akan membakar bukti ini sebelum polisi datang. Aku menunggu waktu yang tepat." Wirya menatap Bima. "Rupanya waktu yang tepat itu… malam ini. Malam ketika tokonya dibakar."
 
-Bima menatap kotak besi itu dan tiba-tiba semua kepingan menyatu di kepalanya. Di masa kini, tanah bekas toko berstatus sengketa selama dua puluh delapan tahun karena surat tanah asli tidak pernah ditemukan. Semua orang mengira surat itu hangus bersama toko. Dan buku catatan itu — buku yang bisa membuktikan Darmawan menggelapkan uang dan melayani Wijanarko — juga lenyap, membuat Darmawan bebas membangun PT Darma Propertindo di atas abu toko ini.
+Bima menatap kotak besi itu dan tiba-tiba semua kepingan menyatu di kepalanya. Di masa kini, tanah bekas toko berstatus sengketa selama dua puluh delapan tahun karena surat tanah asli tidak pernah ditemukan. Semua orang mengira surat itu hangus bersama toko. Dan buku catatan itu, buku yang bisa membuktikan Darmawan menggelapkan uang dan melayani Wijanarko, juga lenyap, membuat Darmawan bebas membangun PT Darma Propertindo di atas abu toko ini.
 
-Wirya mengangkat kotak itu sedikit dari lubangnya dan mengetuk tutupnya dua kali, seperti memastikan isinya masih betah berdiam di dalam. "Di dalamnya ada map kertas cokelat, tulisanku sendiri: TANAH SINAR JAYA — ASLI, terbungkus plastik supaya tidak lembap. Di bawahnya ada buku tulis Darmawan, sampulnya sudah lepas, halamannya rapat oleh tulisan tangannya yang rapi dan teratur."
+Wirya mengangkat kotak itu sedikit dari lubangnya dan mengetuk tutupnya dua kali, seperti memastikan isinya masih betah berdiam di dalam. "Di dalamnya ada map kertas cokelat, tulisanku sendiri: TANAH SINAR JAYA, ASLI, terbungkus plastik supaya tidak lembap. Di bawahnya ada buku tulis Darmawan, sampulnya sudah lepas, halamannya rapat oleh tulisan tangannya yang rapi dan teratur."
 
 "Itu tulisan Darmawan," kata Wirya lirih. "Tanggal, jumlah, nama penerima. Anak itu menulis semuanya, seperti pegawai teladan yang mencatat laporan untuk atasannya. Dia tidak pernah tahu bahwa kebiasaannya yang paling rapi justru akan menjadi tali yang menjeratnya sendiri."
 
 Wirya menurunkan kembali kotak itu ke dalam lubang lantai dengan hati-hati. "Sudah bertahun-tahun kotak ini tidur di bawah lantai. Semua pegawai berjalan di atasnya setiap hari, termasuk Darmawan. Tidak ada tempat sembunyi yang lebih aman daripada tempat yang diinjak semua orang."
 
-"Pak," kata Bima cepat, "malam ini, saat kebakaran terjadi, kotak ini harus dipindah. Bukan diselamatkan ke luar begitu saja — orang akan melihatnya, dan Darmawan akan tahu. Kotak ini harus disembunyikan di tempat yang tidak terbakar, yang masih ada dua puluh delapan tahun lagi, supaya keluarga kita bisa menemukannya di masa saya."
+"Pak," kata Bima cepat, "malam ini, saat kebakaran terjadi, kotak ini harus dipindah. Bukan diselamatkan ke luar begitu saja, orang akan melihatnya, dan Darmawan akan tahu. Kotak ini harus disembunyikan di tempat yang tidak terbakar, yang masih ada dua puluh delapan tahun lagi, supaya keluarga kita bisa menemukannya di masa saya."
 
 "Kau sudah punya tempatnya?"
 
 "Belum pasti. Tapi saya akan menemukannya. Yang penting Bapak janji: apa pun yang terjadi malam ini, kotak ini yang utama. Bukan barang dagangan. Bukan uang di laci. Kotak ini."
 
-Wirya mengangguk pelan. Lalu ia merogoh saku rompinya — dan menggeleng. Ia menepuk-nepuk seluruh sakunya, membuka laci kecil di dinding gudang, menggeser tumpukan faktur. Wajahnya berubah tegang.
+Wirya mengangguk pelan. Lalu ia merogoh saku rompinya, dan menggeleng. Ia menepuk-nepuk seluruh sakunya, membuka laci kecil di dinding gudang, menggeser tumpukan faktur. Wajahnya berubah tegang.
 
 "Ada apa, Pak?"
 

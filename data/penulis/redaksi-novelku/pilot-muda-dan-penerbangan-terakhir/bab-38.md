@@ -1,4 +1,4 @@
-# Bab 38 — Dua Puluh Tahun Menjaga Kampung
+# Bab 38: Dua Puluh Tahun Menjaga Kampung
 
 Mereka duduk di balai kampung yang terbuka, dikelilingi warga yang menolak pulang sebelum mendengar perintah Bapa Danu. Sambil Mama Yosepha membagikan ubi bakar dan air panas, Danu Pradana bercerita. Suaranya pelan, tetapi setiap kata jatuh jelas, seperti laporan penerbangan yang disampaikan setelah dua puluh tahun tertunda.
 

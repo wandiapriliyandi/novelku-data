@@ -1,6 +1,6 @@
-# Bab 18 — Saksi dari Kantin
+# Bab 18: Saksi dari Kantin
 
-Bu Painem sudah berjualan di kantin Arunika selama sembilan belas tahun, lebih lama daripada masa kerja sebagian besar guru, dan ia punya satu prinsip yang ia ucapkan kepada siapa pun yang mau mendengar: "Saya tidak ikut campur urusan sekolah. Saya cuma jualan. Tapi mata saya tidak jualan — mata saya melihat."
+Bu Painem sudah berjualan di kantin Arunika selama sembilan belas tahun, lebih lama daripada masa kerja sebagian besar guru, dan ia punya satu prinsip yang ia ucapkan kepada siapa pun yang mau mendengar: "Saya tidak ikut campur urusan sekolah. Saya cuma jualan. Tapi mata saya tidak jualan, mata saya melihat."
 
 Malam sebelum penilaian akreditasi dimulai, Kirana dan Raka datang ke rumah Bu Painem di kampung belakang sekolah, diantar Pak Bimo, membawa sekotak oleh-oleh dan keberanian yang sudah mereka kumpulkan berbulan-bulan.
 
@@ -10,13 +10,13 @@ Malam itu, dua tahun lalu, Bu Painem menginap di kantin karena besoknya ada acar
 
 "Itu Pak Harta?" tanya Raka.
 
-"Saya tidak akan menyebut nama orang yang tidak bisa saya buktikan," kata Bu Painem tegas. "Tapi orang itu menjatuhkan sesuatu di dekat tempat sampah kantin. Saya pungut besok paginya. Saya simpan, karena waktu itu sekolah ribut soal kunci laboratorium yang hilang, dan benda ini—" ia bangkit, membuka lemari dapurnya, dan mengeluarkan kotak kaleng biskuit tua, "—benda ini persis seperti yang dicari-cari."
+"Saya tidak akan menyebut nama orang yang tidak bisa saya buktikan," kata Bu Painem tegas. "Tapi orang itu menjatuhkan sesuatu di dekat tempat sampah kantin. Saya pungut besok paginya. Saya simpan, karena waktu itu sekolah ribut soal kunci laboratorium yang hilang, dan benda ini…" ia bangkit, membuka lemari dapurnya, dan mengeluarkan kotak kaleng biskuit tua, "…benda ini persis seperti yang dicari-cari."
 
 Di dalam kaleng biskuit, terbungkus kain lap bersih, ada sebuah gantungan kunci kuningan berbentuk angka tujuh, dengan anak kunci kecil yang berkarat di satu sisinya.
 
 "Gantungan kunci laboratorium," bisik Kirana. "Yang di berita acara tertulis hilang. Yang dipakai untuk menuduh Dimas masuk laboratorium dan memecahkan kaca."
 
-"Dimas dituduh membuka lab dengan kunci ini," kata Bu Painem. "Padahal kunci ini jatuh di dekat kantin, di jam yang sama ketika ia katanya sedang di dalam lab. Kantin dan lab itu berseberangan lapangan, Nak. Anak itu tidak bisa berada di dua tempat — sama seperti ia tidak bisa mencuri kas sambil duduk konseling."
+"Dimas dituduh membuka lab dengan kunci ini," kata Bu Painem. "Padahal kunci ini jatuh di dekat kantin, di jam yang sama ketika ia katanya sedang di dalam lab. Kantin dan lab itu berseberangan lapangan, Nak. Anak itu tidak bisa berada di dua tempat, sama seperti ia tidak bisa mencuri kas sambil duduk konseling."
 
 Bu Painem menutup kaleng itu dan mendorongnya ke tengah meja, tetapi tidak melepaskan tangannya.
 

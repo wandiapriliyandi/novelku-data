@@ -1,4 +1,4 @@
-# Bab 2 — Ide dari Drum Bekas
+# Bab 2: Ide dari Drum Bekas
 
 Gudang belakang sekolah berbau debu, minyak, dan kayu lapuk. Di antara tumpukan kursi rusak dan drum bekas yang berkarat di sudut, Fajar membuka buku tulis bersampul cokelatnya di atas meja panjang, lalu menggambar dengan pensil yang sudah pendek.
 
@@ -24,9 +24,9 @@ Dimas sudah jongkok di dekat drum bekas, mengetuk-ngetuk dindingnya dengan buku 
 
 "Raka ketua," kata Fajar. "Tangannya paling terampil di sini. Drum ini dia yang potong dan rakit. Aku menggambar rancangan dan menghitung. Kita berlima, tidak kurang, tidak lebih."
 
-Pembagian tugas itu ditulis Putri dengan huruf tegak bersambung di halaman pertama buku birunya: Raka — perakitan. Bila — makalah dan juru bicara. Dimas — sensor dan data elektronik. Putri — uji kualitas air dan pencatatan. Fajar — perancang.
+Pembagian tugas itu ditulis Putri dengan huruf tegak bersambung di halaman pertama buku birunya: Raka, perakitan. Bila, makalah dan juru bicara. Dimas, sensor dan data elektronik. Putri, uji kualitas air dan pencatatan. Fajar, perancang.
 
-Sore itu juga mereka mulai. Raka menggergaji drum dengan gergaji pinjaman dari petugas sekolah, keringatnya menetes ke lantai gudang. Bau laut seperti ikut masuk dari celah dinding — atau mungkin dari ingatan Raka sendiri tentang dermaga dekat rumahnya, tentang ibunya yang mengangkat jeriken biru setiap pagi, tentang tetangga yang menghitung uang receh untuk satu jeriken air bersih.
+Sore itu juga mereka mulai. Raka menggergaji drum dengan gergaji pinjaman dari petugas sekolah, keringatnya menetes ke lantai gudang. Bau laut seperti ikut masuk dari celah dinding, atau mungkin dari ingatan Raka sendiri tentang dermaga dekat rumahnya, tentang ibunya yang mengangkat jeriken biru setiap pagi, tentang tetangga yang menghitung uang receh untuk satu jeriken air bersih.
 
 "Kalau alat ini jadi," kata Raka sambil mengelap dahi, "orang kampung tidak perlu antre lagi."
 

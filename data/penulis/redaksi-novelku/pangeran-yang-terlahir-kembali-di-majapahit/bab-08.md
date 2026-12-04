@@ -1,4 +1,4 @@
-# Bab 8 — Tanda Hitam di Pergelangan
+# Bab 8: Tanda Hitam di Pergelangan
 
 Arka tidak pulang ke padepokannya setelah mendengar kabar itu.
 
@@ -30,7 +30,7 @@ Ketika pemuda itu mengangkat sebuah cawan basah dan memutar pergelangan tanganny
 
 Di pergelangan tangan pemuda itu, tepat di atas nadi, ada noda hitam kecil.
 
-Kecil, gelap, tidak wajar — bukan kotoran dapur, bukan jelaga, melainkan noda yang meresap di kulit seperti tinta yang tumpah ke dalam air. Persis seperti noda yang sekilas ia lihat di pergelangan penyaji pada malam kematiannya. Persis seperti tanda khas upas lirih yang dijelaskan Sekar: racun lambat itu meninggalkan bekas pada orang yang sering menyentuhnya tanpa pelindung.
+Kecil, gelap, tidak wajar, bukan kotoran dapur, bukan jelaga, melainkan noda yang meresap di kulit seperti tinta yang tumpah ke dalam air. Persis seperti noda yang sekilas ia lihat di pergelangan penyaji pada malam kematiannya. Persis seperti tanda khas upas lirih yang dijelaskan Sekar: racun lambat itu meninggalkan bekas pada orang yang sering menyentuhnya tanpa pelindung.
 
 Sekar mencengkeram lengan baju Arka. Ia juga melihatnya. Wajahnya pucat.
 
@@ -48,4 +48,4 @@ Namun halaman kecil di dekat sumur itu kosong.
 
 Tidak ada penyaji muda. Tidak ada siapa pun. Hanya ember yang masih bergoyang pelan, seolah baru saja tersenggol orang yang berlari.
 
-Dan di tanah basah dekat sumur dapur, tergeletak sebuah sandal putus — sandal milik penyaji itu, talinya robek seperti ditarik paksa. Penyaji muda dengan tanda hitam di pergelangannya itu telah menghilang sebelum sempat ditanya sepatah kata pun.
+Dan di tanah basah dekat sumur dapur, tergeletak sebuah sandal putus, sandal milik penyaji itu, talinya robek seperti ditarik paksa. Penyaji muda dengan tanda hitam di pergelangannya itu telah menghilang sebelum sempat ditanya sepatah kata pun.

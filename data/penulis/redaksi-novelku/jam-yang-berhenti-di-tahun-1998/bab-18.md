@@ -1,8 +1,8 @@
-# Bab 18 — Jam Hampir Dirampas
+# Bab 18: Jam Hampir Dirampas
 
 Telepon semalam itu menghantui Bima sepanjang kunjungan berikutnya.
 
-"Nanti malam. Jam seperti biasa, setelah toko tutup." Kalimat Darmawan muda terngiang terus — dan karena setiap kunjungan selalu tiba di hari yang sama, pukul tujuh pagi, "nanti malam" itu selalu berarti malam ini. Malam kebakaran. Malam yang berakhir pukul 23.47.
+"Nanti malam. Jam seperti biasa, setelah toko tutup." Kalimat Darmawan muda terngiang terus, dan karena setiap kunjungan selalu tiba di hari yang sama, pukul tujuh pagi, "nanti malam" itu selalu berarti malam ini. Malam kebakaran. Malam yang berakhir pukul 23.47.
 
 Pagi ini Bima bertekad mengawasi Darmawan lebih dekat dari sebelumnya. Kesalahan fatalnya: ia terlalu dekat.
 
@@ -18,7 +18,7 @@ Sekitar pukul sepuluh, ketika toko sedang ramai-ramainya, Bima kepergok keluar d
 
 "Lihat-lihat." Darmawan mengangguk pelan. Lalu, tanpa mengubah nada bicaranya sedikit pun, ia berkata, "Tasmu. Boleh saya lihat? Kemarin ada barang kecil yang hilang dari gudang. Semua orang saya periksa. Kamu tidak keberatan, kan? Demi keadilan."
 
-Itu jebakan yang sempurna. Menolak berarti mengaku. Bima merasakan darahnya surut dari wajah. Di dalam tas selempangnya, di saku paling dalam, ada jam saku kuningan itu — benda yang tidak boleh dilihat siapa pun di tahun ini, apalagi oleh orang ini. Tanpa jam di tangannya pada pukul 23.47 nanti… Bima tidak berani membayangkan apa artinya.
+Itu jebakan yang sempurna. Menolak berarti mengaku. Bima merasakan darahnya surut dari wajah. Di dalam tas selempangnya, di saku paling dalam, ada jam saku kuningan itu, benda yang tidak boleh dilihat siapa pun di tahun ini, apalagi oleh orang ini. Tanpa jam di tangannya pada pukul 23.47 nanti… Bima tidak berani membayangkan apa artinya.
 
 "Tentu, Pak," katanya dengan suara yang ia paksa agar tetap datar. "Silakan."
 
@@ -26,7 +26,7 @@ Darmawan mengambil tas itu, membukanya di atas meja gudang. Buku catatan. Pulpen
 
 Jari Darmawan menyentuh sesuatu yang keras dan bulat.
 
-"Ada apa ini—"
+"Ada apa ini…"
 
 "Darmawan."
 
@@ -40,16 +40,16 @@ Wirya tidak menjawab. Ia hanya menatap sampai Darmawan menutup tas Bima, menyera
 
 "Terima kasih, Pak," kata Bima lirih. Jantungnya masih berdegup keras.
 
-Wirya meliriknya sekilas — tatapan yang sama seperti hari pertama: seperti mengenali seseorang. "Hati-hati dengan barang bawaanmu, Nak," katanya singkat, lalu pergi.
+Wirya meliriknya sekilas, tatapan yang sama seperti hari pertama: seperti mengenali seseorang. "Hati-hati dengan barang bawaanmu, Nak," katanya singkat, lalu pergi.
 
-Sepanjang sisa hari itu, Bima merasakan tatapan Darmawan mengikutinya dari jauh — tidak menusuk, hanya hadir, seperti bayangan yang tidak mau pergi. Setiap kali Bima menoleh, pria itu sedang sibuk dengan pekerjaannya, tersenyum pada pelanggan, mencatat dengan rapi. Tetapi Bima kini tahu: kecurigaan itu tidak akan hilang. Darmawan sudah menandainya.
+Sepanjang sisa hari itu, Bima merasakan tatapan Darmawan mengikutinya dari jauh, tidak menusuk, hanya hadir, seperti bayangan yang tidak mau pergi. Setiap kali Bima menoleh, pria itu sedang sibuk dengan pekerjaannya, tersenyum pada pelanggan, mencatat dengan rapi. Tetapi Bima kini tahu: kecurigaan itu tidak akan hilang. Darmawan sudah menandainya.
 
 Malam harinya, menjelang pukul 23.47, Bima duduk sendirian di teras samping toko yang sudah tutup, menggenggam jam itu erat-erat, menunggu tarikan pulang yang sudah ia kenal. Tangannya masih gemetar karena kejadian tadi. Andai Wirya terlambat sepuluh detik saja…
 
-Gemetar di tangannya membuat genggamannya mengendur sesaat — dan tutup belakang jam itu, yang selama ini rapat, tiba-tiba terkuak sedikit.
+Gemetar di tangannya membuat genggamannya mengendur sesaat, dan tutup belakang jam itu, yang selama ini rapat, tiba-tiba terkuak sedikit.
 
 Klik.
 
 Di celah sempit itu, di dalam kegelapan badan jam, ada sesuatu yang berkilau tertimpa cahaya lampu teras. Kecil. Logam. Bukan bagian mesin jam yang ia kenal.
 
-Bima mendekatkan jam itu ke wajahnya, jantungnya berpacu — tetapi tepat pada detik itu jarum mencapai 23.47, dunia berputar hebat, dan Bima terlempar pulang sebelum sempat melihatnya dengan jelas.
+Bima mendekatkan jam itu ke wajahnya, jantungnya berpacu, tetapi tepat pada detik itu jarum mencapai 23.47, dunia berputar hebat, dan Bima terlempar pulang sebelum sempat melihatnya dengan jelas.

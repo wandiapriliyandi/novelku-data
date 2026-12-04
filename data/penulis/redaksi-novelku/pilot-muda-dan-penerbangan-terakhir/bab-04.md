@@ -1,4 +1,4 @@
-# Bab 4 — Logbook Bersampul Kulit
+# Bab 4: Logbook Bersampul Kulit
 
 Sore itu Sinta mengajak Raka ke rumah kecilnya tidak jauh dari hanggar, rumah yang dulu ditempati ayahnya. Di ruang tengah yang sederhana, ia membuka lemari kayu dan mengeluarkan sebuah buku tebal bersampul kulit cokelat yang sudutnya sudah aus.
 

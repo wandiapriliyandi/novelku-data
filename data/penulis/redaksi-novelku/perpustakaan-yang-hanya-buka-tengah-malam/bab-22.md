@@ -1,4 +1,4 @@
-# Bab 22 — Halaman yang Kembali
+# Bab 22: Halaman yang Kembali
 
 Pak Danu membawa buku agenda itu malam berikutnya.
 
@@ -16,11 +16,11 @@ Pak Danu mundur selangkah. Wajahnya pucat.
 
 "Aku tahu. Aku tidak akan masuk." Ia membuka agenda itu dengan tangan gemetar, menyelusuri halaman-halaman berisi tulisan tangan yang makin lama makin jarang, sampai ke bagian tengah, tempat selembar kertas berbeda terselip rapi.
 
-Kertas itu lebih tipis dari kertas agenda. Tepi kirinya tidak rata — bekas robekan. Di permukaannya, tulisan samar bergerak-gerak pelan seperti permukaan air, ciri semua halaman dari Perpustakaan Malam.
+Kertas itu lebih tipis dari kertas agenda. Tepi kirinya tidak rata, bekas robekan. Di permukaannya, tulisan samar bergerak-gerak pelan seperti permukaan air, ciri semua halaman dari Perpustakaan Malam.
 
 Pak Danu mengulurkannya.
 
-"Satu syaratku, Saka," katanya. "Bukan syarat untuk halaman ini — halaman ini memang milikmu, ambil saja. Syaratku untukku sendiri: pada malam terakhir nanti, malam pembongkaran itu, izinkan aku ikut berjaga sampai akhir. Di lorong. Sampai Laras keluar, atau... sampai semuanya selesai. Aku berhutang untuk hadir sampai selesai kali ini. Dulu aku keluar lebih dulu. Kali ini tidak."
+"Satu syaratku, Saka," katanya. "Bukan syarat untuk halaman ini, halaman ini memang milikmu, ambil saja. Syaratku untukku sendiri: pada malam terakhir nanti, malam pembongkaran itu, izinkan aku ikut berjaga sampai akhir. Di lorong. Sampai Laras keluar, atau... sampai semuanya selesai. Aku berhutang untuk hadir sampai selesai kali ini. Dulu aku keluar lebih dulu. Kali ini tidak."
 
 Saka menerima halaman itu dengan dua tangan. Kertasnya hangat, aneh sekali, seperti baru saja dipegang seseorang yang hidup.
 
@@ -32,11 +32,11 @@ Saka meletakkan halaman yang kembali itu di atas sela tersebut.
 
 Halaman itu bergerak sendiri.
 
-Tidak dramatis, tidak meledak. Kertas tipis itu bergeser setengah senti, lalu setengah senti lagi, sampai tepi robekannya bertemu persis dengan tepi robekan di buku — dan menyatu, serat demi serat, seperti kulit yang menutup. Bunyinya sangat halus, seperti desah lega.
+Tidak dramatis, tidak meledak. Kertas tipis itu bergeser setengah senti, lalu setengah senti lagi, sampai tepi robekannya bertemu persis dengan tepi robekan di buku, dan menyatu, serat demi serat, seperti kulit yang menutup. Bunyinya sangat halus, seperti desah lega.
 
 Buku itu kini utuh.
 
-Dan buku itu berubah. Saka merasakannya lewat meja: buku itu menjadi lebih berat dari sebelumnya, jauh lebih berat dari buku setebal itu seharusnya. Lalu, dari sampulnya yang polos, terdengar sesuatu yang membuat Galih — yang malam itu ikut masuk sebagai tamu — mundur setengah langkah.
+Dan buku itu berubah. Saka merasakannya lewat meja: buku itu menjadi lebih berat dari sebelumnya, jauh lebih berat dari buku setebal itu seharusnya. Lalu, dari sampulnya yang polos, terdengar sesuatu yang membuat Galih, yang malam itu ikut masuk sebagai tamu, mundur setengah langkah.
 
 Denyut.
 
@@ -50,7 +50,7 @@ Saka meletakkan telapak tangannya di sampul buku. Denyut itu menjalar ke ujung j
 
 "Kita bisa lanjut membaca malam ini?" tanya Saka.
 
-"Bisa," kata Laras. "Bab ingatan ketiga sudah menunggu. Tapi tidak malam ini. Buku yang baru utuh butuh satu malam untuk menyatu. Dan kamu—" ia menatap Saka, "—butuh satu malam untuk berani lagi."
+"Bisa," kata Laras. "Bab ingatan ketiga sudah menunggu. Tapi tidak malam ini. Buku yang baru utuh butuh satu malam untuk menyatu. Dan kamu…" ia menatap Saka, "…butuh satu malam untuk berani lagi."
 
 Saka mengangguk. Ia menatap buku itu lama, bersyukur sekaligus takut pada apa yang akan ditunjukkan bab-bab berikutnya.
 
@@ -62,6 +62,6 @@ Untuk pertama kalinya dalam semua malam yang Saka kenal, penjaga yang selalu ten
 
 "Laras?" Saka panik. "Kenapa? Bukunya sudah utuh. Ini kabar baik, kan?"
 
-Laras menggeleng pelan, tapi ia tersenyum di tengah air matanya — senyum yang membuat dada Saka sesak tanpa ia tahu sebabnya.
+Laras menggeleng pelan, tapi ia tersenyum di tengah air matanya, senyum yang membuat dada Saka sesak tanpa ia tahu sebabnya.
 
 "Kalau buku ini selesai kubaca denganmu," katanya, suaranya pecah, "semua yang kutahan lima tahun akan bergerak lagi."

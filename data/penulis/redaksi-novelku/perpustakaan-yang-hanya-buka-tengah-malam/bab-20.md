@@ -1,4 +1,4 @@
-# Bab 20 — Pak Danu Tahu
+# Bab 20: Pak Danu Tahu
 
 Saka mulai memperhatikan semua orang sejak pagi.
 
@@ -6,7 +6,7 @@ Di kantin, ia memperhatikan Pak Danu yang menegur siswa karena seragam tidak rap
 
 Tapi malam harinya, Saka teringat satu hal kecil.
 
-Pak Danu selalu ada di lorong pukul 00.00 lebih. Bukan kadang-kadang. Selalu. Dan setiap kali Saka terbangun oleh suara halaman dibalik, Pak Danu selalu kebetulan sedang berpatroli di dekat gedung lama — lalu pergi begitu saja, seolah tidak melihat apa-apa.
+Pak Danu selalu ada di lorong pukul 00.00 lebih. Bukan kadang-kadang. Selalu. Dan setiap kali Saka terbangun oleh suara halaman dibalik, Pak Danu selalu kebetulan sedang berpatroli di dekat gedung lama, lalu pergi begitu saja, seolah tidak melihat apa-apa.
 
 Orang yang tidak bisa melihat pintu akan lewat begitu saja. Tapi orang yang tahu pintu itu ada, dan berpura-pura tidak melihatnya, akan lewat dengan cara yang persis sama.
 
@@ -34,7 +34,7 @@ Lorong itu sunyi sekali.
 
 Pak Danu berhenti berjalan.
 
-Saka menelan ludah, lalu memainkan kartu terakhirnya — detail yang hanya diketahui orang yang pernah masuk.
+Saka menelan ludah, lalu memainkan kartu terakhirnya, detail yang hanya diketahui orang yang pernah masuk.
 
 "Daftar Terlambat di meja penjaga bertambah satu nama bulan ini, Pak. Dan ingatan titipan yang tidak diambil sebelum pukul tiga akan jadi milik rak. Bapak tahu itu, kan? Bapak tahu karena Bapak pernah menitipkan."
 
@@ -44,7 +44,7 @@ Senter Pak Danu turun perlahan, cahayanya kini menyorot lantai.
 
 "Saya bicara tentang perpustakaan yang hanya buka tengah malam," kata Saka. Suaranya bergetar, tapi ia tidak mundur. "Yang pintunya muncul di dinding ini. Yang penjaganya memakai seragam model lama."
 
-Pak Danu diam sangat lama. Lalu, untuk pertama kali sejak Saka mengenalnya, guru galak itu terlihat lelah — lelah seperti orang yang sudah lima tahun tidak tidur dengan benar.
+Pak Danu diam sangat lama. Lalu, untuk pertama kali sejak Saka mengenalnya, guru galak itu terlihat lelah, lelah seperti orang yang sudah lima tahun tidak tidur dengan benar.
 
 "Siapa yang mengizinkanmu masuk?" tanyanya pelan.
 
@@ -58,7 +58,7 @@ Ia mematikan senternya. Dalam cahaya redup lorong, wajahnya tampak jauh lebih tu
 
 "Lalu untuk apa, Pak?"
 
-"Untuk berjaga." Pak Danu menatap dinding polos di ujung lorong — dinding yang sebentar lagi akan menjadi pintu. "Supaya tidak ada siswa lain yang tersesat masuk seperti kamu. Seperti... anak-anak sebelum kamu. Aku berdiri di antara lorong ini dan anak-anak asrama. Kalau ada yang terbangun dan berjalan ke sini, aku pulangkan sebelum pukul dua belas lewat terlalu jauh. Kalau sudah masuk... aku hanya bisa menunggu di luar, berharap dia keluar sebelum pukul tiga."
+"Untuk berjaga." Pak Danu menatap dinding polos di ujung lorong, dinding yang sebentar lagi akan menjadi pintu. "Supaya tidak ada siswa lain yang tersesat masuk seperti kamu. Seperti... anak-anak sebelum kamu. Aku berdiri di antara lorong ini dan anak-anak asrama. Kalau ada yang terbangun dan berjalan ke sini, aku pulangkan sebelum pukul dua belas lewat terlalu jauh. Kalau sudah masuk... aku hanya bisa menunggu di luar, berharap dia keluar sebelum pukul tiga."
 
 Saka teringat semua teguran galak itu. Semua patroli tengah malam itu. Ternyata selama ini bukan peraturan yang dijaga Pak Danu.
 
@@ -76,6 +76,6 @@ Saka tahu ia sudah menemukan orangnya.
 
 "Bapak yang merobek halaman buku saya."
 
-Lorong itu hening. Dari kejauhan terdengar dengung lampu asrama. Pak Danu memejamkan mata sesaat, dan ketika membukanya lagi, tidak ada lagi guru piket di sana — hanya seorang laki-laki yang sudah terlalu lama menyimpan sesuatu sendirian.
+Lorong itu hening. Dari kejauhan terdengar dengung lampu asrama. Pak Danu memejamkan mata sesaat, dan ketika membukanya lagi, tidak ada lagi guru piket di sana, hanya seorang laki-laki yang sudah terlalu lama menyimpan sesuatu sendirian.
 
 "Kalau kamu mau menyalahkanku soal Laras, Nak," katanya pelan, "kamu tidak salah-salah amat."

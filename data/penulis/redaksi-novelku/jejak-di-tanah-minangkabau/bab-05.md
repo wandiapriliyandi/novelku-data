@@ -1,4 +1,4 @@
-# Bab 5 — Amplop Tebal untuk Mamak
+# Bab 5: Amplop Tebal untuk Mamak
 
 Raka menunggu Mamak Syafril sepanjang pagi berikutnya dengan cara yang tidak tenang: membersihkan halaman, menyapu beranda, dan setiap ada suara motor lewat, ia menoleh ke pagar.
 

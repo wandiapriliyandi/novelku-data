@@ -1,4 +1,4 @@
-# Bab 29 — Penerbangan Ditunda Badai
+# Bab 29: Penerbangan Ditunda Badai
 
 Raka menolak kesepakatan diam Bram di ruang menara, di hadapan semua orang. Ia tidak berteriak dan tidak menggebrak meja. Ia hanya mengatakan bahwa keberadaan ayahnya bukan barang dagangan, dan kebenaran tidak bisa dibeli dengan pelunasan utang. Bram tersenyum tipis, berdiri, dan pergi tanpa mengucapkan ancaman satu kata pun. Justru ketenangan itulah yang membuat Bara berbisik, "Orang seperti dia tidak perlu mengancam dengan suara keras."
 

@@ -1,4 +1,4 @@
-# Bab 8 — Kiai yang Tidak Pernah Menuduh
+# Bab 8: Kiai yang Tidak Pernah Menuduh
 
 Larangan Ustaz Hamzah ternyata tidak membuat rasa penasaran Fajar padam. Larangan itu justru seperti siraman minyak pada api kecil: ia tidak berani melanggar lagi, tetapi pikirannya berputar terus setiap malam.
 
@@ -16,13 +16,13 @@ Fajar duduk bersila, menahan napas.
 
 Ustaz Hamzah mengangguk. "Tiga puluh juz, ditulis sendiri selama bertahun-tahun, malam demi malam, di sela-sela mengajar. Di pinggir halamannya ada catatan-catatan beliau: untuk siapa ayat ini dibaca, doa untuk santri-santri, tanggal selesai setiap juz. Mushaf itu bukan sekadar kitab. Itu separuh umur beliau."
 
-Fajar teringat kolom keterangan di buku induk: *dipercaya memegang mushaf tulisan tangan Kiai.* Ternyata catatan kecil itu bukan sekadar keterangan administrasi — itu tanda kepercayaan tertinggi yang bisa diberikan seorang kiai kepada santrinya.
+Fajar teringat kolom keterangan di buku induk: *dipercaya memegang mushaf tulisan tangan Kiai.* Ternyata catatan kecil itu bukan sekadar keterangan administrasi, itu tanda kepercayaan tertinggi yang bisa diberikan seorang kiai kepada santrinya.
 
-"Yang dipercaya memegangnya adalah Ahmad Syauqi. Ia bukan santri biasa. Sejak remaja ia jadi khadim — pelayan pribadi Kiai — menyiapkan kitab, menemani tamu, dan setiap malam haul, Syauqi yang membawakan mushaf itu untuk dibaca bergantian oleh para santri. Kamar 7 diberikan kepadanya supaya dekat dengan tempat mushaf disimpan."
+"Yang dipercaya memegangnya adalah Ahmad Syauqi. Ia bukan santri biasa. Sejak remaja ia jadi khadim, pelayan pribadi Kiai, menyiapkan kitab, menemani tamu, dan setiap malam haul, Syauqi yang membawakan mushaf itu untuk dibaca bergantian oleh para santri. Kamar 7 diberikan kepadanya supaya dekat dengan tempat mushaf disimpan."
 
 "Terus kenapa, Ustaz?" suara Fajar nyaris berbisik. "Kenapa dia dikeluarkan?"
 
-Ustaz Hamzah memandang halaman masjid yang mulai sepi. "Tahun 2000, Kiai Abdul Ghoni wafat. Pesantren berduka berbulan-bulan. Dan tidak lama sesudah itu, tersebar kabar bahwa uang kas pesantren hilang, dan jari orang-orang menunjuk ke satu nama: Syauqi. Alasannya sederhana dan kejam — ia orang terdekat Kiai, ia yang keluar masuk ndalem, ia yang tahu di mana apa disimpan."
+Ustaz Hamzah memandang halaman masjid yang mulai sepi. "Tahun 2000, Kiai Abdul Ghoni wafat. Pesantren berduka berbulan-bulan. Dan tidak lama sesudah itu, tersebar kabar bahwa uang kas pesantren hilang, dan jari orang-orang menunjuk ke satu nama: Syauqi. Alasannya sederhana dan kejam, ia orang terdekat Kiai, ia yang keluar masuk ndalem, ia yang tahu di mana apa disimpan."
 
 Dimas, yang menyapu makin dekat, sampai berhenti bergerak.
 

@@ -1,4 +1,4 @@
-# Bab 18 — Bab Ingatan Kedua: Suara dari Rak
+# Bab 18: Bab Ingatan Kedua: Suara dari Rak
 
 Malam berikutnya, Saka duduk lagi di kursi baca ruang terdalam.
 
@@ -8,7 +8,7 @@ Buku namanya terbuka di halaman yang tadi malam tertutup baginya. Laras duduk di
 
 Saka mengangguk.
 
-Halaman kedua tidak membawanya ke rumah dinas. Halaman itu membawanya langsung ke lorong gedung lama pada malam hari — dan kali ini Saka-kecil tidak sedang mengintip dari jendela.
+Halaman kedua tidak membawanya ke rumah dinas. Halaman itu membawanya langsung ke lorong gedung lama pada malam hari, dan kali ini Saka-kecil tidak sedang mengintip dari jendela.
 
 Ia sedang menyelinap.
 
@@ -20,7 +20,7 @@ Siang hari, dinding itu polos. Malam ini, plakat kuningannya berkilat, dan dari 
 
 Saka-kecil mendorong pintu.
 
-Perpustakaan Malam di dalam ingatan berusia lima tahun lalu tampak hampir sama — rak yang sama, lampu yang sama, bau kertas dan kayu yang sama — tetapi terasa lebih hidup. Ada vas kecil berisi bunga kertas di meja penjaga. Ada bantal tambahan di kursi baca. Di dekat rak anak, karpetnya belum pudar.
+Perpustakaan Malam di dalam ingatan berusia lima tahun lalu tampak hampir sama, rak yang sama, lampu yang sama, bau kertas dan kayu yang sama, tetapi terasa lebih hidup. Ada vas kecil berisi bunga kertas di meja penjaga. Ada bantal tambahan di kursi baca. Di dekat rak anak, karpetnya belum pudar.
 
 Dan di balik meja penjaga, Laras yang berusia delapan belas tahun mengangkat wajah dari bukunya.
 
@@ -36,7 +36,7 @@ Dan di balik meja penjaga, Laras yang berusia delapan belas tahun mengangkat waj
 
 Saka-kecil cemberut. "Kak Laras membacakan cerita untuk rak-rak itu. Aku dengar dari jendela. Rak tidak punya telinga. Aku punya."
 
-Untuk pertama kalinya sejak Saka mengenal Laras yang sekarang, Laras dalam ingatan itu tertawa — tawa sungguhan, pendek, terkejut, dan sama sekali tidak seperti penjaga yang selalu tenang. Ia menutup bukunya, berjalan ke rak anak, dan mengambil sebuah buku cerita bergambar tentang penjaga mercusuar.
+Untuk pertama kalinya sejak Saka mengenal Laras yang sekarang, Laras dalam ingatan itu tertawa, tawa sungguhan, pendek, terkejut, dan sama sekali tidak seperti penjaga yang selalu tenang. Ia menutup bukunya, berjalan ke rak anak, dan mengambil sebuah buku cerita bergambar tentang penjaga mercusuar.
 
 "Duduk. Satu cerita. Setelah itu pulang lewat pintu, bukan lewat jendela pikiranmu yang aneh-aneh itu."
 
@@ -50,7 +50,7 @@ Itu bukan rasa aman karena tidak ada bahaya. Gedung lama tetap gelap. Jam malam 
 
 Saka dewasa merasakan pipinya basah di dalam ingatan. Di kursi baca, di dunia sekarang, mungkin ia juga menangis. Ia tidak tahu. Yang ia tahu, potongan hidup ini pernah menjadi miliknya setiap malam, dan ia kehilangannya selama lima tahun tanpa tahu apa yang hilang.
 
-Lalu ingatan membawa malam yang lain — malam yang lebih dekat ke kebakaran. Bau kabel panas tercium samar dari arah gudang. Laras membacakan cerita dengan suara lebih pelan dari biasanya. Di tengah cerita, ia berhenti dan menatap pintu, seperti mendengar sesuatu yang tidak didengar Saka-kecil.
+Lalu ingatan membawa malam yang lain, malam yang lebih dekat ke kebakaran. Bau kabel panas tercium samar dari arah gudang. Laras membacakan cerita dengan suara lebih pelan dari biasanya. Di tengah cerita, ia berhenti dan menatap pintu, seperti mendengar sesuatu yang tidak didengar Saka-kecil.
 
 "Kak?" tanya Saka-kecil.
 
@@ -58,7 +58,7 @@ Laras tersenyum dan melanjutkan membaca. Namun tangannya, yang memegang halaman,
 
 Cerita malam itu tentang seorang penjaga pintu yang harus memilih siapa yang boleh lewat. Saka-kecil mengantuk. Ia bersandar pada lengan kursi. Suara Laras menjadi jauh dan dekat bergantian.
 
-"Kata penjaga itu," baca Laras, "pintu tidak dijaga supaya tidak ada yang masuk. Pintu dijaga supaya yang pulang tidak—"
+"Kata penjaga itu," baca Laras, "pintu tidak dijaga supaya tidak ada yang masuk. Pintu dijaga supaya yang pulang tidak…"
 
 Ingatan berhenti.
 
@@ -70,6 +70,6 @@ Saka menatap bukunya sendiri yang terbuka di hadapannya.
 
 Bab ingatan kedua berakhir di tengah kalimat. Ia membalik halaman dengan hati-hati, berharap menemukan sambungannya.
 
-Halaman berikutnya kosong. Benar-benar kosong — putih, bersih, tanpa satu huruf pun.
+Halaman berikutnya kosong. Benar-benar kosong, putih, bersih, tanpa satu huruf pun.
 
 Ada halaman yang hilang dari bukunya.

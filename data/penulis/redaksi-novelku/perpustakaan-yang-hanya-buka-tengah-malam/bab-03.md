@@ -1,4 +1,4 @@
-# Bab 3 — Harga Sebuah Ingatan Kecil
+# Bab 3: Harga Sebuah Ingatan Kecil
 
 Sepanjang hari itu, Saka tidak bisa berkonsentrasi di kelas.
 
@@ -36,7 +36,7 @@ Laras mencatat sesuatu di buku besar. "Duduk di kursi baca. Buka halaman pertama
 
 Kursi baca itu terletak di sudut rak, sebuah kursi kayu dengan bantal tipis. Saka duduk, membuka buku Pak Wiryo, dan dunia berubah.
 
-Ia bukan lagi Saka. Ia adalah lelaki tua bertubuh kurus yang berdiri di dapur kantin yang masih berbau cat baru. Tangannya — tangan keriput dengan noda kunyit — mengaduk teh manis dalam panci besar. Di luar, halaman sekolah masih berupa tanah yang diratakan. Bendera merah putih pertama kali dinaikkan di tiang yang catnya belum kering. Anak-anak berseragam baru berbaris dengan wajah gugup dan bangga. Bau kapur tulis, bau tanah basah, dan rasa bangga memenuhi pagi itu: sekolah ini akhirnya dibuka, dan Pak Wiryo merasa menjadi bagian dari awal sesuatu yang besar.
+Ia bukan lagi Saka. Ia adalah lelaki tua bertubuh kurus yang berdiri di dapur kantin yang masih berbau cat baru. Tangannya, tangan keriput dengan noda kunyit, mengaduk teh manis dalam panci besar. Di luar, halaman sekolah masih berupa tanah yang diratakan. Bendera merah putih pertama kali dinaikkan di tiang yang catnya belum kering. Anak-anak berseragam baru berbaris dengan wajah gugup dan bangga. Bau kapur tulis, bau tanah basah, dan rasa bangga memenuhi pagi itu: sekolah ini akhirnya dibuka, dan Pak Wiryo merasa menjadi bagian dari awal sesuatu yang besar.
 
 Saka merasakan semua itu dari dalam, lengkap dengan degup jantung lelaki tua itu.
 
@@ -48,13 +48,13 @@ Lalu ia berkedip dan sudah kembali di kursi baca. Buku tertutup di pangkuannya. 
 
 Saka berpikir. Nasi goreng. Ya, nasi goreng dengan telur ceplok dan kerupuk yang sedikit melempem. Ia ingat rasanya sekarang, jelas sekali, padahal sebelum membaca buku tadi ingatan itu kabur. "Kembali," katanya lega.
 
-"Itu gunanya aturan. Ingatan ditukar ingatan, tidak ada yang dirugikan." Laras menulis catatan penutup. "Pulanglah sebelum pukul tiga. Lewat dari itu, kamu akan tertidur dan terbangun di ranjangmu — dan titipan yang terlambat tidak akan pulang bersamamu."
+"Itu gunanya aturan. Ingatan ditukar ingatan, tidak ada yang dirugikan." Laras menulis catatan penutup. "Pulanglah sebelum pukul tiga. Lewat dari itu, kamu akan tertidur dan terbangun di ranjangmu, dan titipan yang terlambat tidak akan pulang bersamamu."
 
 Saka mengangguk dan keluar melewati pintu hitam tepat pukul 02.47. Lorong masih gelap. Namun sebelum ia sempat melangkah jauh, kantuk yang sangat berat menimpanya, seperti selimut tebal yang ditarik menutupi kepala.
 
 Ia terbangun di ranjang kamar 7 Asrama Cempaka. Jam weker menunjukkan 05.30. Galih masih tidur. Semuanya tampak normal, seolah ia tidak pernah pergi ke mana-mana.
 
-Siang harinya di kelas, Bu Guru membagikan foto kelas terbaru yang baru dicetak, satu untuk setiap siswa. Foto itu diambil minggu lalu di depan gedung utama. Saka menerima fotonya sambil tersenyum, lalu pikirannya melayang pada foto lain — foto keluarga lama di rumah, yang selalu ditaruh ayahnya di ruang tengah.
+Siang harinya di kelas, Bu Guru membagikan foto kelas terbaru yang baru dicetak, satu untuk setiap siswa. Foto itu diambil minggu lalu di depan gedung utama. Saka menerima fotonya sambil tersenyum, lalu pikirannya melayang pada foto lain, foto keluarga lama di rumah, yang selalu ditaruh ayahnya di ruang tengah.
 
 Di foto itu ibunya berdiri di sampingnya yang masih kecil.
 
@@ -66,4 +66,4 @@ Ia mencoba lagi, lebih keras, sampai kepalanya berdenyut. Tetap kosong, seperti 
 
 Jantungnya berdegup kencang. Rasa sarapan kemarin sudah kembali, persis seperti janji Laras. Titipan kecil itu sudah pulang.
 
-Tapi wajah ibunya belum kembali juga — dan ingatan itu seharusnya tidak pernah menjadi titipan siapa pun.
+Tapi wajah ibunya belum kembali juga, dan ingatan itu seharusnya tidak pernah menjadi titipan siapa pun.

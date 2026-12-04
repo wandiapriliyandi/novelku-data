@@ -1,6 +1,6 @@
-# Bab 3 — Tanggal Dua Puluh Lima
+# Bab 3: Tanggal Dua Puluh Lima
 
-Tanggal 25 Agustus datang lebih cepat daripada yang kubayangkan. Selama seminggu, Ayah bersikap seperti biasa: berangkat pagi, pulang sore, bercanda soal lomba di kampung. Tapi aku memperhatikan hal-hal kecil. Ia sering melamun di depan televisi yang menyala. Ia memeriksa ponsel berkali-kali. Dan pada malam 24 Agustus, aku melihatnya menyeterika kemeja terbaiknya sendiri — sesuatu yang hampir tidak pernah ia lakukan.
+Tanggal 25 Agustus datang lebih cepat daripada yang kubayangkan. Selama seminggu, Ayah bersikap seperti biasa: berangkat pagi, pulang sore, bercanda soal lomba di kampung. Tapi aku memperhatikan hal-hal kecil. Ia sering melamun di depan televisi yang menyala. Ia memeriksa ponsel berkali-kali. Dan pada malam 24 Agustus, aku melihatnya menyeterika kemeja terbaiknya sendiri, sesuatu yang hampir tidak pernah ia lakukan.
 
 Pagi tanggal 25, Ayah bilang ada pertemuan penting di sebuah kafe di daerah Ijen. "Doakan lancar," katanya sambil tersenyum. Senyum itu yang membuatku takut. Ayah terlihat berharap terlalu besar pada pertemuan ini.
 
@@ -30,7 +30,7 @@ Ayah menoleh. Pulpen di tangannya berhenti di udara, hanya beberapa senti di ata
 
 "Istri saya jatuh," kata Ayah. Ia berdiri begitu mendadak sampai kursinya bergeser. "Saya harus pulang."
 
-"Dan, kesempatan ini tidak datang dua kali—"
+"Dan, kesempatan ini tidak datang dua kali…"
 
 "Nanti saya hubungi." Ayah merenggut tasnya dan berlari keluar. Aku dan Mbah mengikutinya. Di parkiran, Ayah tidak banyak bicara. Kami pulang bertiga dengan dua motor, dan sepanjang jalan aku hanya berdoa Ibu baik-baik saja.
 
@@ -40,7 +40,7 @@ Ayah duduk lama di samping Ibu, menggenggam tangannya. Untuk sesaat aku lega. Ta
 
 Tapi malamnya, Ayah memanggilku ke teras. Wajahnya keras. "Kamu senang?" katanya. "Kamu dan Mbah mengikuti Bapak ke kafe. Kamu pikir Bapak tidak tahu? Kalau Ibu tidak jatuh, hari ini urusan Bapak selesai. Kamu sudah mempermalukan Bapak di depan teman Bapak."
 
-"Ayah, surat itu—"
+"Ayah, surat itu…"
 
 "Surat tidak memberi makan keluarga ini!" bentak Ayah. Itu pertama kalinya ia membentakku sekeras itu. "Jangan ikut campur urusan orang dewasa lagi."
 
@@ -48,4 +48,4 @@ Aku kembali ke kamar dengan mata panas. Di bawah bantal, ponselku menyimpan sesu
 
 Malam itu, dengan tangan gemetar, aku memperbesar foto halaman terakhir.
 
-Di sana, dengan huruf cetak yang dingin dan resmi, tertulis bahwa jaminan atas kontrak itu adalah rumah keluarga kami di Jalan Kawi Atas — rumah yang sedang kupijak malam ini.
+Di sana, dengan huruf cetak yang dingin dan resmi, tertulis bahwa jaminan atas kontrak itu adalah rumah keluarga kami di Jalan Kawi Atas, rumah yang sedang kupijak malam ini.

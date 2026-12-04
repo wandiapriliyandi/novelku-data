@@ -1,4 +1,4 @@
-# Bab 30 — Dua Belas Menit Terakhir
+# Bab 30: Dua Belas Menit Terakhir
 
 Bima menatap jam saku kuningan di tangannya dengan mata berair oleh asap.
 
@@ -6,7 +6,7 @@ Pukul 23.35.
 
 Dua belas menit lagi, jarum itu akan mencapai 23.47 dan ia akan pulang ke masa kini, apa pun yang sedang ia pegang, apa pun yang belum selesai. Di halaman belakang rumah warga yang berkerumun, Danu sedang menopang Marto yang masih terbatuk. Dari arah toko, warga berteriak-teriak menyiram air dengan ember berantai, tetapi semua orang di halaman itu tahu toko tidak akan selamat malam ini. Peristiwa besar itu tidak berubah. Toko Sinar Jaya tetap terbakar.
 
-Yang berubah adalah siapa yang selamat — dan bukti apa yang ikut selamat.
+Yang berubah adalah siapa yang selamat, dan bukti apa yang ikut selamat.
 
 Kotak besi itu tergeletak di tanah di samping Bima, berat dan berjelaga. Ia mencoba mengangkatnya dengan dua tangan. Terlalu besar. Aturan jam itu kejam dan sederhana: hanya benda kecil yang muat dalam genggaman tangan yang memegang jam yang bisa terbawa pulang. Kotak ini tidak akan pernah ikut ke masa kini di tangannya.
 
@@ -36,6 +36,6 @@ Bima membuka mata di kamarnya sendiri, di masa kini, terbaring dengan napas ters
 
 Lalu, dari ruang sebelah, hal pertama yang ia dengar adalah suara yang sudah bertahun-tahun hanya berupa gumaman terbata.
 
-Suara Mbah Wirya, memanggil namanya — jelas, utuh, tanpa ragu.
+Suara Mbah Wirya, memanggil namanya, jelas, utuh, tanpa ragu.
 
 "Bima."

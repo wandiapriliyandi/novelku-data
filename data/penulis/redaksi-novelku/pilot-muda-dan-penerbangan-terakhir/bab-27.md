@@ -1,4 +1,4 @@
-# Bab 27 — Telepon dari Masa Lalu
+# Bab 27: Telepon dari Masa Lalu
 
 Raka tidak menunggu pagi. Begitu melihat koordinat di balik kompas ayahnya, ia membuka peta penerbangan lama yang ia bawa dalam tas, lalu membandingkannya dengan peta digital di telepon genggamnya. Jarinya bergerak cepat, mengetikkan deretan angka itu satu per satu.
 

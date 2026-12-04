@@ -1,12 +1,12 @@
-# Bab 2 — Denyut yang Kembali
+# Bab 2: Denyut yang Kembali
 
 "Kompresi! Sari, ambil troli emergensi! Bu Lastri, adrenalin satu miligram, sekarang!"
 
-Nadia sudah naik ke pijakan brankar sebelum kalimatnya selesai, kedua tangannya menekan dada pasien tanpa nama itu dengan irama yang ia hafal di luar kepala. Satu, dua, tiga — ia menghitung dalam hati sambil berdoa dengan cara yang hanya diketahui orang-orang IGD: bukan dengan kata-kata, melainkan dengan tangan yang tidak berhenti.
+Nadia sudah naik ke pijakan brankar sebelum kalimatnya selesai, kedua tangannya menekan dada pasien tanpa nama itu dengan irama yang ia hafal di luar kepala. Satu, dua, tiga, ia menghitung dalam hati sambil berdoa dengan cara yang hanya diketahui orang-orang IGD: bukan dengan kata-kata, melainkan dengan tangan yang tidak berhenti.
 
 "Kita tidak boleh kehilangan dia," gumamnya. "Dia bahkan belum punya nama di berkas kita."
 
-Adrenalin masuk. Kompresi berlanjut. Detik-detik di ruang resusitasi selalu lebih panjang daripada detik di tempat lain. Di detik keempat puluh, monitor berbunyi kecil — satu denyut, lalu dua, lalu irama yang kacau tetapi hidup.
+Adrenalin masuk. Kompresi berlanjut. Detik-detik di ruang resusitasi selalu lebih panjang daripada detik di tempat lain. Di detik keempat puluh, monitor berbunyi kecil, satu denyut, lalu dua, lalu irama yang kacau tetapi hidup.
 
 "Denyut kembali!" seru Sari dengan mata berkaca-kaca. "Tekanan seratus per enam puluh, Dok!"
 
@@ -20,13 +20,13 @@ Langkah sepatu terdengar dari lorong. dr. Bimo Aditama muncul di pintu resusitas
 
 "Saya, Dok," jawab Nadia.
 
-"Keputusanmu memasang dua jalur dan menahan di resusitasi itu benar." Bimo menatapnya sekilas — pengakuan yang, dari dokter itu, terdengar seperti pujian besar. "Kita observasi ketat di ICU. Kalau hematomanya membesar dalam dua belas jam, saya operasi. Kalau tidak, kita tunggu dia bangun dan bertanya sendiri siapa namanya."
+"Keputusanmu memasang dua jalur dan menahan di resusitasi itu benar." Bimo menatapnya sekilas, pengakuan yang, dari dokter itu, terdengar seperti pujian besar. "Kita observasi ketat di ICU. Kalau hematomanya membesar dalam dua belas jam, saya operasi. Kalau tidak, kita tunggu dia bangun dan bertanya sendiri siapa namanya."
 
 "Dia tidak membawa identitas apa pun, Dok. Ditabrak lari."
 
-Bimo memeriksa pasien dengan teliti, dan di situlah Nadia melihat alis dokter itu berkerut — persis seperti alisnya sendiri tadi. Bimo mengangkat tangan kanan pasien, memutar pergelangannya perlahan ke cahaya.
+Bimo memeriksa pasien dengan teliti, dan di situlah Nadia melihat alis dokter itu berkerut, persis seperti alisnya sendiri tadi. Bimo mengangkat tangan kanan pasien, memutar pergelangannya perlahan ke cahaya.
 
-"Ini bukan luka kecelakaan biasa," katanya. "Lecet di buku-buku jari, kuku patah ke arah luar. Ini luka orang yang meninju atau menahan pintu, menahan sesuatu. Dan memar di dadanya—" ia menunjuk garis lurus kebiruan itu "—terlalu rapi. Sabuk pengaman meninggalkan memar miring, bukan lurus begini. Ini seperti dihantam pipa atau ujung benda tumpul yang panjang."
+"Ini bukan luka kecelakaan biasa," katanya. "Lecet di buku-buku jari, kuku patah ke arah luar. Ini luka orang yang meninju atau menahan pintu, menahan sesuatu. Dan memar di dadanya…" ia menunjuk garis lurus kebiruan itu "…terlalu rapi. Sabuk pengaman meninggalkan memar miring, bukan lurus begini. Ini seperti dihantam pipa atau ujung benda tumpul yang panjang."
 
 Ruangan itu mendadak terasa lebih dingin.
 
@@ -34,7 +34,7 @@ Ruangan itu mendadak terasa lebih dingin.
 
 "Atau ditabrak, lalu dipukuli," kata Bimo. "Saya dokter, bukan polisi. Tapi luka tidak pernah berbohong soal urutannya. Yang berbohong biasanya orang."
 
-Nadia meminta Sari memotret semua luka untuk rekam medis — prosedur yang jarang dilakukan selengkap itu untuk korban kecelakaan, tetapi malam itu instingnya berkata lain. Setiap foto diberi penanda waktu. Bu Lastri membantu membalik tubuh pasien dengan hati-hati, dan mereka menemukan satu hal lagi: di punggung pasien ada bekas memar berbentuk persegi kecil, seperti cap.
+Nadia meminta Sari memotret semua luka untuk rekam medis, prosedur yang jarang dilakukan selengkap itu untuk korban kecelakaan, tetapi malam itu instingnya berkata lain. Setiap foto diberi penanda waktu. Bu Lastri membantu membalik tubuh pasien dengan hati-hati, dan mereka menemukan satu hal lagi: di punggung pasien ada bekas memar berbentuk persegi kecil, seperti cap.
 
 "Seperti ujung gagang sesuatu," gumam Bu Lastri.
 

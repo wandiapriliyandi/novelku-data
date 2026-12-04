@@ -1,4 +1,4 @@
-# Bab 5 — Kartu Hitam untuk Galih
+# Bab 5: Kartu Hitam untuk Galih
 
 "Aku serius, semalam ada perpustakaan rahasia di gedung lama. Pintunya hitam. Penjaganya namanya Laras."
 
@@ -40,7 +40,7 @@ Mata Galih langsung terbuka. "Ini baru bahasa yang aku mengerti."
 
 Mereka menyelinap keluar dari kamar 7 dengan langkah berjingkat, melewati koridor asrama yang gelap. Pak Danu sedang berkeliling di sayap lain; mereka bisa mendengar bunyi sepatunya jauh di ujung gedung. Galih berbisik-bisik sepanjang jalan, menertawakan ide ini, menyebut Saka calon pasien rumah sakit jiwa paling rajin di Bogor.
 
-"Di ujung lorong itu cuma dinding, Ka," bisik Galih ketika mereka memasuki lorong perpustakaan lama. "Aku hafal. Kemarin sore aku lewat sini ambil bola yang nyangkut. Dinding polos, ada bekas poster sobek. Kalau sampai kamu—"
+"Di ujung lorong itu cuma dinding, Ka," bisik Galih ketika mereka memasuki lorong perpustakaan lama. "Aku hafal. Kemarin sore aku lewat sini ambil bola yang nyangkut. Dinding polos, ada bekas poster sobek. Kalau sampai kamu…"
 
 Saka menggenggam kartu hitamnya erat-erat dan melangkah sampai ke ujung lorong.
 
@@ -56,4 +56,4 @@ Tangannya yang tadi santai di saku celana perlahan keluar dan menggantung lemas 
 
 "Ka," katanya dengan suara yang sangat pelan, tidak seperti Galih yang biasanya. "Itu... itu apa?"
 
-Di depan mereka, di dinding yang siang tadi polos tanpa apa pun, berdiri pintu hitam tinggi berplakat kuningan — dan Galih bisa melihatnya juga.
+Di depan mereka, di dinding yang siang tadi polos tanpa apa pun, berdiri pintu hitam tinggi berplakat kuningan, dan Galih bisa melihatnya juga.

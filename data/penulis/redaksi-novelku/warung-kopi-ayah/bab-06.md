@@ -1,6 +1,6 @@
-# Bab 6 — Video Pertama yang Gagal
+# Bab 6: Video Pertama yang Gagal
 
-Pak Wiryo memberi waktu sampai akhir bulan — "karena menghormati almarhumah istrimu", katanya, kalimat yang membuat Pak Darmo diam cukup lama. Setelah tengkulak itu pergi, Sekar tahu satu hal: warung ini butuh pemasukan baru, cepat, dan dari orang-orang yang belum pernah tahu warung ini ada.
+Pak Wiryo memberi waktu sampai akhir bulan, "karena menghormati almarhumah istrimu", katanya, kalimat yang membuat Pak Darmo diam cukup lama. Setelah tengkulak itu pergi, Sekar tahu satu hal: warung ini butuh pemasukan baru, cepat, dan dari orang-orang yang belum pernah tahu warung ini ada.
 
 Maka lahirlah rencana video.
 
@@ -10,7 +10,7 @@ Konsep Sekar sederhana: Pak Darmo menyeduh kopi di tungku kayu, asap mengepul, l
 
 Yang tidak Sekar perhitungkan adalah ayahnya.
 
-"Pak, senyum sedikit. Bilang: selamat pagi, ini kopi dari lereng Dieng—"
+"Pak, senyum sedikit. Bilang: selamat pagi, ini kopi dari lereng Dieng…"
 
 "Selamat pagi itu untuk orang. Ini untuk kamera."
 
@@ -22,7 +22,7 @@ Keesokan paginya, ponsel Tio tidak berhenti bergetar.
 
 Video itu ditonton empat puluh ribu kali dalam semalam. Komentar-komentarnya membuat Sekar membaca sambil tertawa sendirian di dapur: "Bapaknya kayak disuruh senyum sama debt collector", "Ayamnya pemeran utama", "Ini warung beneran? Pengen ke sana".
 
-Orang-orang menyukai justru kegagalannya. Mereka memesan: ada yang bertanya alamat, ada yang menanyakan apakah biji kopinya dijual dan bisa dikirim. Seorang pemilik kedai kecil di Temanggung memesan lima kilo biji sangrai untuk dicoba. Lima kilo — pesanan biji sangrai pertama dalam sejarah warung, dengan harga yang membuat Pak Darmo harus duduk dulu.
+Orang-orang menyukai justru kegagalannya. Mereka memesan: ada yang bertanya alamat, ada yang menanyakan apakah biji kopinya dijual dan bisa dikirim. Seorang pemilik kedai kecil di Temanggung memesan lima kilo biji sangrai untuk dicoba. Lima kilo, pesanan biji sangrai pertama dalam sejarah warung, dengan harga yang membuat Pak Darmo harus duduk dulu.
 
 "Mereka beli biji yang disangrai di tungku itu?" tanya Pak Darmo tak percaya. "Tungku yang katanya sudah ketinggalan zaman?"
 
@@ -30,9 +30,9 @@ Orang-orang menyukai justru kegagalannya. Mereka memesan: ada yang bertanya alam
 
 Pak Darmo mendengus, tetapi Sekar melihatnya: sudut mulut ayahnya bergerak naik, sedikit sekali, seperti harga kopi yang akhirnya berani naik seribu rupiah.
 
-Sepanjang hari itu telepon sanggar tidak berhenti menerima pesan. Ada yang menanyakan arah ke warung — "dari pertigaan yang ada pohon beringinnya itu ke mana lagi?" Ada yang memesan tempat untuk rombongan keluarga minggu depan. Ada pula yang hanya menulis: "Salam buat bapaknya, Mbak. Bapaknya kayak bapak saya di kampung." Komentar terakhir itu dibaca Sekar dua kali. Di Jakarta, ia biasa mengukur keberhasilan dari angka penjualan dan grafik naik. Di sini, untuk pertama kalinya, ia mengukur keberhasilan dari kalimat sederhana orang asing yang merasa pulang hanya dengan menonton video gagal berdurasi empat puluh detik.
+Sepanjang hari itu telepon sanggar tidak berhenti menerima pesan. Ada yang menanyakan arah ke warung, "dari pertigaan yang ada pohon beringinnya itu ke mana lagi?" Ada yang memesan tempat untuk rombongan keluarga minggu depan. Ada pula yang hanya menulis: "Salam buat bapaknya, Mbak. Bapaknya kayak bapak saya di kampung." Komentar terakhir itu dibaca Sekar dua kali. Di Jakarta, ia biasa mengukur keberhasilan dari angka penjualan dan grafik naik. Di sini, untuk pertama kalinya, ia mengukur keberhasilan dari kalimat sederhana orang asing yang merasa pulang hanya dengan menonton video gagal berdurasi empat puluh detik.
 
-Pesanan biji dari Temanggung bahkan bertambah: pemilik kedai itu menelepon sendiri sore harinya, berkata bahwa pelanggan-pelanggannya menyukai sangrai tungku yang "ada asap-asapnya", dan menaikkan pesanannya menjadi sepuluh kilo untuk minggu depan. Galih, yang mendengar kabar itu lewat telepon Sekar, datang ke warung membawa daftar harga kelompok tani yang sudah ia rapikan semalaman — pertama kalinya petani Karangsewu menawarkan harga, bukan menerima harga.
+Pesanan biji dari Temanggung bahkan bertambah: pemilik kedai itu menelepon sendiri sore harinya, berkata bahwa pelanggan-pelanggannya menyukai sangrai tungku yang "ada asap-asapnya", dan menaikkan pesanannya menjadi sepuluh kilo untuk minggu depan. Galih, yang mendengar kabar itu lewat telepon Sekar, datang ke warung membawa daftar harga kelompok tani yang sudah ia rapikan semalaman, pertama kalinya petani Karangsewu menawarkan harga, bukan menerima harga.
 
 Malamnya, sambil membantu Sekar mengemas biji pesanan, Tio menunjukkan sesuatu di ponselnya. Sebuah akun dengan foto profil logo yang Sekar kenal telah mengikuti akun sanggar dan menyukai semua unggahan tentang warung. Akun resmi KopiKala.
 

@@ -1,4 +1,4 @@
-# Bab 27 — Penolakan Laras
+# Bab 27: Penolakan Laras
 
 "Kenapa?" tanya Saka, malam itu juga, setelah teman-temannya pulang sebelum pukul 03.00 dan perpustakaan tinggal menyisakan mereka berdua. "Kamu bilang syaratnya itu. Aku sudah bilang bersedia. Kenapa ditolak?"
 
@@ -20,7 +20,7 @@ Laras berjalan ke rak terdekat dan menyentuh punggung buku-buku di sana, satu pe
 
 "Maksudnya?"
 
-"Besok, lusa, dan hari-hari sesudahnya, sebelum tidur, nyanyikan lagu itu dalam hati. Ingat suara ibumu. Ingat tepukan tangannya. Sadari betul apa yang kamu punya sekarang — dan apa yang akan berubah kalau kamu menitipkannya. Kalau setelah itu kamu masih memilih memberikannya, dengan kepala jernih, bukan dengan dada sesak, datang lagi dan katakan dengan benar."
+"Besok, lusa, dan hari-hari sesudahnya, sebelum tidur, nyanyikan lagu itu dalam hati. Ingat suara ibumu. Ingat tepukan tangannya. Sadari betul apa yang kamu punya sekarang, dan apa yang akan berubah kalau kamu menitipkannya. Kalau setelah itu kamu masih memilih memberikannya, dengan kepala jernih, bukan dengan dada sesak, datang lagi dan katakan dengan benar."
 
 Saka menelan ludah. "Dan kalau ternyata aku tidak sanggup?"
 
@@ -28,7 +28,7 @@ Saka menelan ludah. "Dan kalau ternyata aku tidak sanggup?"
 
 Malam itu Saka pulang sebelum pukul 03.00 dengan kepala penuh. Di ranjang Asrama Cempaka kamar 7, ia memejamkan mata dan, untuk pertama kalinya dalam bertahun-tahun, dengan sengaja memanggil ingatan itu.
 
-Suara ibunya datang pelan-pelan. Nada lagu pengantar tidur itu. Tepukan lembut di punggung. Rasa aman yang tidak bisa digantikan foto mana pun. Saka menangis tanpa suara, bukan karena sedih saja, tetapi karena ia baru sadar betapa berharganya hal yang selama ini hanya tersimpan diam di sudut ingatannya — dan betapa berbedanya menitipkan sesuatu yang benar-benar ia pahami nilainya.
+Suara ibunya datang pelan-pelan. Nada lagu pengantar tidur itu. Tepukan lembut di punggung. Rasa aman yang tidak bisa digantikan foto mana pun. Saka menangis tanpa suara, bukan karena sedih saja, tetapi karena ia baru sadar betapa berharganya hal yang selama ini hanya tersimpan diam di sudut ingatannya, dan betapa berbedanya menitipkan sesuatu yang benar-benar ia pahami nilainya.
 
 Hari-hari berikutnya ia melakukan hal yang sama setiap malam sebelum tidur. Kadang ia tersenyum mengingatnya. Kadang ia harus berhenti di tengah karena dadanya sesak. Galih pernah memergokinya bersenandung pelan dan, untuk sekali ini, tidak meledeknya sama sekali.
 
@@ -38,6 +38,6 @@ Tetapi ruang baca itu kosong.
 
 Meja penjaga bersih. Kursi baca tertata. Rak-rak berdiri diam. Tidak ada Laras menyambutnya, tidak ada kalimat pendek yang menusuk, tidak ada "kamu terlambat" atau "duduk".
 
-Hanya ada satu benda tertinggal di atas meja penjaga: jam tangan Laras — jam yang selama lima tahun berhenti di pukul 03.00.
+Hanya ada satu benda tertinggal di atas meja penjaga: jam tangan Laras, jam yang selama lima tahun berhenti di pukul 03.00.
 
 Dan jarumnya kini berdetak normal.

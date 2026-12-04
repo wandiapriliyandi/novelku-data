@@ -1,4 +1,4 @@
-# Bab 17 — Peringatan dari Kantor Pusat
+# Bab 17: Peringatan dari Kantor Pusat
 
 Panggilan itu datang lewat telepon internal hanggar, tepat ketika Raka baru melepas headset seusai memeriksa PK-SRA.
 
@@ -54,4 +54,4 @@ Sebelum Raka menjawab, telepon di meja Maya berdering. Maya mengangkatnya, mende
 
 Ia menutup telepon dengan gerakan lambat, lalu menatap Raka dengan mata yang sulit dibaca: antara takut dan iba.
 
-"Itu dari tim legal," katanya. "Bram Wijaya baru saja mengajukan penawaran resmi. Ia tidak hanya ingin menyuntik dana. Ia ingin membeli Saireri Air seluruhnya — dan ia minta kesepakatan ditandatangani minggu ini juga."
+"Itu dari tim legal," katanya. "Bram Wijaya baru saja mengajukan penawaran resmi. Ia tidak hanya ingin menyuntik dana. Ia ingin membeli Saireri Air seluruhnya, dan ia minta kesepakatan ditandatangani minggu ini juga."

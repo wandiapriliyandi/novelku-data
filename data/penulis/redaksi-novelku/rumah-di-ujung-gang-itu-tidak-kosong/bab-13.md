@@ -1,4 +1,4 @@
-# Bab 13 — Masuk Rumah Nomor Tiga Belas
+# Bab 13: Masuk Rumah Nomor Tiga Belas
 
 Siang itu matahari terasa terik, tetapi Raka justru merinding ketika kunci serep diputar di gembok gerbang. Bunyi klik-nya kecil, namun di telinganya terdengar seperti pintu rahasia yang akhirnya menyerah setelah dua puluh dua tahun.
 

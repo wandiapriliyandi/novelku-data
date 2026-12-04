@@ -1,4 +1,4 @@
-# Bab 20 — Sinta Membuka Gudang Tua
+# Bab 20: Sinta Membuka Gudang Tua
 
 Mereka tidak langsung membuka bungkusan kain hitam itu. Sinta memintanya menunggu, dan Raka mengerti. Ada hal-hal yang harus dihadapi dengan kepala yang sudah siap, bukan dengan sisa gemetar dari penemuan sebelumnya.
 
@@ -24,7 +24,7 @@ Mereka kembali masuk ke gudang. Di bawah cahaya senter, Sinta membuka ikatan kai
 
 Sebuah kaset pita berukuran kecil, jenis yang dulu dipakai pada perekam suara kokpit darat di pos pemeliharaan. Labelnya ditulis tangan dengan spidol yang sudah memudar:
 
-"SRA 112 — frekuensi darat — 14/3/06 — simpan, jangan serahkan ke siapa pun. — H."
+"SRA 112, frekuensi darat, 14/3/06, simpan, jangan serahkan ke siapa pun., H."
 
 Dunia Raka seakan berhenti berputar sesaat.
 
@@ -44,4 +44,4 @@ Orang di luar itu tidak masuk. Setelah beberapa detik yang terasa seperti satu j
 
 Di lantai tanah dekat pintu, ada jejak sepatu bot basah yang belum ada di sana ketika mereka masuk.
 
-Siapa pun orang itu, ia tahu mereka ada di gudang tua ini — dan ia tahu apa yang baru saja mereka temukan.
+Siapa pun orang itu, ia tahu mereka ada di gudang tua ini, dan ia tahu apa yang baru saja mereka temukan.

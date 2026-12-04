@@ -1,8 +1,8 @@
-# Bab 8 — Tawaran dari Direktur Sinta
+# Bab 8: Tawaran dari Direktur Sinta
 
 Undangan itu datang lewat pesan singkat, tanpa kop dan tanpa basa-basi panjang: "Mbak Ayu, bisa ke ruangan saya jam empat? Sendirian saja."
 
-Ayu membaca pesan itu dua kali. Di seberang meja, Rakha sedang berlatih tanda tangan barunya—maksudnya, tanda tangan lamanya yang menurut Dimas sekarang terlalu ramah. "Dulu paraf Bapak galak," kata Dimas pagi tadi. "Sekarang kayak paraf dokter yang baik hati."
+Ayu membaca pesan itu dua kali. Di seberang meja, Rakha sedang berlatih tanda tangan barunya, maksudnya, tanda tangan lamanya yang menurut Dimas sekarang terlalu ramah. "Dulu paraf Bapak galak," kata Dimas pagi tadi. "Sekarang kayak paraf dokter yang baik hati."
 
 "Pak, saya izin ke bawah sebentar," kata Ayu sambil menutup laptop.
 
@@ -36,7 +36,7 @@ Sinta tersenyum, seolah justru pertanyaan itu yang ia tunggu. "Posisi tetap. Mba
 
 Ruangan itu hening. Di luar jendela, klakson bersahutan seperti paduan suara yang tidak kompak.
 
-Ayu menatap cangkir tehnya. Lima belas juta bukan angka kecil bagi seseorang yang dua tahun lalu kehilangan pekerjaan karena tuduhan menggelapkan Rp180 juta—uang yang tidak pernah ia sentuh. Dengan posisi tetap, aksesnya ke arsip dan sistem juga lebih aman. Tawaran ini, kalau dilihat dari satu sisi, justru bisa membantunya.
+Ayu menatap cangkir tehnya. Lima belas juta bukan angka kecil bagi seseorang yang dua tahun lalu kehilangan pekerjaan karena tuduhan menggelapkan Rp180 juta, uang yang tidak pernah ia sentuh. Dengan posisi tetap, aksesnya ke arsip dan sistem juga lebih aman. Tawaran ini, kalau dilihat dari satu sisi, justru bisa membantunya.
 
 Tetapi sisi lainnya lebih jelas: ia akan menjadi mata-mata. Dan orang yang ia mata-matai adalah orang yang pagi ini bertanya padanya, dengan wajah sungguh-sungguh, apakah dulu ia pernah membuat karyawan menangis di pantry.
 

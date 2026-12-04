@@ -1,4 +1,4 @@
-# Bab 19 — Hampir Terbongkar
+# Bab 19: Hampir Terbongkar
 
 Pertanyaan Kirana masih menggantung di udara ruang cicip privat itu.
 

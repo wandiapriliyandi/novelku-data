@@ -1,4 +1,4 @@
-# Bab 29 — Nama Ibu Kembali
+# Bab 29: Nama Ibu Kembali
 
 Tiga hari setelah final, dapur Hotel Arunika Grand terasa berbeda. Bukan karena kompornya baru atau lampunya lebih terang, melainkan karena untuk pertama kalinya setelah bertahun-tahun, tidak ada lagi nama yang harus diucapkan dengan berbisik.
 

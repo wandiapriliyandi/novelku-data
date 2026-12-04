@@ -1,4 +1,4 @@
-# Bab 48 — Televisi di Seberang Alun-Alun
+# Bab 48: Televisi di Seberang Alun-Alun
 
 Magrib lewat, dan alun-alun Waringinrejo terbelah menjadi dua cahaya. Di sisi barat, panggung sandiwara menyala kuning oleh petromak dan lampu generator. Di sisi timur, di depan toko cabang sementara Haji Somad, sebuah pesawat televisi besar dipasang di atas meja tinggi, layarnya biru keabuan, dikelilingi bangku panjang dan spanduk bertuliskan GRATIS.
 
@@ -42,4 +42,4 @@ Lampu panggung bergetar. Generator batuk sekali, lalu stabil lagi. Semua menahan
 
 Babak 2 selesai. Penonton bertepuk tangan sambil berdiri sebagian. Jeda terakhir diumumkan. Para pemain mundur ke belakang layar untuk berganti kostum Babak 3, babak penentuan, babak dengan akhir asli yang baru kemarin mereka dengar dari Mbah Karto.
 
-Langit yang sejak pagi hanya mendung akhirnya tidak sanggup lagi menahan. Titik pertama jatuh di atap tenda. Titik kedua di layar panggung. Lalu, tepat ketika gamelan Babak 3 mulai berbunyi, awan pecah — hujan turun deras mengguyur alun-alun Waringinrejo.
+Langit yang sejak pagi hanya mendung akhirnya tidak sanggup lagi menahan. Titik pertama jatuh di atap tenda. Titik kedua di layar panggung. Lalu, tepat ketika gamelan Babak 3 mulai berbunyi, awan pecah, hujan turun deras mengguyur alun-alun Waringinrejo.

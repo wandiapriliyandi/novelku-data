@@ -1,10 +1,10 @@
-# Bab 16 — Kebakaran Lima Tahun Lalu
+# Bab 16: Kebakaran Lima Tahun Lalu
 
 Keesokan siangnya, Saka tidak bisa berkonsentrasi pada pelajaran.
 
 Kalimat Laras dalam ingatan pertamanya berputar terus di kepalanya: *Besok malam, jangan masuk, Ka. Apa pun yang terjadi.*
 
-Besok malam dari ingatan itu adalah malam kebakaran. Laras sudah memperingatkannya. Berarti Laras tahu sesuatu akan terjadi — atau setidaknya merasa sesuatu akan terjadi. Dan Saka-kecil, berdasarkan semua yang sekarang ia ketahui, tetap tidak pulang membawa ingatannya.
+Besok malam dari ingatan itu adalah malam kebakaran. Laras sudah memperingatkannya. Berarti Laras tahu sesuatu akan terjadi, atau setidaknya merasa sesuatu akan terjadi. Dan Saka-kecil, berdasarkan semua yang sekarang ia ketahui, tetap tidak pulang membawa ingatannya.
 
 Saat istirahat kedua, Saka mengajak Tania ke perpustakaan siang.
 
@@ -18,7 +18,7 @@ Perpustakaan siang ramai oleh siswa yang meminjam buku pelajaran. Bu Ratri sedan
 
 "Arsip koran sekolah, Bu," jawab Tania cepat. "Untuk tugas sejarah lisan. Tentang gedung lama."
 
-Ekspresi Bu Ratri berubah sangat tipis — kalau Saka tidak sedang memperhatikannya, ia pasti melewatkannya.
+Ekspresi Bu Ratri berubah sangat tipis, kalau Saka tidak sedang memperhatikannya, ia pasti melewatkannya.
 
 "Di lemari belakang," kata Bu Ratri. "Map cokelat. Jangan berantakan."
 
@@ -48,7 +48,7 @@ Klub literasi, tertulis dengan spidol di bagian bawah foto: tahun dan nama kegia
 
 Laras.
 
-Saka sudah mengenal wajah itu dari malam-malam di Perpustakaan Malam, tetapi melihatnya di foto siang hari, di antara siswa lain yang tertawa dan berkedip dan hidup di dunia biasa, membuat Laras terasa jauh lebih nyata — dan jauh lebih hilang.
+Saka sudah mengenal wajah itu dari malam-malam di Perpustakaan Malam, tetapi melihatnya di foto siang hari, di antara siswa lain yang tertawa dan berkedip dan hidup di dunia biasa, membuat Laras terasa jauh lebih nyata, dan jauh lebih hilang.
 
 "Dia benar-benar ada di dokumen sekolah," bisik Tania. "Bukan cerita. Bukan mimpi."
 
@@ -68,4 +68,4 @@ Anak itu memegang buku yang terlalu besar untuk tangannya. Ia tidak tersenyum ke
 
 Saka menelan ludah.
 
-Di foto itu, di barisan depan, ada anak laki-laki kecil memegang buku — Saka sendiri.
+Di foto itu, di barisan depan, ada anak laki-laki kecil memegang buku, Saka sendiri.

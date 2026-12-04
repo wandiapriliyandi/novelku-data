@@ -1,4 +1,4 @@
-# Bab 25 — Final Dapur Arunika
+# Bab 25: Final Dapur Arunika
 
 Ballroom Hotel Arunika Grand pagi itu berubah menjadi dapur terbuka. Dua stasiun masak berdiri berhadapan di bawah lampu terang, dikelilingi meja juri, kamera media, dan deretan kursi untuk direksi serta tamu undangan. Di barisan paling depan duduk Nyai Ratna Wijanarko dengan tongkat di sisi kursi, matanya tajam menatap kedua tim silih berganti.
 

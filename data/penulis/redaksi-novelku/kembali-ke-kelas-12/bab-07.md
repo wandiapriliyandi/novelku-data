@@ -1,8 +1,8 @@
-# Bab 7 — Dua Orang yang Kembali
+# Bab 7: Dua Orang yang Kembali
 
 Bimo tidak menjawab pertanyaan Danu di jalan itu. Ia hanya berkata, "Besok. Sepulang sekolah. Di jembatan kampung. Kita bicara berdua, tidak di sini."
 
-Danu mengangguk sekali, lalu pergi. Sepanjang malam Bimo tidak bisa tidur. Ia menatap langit-langit kamar lama dan mengulang kata-kata Danu di kepalanya. Danu mengingat malam kematiannya. Itu berarti sahabatnya tidak hanya hidup kembali — ia membawa luka itu bersamanya, utuh, setiap hari, sama seperti Bimo membawa rasa bersalahnya.
+Danu mengangguk sekali, lalu pergi. Sepanjang malam Bimo tidak bisa tidur. Ia menatap langit-langit kamar lama dan mengulang kata-kata Danu di kepalanya. Danu mengingat malam kematiannya. Itu berarti sahabatnya tidak hanya hidup kembali, ia membawa luka itu bersamanya, utuh, setiap hari, sama seperti Bimo membawa rasa bersalahnya.
 
 Sepulang sekolah keesokan harinya, mereka bertemu di jembatan kampung yang melintasi kali kecil di belakang deretan rumah Kotagede. Tempat itu sepi sore hari, hanya ada ibu-ibu mencuci di kejauhan dan anak-anak bermain layangan di tanah lapang seberang. Dulu mereka sering berhenti di jembatan ini sepulang SMP, membeli gorengan dan membicarakan hal-hal remeh sampai magrib. Kini keduanya berdiri berjauhan di tempat yang sama, membawa beban yang tidak dimiliki anak lain seusia mereka.
 
@@ -14,7 +14,7 @@ Bimo bersandar pada pagar jembatan. "Aku terbangun tanggal 14 Juli kemarin. Di b
 
 Bimo menelan ludah. Mendengar kematian Danu diceritakan oleh Danu sendiri membuat dadanya sesak dengan cara yang tidak pernah ia rasakan dari ingatannya sendiri.
 
-"Dan, soal uang kas—" mulai Bimo.
+"Dan, soal uang kas…" mulai Bimo.
 
 "Jangan mulai dari uang kas," potong Danu. Suaranya naik. "Mulai dari hari itu. Hari ketika kelas menuduhku mencuri. Kamu ingat hari itu, kan? Kamu ingat apa yang kamu lakukan?"
 
@@ -26,9 +26,9 @@ Danu menatapnya dengan mata merah. "Bohong."
 
 "Di hidupku yang dulu, aku ingat jelas!" Danu memukul pagar jembatan. "Kamu berdiri. Kamu bilang aku yang terakhir pegang kunci dan aku yang harus bertanggung jawab. Semua orang mendengarnya. Sesudah itu tidak ada lagi yang mau mendengarkanku. Itulah kenapa aku pergi. Itulah kenapa, waktu malam perpisahan, aku nekat berangkat ke Semarang malam itu juga. Aku tidak mau satu kota lagi dengan orang yang mengkhianatiku."
 
-Bimo terdiam. Ia tahu dari mana versi itu berasal, meski Danu belum tahu: sesudah Danu pergi, Fajar menyebar cerita bahwa Bimo yang melapor dan menuduh — cerita yang menggeser kesalahan dari dirinya dan menempel di ingatan Danu yang sedang terluka, sampai trauma mengubahnya menjadi "kenangan" yang terasa nyata. Tetapi mengucapkan itu sekarang, di tengah emosi Danu, hanya akan terdengar seperti Bimo mencari kambing hitam.
+Bimo terdiam. Ia tahu dari mana versi itu berasal, meski Danu belum tahu: sesudah Danu pergi, Fajar menyebar cerita bahwa Bimo yang melapor dan menuduh, cerita yang menggeser kesalahan dari dirinya dan menempel di ingatan Danu yang sedang terluka, sampai trauma mengubahnya menjadi "kenangan" yang terasa nyata. Tetapi mengucapkan itu sekarang, di tengah emosi Danu, hanya akan terdengar seperti Bimo mencari kambing hitam.
 
-"Ingatanmu tentang malam itu nyata, Dan. Rasa sakitmu nyata. Tapi kalimat itu—"
+"Ingatanmu tentang malam itu nyata, Dan. Rasa sakitmu nyata. Tapi kalimat itu…"
 
 "Cukup." Danu mundur selangkah. Air kali di bawah jembatan mengalir cokelat, memantulkan langit sore yang memudar. "Aku sudah menunggu tujuh belas tahun versi hidupku untuk bilang ini ke wajahmu. Atau berapa pun lamanya. Aku tidak peduli kamu kembali untuk apa. Menebus rasa bersalahmu bukan urusanku."
 

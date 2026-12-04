@@ -1,4 +1,4 @@
-# Bab 27 — Musyawarah Nagari
+# Bab 27: Musyawarah Nagari
 
 Balai nagari penuh sejak pagi. Kursi-kursi plastik tersusun sampai ke halaman, para penghulu duduk di barisan depan, dan warga Koto Baru berdiri berdesakan di dekat jendela hanya untuk ikut mendengar. Di meja panjang di depan, Datuk Mangkuto duduk di tengah sebagai pemimpin musyawarah Kerapatan Adat Nagari. Di sebelah kiri duduk perwakilan kaum Rosmaini, di sebelah kanan Rudi Hartono bersama pengacaranya.
 
@@ -22,4 +22,4 @@ Rudi berdiri. Wajahnya pucat, tetapi suaranya terkendali. "Soal tanah, saya mene
 
 Pengacaranya menyerahkan rincian resmi kepada Datuk Mangkuto. Datuk membacanya, lalu menyerahkan lembar itu kepada Raka dengan wajah berat. Raka membaca angkanya dua kali, berharap matanya salah. Pokok utang ditambah denda dan biaya yang berjalan selama ini: tiga ratus delapan puluh lima juta rupiah, harus lunas dalam tujuh hari.
 
-Tepuk tangan warga sudah lama berhenti. Raka menatap mamaknya yang semakin menunduk, lalu menatap lembar rincian itu sekali lagi. Tanah sudah kembali, tetapi jumlah sebesar itu tidak dimiliki keluarganya — tidak oleh mamak, tidak oleh Ibu di Jakarta, dan tidak oleh siapa pun yang duduk di balai itu.
+Tepuk tangan warga sudah lama berhenti. Raka menatap mamaknya yang semakin menunduk, lalu menatap lembar rincian itu sekali lagi. Tanah sudah kembali, tetapi jumlah sebesar itu tidak dimiliki keluarganya, tidak oleh mamak, tidak oleh Ibu di Jakarta, dan tidak oleh siapa pun yang duduk di balai itu.

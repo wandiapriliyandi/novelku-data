@@ -1,4 +1,4 @@
-# Bab 26 — Ibu Harus Tahu
+# Bab 26: Ibu Harus Tahu
 
 Raka terbang ke Jayapura dengan penerbangan perintis lain, duduk sebagai penumpang biasa di kursi dekat jendela. Sepanjang perjalanan ia memikirkan tawaran Bram yang diterima Maya semalam. Ia tidak menyalahkan Maya yang terdiam lama membaca surat itu. Utang maskapai adalah beban nyata. Tetapi membatalkan SRA 214 berarti menutup satu-satunya jalan menuju kebenaran tentang ayahnya.
 

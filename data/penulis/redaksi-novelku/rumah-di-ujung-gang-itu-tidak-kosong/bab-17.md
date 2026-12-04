@@ -1,10 +1,10 @@
-# Bab 17 — Video Terakhir
+# Bab 17: Video Terakhir
 
 Malam sebelum pengumpulan tugas, ruang tamu rumah Raka berubah menjadi studio penyuntingan darurat. Laptop Dimas terhubung ke pengeras suara kecil, Nadia membaca naskah penutup dengan suara pelan, dan Sinta memeriksa setiap potongan gambar satu per satu.
 
 "Tidak ada musik seram di bagian akhir," kata Nadia tegas. "Video kita bukan video horor lagi."
 
-Dimas mengangguk sambil menggeser potongan gambar di layar. Awal video memang masih menampilkan gang yang gelap dan rumah yang terkunci — tetapi semua itu kini terasa seperti pertanyaan yang sudah menemukan jawabannya. Mereka menyusun ulang urutannya: suara kaset tua, pengakuan Mbah Karsinah, kaleng yang kosong, surat yang ditemukan, dan akhirnya warga yang bergotong royong di bawah matahari.
+Dimas mengangguk sambil menggeser potongan gambar di layar. Awal video memang masih menampilkan gang yang gelap dan rumah yang terkunci, tetapi semua itu kini terasa seperti pertanyaan yang sudah menemukan jawabannya. Mereka menyusun ulang urutannya: suara kaset tua, pengakuan Mbah Karsinah, kaleng yang kosong, surat yang ditemukan, dan akhirnya warga yang bergotong royong di bawah matahari.
 
 Judulnya pun diganti. Bukan lagi "Misteri Rumah Angker di Ujung Gang", melainkan "Janji yang Ditepati: Kisah Rumah Nomor Tiga Belas".
 
@@ -20,13 +20,13 @@ Nilai kelompok mereka belum diumumkan, tetapi bagi Raka, tepuk tangan itu sudah 
 
 Di perjalanan pulang, kelompok itu mampir sebentar ke warung ayah Dimas untuk membeli es teh dan merayakan nilai lisan yang baru saja mereka dengar: Bu Laras menyebut kerja mereka sebagai presentasi terbaik semester ini. Raka menelepon ibunya dari mulut gang, dan untuk pertama kalinya ia bercerita tentang rumah ujung gang itu tanpa nada takut sedikit pun, melainkan dengan rasa bangga sebagai warga Gang Melati.
 
-Sore harinya video yang sama diputar di balai warga dengan proyektor pinjaman sekolah. Kursi plastik terisi penuh. Mbah Karsinah duduk di barisan depan, memangku tasbihnya, sesekali mengangguk-angguk. Pak Broto duduk di samping Pak Haji Umar — tidak lagi sebagai tamu dari Jakarta yang asing, melainkan sebagai bagian dari gang itu lagi. Setiap kali wajah Mbah Wiryo muncul dalam foto lama yang disisipkan di video, beberapa warga tua menghapus mata.
+Sore harinya video yang sama diputar di balai warga dengan proyektor pinjaman sekolah. Kursi plastik terisi penuh. Mbah Karsinah duduk di barisan depan, memangku tasbihnya, sesekali mengangguk-angguk. Pak Broto duduk di samping Pak Haji Umar, tidak lagi sebagai tamu dari Jakarta yang asing, melainkan sebagai bagian dari gang itu lagi. Setiap kali wajah Mbah Wiryo muncul dalam foto lama yang disisipkan di video, beberapa warga tua menghapus mata.
 
 Seusai pemutaran, Pak Slamet membagikan undangan kecil berwarna hijau muda kepada semua yang hadir. Raka membaca undangan untuknya dengan suara keras karena penasaran.
 
 "Peresmian Musala Al-Ikhlas dan Taman Baca Gang Melati," bacanya. Lalu ia berhenti. "Hari... malam Jumat. Ba'da magrib."
 
-Sinta merinding — tetapi kali ini sambil tersenyum. "Tepat di jam yang dulu paling membuat kita takut."
+Sinta merinding, tetapi kali ini sambil tersenyum. "Tepat di jam yang dulu paling membuat kita takut."
 
 Nadia melipat undangannya dengan rapi dan menyimpannya ke dalam buku catatan naskahnya. "Berarti penutup video kita sudah jelas," katanya. "Kita rekam malam itu. Malam Jumat pertama yang tidak lagi menakutkan."
 

@@ -1,4 +1,4 @@
-# Bab 10 — Surat yang Hilang
+# Bab 10: Surat yang Hilang
 
 Berita tentang rencana penjualan rumah nomor tiga belas menyebar ke seluruh Gang Melati sebelum magrib. Di Musala Al-Ikhlas yang sempit, Pak Ridwan menggeleng berkali-kali setelah mendengar cerita Sinta, sementara Pak Haji Umar menatap pekarangan kosong di seberang gang dengan mata berkaca-kaca.
 

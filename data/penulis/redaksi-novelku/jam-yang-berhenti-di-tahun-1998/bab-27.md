@@ -1,4 +1,4 @@
-# Bab 27 — Malam Kebakaran — Rencana yang Retak
+# Bab 27: Malam Kebakaran, Rencana yang Retak
 
 Malam datang lebih cepat daripada yang Bima harapkan.
 
@@ -26,11 +26,11 @@ Danu mengangguk, tetapi tidak langsung pergi. Ia menunggu sampai Wirya masuk ke 
 
 Bima membuka mulut, lalu menutupnya lagi. Ini saat terburuk untuk penjelasan apa pun. Pukul sepuluh malam, kurang dari dua jam sebelum 23.47.
 
-"Danu, dengarkan dulu—"
+"Danu, dengarkan dulu…"
 
 "Jangan panggil aku seakrab itu kalau kau berbohong," potong Danu. Matanya merah karena menahan emosi seharian. "Sore tadi aku ikut kau. Kau periksa rak sirup seperti sudah tahu ada apa di sana. Bapak memindahkan botol-botol itu bersamamu. Apa yang kalian sembunyikan? Apa kau... apa kau orang suruhan orang yang mau membeli tanah toko ini?"
 
-"Tidak!" kata Bima. "Justru sebaliknya. Malam ini ada orang yang mau membakar toko ini untuk menakut-nakuti kakek— maksudku, Bapakmu, supaya mau menjual tanahnya. Darmawan yang merencanakannya, atas suruhan Pak Wijanarko. Botol sirup itu isinya bensin. Kami sudah mengamankannya."
+"Tidak!" kata Bima. "Justru sebaliknya. Malam ini ada orang yang mau membakar toko ini untuk menakut-nakuti kakek, maksudku, Bapakmu, supaya mau menjual tanahnya. Darmawan yang merencanakannya, atas suruhan Pak Wijanarko. Botol sirup itu isinya bensin. Kami sudah mengamankannya."
 
 Danu menatapnya lama, antara tidak percaya dan takut bahwa itu benar. "Darmawan? Dia sudah seperti keluarga."
 

@@ -1,4 +1,4 @@
-# Bab 12 — Anak Panah di Hutan Larangan
+# Bab 12: Anak Panah di Hutan Larangan
 
 Perburuan latihan digelar tiga hari setelah kedatangan Jayengrana, di tepi Hutan Larangan di utara istana.
 

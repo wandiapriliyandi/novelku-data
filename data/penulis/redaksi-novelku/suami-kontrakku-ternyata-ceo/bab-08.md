@@ -1,10 +1,10 @@
-# Bab 8 — Ujian dari Ibu Tiri
+# Bab 8: Ujian dari Ibu Tiri
 
 Pesan dari Ratna datang pada Selasa pagi, singkat dan tanpa basa-basi: "Laras, datang ke rumah besar jam sembilan. Ada yang harus kamu kerjakan."
 
 Di ruang keluarga, Ratna sudah menunggu dengan tablet di tangan dan ekspresi seperti hakim yang siap menjatuhkan vonis. Sinta duduk di sofa sebelahnya, sibuk dengan ponsel, hanya melirik Laras sekilas.
 
-"Pesta amal Yayasan Wijaya hari Sabtu," kata Ratna. "Seratus lima puluh tamu, termasuk donatur dan wartawan. Vendor katering langganan kami mendadak membatalkan sepihak pagi ini — katanya dapur mereka kebakaran, entah benar entah tidak. Tante dengar kamu bekerja di katering. Kamu yang urus penggantinya."
+"Pesta amal Yayasan Wijaya hari Sabtu," kata Ratna. "Seratus lima puluh tamu, termasuk donatur dan wartawan. Vendor katering langganan kami mendadak membatalkan sepihak pagi ini, katanya dapur mereka kebakaran, entah benar entah tidak. Tante dengar kamu bekerja di katering. Kamu yang urus penggantinya."
 
 Laras menelan ludah. Seratus lima puluh tamu, empat hari persiapan, untuk acara sekelas yayasan grup hotel. Ini bukan tugas; ini ujian yang dirancang untuk gagal.
 
@@ -20,7 +20,7 @@ Ratna mendorong tablet itu ke arahnya tanpa bicara. Laras membaca cepat: daftar 
 
 Untuk pertama kalinya Ratna menatapnya sedikit lebih lama, seolah baru sadar perempuan di depannya tidak gemetar. "Kerjakan saja dulu."
 
-Empat hari berikutnya Laras hampir tidak tidur. Ia menelepon satu per satu jaringan Dapur Larasati: pemasok ayam langganan di pasar, tukang kue yang biasa menerima pesanan besar, pemilik tenda dan peralatan prasmanan di Bogor yang pernah bekerja sama dengannya. Semua ia catat dalam tabel sederhana: nama, harga, jam datang, nomor telepon. Ketika satu pemasok mundur di hari Kamis, ia tidak panik — nama cadangan sudah tertulis di baris bawahnya.
+Empat hari berikutnya Laras hampir tidak tidur. Ia menelepon satu per satu jaringan Dapur Larasati: pemasok ayam langganan di pasar, tukang kue yang biasa menerima pesanan besar, pemilik tenda dan peralatan prasmanan di Bogor yang pernah bekerja sama dengannya. Semua ia catat dalam tabel sederhana: nama, harga, jam datang, nomor telepon. Ketika satu pemasok mundur di hari Kamis, ia tidak panik, nama cadangan sudah tertulis di baris bawahnya.
 
 Damar beberapa kali menawarinya bantuan. "Aku bisa telepon orang hotel," katanya suatu malam, melihat Laras masih terjaga dengan kalkulator.
 
@@ -28,14 +28,14 @@ Damar beberapa kali menawarinya bantuan. "Aku bisa telepon orang hotel," katanya
 
 Pada Jumat malam, Laras berkeliling aula kosong bersama daftar periksanya, mencocokkan satu per satu: jumlah kursi, titik colokan untuk penghangat makanan, jalur antrean agar tamu undangan tidak berdesakan dengan pelayan. Ia bahkan meminta satu karyawan yayasan berpura-pura menjadi tamu lansia, untuk memastikan meja prasmanan tidak terlalu tinggi dan sendok saji tidak licin. "Acara amal itu dinilai dari rasa hormatnya pada tamu, bukan cuma rasa masakannya," katanya kepada Bu Haji Romlah lewat telepon malam itu. "Kalau tamunya pulang dengan hati senang, donasinya mengalir sendiri." Bu Haji tertawa di seberang sana. "Kamu ini, Ras. Dari dulu yang kamu jaga memang bukan cuma perut orang."
 
-Hari Sabtu, aula yayasan tertata rapi. Meja prasmanan Dapur Larasati berjajar dengan label menu yang ditulis tangan Laras sendiri. Para tamu datang, antrean mengalir tanpa desakan, dan hidangan penutup habis bahkan sebelum acara resmi selesai — tanda paling jujur bahwa masakannya diterima.
+Hari Sabtu, aula yayasan tertata rapi. Meja prasmanan Dapur Larasati berjajar dengan label menu yang ditulis tangan Laras sendiri. Para tamu datang, antrean mengalir tanpa desakan, dan hidangan penutup habis bahkan sebelum acara resmi selesai, tanda paling jujur bahwa masakannya diterima.
 
 Ratna berkeliling dengan wajah yang sulit dibaca. Ia tidak memuji, tetapi juga tidak menemukan satu pun kesalahan untuk disalahkan. Bagi Laras, itu sudah kemenangan tersendiri.
 
-Menjelang acara usai, seorang pria sepuh berjas abu-abu — donatur terbesar yayasan, pemilik jaringan toko bahan bangunan — menghampiri meja prasmanan bersama Damar yang baru datang. Pria itu mencicipi soto ayam, mengangguk-angguk, lalu bertanya siapa penanggung jawab kateringnya.
+Menjelang acara usai, seorang pria sepuh berjas abu-abu, donatur terbesar yayasan, pemilik jaringan toko bahan bangunan, menghampiri meja prasmanan bersama Damar yang baru datang. Pria itu mencicipi soto ayam, mengangguk-angguk, lalu bertanya siapa penanggung jawab kateringnya.
 
 "Menakjubkan rasanya. Persis standar restoran Sekar Arum," katanya. Damar memperkenalkan Laras sebagai pengaturnya. Pria itu menjabat tangan Laras hangat, lalu menoleh kepada Damar sambil tertawa kecil dan berkata dengan suara yang cukup keras untuk didengar Laras:
 
-"Selera Bos saya memang tidak pernah salah — dalam memilih menu, maupun memilih istri."
+"Selera Bos saya memang tidak pernah salah, dalam memilih menu, maupun memilih istri."
 
-Laras tersenyum sopan, tetapi di dalam dadanya, kata "Bos" itu jatuh seperti batu ke dalam air tenang. Pria sekelas donatur utama yayasan, menyebut sopir lepas sebagai bosnya — dan Damar, alih-alih meralat, hanya tersenyum tipis tanpa berkata apa-apa.
+Laras tersenyum sopan, tetapi di dalam dadanya, kata "Bos" itu jatuh seperti batu ke dalam air tenang. Pria sekelas donatur utama yayasan, menyebut sopir lepas sebagai bosnya, dan Damar, alih-alih meralat, hanya tersenyum tipis tanpa berkata apa-apa.

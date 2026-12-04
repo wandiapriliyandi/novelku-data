@@ -1,4 +1,4 @@
-# Bab 39 — Orang-Orang Bersenjata di Sungai
+# Bab 39: Orang-Orang Bersenjata di Sungai
 
 Berita tentang peti itu belum sempat dibicarakan lebih jauh ketika seorang pemuda penjaga berlari masuk ke balai, napasnya tersengal.
 
@@ -26,7 +26,7 @@ Dari pengeras suara telepon satelit, suara Kapten Bara menjawab jelas, disengaja
 
 Wajah Petrus berubah. Ia menoleh ke anak buahnya yang mulai gelisah. Tepat pada saat itu, dari balik pegunungan terdengar bunyi yang tidak mungkin disalahartikan: deru baling-baling helikopter yang mendekat, membesar, lalu muncul di atas lembah dengan lambang aparat di badannya. Angin dari baling-balingnya merundukkan rumput lapangan dan membuat barisan warga berdiri semakin tegak.
 
-Helikopter itu mendarat di ujung lapangan. Petugas berseragam turun dan bergerak cepat, memerintahkan Petrus dan anak buahnya meletakkan senjata dan mengangkat tangan. Tidak ada perlawanan yang berarti. Keberanian mereka ternyata hanya sebesar keyakinan bahwa kampung ini sendirian — dan hari ini, kampung ini tidak sendirian lagi.
+Helikopter itu mendarat di ujung lapangan. Petugas berseragam turun dan bergerak cepat, memerintahkan Petrus dan anak buahnya meletakkan senjata dan mengangkat tangan. Tidak ada perlawanan yang berarti. Keberanian mereka ternyata hanya sebesar keyakinan bahwa kampung ini sendirian, dan hari ini, kampung ini tidak sendirian lagi.
 
 Melalui telepon satelit, Kapten Bara menyampaikan kabar terakhir dengan suara lega. "Raka, satu lagi. Bram Wijaya baru saja ditahan di Nabire saat mencoba meninggalkan kota. Rekaman suara dan dokumen cadangan yang dikirim Sinta menjadi dasar penahanannya. Kalian berhasil."
 

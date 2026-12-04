@@ -1,8 +1,8 @@
-# Bab 15 — Printer di Lantai Dua
+# Bab 15: Printer di Lantai Dua
 
 Gudang farmasi lantai dua berbau karton, alkohol, dan dingin pendingin ruangan yang terlalu kuat.
 
-Nadia dan Bimo naik ke sana pukul satu dini hari dengan alasan resmi yang disiapkan Danu dari jauh: pengecekan stok obat ICU oleh dokter penanggung jawab. Petugas gudang malam itu — seorang pria muda bernama Fajar — menemani mereka dengan kantuk dan sedikit bingung, membuka-buka daftar stok di komputer.
+Nadia dan Bimo naik ke sana pukul satu dini hari dengan alasan resmi yang disiapkan Danu dari jauh: pengecekan stok obat ICU oleh dokter penanggung jawab. Petugas gudang malam itu, seorang pria muda bernama Fajar, menemani mereka dengan kantuk dan sedikit bingung, membuka-buka daftar stok di komputer.
 
 "Printer label kami yang ini, Dok," katanya, menunjuk mesin kecil di sudut meja pengepakan. "Satu lagi ada di ruang pengadaan, lantai tiga. Yang di sini khusus label gudang."
 
@@ -20,17 +20,17 @@ Fajar menatap mereka dengan wajah yang jelas berharap kunjungan ini tidak pernah
 
 "Iya, Dok. Kadang ada truk datang lewat jam sebelas, tidak lewat pos satpam depan, tapi lewat pintu belakang gudang. Yang menerima selalu orang pengadaan sendiri. Di buku saya tidak ada catatannya. Saya pura-pura tidak lihat saja. Semua orang di gudang pura-pura tidak lihat."
 
-Nadia dan Bimo berpandangan. Kepura-puraan yang terorganisir — itulah bahan bakar kejahatan yang bertahan delapan tahun: bukan keberanian orang jahat, melainkan keheningan orang-orang kecil yang takut kehilangan pekerjaan.
+Nadia dan Bimo berpandangan. Kepura-puraan yang terorganisir, itulah bahan bakar kejahatan yang bertahan delapan tahun: bukan keberanian orang jahat, melainkan keheningan orang-orang kecil yang takut kehilangan pekerjaan.
 
 Mereka hampir keluar ketika mata Nadia menangkap sesuatu di lorong belakang gudang: tumpukan dus kosong yang disandarkan ke dinding, menunggu dibuang. Dus-dus bekas kiriman obat. Kebanyakan berlabel pemasok yang ia kenal. Tetapi satu dus, yang paling bawah, berwarna lebih pudar, dengan logo lingkaran berbentuk pil yang sudah sangat ia hafal dari cerita saksi warung kopi.
 
 Ia berjongkok, pura-pura mengikat tali sepatu, dan membaca label dus itu dengan jantung berdegup.
 
-PT FARMA CAKRA MEDIKA — tertulis jelas, dengan alamat lama di kawasan industri. Nomor bets di label pengiriman menunjukkan tahun berjalan. Tahun ini. Perusahaan yang menurut semua berkas resmi sudah tidak beroperasi sejak 2018 itu masih mengirim dus ke gudang rumah sakit ini — minggu ini, kalau melihat tanggal di labelnya.
+PT FARMA CAKRA MEDIKA, tertulis jelas, dengan alamat lama di kawasan industri. Nomor bets di label pengiriman menunjukkan tahun berjalan. Tahun ini. Perusahaan yang menurut semua berkas resmi sudah tidak beroperasi sejak 2018 itu masih mengirim dus ke gudang rumah sakit ini, minggu ini, kalau melihat tanggal di labelnya.
 
 "Dokter Nadia?" panggil Fajar. "Sudah selesai, Dok?"
 
-"Sudah," kata Nadia, berdiri dan memotret dus itu diam-diam dengan ponsel di balik map yang ia bawa. "Terima kasih banyak, Mas Fajar. Oh ya — dus-dus kosong itu biasanya dibuang kapan?"
+"Sudah," kata Nadia, berdiri dan memotret dus itu diam-diam dengan ponsel di balik map yang ia bawa. "Terima kasih banyak, Mas Fajar. Oh ya, dus-dus kosong itu biasanya dibuang kapan?"
 
 "Besok pagi, Dok. Dibakar di insinerator belakang, jadwalnya."
 

@@ -1,4 +1,4 @@
-# Bab 52 — Tawa Terakhir
+# Bab 52: Tawa Terakhir
 
 Mbah Karto melangkah pelan ke tengah panggung, membawa peti tuanya, dan seluruh alun-alun kembali diam. Ia meletakkan peti itu di antara Wiryo dan Danu.
 
@@ -8,7 +8,7 @@ Wiryo tertawa lebih dulu. Danu menyusul, menggeleng-geleng. "Kamu masih ingat it
 
 "Saya ingat semua yang kalian pura-pura lupa," jawab Mbah Karto.
 
-Maka adegan itu dimainkan. Tanpa latihan, tanpa gamelan besar, hanya dua orang tua di bawah lampu petromak, saling melempar kalimat pendek tentang kopi, gengsi, dan jembatan yang terlalu jauh. Setiap kalimat disambut tawa penonton, karena semua orang tahu adegan itu bukan lagi tentang tokoh di lakon. Itu tawa terakhir Sinar Panggung dan Bintang Timur sebagai dua rombongan yang terpisah — dan, pada tepuk tangan terakhirnya, tawa pertama Sinar Bintang.
+Maka adegan itu dimainkan. Tanpa latihan, tanpa gamelan besar, hanya dua orang tua di bawah lampu petromak, saling melempar kalimat pendek tentang kopi, gengsi, dan jembatan yang terlalu jauh. Setiap kalimat disambut tawa penonton, karena semua orang tahu adegan itu bukan lagi tentang tokoh di lakon. Itu tawa terakhir Sinar Panggung dan Bintang Timur sebagai dua rombongan yang terpisah, dan, pada tepuk tangan terakhirnya, tawa pertama Sinar Bintang.
 
 Malam itu alun-alun Waringinrejo bubar dengan cara yang lama tidak terjadi: orang-orang pulang sambil mengulang adegan favorit mereka, menirukan Bejo, menirukan Wiryo, dan bersenandung tembang Sekar yang serak itu sampai ke gang-gang kampung.
 
@@ -20,7 +20,7 @@ Minul kini menyanyi dengan peran yang lebih besar, dan tetap menirukan suara sia
 
 Dan pada sebuah siang yang tenang di balai desa, dengan saksi kedua keluarga dan seluruh rombongan, Jaka Pramudya dan Sekar Ayu Lestari menikah dalam acara yang sederhana. Tidak ada pesta besar. Ada nasi tumpeng buatan Bu Lastri, tembang yang dinyanyikan Sekar dengan suara yang sudah pulih sepenuhnya, dan foto bersama di depan spanduk Sinar Bintang. Pak Danu menyerahkan sendiri tangan putrinya, dan Pak Wiryo, dengan lutut yang masih sering sakit, berdiri sepanjang acara tanpa mau duduk.
 
-Sebelum berangkat tur, kedua rombongan lama mengadakan selamatan kecil di rumah Pak Wiryo. Keris bergagang cendana pemberian tahun 1953 itu dikeluarkan dari kotak kain merah, diletakkan di samping halaman judul asli, dan semua orang memandangnya lama — bukan sebagai pusaka yang menakutkan, melainkan sebagai tanda bahwa persahabatan yang dijaga baik-baik bisa pulang juga akhirnya.
+Sebelum berangkat tur, kedua rombongan lama mengadakan selamatan kecil di rumah Pak Wiryo. Keris bergagang cendana pemberian tahun 1953 itu dikeluarkan dari kotak kain merah, diletakkan di samping halaman judul asli, dan semua orang memandangnya lama, bukan sebagai pusaka yang menakutkan, melainkan sebagai tanda bahwa persahabatan yang dijaga baik-baik bisa pulang juga akhirnya.
 
 Di malam pertama tur mereka sesudah itu, di sebuah desa yang namanya baru bagi separuh pemain, Mbah Karto duduk di tempatnya yang biasa di samping panggung. Peti tua itu ada di dekat kakinya, berisi spanduk lama, halaman judul bertanda tangan dua nama, dan perabot-perabot kecil yang sudah menemani tiga zaman rombongan.
 
@@ -32,4 +32,4 @@ Mbah Karto menepuk tutup peti itu pelan, lalu tersenyum dengan mata yang sudah m
 
 Di atas panggung, layar dibuka. Gamelan berbunyi. Dan tawa pertama malam itu pecah, hangat, memenuhi udara, seperti tidak pernah pergi ke mana-mana.
 
-— TAMAT —
+**TAMAT**

@@ -1,4 +1,4 @@
-# Bab 8 — Tawaran Haji Somad
+# Bab 8: Tawaran Haji Somad
 
 Mobil bak Haji Somad berhenti di tepi lapangan dengan bunyi rem yang panjang. Debu beterbangan, menempel pada kostum yang baru saja dilipat Bu Lastri. Semua pemain menoleh. Pagi itu rombongan Sinar Panggung masih letih sesudah pentas untuk dua belas penonton, tetapi Haji Somad turun dengan baju koko bersih, peci rapi, dan senyum seperti orang yang datang membawa kabar baik.
 

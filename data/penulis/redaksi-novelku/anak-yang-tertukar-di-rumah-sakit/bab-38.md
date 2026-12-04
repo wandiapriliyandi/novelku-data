@@ -1,4 +1,4 @@
-# Bab 38 — Satu Ginjal, Dua Keluarga
+# Bab 38: Satu Ginjal, Dua Keluarga
 
 Subuh di rumah sakit terasa lebih dingin dari biasanya. Galih dan Bimo dibawa ke ruang persiapan dalam waktu yang hampir bersamaan. Keduanya mengenakan baju operasi, keduanya berusaha tersenyum, dan keduanya sama-sama gagal menyembunyikan gugup.
 
@@ -24,7 +24,7 @@ Menjelang siang, suasana ruang tunggu menegang lagi. Seorang anggota tim keluar 
 
 Lalu pintu ruang operasi terbuka. dr. Sinta keluar sambil membuka maskernya. Wajahnya datar, lelah, tanpa ekspresi yang bisa dibaca. Semua orang berdiri serentak, tidak ada yang berani bertanya lebih dulu.
 
-dr. Sinta menarik napas panjang — lalu tersenyum.
+dr. Sinta menarik napas panjang, lalu tersenyum.
 
 "Alhamdulillah," katanya. "Ginjal Galih berfungsi di tubuh Bimo. Urine pertama sudah keluar di meja operasi. Itu tanda yang sangat baik. Operasinya berhasil."
 

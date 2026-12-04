@@ -1,4 +1,4 @@
-# Bab 14 — Kamar Pusaka Dibobol
+# Bab 14: Kamar Pusaka Dibobol
 
 "Berhenti!" teriak Raka, tetapi orang itu sudah lebih dulu berlari.
 

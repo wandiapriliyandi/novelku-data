@@ -1,4 +1,4 @@
-# Bab 14 — Daftar Nama di Balik Lontar
+# Bab 14: Daftar Nama di Balik Lontar
 
 Arka memutuskan sudah waktunya berhenti menyimpan semuanya sendiri.
 

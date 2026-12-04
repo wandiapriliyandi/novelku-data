@@ -1,4 +1,4 @@
-# Bab 19 — Jejak Roda di Rumput Basah
+# Bab 19: Jejak Roda di Rumput Basah
 
 Gudang tua itu berdiri di ujung area kargo lama, separuh tertutup semak, dan sudah bertahun-tahun tidak dipakai sejak gudang baru dibangun. Atap sengnya berkarat, pintunya digembok rantai yang lebih tua dari usia Raka.
 
@@ -12,7 +12,7 @@ Gembok tua itu menyerah setelah dua kali tekan. Pintu berderit, dan bau oli lama
 
 Tangan Sinta gemetar saat membukanya. Lapisan atas berisi kunci-kunci yang masih tersusun rapi, dibungkus kain flanel. Di bawahnya ada kompartemen kedua yang biasanya berisi suku cadang kecil.
 
-Sinta mengangkat sekat kompartemen itu — dan berhenti bernapas.
+Sinta mengangkat sekat kompartemen itu, dan berhenti bernapas.
 
 Di bawah sekat, terbungkus plastik bening yang sudah menguning dan diikat karet gelang rapuh, tergeletak beberapa lembar kertas yang dilipat rapi. Kertas bergaris khas halaman logbook teknis, dengan lubang robekan di tepinya yang masih menyisakan gerigi kertas.
 

@@ -1,4 +1,4 @@
-# Bab 6 — Penumpang Tanpa Wajah
+# Bab 6: Penumpang Tanpa Wajah
 
 Rumah di Jalan Merdeka Nomor 17 tampak lebih kecil dari yang Raka ingat. Cat putihnya berubah abu-abu, pagar kayunya miring, dan halaman depannya dipenuhi rumput liar setinggi lutut. Tidak ada motor, tidak ada jemuran, tidak ada tanda kehidupan.
 

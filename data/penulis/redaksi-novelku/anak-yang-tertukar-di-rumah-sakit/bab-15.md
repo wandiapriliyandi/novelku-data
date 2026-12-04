@@ -1,12 +1,12 @@
-# Bab 15 — Nama di Balik Igauan
+# Bab 15: Nama di Balik Igauan
 
 Semalaman Galih tidak bisa memejamkan mata.
 
-Kata-kata ibunya berputar terus di kepala: *Maafkan Ibu, Romlah… jangan marah…* Romlah adalah nama neneknya — ibu Lastri sendiri, perempuan yang dalam ingatan Galih hanya berupa foto berbingkai di ruang tengah dan cerita pendek: nenek yang menggendongnya sambil berjualan, nenek yang meninggal lima tahun lalu ketika Galih kelas enam SD.
+Kata-kata ibunya berputar terus di kepala: *Maafkan Ibu, Romlah… jangan marah…* Romlah adalah nama neneknya, ibu Lastri sendiri, perempuan yang dalam ingatan Galih hanya berupa foto berbingkai di ruang tengah dan cerita pendek: nenek yang menggendongnya sambil berjualan, nenek yang meninggal lima tahun lalu ketika Galih kelas enam SD.
 
 Mengapa Ibu meminta maaf kepada nenek dalam mimpi? Dan mengapa terdengar seperti Ibu yang takut dimarahi?
 
-Pagi harinya demam Lastri turun. Ia duduk bersandar di ranjang, memegang gelas teh hangat dengan dua tangan. Bambang sudah berangkat narik angkot setelah memastikan istrinya bisa makan. Tinggal Galih yang belum berangkat sekolah — ia sudah izin kepada wali kelas.
+Pagi harinya demam Lastri turun. Ia duduk bersandar di ranjang, memegang gelas teh hangat dengan dua tangan. Bambang sudah berangkat narik angkot setelah memastikan istrinya bisa makan. Tinggal Galih yang belum berangkat sekolah, ia sudah izin kepada wali kelas.
 
 "Bu," kata Galih hati-hati, "semalam Ibu mengigau."
 
@@ -14,7 +14,7 @@ Lastri tersenyum tipis. "Orang demam memang suka bicara sembarangan."
 
 "Ibu menyebut nama Nenek. Ibu minta maaf. Ibu bilang jangan marah."
 
-Gelas di tangan Lastri berhenti di udara. Teh di dalamnya bergetar halus. Galih melihat rahang ibunya mengeras — ekspresi yang sama seperti ketika utusan Adinegoro datang membawa uang, ekspresi orang yang sedang menahan sesuatu agar tidak tumpah.
+Gelas di tangan Lastri berhenti di udara. Teh di dalamnya bergetar halus. Galih melihat rahang ibunya mengeras, ekspresi yang sama seperti ketika utusan Adinegoro datang membawa uang, ekspresi orang yang sedang menahan sesuatu agar tidak tumpah.
 
 "Galih, sudahlah."
 
@@ -30,7 +30,7 @@ Galih merasakan tengkuknya meremang. RSIA Kasih Bunda. Rumah sakit yang sama. Ma
 
 "Sakitnya Nenek waktu itu…"
 
-"Kakinya yang sakit. Tapi yang membuat beliau cepat pergi itu pikirannya, kata dokter." Mata Lastri berkaca-kaca. "Ada penyesalan yang beliau bawa bertahun-tahun. Ibu selalu merasa penyesalan itu tentang Ibu — tentang kami yang miskin, tentang Ibu yang tidak bisa membahagiakan beliau. Makanya Ibu minta maaf terus dalam mimpi. Ibu merasa belum jadi anak yang baik."
+"Kakinya yang sakit. Tapi yang membuat beliau cepat pergi itu pikirannya, kata dokter." Mata Lastri berkaca-kaca. "Ada penyesalan yang beliau bawa bertahun-tahun. Ibu selalu merasa penyesalan itu tentang Ibu, tentang kami yang miskin, tentang Ibu yang tidak bisa membahagiakan beliau. Makanya Ibu minta maaf terus dalam mimpi. Ibu merasa belum jadi anak yang baik."
 
 Galih menggenggam tangan ibunya. Tangannya kasar oleh kunyit dan air cucian, hangat dan bergetar.
 

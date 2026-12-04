@@ -1,4 +1,4 @@
-# Bab 39 — Surat Sesudah Operasi
+# Bab 39: Surat Sesudah Operasi
 
 Dua hari sesudah operasi, Galih sudah bisa duduk dan berjalan pelan di lorong dengan infus di tangan. Luka di pinggangnya masih nyeri, tetapi senyumnya kembali. Di ruang sebelah, Bimo berangsur pulih; warna wajahnya yang selama ini pucat mulai berubah, dan hasil laboratorium menunjukkan ginjal barunya bekerja dengan baik.
 
@@ -22,9 +22,9 @@ Bambang terdiam lama. Ia menuangkan teh ke gelas kecil dan menyodorkannya. "Dudu
 
 Pemulihan Galih berjalan sedikit lebih cepat daripada perkiraan dokter. Ia sudah diperbolehkan pulang lebih dulu, tetapi setiap pagi ia kembali ke rumah sakit dengan bekal dari Lastri untuk Bimo, duduk satu jam di tepi ranjang, lalu pulang sebelum perawat memarahinya karena terlalu lama berdiri. "Donor kok lebih rajin kontrol daripada pasiennya," keluh dr. Sinta suatu pagi, tetapi ia mengatakannya sambil tersenyum.
 
-Bimo sendiri mulai belajar berjalan menyusuri lorong dengan tiang infus, ditemani Ratna yang kini hafal jadwal obatnya lebih baik daripada perawat jaga. Setiap langkah kecil dirayakan kedua keluarga melalui pesan grup baru yang dibuat Sari — grup dengan nama sederhana: *Keluarga Besar*. Isinya foto-foto kemajuan Bimo, foto luka Galih yang mengering, dan foto nasi kuning yang selalu memancing komentar paling panjang.
+Bimo sendiri mulai belajar berjalan menyusuri lorong dengan tiang infus, ditemani Ratna yang kini hafal jadwal obatnya lebih baik daripada perawat jaga. Setiap langkah kecil dirayakan kedua keluarga melalui pesan grup baru yang dibuat Sari, grup dengan nama sederhana: *Keluarga Besar*. Isinya foto-foto kemajuan Bimo, foto luka Galih yang mengering, dan foto nasi kuning yang selalu memancing komentar paling panjang.
 
-Di hari-hari pemulihan berikutnya, Hendra menepati sikap barunya. Ia datang hampir setiap hari, belajar hal-hal kecil: menemani tanpa memerintah, mendengar tanpa memotong. Dan pada sore sebelum kedua anak boleh pulang, ia menyampaikan sebuah penawaran dengan cara yang sama sekali berbeda dari caranya yang dulu — tanpa syarat, tanpa tekanan, disampaikan sambil duduk sejajar.
+Di hari-hari pemulihan berikutnya, Hendra menepati sikap barunya. Ia datang hampir setiap hari, belajar hal-hal kecil: menemani tanpa memerintah, mendengar tanpa memotong. Dan pada sore sebelum kedua anak boleh pulang, ia menyampaikan sebuah penawaran dengan cara yang sama sekali berbeda dari caranya yang dulu, tanpa syarat, tanpa tekanan, disampaikan sambil duduk sejajar.
 
 "Saya ingin membiayai pengobatan Bu Lastri sampai tuntas," katanya. "Juga masa depan kedua anak ini, sekolah dan kuliahnya, apa pun jalannya nanti. Bukan untuk membeli apa-apa. Anggap ini bagian saya sebagai keluarga."
 

@@ -1,4 +1,4 @@
-# Bab 21 — Rekaman Arsip
+# Bab 21: Rekaman Arsip
 
 Nadia Prameswari menelepon Bara pada jam istirahat, dengan suara yang sengaja direndahkan.
 

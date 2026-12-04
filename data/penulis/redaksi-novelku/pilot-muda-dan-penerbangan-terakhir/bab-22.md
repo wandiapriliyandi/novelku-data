@@ -1,4 +1,4 @@
-# Bab 22 — Suara di Frekuensi Lama
+# Bab 22: Suara di Frekuensi Lama
 
 Salinan digital rekaman kaset itu kini tersimpan di tiga tempat berbeda: ponsel Raka, brankas kecil Sinta, dan sebuah kartu memori yang dititipkan Bara kepada orang yang hanya ia sebut "kawan lama yang bisa dipercaya". Setelah malam di ruang avionik, mereka semua sepakat untuk tidak gegabah.
 
@@ -34,7 +34,7 @@ Bara yang sejak tadi diam tiba-tiba melangkah maju. Tangannya yang besar bertump
 
 Tok-tok-tok. Jeda panjang. Tok. Jeda. Tok-tok. Jeda. Tok-tok-tok.
 
-Wajah Bara berubah. Raka belum pernah melihat mentornya — pilot paling tenang yang ia kenal — kehilangan ketenangan seperti itu.
+Wajah Bara berubah. Raka belum pernah melihat mentornya, pilot paling tenang yang ia kenal, kehilangan ketenangan seperti itu.
 
 "Bara?" panggil Raka pelan.
 
@@ -46,4 +46,4 @@ Ketukan berikutnya datang, dan Bara menutup matanya. Ketika ia membukanya lagi, 
 
 Ia menatap Raka lurus-lurus.
 
-"Empat huruf, Nak. D. A. N. U. Ayahmu sedang memanggil dari pegunungan — dan dia memanggil setiap malam."
+"Empat huruf, Nak. D. A. N. U. Ayahmu sedang memanggil dari pegunungan, dan dia memanggil setiap malam."

@@ -1,4 +1,4 @@
-# Bab 1 — Kembali ke Dapur yang Mengusirku
+# Bab 1: Kembali ke Dapur yang Mengusirku
 
 Pintu dapur Hotel Arunika Grand terbuka, dan aroma kaldu iga yang dulu mengusir Bara Mahesa menyergapnya lebih dulu sebelum siapa pun menyapanya.
 

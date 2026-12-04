@@ -1,4 +1,4 @@
-# Bab 4 — Nasi Kuning Bu Lastri
+# Bab 4: Nasi Kuning Bu Lastri
 
 Di sebuah gang sempit di Antapani, pagi selalu dimulai dengan aroma kunyit dan santan. Warung nasi kuning Bu Lastri belum buka penuh, tetapi antrean tetangga sudah terbentuk: sopir ojek, ibu-ibu yang akan ke pasar, dan anak-anak sekolah yang membawa uang pas-pasan. Lastri melayani semuanya dengan senyum yang sama, sambil sesekali menyelipkan lauk tambahan untuk anak yang ia tahu uangnya kurang.
 
@@ -10,13 +10,13 @@ Galih Sutrisno muncul dari dapur membawa nampan, seragam SMA-nya sudah rapi mesk
 
 Para pelanggan tertawa. Humor kering seperti itu adalah ciri Galih: tenang, tidak banyak bicara, tetapi sekali bicara selalu tepat.
 
-Bambang Sutrisno, ayahnya, pulang menjelang warung tutup sambil membawa kunci-kunci bengkel. Ia sopir angkot jurusan Antapani–Cicaheum, dan sepulang narik ia sering membantu membetulkan motor tetangga di bengkel kecil Pak Haji Deden — tempat Galih juga bekerja paruh waktu sepulang sekolah. "Hari ini angkot mogok sekali," katanya sambil duduk. "Untung penumpangnya baik-baik. Ada yang bantu dorong."
+Bambang Sutrisno, ayahnya, pulang menjelang warung tutup sambil membawa kunci-kunci bengkel. Ia sopir angkot jurusan Antapani–Cicaheum, dan sepulang narik ia sering membantu membetulkan motor tetangga di bengkel kecil Pak Haji Deden, tempat Galih juga bekerja paruh waktu sepulang sekolah. "Hari ini angkot mogok sekali," katanya sambil duduk. "Untung penumpangnya baik-baik. Ada yang bantu dorong."
 
 "Yang penting Bapak pulang selamat," kata Lastri, menyodorkan teh hangat. Rumah kontrakan mereka kecil, catnya mengelupas di beberapa tempat, tetapi di dalamnya selalu ada tawa dan makanan hangat. Bagi Galih, itu lebih dari cukup.
 
 Sepulang sekolah, Galih langsung ke bengkel Pak Haji Deden. Tangannya cekatan membongkar karburator motor pelanggan. "Kamu itu, Lih," kata Pak Haji Deden sambil mengawasi, "tangan montir, kepala anak kuliahan. Nanti kalau sudah sukses, jangan lupa gang ini."
 
-"Insya Allah, Pak Haji. Saya malah pengin buka bengkel sendiri di sini," jawab Galih. Ia menyimpan upahnya dengan hati-hati ke dalam amplop di laci kamarnya — tabungan untuk kuliah, yang ia kumpulkan rupiah demi rupiah tanpa pernah mengeluh.
+"Insya Allah, Pak Haji. Saya malah pengin buka bengkel sendiri di sini," jawab Galih. Ia menyimpan upahnya dengan hati-hati ke dalam amplop di laci kamarnya, tabungan untuk kuliah, yang ia kumpulkan rupiah demi rupiah tanpa pernah mengeluh.
 
 Di sekolah, hari Galih berjalan seperti biasa. Sari, teman sebangkunya yang ceplas-ceplos, menepuk bahunya saat istirahat. "Kamu itu aneh, Lih. Orang lain mikir mau kuliah di mana, kamu mikir harga oli naik atau tidak." Galih hanya tertawa. "Kuliah tetap kupikir, Sar. Cuma jalannya lewat bengkel dulu." Ia memang menyimpan cita-cita diam-diam: kuliah teknik, membuka bengkel sendiri, dan membelikan ibunya warung yang lebih layak. Tidak ada satu pun dalam rencana sederhana itu yang melibatkan rumah besar, pengacara, atau surat-surat resmi.
 

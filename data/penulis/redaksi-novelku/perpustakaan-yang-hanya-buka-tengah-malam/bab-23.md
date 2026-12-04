@@ -1,4 +1,4 @@
-# Bab 23 — Bimo dan Pintu Palsu
+# Bab 23: Bimo dan Pintu Palsu
 
 Masalahnya dimulai dari keisengan Bimo, seperti kebanyakan masalah di Asrama Cempaka.
 
@@ -12,7 +12,7 @@ Anak-anak asrama tertawa lewat. Saka tidak tertawa.
 
 "Kenapa? Kamu saja yang tiap malam jalan ke lorong ini. Aku cuma menghias rute favoritmu." Bimo menyilangkan tangan. "Atau memang ada apa-apa di dinding ini, Saka? Kamu mau cerita?"
 
-Saka tidak bisa cerita. Aturan rahasia yang memudar akan menghapusnya dari ingatan Bimo dalam sehari — dan lebih dari itu, Bimo belum pernah masuk, jadi penjelasan apa pun hanya akan terdengar seperti karangan.
+Saka tidak bisa cerita. Aturan rahasia yang memudar akan menghapusnya dari ingatan Bimo dalam sehari, dan lebih dari itu, Bimo belum pernah masuk, jadi penjelasan apa pun hanya akan terdengar seperti karangan.
 
 "Hapus sebelum Pak Danu lihat," kata Saka akhirnya, lalu pergi. Ia berharap itu selesai di sana.
 
@@ -24,13 +24,13 @@ Ia berlari keluar kamar, disusul Galih yang mengucek mata. Di ujung lorong, Bimo
 
 Gambar pintu itu terbuka.
 
-Bukan gambar lagi. Ujung lorong itu kini punya pintu hitam yang tergantung membuka ke dalam, persis seperti gambar spidol Bimo — garis-garisnya masih terlihat seperti coretan di tepinya — dan di baliknya bukan perpustakaan.
+Bukan gambar lagi. Ujung lorong itu kini punya pintu hitam yang tergantung membuka ke dalam, persis seperti gambar spidol Bimo, garis-garisnya masih terlihat seperti coretan di tepinya, dan di baliknya bukan perpustakaan.
 
 Di baliknya hanya ruang kosong yang gelap. Gelap yang pekat dan dingin, seperti gudang tanpa dasar. Tidak ada rak. Tidak ada lampu baca. Tidak ada Laras. Hanya kehampaan yang terasa salah, seperti kamar yang menunggu perabot yang tidak pernah datang.
 
 "Sa-Saka," gigi Bimo bergemeletuk. "Aku cuma... aku cuma iseng mengetuk gambarnya. Tiga kali. Terus dia... dia kebuka."
 
-Saka menatap ruang kosong itu dan merasakan bulu kuduknya berdiri. Ia mengerti, tanpa ada yang menjelaskan: perpustakaan punya gema. Gambar pintu yang dibuat dengan niat meniru, di dinding yang tepat, pada jam yang hampir tepat, telah dipinjam oleh sesuatu yang mirip perpustakaan — tapi kosong, karena yang menirunya tidak tahu apa isi sebenarnya.
+Saka menatap ruang kosong itu dan merasakan bulu kuduknya berdiri. Ia mengerti, tanpa ada yang menjelaskan: perpustakaan punya gema. Gambar pintu yang dibuat dengan niat meniru, di dinding yang tepat, pada jam yang hampir tepat, telah dipinjam oleh sesuatu yang mirip perpustakaan, tapi kosong, karena yang menirunya tidak tahu apa isi sebenarnya.
 
 "Tutup," kata Saka. "Bimo, bantu aku tutup daun pintunya. Jangan masuk. Jangan melihat terlalu lama ke dalam."
 
@@ -50,12 +50,12 @@ Saka tersenyum. Sekutu memang datang dari arah yang aneh-aneh.
 
 Tapi pada malam ketiga Bimo berjaga, sesuatu terjadi. Saka baru saja keluar dari perpustakaan menjelang pukul tiga ketika Bimo menarik lengannya. Wajahnya pucat seperti malam pintu palsu itu.
 
-"Saka," bisiknya. "Tadi. Waktu kamu masih di dalam. Dari dinding itu — bukan, dari gambar pintu itu — ada suara perempuan memanggilku."
+"Saka," bisiknya. "Tadi. Waktu kamu masih di dalam. Dari dinding itu, bukan, dari gambar pintu itu, ada suara perempuan memanggilku."
 
 Saka menatapnya tajam. "Memanggil apa?"
 
-"Namaku." Bimo menelan ludah. "Dia memanggil namaku, Saka. 'Bimo.' Pelan sekali. Suara Laras — kamu bilang penjaganya bernama Laras, kan? Itu suaranya."
+"Namaku." Bimo menelan ludah. "Dia memanggil namaku, Saka. 'Bimo.' Pelan sekali. Suara Laras, kamu bilang penjaganya bernama Laras, kan? Itu suaranya."
 
 Saka merasakan darahnya berhenti sesaat.
 
-Laras tidak pernah memanggil orang yang belum pernah masuk. Dan Bimo belum pernah masuk — ia hanya pernah membuka pintunya yang palsu.
+Laras tidak pernah memanggil orang yang belum pernah masuk. Dan Bimo belum pernah masuk, ia hanya pernah membuka pintunya yang palsu.

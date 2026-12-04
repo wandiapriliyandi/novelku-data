@@ -1,4 +1,4 @@
-# Bab 5 — Berkas yang Hilang
+# Bab 5: Berkas yang Hilang
 
 Ayu turun ke ruang arsip di lantai dasar dengan alasan yang sudah ia latih sejak semalam: menyiapkan daftar karyawan cabang untuk program apresiasi akhir tahun.
 
@@ -12,7 +12,7 @@ Pak Wardi membuka buku register besar dan daftar di komputer arsip. Jarinya mene
 
 "Lama sekali, Pak?"
 
-"Ini yang aneh, Mbak. Indeksnya ada, nomor berkasnya ada. Tapi statusnya kosong. Berkas kertasnya tidak di lemari — saya cek minggu lalu waktu beres-beres. File digitalnya juga tidak muncul di folder cabang. Seperti... dicabut dari daftar."
+"Ini yang aneh, Mbak. Indeksnya ada, nomor berkasnya ada. Tapi statusnya kosong. Berkas kertasnya tidak di lemari, saya cek minggu lalu waktu beres-beres. File digitalnya juga tidak muncul di folder cabang. Seperti... dicabut dari daftar."
 
 Ayu menjaga wajahnya tetap biasa. "Mungkin salah simpan?"
 
@@ -24,22 +24,22 @@ Pak Wardi membalik halaman register permintaan, menelusuri tanggal-tanggal bulan
 
 Bambang Sutrisno.
 
-Nama itu menghantam Ayu seperti air dingin. Tiga tahun ia menunggu, menyusun rencana, melamar ke perusahaan ini dengan nama lengkap yang tidak pernah dipakai di cabang — Ningrum Ayu Larasati, bukan "Ayu Lestari" seperti yang dikenal semua orang Semarang — dan sekarang, di minggu pertamanya, nama itu muncul lagi dari mulut petugas arsip, santai, seperti cuaca hari ini.
+Nama itu menghantam Ayu seperti air dingin. Tiga tahun ia menunggu, menyusun rencana, melamar ke perusahaan ini dengan nama lengkap yang tidak pernah dipakai di cabang, Ningrum Ayu Larasati, bukan "Ayu Lestari" seperti yang dikenal semua orang Semarang, dan sekarang, di minggu pertamanya, nama itu muncul lagi dari mulut petugas arsip, santai, seperti cuaca hari ini.
 
 Bambang yang dulu menyusun tuduhan penggelapan dana ganti rugi pelanggan Rp180 juta itu. Bambang yang membuat faktur ganda vendor armada CV Berkah Armada dan menempelkan namanya di atas kejahatan itu. Dan sebulan sebelum Ayu kembali, Bambang menarik berkas kasusnya dari arsip. Membersihkan jejak. Atau menyiapkan sesuatu.
 
-Di dalam kepalanya, Ayu menyusun ulang peta masalahnya dengan cepat. Selama ini ia mengira jalannya jelas: masuk ke kantor pusat, temukan log server lama dan cetakan memo persetujuan faktur berparaf Bambang yang dulu sempat ia simpan, lalu bersihkan namanya dengan bukti, bukan dengan tangisan. Berkas personalia hanyalah pintu pertama — dan pintu itu sekarang sudah dikunci dari dalam oleh orang yang sama yang menguncinya keluar tiga tahun lalu.
+Di dalam kepalanya, Ayu menyusun ulang peta masalahnya dengan cepat. Selama ini ia mengira jalannya jelas: masuk ke kantor pusat, temukan log server lama dan cetakan memo persetujuan faktur berparaf Bambang yang dulu sempat ia simpan, lalu bersihkan namanya dengan bukti, bukan dengan tangisan. Berkas personalia hanyalah pintu pertama, dan pintu itu sekarang sudah dikunci dari dalam oleh orang yang sama yang menguncinya keluar tiga tahun lalu.
 
-Ia juga sadar akan satu hal lain yang lebih mengganggu: bulan lalu, Bambang belum tahu Ayu akan datang. Tidak mungkin. Berarti penarikan berkas itu bukan reaksi terhadap dirinya — melainkan persiapan untuk sesuatu yang lain. Audit internal macam apa yang membutuhkan berkas kasus yang sudah ditutup dua tahun? Atau jangan-jangan bukan audit. Jangan-jangan ada orang lain yang mulai bertanya-tanya soal Semarang, dan Bambang sedang membereskan rumah sebelum tamu itu tiba.
+Ia juga sadar akan satu hal lain yang lebih mengganggu: bulan lalu, Bambang belum tahu Ayu akan datang. Tidak mungkin. Berarti penarikan berkas itu bukan reaksi terhadap dirinya, melainkan persiapan untuk sesuatu yang lain. Audit internal macam apa yang membutuhkan berkas kasus yang sudah ditutup dua tahun? Atau jangan-jangan bukan audit. Jangan-jangan ada orang lain yang mulai bertanya-tanya soal Semarang, dan Bambang sedang membereskan rumah sebelum tamu itu tiba.
 
 "Audit internal, ya," kata Ayu ringan. "Ya sudah, Pak, kalau begitu saya pakai contoh berkas cabang lain saja. Terima kasih banyak."
 
-Ia berbalik menuju pintu dengan langkah yang ia paksa tetap wajar — tidak cepat, tidak lambat — sambil mencatat satu hal di kepalanya: ia harus lebih cepat daripada orang itu.
+Ia berbalik menuju pintu dengan langkah yang ia paksa tetap wajar, tidak cepat, tidak lambat, sambil mencatat satu hal di kepalanya: ia harus lebih cepat daripada orang itu.
 
 Ayu mendorong pintu ruang arsip.
 
 Dan berhenti.
 
-Bambang Sutrisno berdiri tepat di belakangnya, di lorong, terlalu dekat untuk ukuran orang yang "kebetulan lewat" — tersenyum tipis sambil memegang map, seolah ia sudah berdiri di sana sejak lama.
+Bambang Sutrisno berdiri tepat di belakangnya, di lorong, terlalu dekat untuk ukuran orang yang "kebetulan lewat", tersenyum tipis sambil memegang map, seolah ia sudah berdiri di sana sejak lama.
 
 "Asisten baru Pak Rakha, ya?" katanya. "Ngapain di ruang arsip?"

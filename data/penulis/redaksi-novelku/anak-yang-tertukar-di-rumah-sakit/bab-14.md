@@ -1,4 +1,4 @@
-# Bab 14 — Ibu yang Tumbang
+# Bab 14: Ibu yang Tumbang
 
 Gerobak nasi kuning itu tidak keluar gang pagi ini.
 
@@ -16,7 +16,7 @@ Galih membawa semangkuk bubur ke kamar. Lastri membuka mata dan tersenyum lemah.
 
 "Kamu itu…" Lastri terbatuk kecil. "Sudah besar. Dulu kamu segini," ia mengangkat tangan seujung, "Ibu gendong sambil jualan. Nenekmu yang mengikatkan kainnya."
 
-Nama Romlah meluncur begitu saja, lalu ruangan menjadi senyap. Galih dan Bambang berpandangan. Selama ini, setiap kali nama almarhumah disebut, Lastri selalu mengalihkan pembicaraan — ke harga kunyit, ke tetangga, ke apa pun. Seolah ada pintu di dalam dirinya yang dikunci rapat sejak pemakaman lima tahun lalu.
+Nama Romlah meluncur begitu saja, lalu ruangan menjadi senyap. Galih dan Bambang berpandangan. Selama ini, setiap kali nama almarhumah disebut, Lastri selalu mengalihkan pembicaraan, ke harga kunyit, ke tetangga, ke apa pun. Seolah ada pintu di dalam dirinya yang dikunci rapat sejak pemakaman lima tahun lalu.
 
 "Istirahat saja dulu, Bu," kata Bambang lembut sambil menarik selimut. "Cerita bisa menunggu."
 

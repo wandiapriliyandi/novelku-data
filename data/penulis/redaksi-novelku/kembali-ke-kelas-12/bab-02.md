@@ -1,4 +1,4 @@
-# Bab 2 — Sahabat yang Masih Hidup
+# Bab 2: Sahabat yang Masih Hidup
 
 Bimo memeluk Ibu begitu lama sampai Ibu tertawa dan menepuk punggungnya. "Kamu kenapa? Mimpi buruk?" tanya Ibu Ratna sambil melepaskan pelukan dan merapikan kerah seragamnya.
 
@@ -40,11 +40,11 @@ Ia sadar ingatannya adalah peta sekaligus beban. Peta bisa berubah kalau ia meng
 
 Di halaman pertama, ia tidak menulis nama lengkap atau tanggal kematian siapa pun secara terang. Terlalu berbahaya kalau buku ini dibaca orang lain. Ia memakai kode sederhana: inisial dan tanggal.
 
-DW — Agustus 2008 — fitnah kas. Aku tidak boleh diam.
-IR — periksa. Jangan tunggu.
-Aku — berani memilih. Gambar & tulis. Arsitektur.
+DW, Agustus 2008, fitnah kas. Aku tidak boleh diam.
+IR, periksa. Jangan tunggu.
+Aku, berani memilih. Gambar & tulis. Arsitektur.
 
-Ia menulis pelan-pelan, mengulang tiga hal itu dalam bentuk berbeda agar kelak, kalau ingatannya kabur karena perubahan yang ia buat, catatan ini tetap bisa ia pahami. Ia pernah membaca konsep itu entah di mana: setiap perubahan mengaburkan ingatan tentang masa depan yang terkait. Ia tidak tahu apakah itu benar. Tapi sejak pagi ini, beberapa detail kecil sudah terasa samar — misalnya, ia tidak lagi ingat persis warna spanduk perpisahan nanti. Detail lain, yang belum ia sentuh, masih tajam.
+Ia menulis pelan-pelan, mengulang tiga hal itu dalam bentuk berbeda agar kelak, kalau ingatannya kabur karena perubahan yang ia buat, catatan ini tetap bisa ia pahami. Ia pernah membaca konsep itu entah di mana: setiap perubahan mengaburkan ingatan tentang masa depan yang terkait. Ia tidak tahu apakah itu benar. Tapi sejak pagi ini, beberapa detail kecil sudah terasa samar, misalnya, ia tidak lagi ingat persis warna spanduk perpisahan nanti. Detail lain, yang belum ia sentuh, masih tajam.
 
 Buku ini akan menjadi ingatan cadangannya.
 
@@ -58,4 +58,4 @@ Bimo menatap es teh itu, lalu menatap Danu. Di masa depan lama, ia memang tidak 
 
 "Terima kasih, Dan," katanya sungguh-sungguh. "Aku tidak akan lupa."
 
-Malamnya, di kamar lama, Bimo membuka lagi buku catatan berkode itu. Ia menambahkan satu halaman khusus, hanya berisi satu tanggal dan satu kalimat yang ia tulis dengan tangan bergetar, sebagai baris terakhir catatannya — "20 Juni 2009: Danu meninggal. Penyebabnya: aku diam."
+Malamnya, di kamar lama, Bimo membuka lagi buku catatan berkode itu. Ia menambahkan satu halaman khusus, hanya berisi satu tanggal dan satu kalimat yang ia tulis dengan tangan bergetar, sebagai baris terakhir catatannya, "20 Juni 2009: Danu meninggal. Penyebabnya: aku diam."

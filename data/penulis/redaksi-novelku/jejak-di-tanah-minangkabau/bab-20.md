@@ -1,4 +1,4 @@
-# Bab 20 — Dua Separuh Peta
+# Bab 20: Dua Separuh Peta
 
 Raka tiba kembali di Nagari Koto Baru menjelang magrib, dengan separuh peta dari Jakarta tersimpan rapat di tas yang ia peluk sepanjang perjalanan. Sinta menjemputnya di simpang jalan nagari dengan motor tuanya, helm cadangan tergantung di spion.
 

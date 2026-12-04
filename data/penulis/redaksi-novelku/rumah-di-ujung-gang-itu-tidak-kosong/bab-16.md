@@ -1,8 +1,8 @@
-# Bab 16 — Gotong Royong
+# Bab 16: Gotong Royong
 
 Sabtu pagi berikutnya, Gang Melati bangun lebih awal dari biasanya. Bunyi sapu lidi, ember digeser, dan tawa anak-anak memenuhi udara. Hari itu warga sepakat: rumah nomor tiga belas dibersihkan bersama, dari halaman sampai ke loteng.
 
-Raka datang membawa sarung tangan dan masker kain. Dimas membawa tangga lipat pinjaman ayahnya. Sinta mengatur daftar tugas di buku catatannya seperti komandan kecil, sementara Nadia — yang dulu demam hanya karena mendengar namanya dipanggil dari arah rumah itu — kini berdiri di teras sambil tersenyum lebar.
+Raka datang membawa sarung tangan dan masker kain. Dimas membawa tangga lipat pinjaman ayahnya. Sinta mengatur daftar tugas di buku catatannya seperti komandan kecil, sementara Nadia, yang dulu demam hanya karena mendengar namanya dipanggil dari arah rumah itu, kini berdiri di teras sambil tersenyum lebar.
 
 "Kamu yakin berani masuk?" goda Raka.
 
@@ -10,7 +10,7 @@ Nadia mengangkat dagu. "Dulu yang membuatku takut itu rasa penasarannya. Sekaran
 
 Di dalam, pekerjaan dibagi rapi. Pak Ridwan dan para bapak memperbaiki genteng bocor dan mengganti kabel-kabel tua yang selama ini menjadi bahan penjelasan logis Dimas. Para ibu menyapu, mengepel, dan menjemur sajadah serta mukena lama yang ditemukan terlipat rapi di lemari. Mas Karso bekerja paling keras; ia memanjat plafon membersihkan sarang musang tanpa mengeluh sedikit pun, seperti sedang menebus kesalahannya satu per satu.
 
-Pak Broto ikut mencabuti rumput liar di pekarangan samping — tanah wakaf yang dulu hampir ia jual. Sesekali ia berhenti, memandang tanah itu lama, lalu kembali bekerja lebih cepat. Bu Laras mengecat ulang kusen jendela bersama Mbah Karsinah yang mengawasi sambil bercerita tentang masa muda Mbah Painem.
+Pak Broto ikut mencabuti rumput liar di pekarangan samping, tanah wakaf yang dulu hampir ia jual. Sesekali ia berhenti, memandang tanah itu lama, lalu kembali bekerja lebih cepat. Bu Laras mengecat ulang kusen jendela bersama Mbah Karsinah yang mengawasi sambil bercerita tentang masa muda Mbah Painem.
 
 Menjelang siang, kabar baik datang dari Pak Slamet. "PT Graha Asri resmi mundur," katanya sambil menunjukkan pesan di ponselnya. "Penjualan dibatalkan, dan karena surat wakafnya sudah diserahkan, mereka tidak berani melanjutkan."
 
@@ -26,7 +26,7 @@ Menjelang magrib, untuk pertama kalinya azan berkumandang dari halaman rumah itu
 
 Ketika semua orang beristirahat sambil minum teh hangat di teras, sebuah mobil bak kecil berhenti di depan gerbang. Dua orang menurunkan papan kayu besar yang masih terbungkus kain. Pak Slamet tersenyum lebar. "Papan nama musala kita sudah jadi."
 
-Warga berkerumun. Kain penutupnya belum dibuka — kata Pak Haji Umar, biar menjadi kejutan saat peresmian.
+Warga berkerumun. Kain penutupnya belum dibuka, kata Pak Haji Umar, biar menjadi kejutan saat peresmian.
 
 Di tengah keramaian itu, Dimas tiba-tiba menepuk dahinya. "Eh, tunggu. Video dokumenter kita... belum punya adegan penutup."
 

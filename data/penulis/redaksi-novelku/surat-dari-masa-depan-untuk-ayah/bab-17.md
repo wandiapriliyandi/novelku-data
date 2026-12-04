@@ -1,4 +1,4 @@
-# Bab 17 — Rumah Ini Tidak Dijual
+# Bab 17: Rumah Ini Tidak Dijual
 
 Keesokan paginya Ayah memasang papan kecil di pagar, dan aku mengira jantungku berhenti. Ternyata papan itu bukan tulisan "dijual". Tulisannya tangan Ayah sendiri, besar dan tegas: RUMAH INI TIDAK DIJUAL. Di bawahnya ia menulis lebih kecil: kami sedang berjuang melunasinya, mohon doanya.
 
@@ -22,4 +22,4 @@ Pagi tanggal 17 Desember, kami berangkat ke bank sebelum pintunya resmi dibuka. 
 
 Dalam perjalanan pulang, Ayah membeli jenang dan tumpeng kecil atas saran Mbah, katanya untuk syukuran sederhana malam nanti. Ibu menunggu di rumah dengan senyum lelah tetapi tenang, dan untuk pertama kalinya sejak Agustus, rumah kami terasa benar-benar seperti rumah: tidak ada rahasia di laci, tidak ada ancaman di pagar, tidak ada tanggal yang mengejar di kalender.
 
-Malam harinya, syukuran kecil itu baru saja selesai ketika Ibu tiba-tiba memegang perutnya dan wajahnya berubah pucat. Air ketuban pecah di ruang tengah, jauh sebelum tanggal perkiraan lahir. Bidan Wulan yang datang tergesa memeriksa Ibu dengan wajah sangat serius, lalu menatap kami satu per satu dan berkata, "Bayi ini harus lahir malam ini juga. Prematur, Bu Ratri harus kuat — dan kalian semua harus lebih kuat dari beliau."
+Malam harinya, syukuran kecil itu baru saja selesai ketika Ibu tiba-tiba memegang perutnya dan wajahnya berubah pucat. Air ketuban pecah di ruang tengah, jauh sebelum tanggal perkiraan lahir. Bidan Wulan yang datang tergesa memeriksa Ibu dengan wajah sangat serius, lalu menatap kami satu per satu dan berkata, "Bayi ini harus lahir malam ini juga. Prematur, Bu Ratri harus kuat, dan kalian semua harus lebih kuat dari beliau."

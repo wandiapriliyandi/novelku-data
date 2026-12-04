@@ -1,4 +1,4 @@
-# Bab 7 — Jejak di Kebun Pisang
+# Bab 7: Jejak di Kebun Pisang
 
 Sabtu pagi, Raka tidak bisa menahan rasa penasarannya lebih lama. Semalam sosok berjubah itu melintas di kebun pisang belakang rumah nomor tiga belas, lalu lenyap dekat sumur tua. Pagi ini kebun itu terlihat biasa saja dari jalan, daun pisangnya bergoyang pelan tertiup angin, tetapi Raka yakin ada sesuatu yang tertinggal di sana.
 

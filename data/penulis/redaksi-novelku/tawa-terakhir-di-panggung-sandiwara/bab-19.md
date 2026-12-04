@@ -1,4 +1,4 @@
-# Bab 19 — Peti Tua Mbah Karto
+# Bab 19: Peti Tua Mbah Karto
 
 Kalimat Mbah Karto itu mengikuti Jaka sampai ke rumah singgah, sampai ke meja makan, sampai ke dalam tidurnya yang gelisah. "Peti ini tidak terkunci. Yang terkunci itu hati orang."
 
@@ -16,15 +16,15 @@ Mbah Karto memandangnya lama. Mata tuanya jernih, tidak berkabut seperti mata or
 
 Jaka menahan napas. "Dua orang itu Pak Wiryo dan Pak Danu, ya, Mbah?"
 
-Mbah Karto tidak mengangguk, tidak menggeleng. Tetapi ia melakukan sesuatu yang belum pernah Jaka lihat selama bertahun-tahun mengenalnya: ia meraih kunci kecil peti itu, memutarnya, dan mengangkat tutup peti — sejengkal saja.
+Mbah Karto tidak mengangguk, tidak menggeleng. Tetapi ia melakukan sesuatu yang belum pernah Jaka lihat selama bertahun-tahun mengenalnya: ia meraih kunci kecil peti itu, memutarnya, dan mengangkat tutup peti, sejengkal saja.
 
 Jaka mencondongkan badan.
 
-Di dalam peti, dalam cahaya sore yang miring, terlihat lipatan kain batik tua berwarna cokelat kehitaman, dilipat sangat rapi, seperti kain yang hanya dibuka pada hari-hari istimewa. Di bawah lipatan kain itu, menyembul ujung selembar kertas kekuningan — tebal, tua, dengan tepian yang sudah rapuh.
+Di dalam peti, dalam cahaya sore yang miring, terlihat lipatan kain batik tua berwarna cokelat kehitaman, dilipat sangat rapi, seperti kain yang hanya dibuka pada hari-hari istimewa. Di bawah lipatan kain itu, menyembul ujung selembar kertas kekuningan, tebal, tua, dengan tepian yang sudah rapuh.
 
 Jantung Jaka berdegup keras. Kertas itu… apakah itu naskah lengkap "Purnama di Atas Bengawan"? Atau sesuatu yang lebih penting lagi?
 
-"Mbah, itu—"
+"Mbah, itu…"
 
 Tutup peti turun kembali. Klik. Kunci diputar.
 
@@ -34,11 +34,11 @@ Tutup peti turun kembali. Klik. Kunci diputar.
 
 "Waktu untuk hati tidak diukur panitia," jawab Mbah Karto. Ia bangkit perlahan, memanggul gulungan layar, dan berjalan pergi meninggalkan Jaka yang masih berjongkok dengan kepala penuh tanya.
 
-Sepanjang sisa sore itu, Jaka bekerja seperti orang linglung. Ia salah mengikat layar dua kali, menuang minyak petromak sampai tumpah, dan dipanggil tiga kali oleh Bu Lastri tanpa menyahut. Pikirannya melayang-layang ke peti tua itu: kain batik yang dilipat seperti hanya untuk hari istimewa, dan kertas kekuningan yang usianya mungkin lebih tua daripada dirinya. Ia juga teringat Pak Wiryo yang menatap peti kainnya sendiri dengan wajah seperti melihat hantu, berbulan-bulan silam. Dua peti, dua orang tua, satu lakon — dan entah kenapa, Jaka merasa semua peti di dunia ini menyimpan hal yang sama: sesuatu yang terlalu berharga untuk dibuang, tetapi terlalu menyakitkan untuk dibuka.
+Sepanjang sisa sore itu, Jaka bekerja seperti orang linglung. Ia salah mengikat layar dua kali, menuang minyak petromak sampai tumpah, dan dipanggil tiga kali oleh Bu Lastri tanpa menyahut. Pikirannya melayang-layang ke peti tua itu: kain batik yang dilipat seperti hanya untuk hari istimewa, dan kertas kekuningan yang usianya mungkin lebih tua daripada dirinya. Ia juga teringat Pak Wiryo yang menatap peti kainnya sendiri dengan wajah seperti melihat hantu, berbulan-bulan silam. Dua peti, dua orang tua, satu lakon, dan entah kenapa, Jaka merasa semua peti di dunia ini menyimpan hal yang sama: sesuatu yang terlalu berharga untuk dibuang, tetapi terlalu menyakitkan untuk dibuka.
 
 Malam itu Jaka menceritakan kejadian sejengkal peti itu kepada Bejo, dengan syarat tidak boleh bocor ke siapa pun. Bejo mendengarkan dengan mulut setengah terbuka.
 
-"Jadi di peti itu ada sesuatu," bisik Bejo. "Kain batik dan kertas kuning. Jak, bagaimana kalau isinya naskah lengkap? Kita bisa—"
+"Jadi di peti itu ada sesuatu," bisik Bejo. "Kain batik dan kertas kuning. Jak, bagaimana kalau isinya naskah lengkap? Kita bisa…"
 
 "Tidak," potong Jaka. "Kita tidak akan mencuri dari Mbah Karto. Beliau tidak pernah berbohong seumur hidupnya, Kang. Kalau beliau bilang belum waktunya, berarti belum waktunya. Kita cari jalan lain."
 
@@ -48,7 +48,7 @@ Malam itu Jaka menceritakan kejadian sejengkal peti itu kepada Bejo, dengan syar
 
 Tetapi malam itu, ketika semua pemain sudah tidur dan Jaka menulis-nulis garis besar babak yang hilang, pikirannya selalu kembali ke peti tua itu. Kain batik tua. Ujung kertas kekuningan. Dua puluh satu tahun dijaga tanpa pernah dibuka di hadapan siapa pun.
 
-Pagi harinya, Jaka bangun paling awal dan berjalan ke gerobak perabot untuk mengambil air minum — dan langkahnya terhenti di tengah halaman.
+Pagi harinya, Jaka bangun paling awal dan berjalan ke gerobak perabot untuk mengambil air minum, dan langkahnya terhenti di tengah halaman.
 
 Tempat peti tua itu selalu diletakkan, di sisi gerobak perabot, kini kosong. Hanya ada bekas segiempat di atas debu.
 

@@ -1,4 +1,4 @@
-# Bab 25 — Isi Peti Pusaka
+# Bab 25: Isi Peti Pusaka
 
 Peti itu diletakkan di tengah ruang rumah Mak Tuo Asnah, di atas tikar pandan yang sengaja digelar sejak pagi. Kayunya gelap dan berat, sudut-sudutnya diperkuat lempeng kuningan yang sudah kusam, dan tanah kering masih menempel di sela-sela ukirannya. Semalam peti itu masih terkubur di kolong rumah gadang. Pagi ini, seluruh kaum seakan menahan napas di hadapannya.
 
@@ -28,4 +28,4 @@ Satu berkas terakhir dibungkus kain terpisah. Di atasnya, tulisan tangan Nek Ros
 
 Namun perhatian semua orang kembali tertarik ketika Rajo Lelo menunjuk dasar gulungan pergolakan. "Ada satu lagi. Yang itu bukan tulisan kami."
 
-Raka mengangkat lembar terakhir itu. Kertasnya berbeda, lebih tipis, dan tanda tangannya bukan nama siapa pun dari kaum mereka. Ia membaca baris pertamanya, lalu menatap Datuk Mangkuto dengan mata membesar. Lembar itu adalah surat pernyataan bertanda tangan kakek Rudi sendiri — dan kalimat pertamanya berbunyi bahwa tanah kaum itu diterimanya hanya sebagai titipan, bukan sebagai barang yang dijual kepadanya.
+Raka mengangkat lembar terakhir itu. Kertasnya berbeda, lebih tipis, dan tanda tangannya bukan nama siapa pun dari kaum mereka. Ia membaca baris pertamanya, lalu menatap Datuk Mangkuto dengan mata membesar. Lembar itu adalah surat pernyataan bertanda tangan kakek Rudi sendiri, dan kalimat pertamanya berbunyi bahwa tanah kaum itu diterimanya hanya sebagai titipan, bukan sebagai barang yang dijual kepadanya.

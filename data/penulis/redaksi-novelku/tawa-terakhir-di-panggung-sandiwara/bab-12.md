@@ -1,4 +1,4 @@
-# Bab 12 — Ditangkap Bagus
+# Bab 12: Ditangkap Bagus
 
 "Bagus! Buka pintunya!" teriak Jaka dari dalam gudang. "Aku bisa menjelaskan!"
 

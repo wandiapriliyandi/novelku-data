@@ -1,4 +1,4 @@
-# Bab 14 — Ia Menolak Turun
+# Bab 14: Ia Menolak Turun
 
 "Kami berangkat pagi, cuaca bagus sekali," kata Yohanis membuka ceritanya. Kafe sudah berganti pengunjung dua kali, tetapi Raka tidak beranjak. Teh di depannya dingin tak tersentuh.
 

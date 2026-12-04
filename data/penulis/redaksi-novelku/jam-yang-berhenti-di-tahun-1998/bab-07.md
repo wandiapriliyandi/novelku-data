@@ -1,4 +1,4 @@
-# Bab 7 — Pegawai Kepercayaan
+# Bab 7: Pegawai Kepercayaan
 
 Sepulang sekolah, Bima tidak langsung pulang. Ia duduk di warung kopi kecil dekat terminal Karangreja, membuka buku catatannya, dan menulis satu nama besar-besar: DARMAWAN.
 
@@ -10,13 +10,13 @@ Bima membuka ponselnya dan mencari di internet. Hasil pertama adalah profil peru
 
 Harso Darmawan, 52 tahun.
 
-Bima memperbesar foto itu. Rahangnya, hidungnya, cara alis kirinya sedikit lebih tinggi dari yang kanan — ia pernah melihat wajah versi mudanya. Di toko. Darmawan muda berusia dua puluh lima tahun, pegawai kepercayaan Wirya, orang yang menyambut pelanggan dengan senyum, mencatat pembukuan, dan dipercaya memegang kunci kas kecil.
+Bima memperbesar foto itu. Rahangnya, hidungnya, cara alis kirinya sedikit lebih tinggi dari yang kanan, ia pernah melihat wajah versi mudanya. Di toko. Darmawan muda berusia dua puluh lima tahun, pegawai kepercayaan Wirya, orang yang menyambut pelanggan dengan senyum, mencatat pembukuan, dan dipercaya memegang kunci kas kecil.
 
 Orang yang sama. Selisih dua puluh delapan tahun tidak menghapus kemiripan itu.
 
 Tangannya dingin. Selama ini Darmawan hanya nama samar dalam cerita keluarga: "pegawai lama kakekmu". Tidak ada yang pernah bercerita banyak. Ayahnya, Danu, bahkan cenderung menghindari topik toko lama. Bima mengira itu karena kenangan kebakaran terlalu menyakitkan. Sekarang ia mulai bertanya-tanya: apakah ada hal lain yang tidak diceritakan?
 
-Ia menggulir halaman profil itu lebih jauh. Riwayat karier Harso Darmawan tertulis rapi: memulai usaha dari nol, membeli tanah pertamanya tahun 1999, membangun ruko pertamanya tahun 2001. Dari nol, kata artikel itu. Bima membaca kalimat itu dua kali. Tahun 1999 — setahun setelah Toko Sinar Jaya terbakar.
+Ia menggulir halaman profil itu lebih jauh. Riwayat karier Harso Darmawan tertulis rapi: memulai usaha dari nol, membeli tanah pertamanya tahun 1999, membangun ruko pertamanya tahun 2001. Dari nol, kata artikel itu. Bima membaca kalimat itu dua kali. Tahun 1999, setahun setelah Toko Sinar Jaya terbakar.
 
 "Ketemu apa?"
 
@@ -26,7 +26,7 @@ Bima terlonjak. Kira sudah berdiri di samping mejanya, tas sekolah masih di pung
 
 "Sejak kamu melototin foto ayahku kayak mau menagih utang," jawab Kira santai. "Kenapa? Ada masalah sama PT Darma Propertindo?"
 
-Bima menatap sahabatnya itu. Kira — Kirana Maheswari — ketua kelas, sahabatnya sejak kelas sepuluh, anak tunggal Harso Darmawan. Selama ini fakta itu tidak pernah terasa penting. Ayah Kira pengusaha sukses, rumahnya besar di jalan kabupaten, dan Kira tidak pernah sombong soal itu. Baru hari ini Bima sadar: sahabatnya adalah anak dari pria yang mungkin terlibat dalam kebakaran toko kakeknya.
+Bima menatap sahabatnya itu. Kira, Kirana Maheswari, ketua kelas, sahabatnya sejak kelas sepuluh, anak tunggal Harso Darmawan. Selama ini fakta itu tidak pernah terasa penting. Ayah Kira pengusaha sukses, rumahnya besar di jalan kabupaten, dan Kira tidak pernah sombong soal itu. Baru hari ini Bima sadar: sahabatnya adalah anak dari pria yang mungkin terlibat dalam kebakaran toko kakeknya.
 
 "Ayahmu," kata Bima hati-hati, "dulu kerja di mana sebelum punya perusahaan?"
 
@@ -50,7 +50,7 @@ Kira berpikir sebentar. "Ada album lama di lemari ruang keluarga. Ayah jarang me
 
 Bima tertawa kecil, tapi dadanya sesak. Ia berbohong kepada sahabatnya sendiri, dan itu baru hari pertama.
 
-Minggu pagi, Bima datang ke rumah Kira dengan buku tugas sebagai alasan. Album lama itu akhirnya diturunkan dari lemari: sampulnya cokelat, pinggirnya mengelupas. Di dalamnya berderet foto-foto tahun sembilan puluhan — Darmawan muda tersenyum di acara syukuran, Darmawan muda mengangkat kardus, Darmawan muda berdiri di depan Toko Sinar Jaya yang masih megah.
+Minggu pagi, Bima datang ke rumah Kira dengan buku tugas sebagai alasan. Album lama itu akhirnya diturunkan dari lemari: sampulnya cokelat, pinggirnya mengelupas. Di dalamnya berderet foto-foto tahun sembilan puluhan, Darmawan muda tersenyum di acara syukuran, Darmawan muda mengangkat kardus, Darmawan muda berdiri di depan Toko Sinar Jaya yang masih megah.
 
 Lalu Bima membuka halaman terakhir.
 

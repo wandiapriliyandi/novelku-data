@@ -1,4 +1,4 @@
-# Bab 36 — Sinar Jaya Menyala Lagi
+# Bab 36: Sinar Jaya Menyala Lagi
 
 Beberapa bulan kemudian, tanah bekas Toko Sinar Jaya tidak lagi berupa lahan kosong berpagar seng.
 
@@ -8,9 +8,9 @@ Warga menyetujuinya. Tanah itu kini menjadi toko kelontong koperasi warga, dikel
 
 Sinar Jaya Baru.
 
-Bu Lastri mengelola bagian jahit dan mukena di sudut toko, dengan etalase yang jauh lebih besar dari teras rumahnya. Slamet, yang kesaksiannya membuka jalan bagi pengakuan Darmawan, dipercaya mengelola gudang dan pengantaran — pekerjaan yang ia tekuni dengan kesungguhan orang yang menebus masa lalu. Beberapa cucu Marto bekerja paruh waktu di kasir sepulang sekolah.
+Bu Lastri mengelola bagian jahit dan mukena di sudut toko, dengan etalase yang jauh lebih besar dari teras rumahnya. Slamet, yang kesaksiannya membuka jalan bagi pengakuan Darmawan, dipercaya mengelola gudang dan pengantaran, pekerjaan yang ia tekuni dengan kesungguhan orang yang menebus masa lalu. Beberapa cucu Marto bekerja paruh waktu di kasir sepulang sekolah.
 
-Darmawan sendiri menjalani prosesnya. Ia mengundurkan diri dari jabatannya, menyerahkan diri pada proses hukum yang berjalan, dan memenuhi kewajiban ganti rugi kepada keluarga Wirya dan keluarga Marto. Hubungannya dengan Kira belum pulih sepenuhnya — mungkin tidak akan pernah sama — tapi setiap akhir pekan ia datang menjenguk putrinya tanpa membawa map, tanpa membawa tawaran. Hanya membawa cerita, dan kesediaan mendengarkan. Kira bilang kepada Bima, suatu sore, "Ayahku sedang belajar jadi orang yang berbeda. Itu lebih dari yang kuduga akan terjadi."
+Darmawan sendiri menjalani prosesnya. Ia mengundurkan diri dari jabatannya, menyerahkan diri pada proses hukum yang berjalan, dan memenuhi kewajiban ganti rugi kepada keluarga Wirya dan keluarga Marto. Hubungannya dengan Kira belum pulih sepenuhnya, mungkin tidak akan pernah sama, tapi setiap akhir pekan ia datang menjenguk putrinya tanpa membawa map, tanpa membawa tawaran. Hanya membawa cerita, dan kesediaan mendengarkan. Kira bilang kepada Bima, suatu sore, "Ayahku sedang belajar jadi orang yang berbeda. Itu lebih dari yang kuduga akan terjadi."
 
 Bima sendiri melewati ujian sekolahnya dengan tenang. Anehnya, setelah berbulan-bulan hidupnya berputar di antara dua zaman, duduk mengerjakan soal di ruang kelas terasa seperti liburan. Fajar, yang tetap menjadi satu-satunya teman yang tahu seluruh cerita jam itu, hanya berkomentar, "Kamu lulus. Padahal separuh semester ini kamu bolos ke tahun 1998."
 
@@ -20,7 +20,7 @@ Lampu-lampu toko menyala terang. Ada tumpeng, ada anak-anak berlarian, ada ibu-i
 
 Dan di kursi terbaik, di dekat pintu masuk, duduk Mbah Wirya.
 
-Ia mengenakan batik baru jahitan Bu Lastri. Di pangkuannya, tergeletak jam saku kuningan tua itu — Bima yang meletakkannya di sana sore tadi, sebagai hak pemiliknya yang sebenarnya.
+Ia mengenakan batik baru jahitan Bu Lastri. Di pangkuannya, tergeletak jam saku kuningan tua itu, Bima yang meletakkannya di sana sore tadi, sebagai hak pemiliknya yang sebenarnya.
 
 Menjelang tengah malam, ketika acara mulai mereda, Bima duduk di samping kakeknya. Jalanan Karangreja lengang. Lampu toko memantul di kaca etalase.
 
@@ -36,7 +36,7 @@ Bukan bergetar. Bukan mundur. Jarum detiknya berjalan maju, tenang dan teratur, 
 
 Pukul 23.46.
 
-Lalu — tanpa berhenti, tanpa ragu — jarum itu melewati 23.47.
+Lalu, tanpa berhenti, tanpa ragu, jarum itu melewati 23.47.
 
 Dan terus berjalan.
 
@@ -44,6 +44,6 @@ Bima menatap jam itu lama, sampai matanya basah, lalu menatap kakeknya. Lelaki t
 
 "Sudah jalan lagi."
 
-Di belakang mereka, papan nama Sinar Jaya Baru berpendar terang, dan malam di Karangreja berjalan maju seperti seharusnya — untuk semua orang, akhirnya.
+Di belakang mereka, papan nama Sinar Jaya Baru berpendar terang, dan malam di Karangreja berjalan maju seperti seharusnya, untuk semua orang, akhirnya.
 
-— TAMAT —
+**TAMAT**

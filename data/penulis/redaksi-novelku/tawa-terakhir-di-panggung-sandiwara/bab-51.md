@@ -1,4 +1,4 @@
-# Bab 51 — Sinar Bintang
+# Bab 51: Sinar Bintang
 
 Pertanyaan Pak Bupati menggantung di udara yang masih berbau hujan. "Sesudah malam ini, kalian mau jadi apa?"
 
@@ -46,4 +46,4 @@ Di tengah sorak itu, Pak Bupati mengangkat tangan sekali lagi. Wajahnya tersenyu
 
 "Satu permintaan terakhir malam ini," kata Bupati. "Satu adegan tambahan, untuk menutup zaman lama. Dan saya rasa kita semua tahu siapa yang harus memintanya dimainkan."
 
-Semua mata, satu per satu, menoleh ke Mbah Karto — yang hanya tersenyum sambil memegang peti tuanya.
+Semua mata, satu per satu, menoleh ke Mbah Karto, yang hanya tersenyum sambil memegang peti tuanya.

@@ -1,12 +1,12 @@
-# Bab 6 — Dua Anak di Taman Rumah Sakit
+# Bab 6: Dua Anak di Taman Rumah Sakit
 
-Galih tidak tidur malam itu. Kata-kata "donor ginjal" dan "nyawa anak orang" menempel di kepalanya seperti duri. Keesokan harinya, sepulang sekolah, ia tidak pergi ke bengkel. Ia naik angkot ke arah rumah sakit tempat nama RSIA Kasih Bunda tertulis di surat somasi itu — rumah sakit yang kini menjadi bagian dari jaringan rumah sakit besar tempat Bimo dirawat, tidak jauh dari sana.
+Galih tidak tidur malam itu. Kata-kata "donor ginjal" dan "nyawa anak orang" menempel di kepalanya seperti duri. Keesokan harinya, sepulang sekolah, ia tidak pergi ke bengkel. Ia naik angkot ke arah rumah sakit tempat nama RSIA Kasih Bunda tertulis di surat somasi itu, rumah sakit yang kini menjadi bagian dari jaringan rumah sakit besar tempat Bimo dirawat, tidak jauh dari sana.
 
-Sepanjang perjalanan, Galih memikirkan bagaimana ayahnya akan bereaksi kalau tahu ia pergi ke rumah sakit itu. Bambang sudah tegas menolak uang dan tes dari keluarga Adinegoro. Tetapi Galih juga teringat wajah ibunya semalam, yang berkata sambil menyeka mata, "Kalau memang ada anak orang yang sedang sekarat, Nak, Ibu tidak akan bisa tidur nyenyak membiarkannya." Dua suara itu bertarung di kepalanya, dan keduanya benar — itulah yang membuat langkahnya terasa berat sekaligus pasti.
+Sepanjang perjalanan, Galih memikirkan bagaimana ayahnya akan bereaksi kalau tahu ia pergi ke rumah sakit itu. Bambang sudah tegas menolak uang dan tes dari keluarga Adinegoro. Tetapi Galih juga teringat wajah ibunya semalam, yang berkata sambil menyeka mata, "Kalau memang ada anak orang yang sedang sekarat, Nak, Ibu tidak akan bisa tidur nyenyak membiarkannya." Dua suara itu bertarung di kepalanya, dan keduanya benar, itulah yang membuat langkahnya terasa berat sekaligus pasti.
 
 Ia tidak berencana masuk. Awalnya ia hanya ingin melihat dari jauh, seperti orang yang ingin memastikan badai itu nyata. Tetapi langkahnya membawanya ke taman rumah sakit, dan di sana, di bangku dekat pohon flamboyan, duduk seorang anak seusianya dengan kursi roda di sampingnya dan selang infus portabel di tangannya.
 
-Wajah anak itu pucat, tubuhnya kurus, tetapi matanya hidup. Galih mengenalinya entah dari mana — mungkin dari foto kecil yang diselipkan di surat somasi. Itu Bimo.
+Wajah anak itu pucat, tubuhnya kurus, tetapi matanya hidup. Galih mengenalinya entah dari mana, mungkin dari foto kecil yang diselipkan di surat somasi. Itu Bimo.
 
 "Kamu ngapain lihat-lihat?" tanya Bimo, setengah bercanda. "Muka saya memang menarik, sih, tapi biasanya orang bayar dulu."
 
@@ -32,4 +32,4 @@ Bimo menatap taman yang mulai sepi. Senyumnya memudar. "Galih," katanya dengan s
 
 Galih menelan ludah. Ia memikirkan ayahnya, ibunya, dan semua ketakutan mereka. Lalu ia mengangguk. "Aku akan tes," katanya. "Bukan karena uang keluargamu. Karena kamu minta sebagai manusia."
 
-Tepat pada saat itu, pintu lobi di belakang mereka terbuka keras. Hendra Adinegoro berdiri di sana, menatap kedua anak itu duduk berdampingan — dan wajahnya berubah pucat.
+Tepat pada saat itu, pintu lobi di belakang mereka terbuka keras. Hendra Adinegoro berdiri di sana, menatap kedua anak itu duduk berdampingan, dan wajahnya berubah pucat.

@@ -1,8 +1,8 @@
-# Bab 13 — Suara dari Rumah Sakit
+# Bab 13: Suara dari Rumah Sakit
 
 Jeda lima belas menit itu terasa seperti lima belas jam.
 
-Raka mondar-mandir di lorong belakang aula final provinsi. Di tangannya, ponsel Bila masih menampilkan foto terakhir yang mereka ambil: buku gambar bersampul cokelat milik Fajar, tertinggal di meja kecil di samping ranjang rumah sakit. Semua hitungan efisiensi SULING PESISIR ada di buku itu — sudut kaca, luas cermin, perkiraan panas, sampai angka tetesan per jam.
+Raka mondar-mandir di lorong belakang aula final provinsi. Di tangannya, ponsel Bila masih menampilkan foto terakhir yang mereka ambil: buku gambar bersampul cokelat milik Fajar, tertinggal di meja kecil di samping ranjang rumah sakit. Semua hitungan efisiensi SULING PESISIR ada di buku itu, sudut kaca, luas cermin, perkiraan panas, sampai angka tetesan per jam.
 
 Tanpa angka itu, jawaban mereka untuk juri akan terdengar seperti karangan.
 
@@ -18,7 +18,7 @@ Raka berhenti mondar-mandir. Ia mengangguk.
 
 Panggilan itu tersambung pada dering ketiga. Suara Bu Salma terdengar lelah, tetapi hangat. "Nak Bila? Fajar baru saja bangun. Sebentar, Ibu dekatkan teleponnya."
 
-Ada jeda, suara gesekan kain, lalu suara yang mereka kenal — lebih pelan dari biasa, tetapi jelas.
+Ada jeda, suara gesekan kain, lalu suara yang mereka kenal, lebih pelan dari biasa, tetapi jelas.
 
 "Halo? Kalian sudah tampil?"
 
@@ -34,7 +34,7 @@ Putri langsung memeriksa catatannya. "Cocok. Di buku biruku, tetesan paling stab
 
 "Kedua," lanjut Fajar, suaranya tetap tenang, "kalau juri tanya kenapa tidak lebih besar, jawab jujur. Drum bekas membatasi volume. Kami memilih alat yang bisa dibuat warga dengan barang bekas, bukan alat pabrik yang mahal. Efisiensi kami bukan yang tertinggi, tapi biaya dan dampaknya nyata untuk kampung Tanjung Bunga."
 
-Bila mencatat kalimat terakhir itu dengan tangan gemetar — bukan karena takut, melainkan karena lega. Itu kalimat Fajar sekali: sederhana, jujur, tidak melebih-lebihkan.
+Bila mencatat kalimat terakhir itu dengan tangan gemetar, bukan karena takut, melainkan karena lega. Itu kalimat Fajar sekali: sederhana, jujur, tidak melebih-lebihkan.
 
 "Kalian pasti bisa," kata Fajar. "Data tidak pernah berbohong, kan? Itu kata Bu Ratna."
 
@@ -48,7 +48,7 @@ Aula hening sesaat. Salah satu juri menulis lama sekali, lalu mengangguk kecil.
 
 Pengumuman sore itu dibacakan dari juara harapan ke atas. Nama SMA Cendrawasih disebut sebagai juara dua. Kevin menoleh ke arah mereka dan tersenyum sportif. Lalu pembawa acara membuka kertas terakhir.
 
-"Juara satu tingkat provinsi, kategori karya ilmiah remaja — SMA Tanjung Bunga, dengan karya SULING PESISIR!"
+"Juara satu tingkat provinsi, kategori karya ilmiah remaja, SMA Tanjung Bunga, dengan karya SULING PESISIR!"
 
 Sorak tim pecah. Bila menangis sambil tertawa. Putri memeluk buku birunya. Raka mengangkat kedua tangan, tidak percaya. Mereka lolos ke final nasional di Jakarta.
 

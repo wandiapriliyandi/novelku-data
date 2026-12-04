@@ -1,4 +1,4 @@
-# Bab 42 — Ibu dan Lelaki dari Langit
+# Bab 42: Ibu dan Lelaki dari Langit
 
 Ratna tidak berteriak ketika Danu turun dari pesawat kemarin. Ia hanya berdiri di apron, memegang tasnya erat, sampai Danu berjalan sendiri menghampirinya dan berhenti satu langkah di depannya.
 
@@ -10,7 +10,7 @@ Danu tertawa dengan mata basah. "Kamu juga menunggu tanpa lelah."
 
 Barulah Ratna menangis, dan Danu memeluknya di hadapan semua orang, seperti pemuda yang baru pulang merantau, bukan kapten yang hilang duapuluh tahun.
 
-Kini, di rumah kecil tempat Raka menginap di Nabire, reuni itu berlanjut lebih tenang. Ratna membuat teh, tangannya masih gemetar setiap kali menuang. Danu duduk di kursi kayu, memandangi foto keluarga di dinding — foto yang tidak ada dirinya di versi-versi sesudah 2006.
+Kini, di rumah kecil tempat Raka menginap di Nabire, reuni itu berlanjut lebih tenang. Ratna membuat teh, tangannya masih gemetar setiap kali menuang. Danu duduk di kursi kayu, memandangi foto keluarga di dinding, foto yang tidak ada dirinya di versi-versi sesudah 2006.
 
 "Ini Raka wisuda?" tanyanya.
 
@@ -30,7 +30,7 @@ Sore harinya, mereka bertiga pergi ke rumah keluarga Harso Wibowo, tidak jauh da
 
 Danu berhenti di tangga beranda. Ia menunduk dalam-dalam sebelum bicara.
 
-"Ibu, saya Danu Pradana. Teman terbang Harso. Saya datang terlambat duapuluh tahun untuk mengatakan: suami Ibu tidak lalai. Ia bekerja dengan benar hari itu. Dan saya berterima kasih — karena perawatan terakhirnya membuat pesawat itu masih bisa saya daratkan dan penumpang selamat."
+"Ibu, saya Danu Pradana. Teman terbang Harso. Saya datang terlambat duapuluh tahun untuk mengatakan: suami Ibu tidak lalai. Ia bekerja dengan benar hari itu. Dan saya berterima kasih, karena perawatan terakhirnya membuat pesawat itu masih bisa saya daratkan dan penumpang selamat."
 
 Ibu Sinta memegang tepi pintu. Matanya berkaca-kaca, tetapi suaranya steady.
 
@@ -50,4 +50,4 @@ Ketika mereka hendak pulang, telepon Raka bergetar. Maya Kusuma. Suaranya di seb
 
 "Ada apa, Bu Maya?"
 
-"Soal rute Nabire–Enarotali," kata Maya. "Keputusan penutupannya — ditinjau ulang. Minggu ini juga. Dan hasilnya bisa mengubah semua rencana kita."
+"Soal rute Nabire–Enarotali," kata Maya. "Keputusan penutupannya, ditinjau ulang. Minggu ini juga. Dan hasilnya bisa mengubah semua rencana kita."

@@ -1,4 +1,4 @@
-# Bab 34 — Register di Lemari Tua
+# Bab 34: Register di Lemari Tua
 
 Ruang mediasi masih sunyi sesudah surat Romlah selesai dibacakan. Tidak ada yang berani bersuara lebih dulu. Lastri memeluk map berisi fotokopi surat itu, bahunya bergetar pelan. Di baris terakhir, ibunya menulis kalimat yang kini menghantui semua orang: bukti kedua kusimpan di tempat yang hanya diketahui anakku.
 
@@ -12,9 +12,9 @@ Lemari tua itu berdiri di sudut kamar belakang, kayunya menghitam dimakan usia, 
 
 Galih meraba dasar lemari. Jemarinya menyentuh sesuatu yang keras di balik lapisan papan tipis yang ternyata bisa diangkat. "Pak, ada papan palsu," bisiknya.
 
-Di bawah papan itu tergeletak sebuah buku tulis bersampul batik yang sudah pudar, diikat tali rafia merah. Tangan Lastri gemetar saat membuka halaman pertama. Tulisan tangan yang sama dengan surat pengakuan itu menyambut mereka: *Register pribadi — Romlah. Untuk dibaca bila kebenaran harus dibuktikan.*
+Di bawah papan itu tergeletak sebuah buku tulis bersampul batik yang sudah pudar, diikat tali rafia merah. Tangan Lastri gemetar saat membuka halaman pertama. Tulisan tangan yang sama dengan surat pengakuan itu menyambut mereka: *Register pribadi, Romlah. Untuk dibaca bila kebenaran harus dibuktikan.*
 
-Halaman demi halaman mencatat malam 14 Maret, tujuh belas tahun lalu. Jam persalinan kedua bayi. Keterangan mati lampu pukul sekian. Banjir yang masuk ke ruang bersalin. Lalu catatan dengan tinta berbeda, ditulis bertahun-tahun kemudian: *Bayi Ny. Ratna — tahi lalat bulan sabit di leher kiri. Bayi itu kini kupanggil Galih. Maafkan saya.*
+Halaman demi halaman mencatat malam 14 Maret, tujuh belas tahun lalu. Jam persalinan kedua bayi. Keterangan mati lampu pukul sekian. Banjir yang masuk ke ruang bersalin. Lalu catatan dengan tinta berbeda, ditulis bertahun-tahun kemudian: *Bayi Ny. Ratna, tahi lalat bulan sabit di leher kiri. Bayi itu kini kupanggil Galih. Maafkan saya.*
 
 "Ini cocok," kata Farhan yang membandingkan dengan salinan arsip rumah sakit yang ia bawa. "Jamnya sama. Urutan kelahirannya sama. Nama petugas jaga malam itu juga sama. Register ini bukan karangan yang dibuat belakangan, Pak. Tinta dan kertasnya pun bisa diuji, tapi isinya sudah berbicara sendiri."
 
@@ -32,4 +32,4 @@ Saat itulah Farhan bangkit dari kursinya. Ia meletakkan sebuah map tebal dan seb
 
 Farhan menatap lurus ke arah mediator, lalu menambahkan kalimat yang membuat Bram membeku di tempatnya berdiri.
 
-"Semua berkas ini, pagi ini juga, sudah saya serahkan tembusannya kepada mediator — dan kepada polisi yang menunggu di luar ruangan."
+"Semua berkas ini, pagi ini juga, sudah saya serahkan tembusannya kepada mediator, dan kepada polisi yang menunggu di luar ruangan."

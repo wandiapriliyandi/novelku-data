@@ -1,4 +1,4 @@
-# Bab 31 — Pisau yang Kembali
+# Bab 31: Pisau yang Kembali
 
 Pagi itu dapur Hotel Arunika Grand masih sepi ketika Hendra Kusumo datang. Ia tidak lagi memakai seragam eksekutif chef. Hanya kemeja polos, celana gelap, dan sebuah tas kain yang ia jinjing dengan kedua tangan, seolah isinya lebih berat daripada kelihatannya. Rambutnya tampak lebih beruban daripada sebulan lalu, atau mungkin Bara saja yang baru benar-benar melihatnya tanpa rasa marah yang menutupi mata.
 

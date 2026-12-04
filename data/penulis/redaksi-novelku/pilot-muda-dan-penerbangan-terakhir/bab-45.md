@@ -1,4 +1,4 @@
-# Bab 45 — Logbook untuk Sinta
+# Bab 45: Logbook untuk Sinta
 
 Di halaman pertama logbook biru itu, Sinta menulis bukan tentang pesawat.
 
@@ -12,9 +12,9 @@ Raka membaca dua kali. Hanggar yang biasanya bising terasa sangat sunyi.
 
 "Belum selesai," kata Sinta cepat, telinganya merah. "Logbook itu saya berikan supaya kamu menulis halaman berikutnya. Bukan tentang jam terbang. Tentang... ke mana kita terbang sesudah semua ini selesai."
 
-Raka duduk di bangku kerja, membuka halaman kedua yang masih kosong. Ia mengambil pulpen dari saku Sinta — pulpen yang sama yang dipakai menandatangani pemeriksaan pesawat — lalu menulis perlahan, memastikan setiap kata terbaca.
+Raka duduk di bangku kerja, membuka halaman kedua yang masih kosong. Ia mengambil pulpen dari saku Sinta, pulpen yang sama yang dipakai menandatangani pemeriksaan pesawat, lalu menulis perlahan, memastikan setiap kata terbaca.
 
-Saya, Raka Pradana, berjanji: tidak pergi tanpa kabar, tidak menyimpan kebenaran sendiri, dan tidak menganggap pulang sebagai hal biasa. Kalau Sinta bersedia, saya ingin mengajaknya terbang paling jauh — bukan ke Enarotali, bukan ke Jayapura — melainkan ke hidup yang dibangun pelan-pelan, dengan restu keluarga, di darat maupun di udara.
+Saya, Raka Pradana, berjanji: tidak pergi tanpa kabar, tidak menyimpan kebenaran sendiri, dan tidak menganggap pulang sebagai hal biasa. Kalau Sinta bersedia, saya ingin mengajaknya terbang paling jauh, bukan ke Enarotali, bukan ke Jayapura, melainkan ke hidup yang dibangun pelan-pelan, dengan restu keluarga, di darat maupun di udara.
 
 Ia berhenti, menatap tulisan itu, lalu menambahkan satu baris terakhir: Ditulis di hanggar, disaksikan bau oli dan satu pesawat yang tidak pernah menyerah.
 
@@ -42,6 +42,6 @@ Ratna dan Ibu Sinta, yang diberi tahu malam itu juga lewat telepon, sama-sama me
 
 Keesokan paginya, jadwal resmi ditempel di papan operasi. Penerbangan pembukaan rute yang hidup lagi akan berangkat besok pagi, dipimpin Raka, dengan Dedi sebagai kopilot dan pemeriksaan akhir oleh Sinta.
 
-Namun sore harinya, Danu datang ke kantor operasi membawa satu permintaan yang membuat semua orang di ruangan itu terdiam — lalu tersenyum haru.
+Namun sore harinya, Danu datang ke kantor operasi membawa satu permintaan yang membuat semua orang di ruangan itu terdiam, lalu tersenyum haru.
 
-"Besok," kata Danu sambil memegang jadwal itu, "izinkan Bapak ikut. Bukan sebagai kapten. Bukan sebagai instruktur. Sebagai penumpang kehormatan — di penerbangan pertama anak Bapak, pada rute yang dulu hampir merenggut Bapak."
+"Besok," kata Danu sambil memegang jadwal itu, "izinkan Bapak ikut. Bukan sebagai kapten. Bukan sebagai instruktur. Sebagai penumpang kehormatan, di penerbangan pertama anak Bapak, pada rute yang dulu hampir merenggut Bapak."

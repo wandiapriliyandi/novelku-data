@@ -1,4 +1,4 @@
-# Bab 16 — Kampung yang Tidak Ada di Peta
+# Bab 16: Kampung yang Tidak Ada di Peta
 
 Malam itu ruang kecil di rumah Sinta berubah menjadi ruang penyelidikan. Di atas meja terbentang peta resmi wilayah pegunungan tengah yang mereka pinjam dari kantor, sebuah laptop dengan citra satelit dari berbagai tahun, foto Twin Otter di lapangan Arowe, dan gambar pensil dari sampul belakang logbook yang kini mereka foto dan perbesar.
 

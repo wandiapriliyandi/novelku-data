@@ -1,4 +1,4 @@
-# Bab 49 — Hujan di Babak Ketiga
+# Bab 49: Hujan di Babak Ketiga
 
 Hujan turun seperti ditumpahkan dari ember raksasa. Dalam sekejap, tanah alun-alun berubah licin, ujung tenda menetes deras, dan bunyi gamelan harus bersaing dengan gemuruh air di atas terpal.
 
@@ -38,4 +38,4 @@ Dari sisi kiri, dengan tongkat yang ia tinggalkan di belakang layar dan langkah 
 
 Dari sisi kanan, dengan punggung tegak dan mata yang untuk pertama kalinya dalam dua puluh satu tahun tidak menyembunyikan apa-apa, Pak Danu melangkah masuk memakai kostum sahabat tua yang satu lagi.
 
-Alun-alun senyap. Bahkan hujan terdengar lebih pelan. Dua pemilik rombongan, dua penulis lakon itu, berdiri berhadapan di jembatan panggung — dan seluruh Waringinrejo tahu mereka tidak sedang sekadar bermain sandiwara.
+Alun-alun senyap. Bahkan hujan terdengar lebih pelan. Dua pemilik rombongan, dua penulis lakon itu, berdiri berhadapan di jembatan panggung, dan seluruh Waringinrejo tahu mereka tidak sedang sekadar bermain sandiwara.

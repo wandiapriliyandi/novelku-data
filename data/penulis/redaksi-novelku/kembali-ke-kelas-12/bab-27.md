@@ -1,4 +1,4 @@
-# Bab 27 — Syarat Seorang Sahabat
+# Bab 27: Syarat Seorang Sahabat
 
 "Jangan pernah menghilang lagi," ulang Danu, menatap Bimo lurus-lurus. "Itu syaratku. Bukan menghilang seperti pindah rumah. Maksudku, jangan diam lagi. Kalau kau tahu sesuatu, bicara. Kalau kau takut, bilang kau takut. Kalau kau tidak setuju denganku, bilang. Aku lebih bisa menerima sahabat yang berantakan daripada sahabat yang tiba-tiba kosong saat aku butuh."
 
@@ -14,7 +14,7 @@ Siang harinya, Danu datang ke sekolah bersama Bimo. Di ruang guru, dengan didamp
 
 "Pakdeku juga setuju," kata Danu sepulang dari ruang guru. "Katanya Semarang tidak akan lari. Yang penting aku lulus dengan kepala tegak di sini dulu."
 
-Bimo hampir tidak percaya mendengarnya. Akar pertama kecelakaan itu — Danu pergi dari Yogyakarta dengan hati terluka — akhirnya tercabut. Akar kedua, berangkat malam hari dalam hujan deras, sudah gagal terjadi semalam. Akar ketiga, motor pinjaman dengan rem bermasalah, sudah diperbaiki. Untuk pertama kalinya, catatan berkode di bukunya terasa seperti daftar yang satu per satu dicoret oleh kenyataan, bukan sekadar harapan.
+Bimo hampir tidak percaya mendengarnya. Akar pertama kecelakaan itu, Danu pergi dari Yogyakarta dengan hati terluka, akhirnya tercabut. Akar kedua, berangkat malam hari dalam hujan deras, sudah gagal terjadi semalam. Akar ketiga, motor pinjaman dengan rem bermasalah, sudah diperbaiki. Untuk pertama kalinya, catatan berkode di bukunya terasa seperti daftar yang satu per satu dicoret oleh kenyataan, bukan sekadar harapan.
 
 Sore itu, ketika mereka sedang membereskan dekorasi aula untuk malam perpisahan, seorang siswa berlari membawa kabar bahwa Fajar menunggu di depan gerbang. Wajah Danu menegang. Bimo menepuk bahunya pelan. "Aku temani. Kali ini tidak ada yang bicara sendirian."
 

@@ -1,6 +1,6 @@
-# Bab 9 — Nama Seorang Panitera
+# Bab 9: Nama Seorang Panitera
 
-Melacak pensiunan panitera pengadilan ternyata lebih mudah dari yang Anya kira — dan lebih sulit dari yang ia harapkan.
+Melacak pensiunan panitera pengadilan ternyata lebih mudah dari yang Anya kira, dan lebih sulit dari yang ia harapkan.
 
 Mudahnya: Tania, dengan jaringan alumni dan grup-grup pensiunan pegawai pengadilan, menemukan dalam dua hari bahwa Yusuf Hamdani memang pensiun dari PN Jakarta Utara pada 2016, dan kini tinggal di sebuah perumahan sederhana di Bogor, bersama anak perempuannya. Alamatnya bahkan ada. Sulitnya: nomor telepon yang tercatat sudah tidak aktif, dan menurut tetangga yang berhasil dihubungi Tania lewat ketua RT setempat, Pak Yusuf "tidak suka menerima tamu yang bertanya soal masa lalu".
 
@@ -14,17 +14,17 @@ Sejak menit pertama, Anya tahu mediasi ini hanya formalitas. Pihak perusahaan ti
 
 Bu Sarmilah, yang sejak tadi diam dengan tangan bertaut, mengangkat wajahnya. "Pak," katanya tenang, "uang kerohiman itu untuk orang yang salah tempat. Saya tidak salah tempat. Saya di rumah saya sendiri."
 
-Mediasi dinyatakan gagal. Hakim mediator mencatatnya tanpa ekspresi — ia sudah terlalu sering melihat mediasi seperti ini.
+Mediasi dinyatakan gagal. Hakim mediator mencatatnya tanpa ekspresi, ia sudah terlalu sering melihat mediasi seperti ini.
 
 Tetapi yang membuat darah Anya mendidih datang di akhir sesi. Fandi membacakan pernyataan penutup pihak penggugat dengan nada datar seperti membaca ramalan cuaca:
 
 "Apabila tergugat tetap menolak, kami akan memohonkan penetapan pengosongan. Kami beri waktu tiga puluh hari sejak hari ini bagi tergugat untuk mengosongkan tanah secara sukarela, sebelum kami menempuh upaya hukum lanjutan."
 
-Tiga puluh hari. Bukan lagi enam puluh. Mereka mempercepatnya — persis ketika Anya mulai menggali.
+Tiga puluh hari. Bukan lagi enam puluh. Mereka mempercepatnya, persis ketika Anya mulai menggali.
 
 Di luar ruang mediasi, Bu Sarmilah menggenggam lengan Anya. Tangannya dingin. "Mbak Anya... tiga puluh hari itu sebentar."
 
-"Saya tahu, Bu. Dengarkan saya: penetapan pengosongan tidak bisa terbit sebelum ada putusan yang berkekuatan hukum tetap. Perkara kita masih berjalan. Itu artinya mereka sedang menakut-nakuti kita — dan orang yang menakut-nakuti biasanya sedang takut pada sesuatu."
+"Saya tahu, Bu. Dengarkan saya: penetapan pengosongan tidak bisa terbit sebelum ada putusan yang berkekuatan hukum tetap. Perkara kita masih berjalan. Itu artinya mereka sedang menakut-nakuti kita, dan orang yang menakut-nakuti biasanya sedang takut pada sesuatu."
 
 "Takut pada apa?"
 
@@ -32,6 +32,6 @@ Anya menatap pintu ruang mediasi yang tertutup, lalu menjawab dengan keyakinan y
 
 "Pada kebenaran yang belum sempat kami kubur rapat-rapat."
 
-Dalam perjalanan pulang dari pengadilan, Bu Sarmilah tertidur di kursi belakang mobil dengan map girik dipeluk di dadanya, seperti seseorang memeluk foto keluarga. Anya menatapnya dari kaca spion dan merasakan beban yang tidak tertulis di surat kuasa mana pun: perempuan ini tidak memintanya menjadi pahlawan. Ia hanya meminta satu hal sederhana yang ternyata paling mahal di negeri ini — diperlakukan sebagai pemilik sah atas rumahnya sendiri.
+Dalam perjalanan pulang dari pengadilan, Bu Sarmilah tertidur di kursi belakang mobil dengan map girik dipeluk di dadanya, seperti seseorang memeluk foto keluarga. Anya menatapnya dari kaca spion dan merasakan beban yang tidak tertulis di surat kuasa mana pun: perempuan ini tidak memintanya menjadi pahlawan. Ia hanya meminta satu hal sederhana yang ternyata paling mahal di negeri ini, diperlakukan sebagai pemilik sah atas rumahnya sendiri.
 
-Malam itu, di rumah, Anya membuka laptop dan menatap alamat di Bogor yang diberikan Tania. Nama seorang panitera tua berputar-putar di kepalanya, bersamaan dengan hitungan mundur tiga puluh hari yang kini tergantung di atas rumah Bu Sarmilah — dan di atas nama ayahnya.
+Malam itu, di rumah, Anya membuka laptop dan menatap alamat di Bogor yang diberikan Tania. Nama seorang panitera tua berputar-putar di kepalanya, bersamaan dengan hitungan mundur tiga puluh hari yang kini tergantung di atas rumah Bu Sarmilah, dan di atas nama ayahnya.

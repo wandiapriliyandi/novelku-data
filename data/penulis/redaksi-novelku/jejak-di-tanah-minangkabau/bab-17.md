@@ -1,4 +1,4 @@
-# Bab 17 — Patok di Sekeliling Beringin
+# Bab 17: Patok di Sekeliling Beringin
 
 Raka tiba di rumah gadang dengan napas tersengal, tetapi orang-orang perusahaan itu sudah pergi. Yang tertinggal hanya Mak Tuo yang berdiri diam di beranda, dan Sinta yang menunjuk ke arah halaman dengan wajah kesal.
 
@@ -8,7 +8,7 @@ Raka tidak membuang waktu. Ia masuk ke dalam, mengambil songket Nek Ros dari lem
 
 "Hari ini kita cocokkan semuanya di lapangan," katanya. "Kalau peta ini benar, setiap garisnya ada di luar sana. Ayo."
 
-Mereka bertiga — Raka, Sinta, dan Mak Tuo yang menolak ditinggal — berjalan menyusuri jalan setapak di belakang rumah gadang. Sungai kecil yang membelah nagari mengalir jernih di bawah mereka. Garis pertama di peta cocok: sungai itu berkelok persis seperti gambar Nek Ros, membentuk siku sebelum melewati rumpun bambu.
+Mereka bertiga, Raka, Sinta, dan Mak Tuo yang menolak ditinggal, berjalan menyusuri jalan setapak di belakang rumah gadang. Sungai kecil yang membelah nagari mengalir jernih di bawah mereka. Garis pertama di peta cocok: sungai itu berkelok persis seperti gambar Nek Ros, membentuk siku sebelum melewati rumpun bambu.
 
 "Jembatan berikutnya," kata Sinta, menunjuk ke depan.
 
@@ -20,13 +20,13 @@ Raka berhenti. Pohon itu jauh lebih besar daripada yang ia bayangkan dari gambar
 
 "Nek Rosmu menanam cerita di bawah pohon ini," kata Mak Tuo pelan. "Dulu, orang-orang yang singgah di rumah gadang beristirahat di sini sebelum melanjutkan perjalanan. Pohon ini saksi banyak hal, Nak."
 
-Raka membentangkan peta sekali lagi, mencocokkan arah. Dari beringin, garis putus-putus di peta bergerak ke arah hamparan sawah, lalu tanda silang itu seharusnya berada di suatu titik antara sawah dan rumah gadang — tetapi di situlah kertasnya sobek. Ujung garisnya hilang bersama separuh peta yang lain.
+Raka membentangkan peta sekali lagi, mencocokkan arah. Dari beringin, garis putus-putus di peta bergerak ke arah hamparan sawah, lalu tanda silang itu seharusnya berada di suatu titik antara sawah dan rumah gadang, tetapi di situlah kertasnya sobek. Ujung garisnya hilang bersama separuh peta yang lain.
 
 "Semuanya cocok," kata Raka. "Sungai, jembatan, beringin. Peta ini bukan gambar asal-asalan. Nek menggambarnya dari tempat-tempat yang benar-benar ada, supaya siapa pun yang memegangnya bisa berjalan mengikuti jejaknya."
 
 "Tapi tanda silangnya masih menggantung," kata Sinta. "Antara sawah dan rumah. Terlalu luas untuk ditebak."
 
-Raka mengangguk. Ia berjalan mengelilingi batang beringin itu perlahan, mencoba melihat tanah di sekitarnya dari sudut pandang Nek Ros muda. Mungkin ada batu penanda. Mungkin ada—
+Raka mengangguk. Ia berjalan mengelilingi batang beringin itu perlahan, mencoba melihat tanah di sekitarnya dari sudut pandang Nek Ros muda. Mungkin ada batu penanda. Mungkin ada…
 
 Langkahnya terhenti.
 

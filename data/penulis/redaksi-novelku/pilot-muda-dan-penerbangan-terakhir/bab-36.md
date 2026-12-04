@@ -1,4 +1,4 @@
-# Bab 36 — Lapangan Rumput di Tengah Kabut
+# Bab 36: Lapangan Rumput di Tengah Kabut
 
 Raka Pradana menurunkan ketinggian perlahan, mengikuti cabang tengah sungai seperti mengikuti garis yang digambar tangan Yohanis Kogoya di udara. Kabut menipis dan menebal bergantian. Setiap kali celah membuka, Dedi Saputra membacakan ketinggian dan kecepatan tanpa berhenti, suaranya menjadi penanda waktu di kokpit yang menegangkan.
 

@@ -1,4 +1,4 @@
-# Bab 11 — Bukti di Gudang
+# Bab 11: Bukti di Gudang
 
 "Kemeja Sumber Listrik," kata Jaka untuk ketiga kalinya malam itu. "Aku melihatnya sendiri. Huruf biru, di dada."
 

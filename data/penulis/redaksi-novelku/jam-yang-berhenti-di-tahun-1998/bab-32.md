@@ -1,4 +1,4 @@
-# Bab 32 — Kakek Akhirnya Bicara
+# Bab 32: Kakek Akhirnya Bicara
 
 Bu Lastri duduk di kursi tamu dengan punggung tegak, kedua tangannya bertumpu di pangkuan. Kotak kue yang ia bawa tergeletak begitu saja di meja, dilupakan semua orang.
 
@@ -14,7 +14,7 @@ Mbah Wirya tidak menjawab. Tapi matanya berkaca-kaca.
 
 Danu menunduk dalam-dalam.
 
-"Lalu kemarin, Marto bermimpi. Ia sudah meninggal tiga tahun lalu, tapi semalam saya bermimpi ia duduk di teras, menjahit — padahal ia tidak bisa menjahit." Bu Lastri tertawa kecil di sela air mata. "Ia bilang, 'Lastri, jangan simpan sendiri terus. Pak Wirya juga menyimpan sendiri.' Jadi saya datang."
+"Lalu kemarin, Marto bermimpi. Ia sudah meninggal tiga tahun lalu, tapi semalam saya bermimpi ia duduk di teras, menjahit, padahal ia tidak bisa menjahit." Bu Lastri tertawa kecil di sela air mata. "Ia bilang, 'Lastri, jangan simpan sendiri terus. Pak Wirya juga menyimpan sendiri.' Jadi saya datang."
 
 Hening yang panjang memenuhi ruangan.
 
@@ -28,13 +28,13 @@ Bu Lastri menutup mulutnya dengan tangan.
 
 "Saya tahu, Pak," bisik Bu Lastri. "Marto selalu tahu. Dan ia tidak pernah marah. Ia selalu bilang, kalau malam itu ia tidak di sana, mungkin Bapak yang tidak pulang. Ia bangga, Pak. Ia bangga bisa menjaga toko itu sampai akhir."
 
-Mbah Wirya menangis tanpa suara. Bahunya berguncang. Danu bangkit, berlutut di samping kursi roda ayahnya, dan untuk pertama kalinya setelah sekian lama Bima melihat ayahnya memeluk kakek — kaku, canggung, tapi sungguh-sungguh.
+Mbah Wirya menangis tanpa suara. Bahunya berguncang. Danu bangkit, berlutut di samping kursi roda ayahnya, dan untuk pertama kalinya setelah sekian lama Bima melihat ayahnya memeluk kakek, kaku, canggung, tapi sungguh-sungguh.
 
 Bima menghapus matanya dengan punggung tangan. Inilah beban yang dipikul kakeknya selama dua puluh delapan tahun. Bukan api. Bukan toko yang hangus. Melainkan satu perintah sederhana di sore hari: "Marto, malam ini kau yang jaga, ya." Perintah yang dalam sejarah lama telah membunuh sahabatnya, dan dalam sejarah baru pun tetap menghantuinya.
 
 Bu Lastri mengusap air matanya, lalu tersenyum. "Marto meninggalkan sesuatu untuk Bapak, sebenarnya. Ia selalu bilang, kalau suatu hari Bapak bisa bicara lagi, saya harus menyampaikan ini: ia tidak menyesal. Sedikit pun tidak."
 
-Mbah Wirya mengangguk kecil. Lalu tangannya yang gemetar terangkat, menunjuk — bukan ke Bu Lastri, bukan ke siapa pun. Jari itu menunjuk ke arah belakang rumah. Ke arah halaman. Ke arah sumur tua yang sudah bertahun-tahun ditutup papan dan tumpukan pot.
+Mbah Wirya mengangguk kecil. Lalu tangannya yang gemetar terangkat, menunjuk, bukan ke Bu Lastri, bukan ke siapa pun. Jari itu menunjuk ke arah belakang rumah. Ke arah halaman. Ke arah sumur tua yang sudah bertahun-tahun ditutup papan dan tumpukan pot.
 
 Mulutnya bergerak lagi, kali ini lebih mendesak.
 
@@ -44,7 +44,7 @@ Semua orang menoleh.
 
 "Ko… tak…"
 
-Bima merasakan bulu kuduknya berdiri. Ia tahu persis apa yang ada di sumur tua itu. Ia sendiri yang menurunkannya, dengan tangan gemetar dan napas tersengal, dalam dua belas menit terakhir sebelum pukul 23.47, dua puluh delapan tahun yang lalu — dan baru semalam.
+Bima merasakan bulu kuduknya berdiri. Ia tahu persis apa yang ada di sumur tua itu. Ia sendiri yang menurunkannya, dengan tangan gemetar dan napas tersengal, dalam dua belas menit terakhir sebelum pukul 23.47, dua puluh delapan tahun yang lalu, dan baru semalam.
 
 "Su… mur… ko… tak…"
 

@@ -1,4 +1,4 @@
-# Bab 3 — Nama yang Dihapus
+# Bab 3: Nama yang Dihapus
 
 "Dimas, kamu lihat pintu itu kemarin sore?" tanya Fajar saat mereka berjalan ke perpustakaan pesantren untuk tugas mencari kitab tafsir.
 
@@ -8,7 +8,7 @@ Ingatan Dimas memang tajam. Dan Ilham, yang berjalan di belakang mereka, langsun
 
 Perpustakaan pesantren ternyata menyimpan lebih dari kitab. Di rak paling belakang, ada lemari arsip berisi foto-foto lama dan buku induk santri dari masa-masa awal. Karena perpustakaan sedang sepi, penjaga mengizinkan mereka melihat-lihat sebentar selagi menunggu kitab dipinjamkan.
 
-Fajar membuka album foto kelas tahun 1999. Foto hitam putih itu menunjukkan belasan santri muda berpose di depan Asrama Al-Falah, tersenyum canggung ke kamera. Di barisan belakang berdiri seorang lelaki tua berjubah putih dengan sorban — dari keterangan di bawah foto, beliau adalah Kiai Haji Abdul Ghoni, pendiri pesantren. Di sampingnya berdiri seorang santri muda bertubuh kurus, memegang sebuah mushaf besar berbalut kain.
+Fajar membuka album foto kelas tahun 1999. Foto hitam putih itu menunjukkan belasan santri muda berpose di depan Asrama Al-Falah, tersenyum canggung ke kamera. Di barisan belakang berdiri seorang lelaki tua berjubah putih dengan sorban, dari keterangan di bawah foto, beliau adalah Kiai Haji Abdul Ghoni, pendiri pesantren. Di sampingnya berdiri seorang santri muda bertubuh kurus, memegang sebuah mushaf besar berbalut kain.
 
 "Khadim pendiri," gumam Rizki yang ikut menyusul masuk. "Santri yang melayani Kiai langsung. Kedudukannya dekat sekali. Biasanya yang paling dipercaya."
 
@@ -24,7 +24,7 @@ Tidak ada yang menjawab. Ilham menatap coretan itu lama, lalu menulis lagi di bu
 
 Mereka membuka buku induk santri tahun 1990-an yang tersimpan di lemari yang sama. Buku besar bersampul cokelat itu memuat nama-nama santri per angkatan, lengkap dengan asal daerah dan kamar yang ditempati. Fajar membalik halaman demi halaman dengan hati-hati, mencari penghuni Kamar 7.
 
-Di halaman angkatan pertengahan 1990-an, ia menemukannya. Nomor induk, asal daerah, dan di kolom kamar tertulis jelas: Kamar 7, Asrama Al-Falah. Tetapi kolom namanya — sama seperti di foto — dicoret tebal-tebal sampai tidak terbaca.
+Di halaman angkatan pertengahan 1990-an, ia menemukannya. Nomor induk, asal daerah, dan di kolom kamar tertulis jelas: Kamar 7, Asrama Al-Falah. Tetapi kolom namanya, sama seperti di foto, dicoret tebal-tebal sampai tidak terbaca.
 
 Namun kali ini ada yang berbeda. Di tepi halaman, dengan pensil dan tulisan kecil yang nyaris luput dari mata, seseorang menuliskan dua kata: "Ahmad Syauqi."
 

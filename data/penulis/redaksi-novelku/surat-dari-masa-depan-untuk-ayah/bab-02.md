@@ -1,4 +1,4 @@
-# Bab 2 — Tulisan Tangan Ayah
+# Bab 2: Tulisan Tangan Ayah
 
 Sepanjang sarapan, surat itu seperti membakar punggungku dari dalam saku celana. Ayah duduk di seberang meja, makan nasi goreng sambil membaca berita di ponsel. Ibu menuang teh. Mbah Sastro mengunyah pelan di ujung meja, sesekali memandang halaman. Semua terlihat biasa, tapi kepalaku penuh satu pertanyaan: kalau tulisan itu memang tulisan Ayah, kenapa Ayah menulis surat untuk dirinya sendiri dan menyebut tahun 2045?
 
@@ -40,7 +40,7 @@ Tawa Ayah hilang. Hanya sepersekian detik, tapi cukup untuk membuatku yakin nama
 
 "Itu cap mainan bisa dibuat di mana saja." Ayah berdiri, memasukkan surat ke saku kemejanya. "Sudah. Bapak simpan. Kamu jangan cerita ke Ibu. Ibu gampang kepikiran."
 
-Aku ingin bertanya lebih banyak, tapi ponsel Ayah berdering. Ia melihat layar, dan ekspresinya berubah lagi — kali ini lebih lama. Ia berjalan ke teras sebelum menjawab, seolah tidak ingin aku mendengar. Tapi pintu kasa tidak tertutup rapat, dan malam itu angin membawa suaranya masuk.
+Aku ingin bertanya lebih banyak, tapi ponsel Ayah berdering. Ia melihat layar, dan ekspresinya berubah lagi, kali ini lebih lama. Ia berjalan ke teras sebelum menjawab, seolah tidak ingin aku mendengar. Tapi pintu kasa tidak tertutup rapat, dan malam itu angin membawa suaranya masuk.
 
 "Iya, Bram. Saya sudah pikir-pikir..."
 
@@ -56,4 +56,4 @@ Ketika Ayah kembali masuk, ia tersenyum tipis seperti tidak terjadi apa-apa. "Te
 
 Aku mengangguk, pura-pura percaya. Tapi di kepalaku hanya ada satu kalimat dari surat itu, berputar tanpa henti.
 
-Surat itu menyebut nama Bram — padahal tidak ada seorang pun di rumah yang membicarakan Bram selama bertahun-tahun.
+Surat itu menyebut nama Bram, padahal tidak ada seorang pun di rumah yang membicarakan Bram selama bertahun-tahun.

@@ -1,4 +1,4 @@
-# Bab 15 — Kirana Mendengar Terlalu Banyak
+# Bab 15: Kirana Mendengar Terlalu Banyak
 
 Dyah Ayu Kirana mempunyai satu kebiasaan yang tidak pernah bisa dihentikan siapa pun: ia selalu berada di tempat yang tidak seharusnya.
 

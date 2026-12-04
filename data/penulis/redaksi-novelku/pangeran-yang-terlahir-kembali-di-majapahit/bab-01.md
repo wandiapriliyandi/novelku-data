@@ -1,4 +1,4 @@
-# Bab 1 — Racun di Jamuan Panen
+# Bab 1: Racun di Jamuan Panen
 
 Racun itu membakar tenggorokan Arka sebelum ia sempat menelan seluruhnya.
 
@@ -62,4 +62,4 @@ Ia mati dengan pertanyaan yang belum terjawab.
 
 Namun kegelapan itu tidak bertahan selamanya.
 
-Di tengah sunyi, tiba-tiba terdengar suara burung bernyanyi riang di kejauhan — dan bau tanah pagi yang basah menusuk hidungnya dengan sangat tajam.
+Di tengah sunyi, tiba-tiba terdengar suara burung bernyanyi riang di kejauhan, dan bau tanah pagi yang basah menusuk hidungnya dengan sangat tajam.

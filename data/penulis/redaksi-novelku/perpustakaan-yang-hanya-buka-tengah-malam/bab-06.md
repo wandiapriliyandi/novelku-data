@@ -1,4 +1,4 @@
-# Bab 6 — Galih Masuk, Ingatan Tertukar
+# Bab 6: Galih Masuk, Ingatan Tertukar
 
 Galih tidak berhenti bicara sejak pintu hitam itu terbuka.
 
@@ -28,7 +28,7 @@ Laras mengantar mereka ke deretan rak, tapi Galih sudah berjalan sendiri seperti
 
 "Ini!" katanya. "Pemain bola sekolah. Aku mau merasakan jadi bintang lapangan. Sekali saja seumur hidup, aku mau tahu rasanya mencetak gol penentu."
 
-"Galih, pilih yang ringan dulu—"
+"Galih, pilih yang ringan dulu…"
 
 "Sudah. Ini ringan. Isinya cuma olahraga." Galih sudah berlari kecil ke kursi baca dan membuka bukunya.
 
@@ -38,7 +38,7 @@ Saka menoleh pada Laras dengan cemas. Laras tidak menghentikannya. Ia hanya berk
 
 "Bagi perpustakaan, semua titipan tampak sepele. Sampai ia hilang."
 
-Di kursi baca, Galih sudah tenggelam. Wajahnya berubah-ubah: tegang, lalu tertawa kecil, lalu menahan napas. Saka bisa membayangkan apa yang sedang dialaminya — lapangan sore hari, sorak penonton, bola yang meluncur ke sudut gawang. Ingatan orang lain memang terasa seperti mimpi yang nyata, dan Galih adalah tipe orang yang sulit bangun dari mimpi yang menyenangkan.
+Di kursi baca, Galih sudah tenggelam. Wajahnya berubah-ubah: tegang, lalu tertawa kecil, lalu menahan napas. Saka bisa membayangkan apa yang sedang dialaminya, lapangan sore hari, sorak penonton, bola yang meluncur ke sudut gawang. Ingatan orang lain memang terasa seperti mimpi yang nyata, dan Galih adalah tipe orang yang sulit bangun dari mimpi yang menyenangkan.
 
 Jam dinding menunjukkan 02.30 ketika Saka mulai gelisah.
 
@@ -46,13 +46,13 @@ Jam dinding menunjukkan 02.30 ketika Saka mulai gelisah.
 
 Galih tidak bergerak. Saka mengguncang bahunya. Tetap tidak ada reaksi; temannya tersenyum dalam ingatan itu, enggan dilepas.
 
-"Dia terlalu menikmati," kata Laras dari belakang. Suaranya tetap tenang, tapi ada ketegangan baru di dalamnya. "Ingatan yang nikmat memang begitu. Kursi baca melepaskan pembacanya bila bukunya ditutup — dan hanya pembacanya yang bisa menutupnya dari dalam."
+"Dia terlalu menikmati," kata Laras dari belakang. Suaranya tetap tenang, tapi ada ketegangan baru di dalamnya. "Ingatan yang nikmat memang begitu. Kursi baca melepaskan pembacanya bila bukunya ditutup, dan hanya pembacanya yang bisa menutupnya dari dalam."
 
 Menit berlalu. 02.44. 02.52. Saka mengguncang bahu Galih lebih keras, memanggil namanya berulang kali, bahkan menepuk pipinya.
 
 Pukul 02.58, Galih akhirnya tersentak bangun dengan napas tersengal, buku terlepas dan tertutup di pangkuannya.
 
-"Gol!" serunya setengah sadar. "Aku mencetak— Ka? Kenapa wajahmu begitu?"
+"Gol!" serunya setengah sadar. "Aku mencetak, Ka? Kenapa wajahmu begitu?"
 
 "Jam! Lihat jam!"
 
@@ -72,8 +72,8 @@ Saka terbangun keesokan paginya di ranjang kamar 7 dengan jantung berdebar, dan 
 
 Namun bukan itu yang membuat Saka paling merinding hari itu.
 
-Malam berikutnya, ketika mereka kembali ke perpustakaan dan Laras membuka buku besar di meja penjaga untuk mencatat pinjaman baru, Saka melihatnya lebih dulu. Di halaman Daftar Terlambat, di bawah nama-nama lama yang tintanya sudah pudar, ada satu baris baru yang masih hitam dan basah, seolah baru saja ditulis oleh tangan yang tidak terlihat — padahal tidak ada siapa pun yang memegang pena.
+Malam berikutnya, ketika mereka kembali ke perpustakaan dan Laras membuka buku besar di meja penjaga untuk mencatat pinjaman baru, Saka melihatnya lebih dulu. Di halaman Daftar Terlambat, di bawah nama-nama lama yang tintanya sudah pudar, ada satu baris baru yang masih hitam dan basah, seolah baru saja ditulis oleh tangan yang tidak terlihat, padahal tidak ada siapa pun yang memegang pena.
 
 Nama itu tertulis sendiri:
 
-**GALIH PRASETYO — TERLAMBAT 4 MENIT.**
+**GALIH PRASETYO, TERLAMBAT 4 MENIT.**

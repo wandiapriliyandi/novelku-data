@@ -1,4 +1,4 @@
-# Bab 5 — Buku yang Hilang
+# Bab 5: Buku yang Hilang
 
 Malam itu, di kamar apartemen kontraknya yang sempit, Bara tidak bisa tidur setiap kali menutup mata dan teringat kata-kata Sinta yang belum sempat terucap.
 

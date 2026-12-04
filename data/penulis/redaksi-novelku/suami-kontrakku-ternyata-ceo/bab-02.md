@@ -1,4 +1,4 @@
-# Bab 2 — Pengantin Tanpa Pesta
+# Bab 2: Pengantin Tanpa Pesta
 
 Tidak ada gaun putih, tidak ada pelaminan, dan tidak ada foto yang dipajang. Akad nikah Laras berlangsung di musala kecil dekat rumah sakit, dua hari setelah operasi Bu Sari dinyatakan berhasil. Saksi dari pihak Laras adalah Rani, sahabatnya, yang datang dengan mata sembab dan berbisik, "Ras, kamu yakin? Lelaki ini baru kamu kenal dari antar-antar pesanan."
 
@@ -12,7 +12,7 @@ Sore itu juga, Laras pindah dari kosnya ke rumah kontrakan Damar di pinggiran Bo
 
 Di ruang tengah, di atas meja makan kayu, Damar meletakkan salinan kontrak dan membacakannya sekali lagi, poin demi poin, seperti membacakan tata tertib kos.
 
-"Satu, pernikahan ini berlangsung sembilan puluh hari sejak hari ini. Dua, selama kontrak, kamu berperan sebagai istri saya di depan keluarga besar saya. Tiga, kamar kita terpisah, tidak ada kewajiban apa pun di luar peran itu. Empat, biaya operasi ibumu sudah lunas dan bukan utang — tidak akan pernah saya tagih. Lima, setelah kontrak selesai, kamu menerima seratus juta rupiah sebagai modal usaha, dan kita berpisah baik-baik tanpa tuntutan apa pun."
+"Satu, pernikahan ini berlangsung sembilan puluh hari sejak hari ini. Dua, selama kontrak, kamu berperan sebagai istri saya di depan keluarga besar saya. Tiga, kamar kita terpisah, tidak ada kewajiban apa pun di luar peran itu. Empat, biaya operasi ibumu sudah lunas dan bukan utang, tidak akan pernah saya tagih. Lima, setelah kontrak selesai, kamu menerima seratus juta rupiah sebagai modal usaha, dan kita berpisah baik-baik tanpa tuntutan apa pun."
 
 "Enam," sela Laras, "tidak ada kebohongan di antara kita soal hal-hal penting. Selain soal pekerjaanmu yang tidak boleh saya tanya itu."
 
@@ -28,10 +28,10 @@ Damar terdiam sepersekian detik. "Enam, disetujui. Dengan catatan: ada hal yang 
 
 Laras tidak mengejar. Aturan nomor dua dalam kontrak: jangan tanya pekerjaan Damar. Ia justru sibuk menelepon rumah sakit, memastikan ibunya sudah siuman dan makan bubur dengan baik. Bu Sari sempat bertanya lewat telepon dengan suara lemah, siapa laki-laki baik hati yang membayar operasinya. Laras menjawab separuh jujur: "Teman kerja, Bu. Nanti Laras ceritakan kalau Ibu sudah kuat." Ia membenci dirinya sendiri karena kalimat itu.
 
-Malam pertama di kontrakan itu, Laras tidak bisa tidur. Bukan karena takut — Damar tidur di kamar sebelah dan pintu kamarnya sendiri bisa dikunci — melainkan karena kepalanya penuh. Ia menatap langit-langit dan menghitung hari: sembilan puluh hari. Sembilan puluh hari menjadi istri pura-pura, lalu hidupnya kembali seperti semula, dengan bonus modal usaha dan ibu yang sehat. Kedengarannya seperti transaksi yang adil. Kedengarannya terlalu adil, sampai ia curiga ada harga lain yang belum disebutkan.
+Malam pertama di kontrakan itu, Laras tidak bisa tidur. Bukan karena takut, Damar tidur di kamar sebelah dan pintu kamarnya sendiri bisa dikunci, melainkan karena kepalanya penuh. Ia menatap langit-langit dan menghitung hari: sembilan puluh hari. Sembilan puluh hari menjadi istri pura-pura, lalu hidupnya kembali seperti semula, dengan bonus modal usaha dan ibu yang sehat. Kedengarannya seperti transaksi yang adil. Kedengarannya terlalu adil, sampai ia curiga ada harga lain yang belum disebutkan.
 
 Pukul sebelas malam, ia bangkit untuk mengambil air minum. Dari jendela dapur yang tirainya terbuka sedikit, ia melihat Damar berdiri di teras, masih berpakaian rapi, berbicara pelan di telepon. Lalu sebuah mobil meluncur berhenti di depan kontrakan tanpa suara lampu yang menyilaukan: sedan hitam mengilap, jenis mobil yang biasa ia lihat hanya di lobi Hotel Arum Wijaya saat mengantar dokumen katering.
 
-Seorang sopir berseragam turun dan membukakan pintu belakang untuk Damar — dengan sikap membungkuk hormat.
+Seorang sopir berseragam turun dan membukakan pintu belakang untuk Damar, dengan sikap membungkuk hormat.
 
 Dan Damar, sopir lepas itu, masuk ke kursi belakang seperti orang yang memang terbiasa duduk di sana.

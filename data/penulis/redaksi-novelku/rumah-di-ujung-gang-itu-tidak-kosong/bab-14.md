@@ -1,4 +1,4 @@
-# Bab 14 — Lelaki di Lantai Dua
+# Bab 14: Lelaki di Lantai Dua
 
 Pak Broto melangkah masuk tanpa mengetuk, seolah rumah itu baru kemarin ia tinggalkan. Map kulit ia dekap di dada, dan matanya langsung menyapu ruang tamu, berhenti pada lemari jati yang sudah bergeser.
 
@@ -16,13 +16,13 @@ Ustaz Fahmi memungut gulungan itu dengan hati-hati. Baru membaca baris pertama, 
 
 Bu Laras menangis tanpa suara.
 
-Namun lelaki yang membawa kaleng itu belum jauh. Hujan mendadak turun deras, dan dari kebun pisang belakang terdengar ranting patah serta seseorang terperosok. Pak Slamet bersama dua warga yang sejak tadi menunggu di luar segera mengejar. Tidak lama kemudian mereka kembali sambil menggiring seorang lelaki basah kuyup berlumpur — wajahnya pucat, jubah abu-abu yang biasa ia pakai untuk menakut-nakuti warga tersampir basah di lengannya.
+Namun lelaki yang membawa kaleng itu belum jauh. Hujan mendadak turun deras, dan dari kebun pisang belakang terdengar ranting patah serta seseorang terperosok. Pak Slamet bersama dua warga yang sejak tadi menunggu di luar segera mengejar. Tidak lama kemudian mereka kembali sambil menggiring seorang lelaki basah kuyup berlumpur, wajahnya pucat, jubah abu-abu yang biasa ia pakai untuk menakut-nakuti warga tersampir basah di lengannya.
 
 "Mas Karso," kata Pak Ridwan mengenali. "Penjaga gudang pengembang itu, kan?"
 
 Karso menunduk dalam-dalam. Tangannya gemetar. "Saya cuma disuruh, Pak. Disuruh mencari surat ini lebih dulu... dan menakut-nakuti warga supaya tidak banyak bertanya soal penjualan."
 
-Warga yang mulai berdatangan di teras bergumam marah. Hujan menabuh atap seng rumah-rumah di gang seperti genderang. Raka melihat Pak Broto. Wajah pamannya Bu Laras itu menegang — bukan karena Karso tertangkap, melainkan karena surat di tangan Ustaz Fahmi.
+Warga yang mulai berdatangan di teras bergumam marah. Hujan menabuh atap seng rumah-rumah di gang seperti genderang. Raka melihat Pak Broto. Wajah pamannya Bu Laras itu menegang, bukan karena Karso tertangkap, melainkan karena surat di tangan Ustaz Fahmi.
 
 "Tidak!" Pak Broto tiba-tiba maju dan merebut gulungan surat itu. "Ini kertas keluarga! Tanah ini warisan ayah saya, dan saya yang berhak memutuskan!"
 

@@ -1,6 +1,6 @@
-# Bab 2 — Pulang Bukan untuk Menikah
+# Bab 2: Pulang Bukan untuk Menikah
 
-Rahmat Hidayat turun dari travel di simpang nagari dengan satu koper dan satu niat yang sudah bulat sejak dari Jakarta: menolak wasiat itu baik-baik, lalu pulang. Pesawat pulang sudah ia pesan untuk tiga hari lagi. Di kepalanya, urusan ini sederhana — ia akan menghadap kerapatan, menyampaikan terima kasih atas amanah Datuk, menjelaskan bahwa hidupnya di Jakarta tidak bisa ditinggalkan enam bulan, dan menyerahkan pusaka kepada siapa pun yang lebih sanggup.
+Rahmat Hidayat turun dari travel di simpang nagari dengan satu koper dan satu niat yang sudah bulat sejak dari Jakarta: menolak wasiat itu baik-baik, lalu pulang. Pesawat pulang sudah ia pesan untuk tiga hari lagi. Di kepalanya, urusan ini sederhana, ia akan menghadap kerapatan, menyampaikan terima kasih atas amanah Datuk, menjelaskan bahwa hidupnya di Jakarta tidak bisa ditinggalkan enam bulan, dan menyerahkan pusaka kepada siapa pun yang lebih sanggup.
 
 Yusra yang menjemputnya langsung membaca niat itu dari wajah abangnya. "Abang jangan dulu bicara soal menolak sebelum dengar semua," katanya di atas motor dalam perjalanan ke rumah gadang. "Dengar dulu. Lihat dulu."
 
@@ -14,7 +14,7 @@ Tetapi cerita tidak bisa ditunda lama. Selepas isya, di ruang tengah, Mak Ros da
 
 Rahmat terdiam. Di Jakarta, sawah adalah angka di laporan dan foto di layar ponsel. Di sini, sawah itu tiba-tiba punya meteran yang digelar di atasnya oleh orang yang menunggu ia gagal.
 
-"Kau boleh menolak wasiat abangku," kata Mak Ros pelan. "Itu hakmu. Tapi ketahuilah apa yang kau tolak, dan kepada siapa ia jatuh. Datuk tidak menulis syarat menikah tiga puluh hari karena iseng. Ia menulisnya karena ia tahu, kalau diberi waktu longgar, kau akan menunda sampai semuanya terlambat — dan Bahar tidak akan menunda apa-apa."
+"Kau boleh menolak wasiat abangku," kata Mak Ros pelan. "Itu hakmu. Tapi ketahuilah apa yang kau tolak, dan kepada siapa ia jatuh. Datuk tidak menulis syarat menikah tiga puluh hari karena iseng. Ia menulisnya karena ia tahu, kalau diberi waktu longgar, kau akan menunda sampai semuanya terlambat, dan Bahar tidak akan menunda apa-apa."
 
 Malam itu Rahmat sulit tidur di bilik yang dulu ditempatinya setiap libur sekolah. Delapan tahun ia merantau. Kariernya sebagai konsultan keuangan sedang naik; apartemen, cicilan, dan rencana-rencana Jakarta menunggu di seberang sana. Enam bulan di kampung terasa seperti mengubur semuanya. Tetapi bayangan meteran di pematang sawah itu terus datang setiap ia memejamkan mata.
 

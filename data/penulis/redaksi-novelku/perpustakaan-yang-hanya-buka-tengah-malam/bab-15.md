@@ -1,4 +1,4 @@
-# Bab 15 — Bab Ingatan Pertama: Rumah Dinas
+# Bab 15: Bab Ingatan Pertama: Rumah Dinas
 
 Gembok perak itu tidak dibuka dengan kunci biasa.
 
@@ -22,7 +22,7 @@ Ia menunduk. Kakinya kecil. Tangannya kecil. Di pergelangan kirinya ada bekas lu
 
 Ia adalah Saka yang berusia sepuluh tahun.
 
-Rumah dinas asrama itu sempit tetapi hangat. Di dinding ruang tengah tergantung denah sekolah yang digambar ayahnya dengan spidol biru. Di meja makan ada dua piring, bukan tiga — ibunya sedang berada di kota lain malam itu, atau mungkin detail itu belum penting bagi anak sepuluh tahun. Yang penting adalah ayahnya, Pak Bagas, mengenakan jaket pembina asrama sambil memeriksa senter dan daftar nama santri.
+Rumah dinas asrama itu sempit tetapi hangat. Di dinding ruang tengah tergantung denah sekolah yang digambar ayahnya dengan spidol biru. Di meja makan ada dua piring, bukan tiga, ibunya sedang berada di kota lain malam itu, atau mungkin detail itu belum penting bagi anak sepuluh tahun. Yang penting adalah ayahnya, Pak Bagas, mengenakan jaket pembina asrama sambil memeriksa senter dan daftar nama santri.
 
 "Saka, ayah piket malam ini," kata ayahnya. "Kunci pintu. Kalau ada apa-apa, telepon ruang jaga. Jangan ke gedung lama sendirian."
 
@@ -38,7 +38,7 @@ Suara itu membuat rumah dinas terasa tidak sepi saat ayahnya bertugas.
 
 Dalam ingatan, malam berjalan cepat seperti halaman yang dilompati oleh pemiliknya sendiri. Saka-kecil pura-pura tidur. Ia mendengar ayahnya keluar, mendengar pintu dikunci dari luar sesuai pesan, lalu duduk di dekat jendela dengan buku gambar dan pensil. Ia menggambar jendela yang menyala itu. Ia menggambar pintu hitam yang siang tadi tidak ia temukan, padahal malam sebelumnya ia yakin melihatnya.
 
-"Ka tidak boleh menggambar pintu itu," kata sebuah suara dari ingatannya sendiri — bukan suara sekarang, melainkan pikiran anak itu. "Kak Laras bilang, pintu hanya untuk orang yang dipanggil ingatan."
+"Ka tidak boleh menggambar pintu itu," kata sebuah suara dari ingatannya sendiri, bukan suara sekarang, melainkan pikiran anak itu. "Kak Laras bilang, pintu hanya untuk orang yang dipanggil ingatan."
 
 Kak Laras.
 
@@ -50,7 +50,7 @@ Lalu sampailah ingatan itu pada satu malam yang terasa berbeda. Udara lebih pana
 
 Di jendela perpustakaan, gadis itu berdiri.
 
-Seragam model lamanya tampak jelas diterangi lampu baca. Rambutnya diikat. Ia tidak sedang memegang buku. Ia menatap lurus ke arah rumah dinas — lurus ke arah Saka.
+Seragam model lamanya tampak jelas diterangi lampu baca. Rambutnya diikat. Ia tidak sedang memegang buku. Ia menatap lurus ke arah rumah dinas, lurus ke arah Saka.
 
 Saka-kecil melambaikan tangan.
 

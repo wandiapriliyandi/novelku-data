@@ -1,4 +1,4 @@
-# Bab 7 — Babak Penyisihan
+# Bab 7: Babak Penyisihan
 
 Pukul delapan pagi, dapur utama Hotel Arunika Grand sudah seperti kapal perang yang bersiap berlayar. Delapan tim berdiri di depan stasiun masing-masing, celemek terikat rapi, pisau berjejer mengilap. Di dinding kaca, panitia menempelkan tema babak penyisihan Kompetisi Dapur Arunika: *Satu Protein, Tiga Teknik*.
 
@@ -18,7 +18,7 @@ Dari stasiun seberang, tim unggulan yang dibina langsung oleh Chef Hendra Kusumo
 
 Bel berbunyi. Sembilan puluh menit dimulai.
 
-Dapur berubah menjadi orkestra bunyi: pisau mengetuk talenan, minyak mendesis, tutup panci bergetar. Bima tidak menyentuh satu pun peralatan Tim Raka. Ia hanya berdiri di ujung stasiun, memberi isyarat kecil — telunjuk turun berarti kecilkan api, dua jari berarti tambah waktu ungkep tiga menit lagi. Semua yang ia ajarkan selama seminggu kini diuji tanpa tangannya ikut campur.
+Dapur berubah menjadi orkestra bunyi: pisau mengetuk talenan, minyak mendesis, tutup panci bergetar. Bima tidak menyentuh satu pun peralatan Tim Raka. Ia hanya berdiri di ujung stasiun, memberi isyarat kecil, telunjuk turun berarti kecilkan api, dua jari berarti tambah waktu ungkep tiga menit lagi. Semua yang ia ajarkan selama seminggu kini diuji tanpa tangannya ikut campur.
 
 Di menit keempat puluh, masalah datang. Arang di panggangan Lala terlalu panas, kulit ayam mulai menghitam di satu sisi.
 
@@ -34,12 +34,12 @@ Di meja juri, Kirana Wijanarko duduk di tengah, diapit dua juri dari asosiasi ku
 
 Juri pertama mencicipi, mengangguk. Juri kedua mencicipi kuah, lalu mencicipi lagi. Kirana memotong dagingnya, mengunyah pelan, dan untuk pertama kalinya pagi itu ia tersenyum kecil.
 
-Nilai diumumkan satu jam kemudian. Tim Hendra memimpin dengan 88. Tim Raka berada di peringkat kedua dengan 86 — hasil yang membuat separuh dapur berbisik tidak percaya. Tim underdog yang seminggu lalu diremehkan kini hanya terpaut dua angka dari tim unggulan.
+Nilai diumumkan satu jam kemudian. Tim Hendra memimpin dengan 88. Tim Raka berada di peringkat kedua dengan 86, hasil yang membuat separuh dapur berbisik tidak percaya. Tim underdog yang seminggu lalu diremehkan kini hanya terpaut dua angka dari tim unggulan.
 
-Namun Bima tidak ikut tersenyum. Matanya terpaku pada lembar rincian nilai yang ditempel panitia di papan pengumuman. Dua juri memberi Tim Raka nilai 29 dan 30 dari 30. Juri ketiga — juri internal hotel bernama Pak Waskito — memberi nilai 27 untuk rasa, tetapi hanya **9 dari 30** untuk teknik.
+Namun Bima tidak ikut tersenyum. Matanya terpaku pada lembar rincian nilai yang ditempel panitia di papan pengumuman. Dua juri memberi Tim Raka nilai 29 dan 30 dari 30. Juri ketiga, juri internal hotel bernama Pak Waskito, memberi nilai 27 untuk rasa, tetapi hanya **9 dari 30** untuk teknik.
 
 Sembilan. Untuk tim yang baru saja dipuji juri kedua karena kuahnya paling bersih di antara semua peserta.
 
-Bima menatap nama itu lama. Kemarin, di lorong pantry, ia melihat Pak Waskito berbincang lama dengan Hendra sambil tertawa — dan Hendra menepuk bahunya dua kali, seperti orang yang menitipkan sesuatu.
+Bima menatap nama itu lama. Kemarin, di lorong pantry, ia melihat Pak Waskito berbincang lama dengan Hendra sambil tertawa, dan Hendra menepuk bahunya dua kali, seperti orang yang menitipkan sesuatu.
 
 Nilai aneh itu bukan kesalahan lidah. Itu pesan.

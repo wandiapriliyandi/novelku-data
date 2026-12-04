@@ -1,4 +1,4 @@
-# Bab 10 — Rahasia di Balik Seragam
+# Bab 10: Rahasia di Balik Seragam
 
 Sepanjang perjalanan pulang dari lomba kota, Dimas tidak bisa diam.
 
@@ -24,13 +24,13 @@ Fajar menarik napas panjang, seperti orang yang akhirnya meletakkan beban yang t
 
 Gudang menjadi sangat sunyi.
 
-"Kenapa tidak cerita dari awal?" tanya Raka, suaranya serak, bukan marah — lebih seperti menyesal.
+"Kenapa tidak cerita dari awal?" tanya Raka, suaranya serak, bukan marah, lebih seperti menyesal.
 
 "Karena aku tahu kalian akan melarangku ikut," jawab Fajar. "Dan aku ingin satu kali saja membuktikan diri sebelum operasi. Aku anak penjual ikan keliling. Di rumah, Ibu selalu cemas setiap aku pulang terlambat. Aku ingin, sebelum masuk ruang operasi, melihat ideku benar-benar menolong kampung Raka. Melihat SULING PESISIR bekerja untuk orang-orang yang beli air pakai jeriken itu. Sekali saja."
 
 Bila menggeleng sambil menangis. "Kamu sudah membuktikan, Fajar. Dari gambar pertama di buku cokelatmu itu."
 
-"Tapi dengarkan kami juga," kata Putri tegas di sela tangisnya, sambil membuka buku data bersampul biru miliknya di halaman baru. "Mulai hari ini beban kerja kita susun ulang. Ditulis, bukan cuma diomongkan. Fajar hanya menggambar dan menghitung — itu memang keahlianmu. Tidak mengangkat drum. Tidak memotong kaca. Tidak begadang, titik. Yang berat-berat bagian kami berempat."
+"Tapi dengarkan kami juga," kata Putri tegas di sela tangisnya, sambil membuka buku data bersampul biru miliknya di halaman baru. "Mulai hari ini beban kerja kita susun ulang. Ditulis, bukan cuma diomongkan. Fajar hanya menggambar dan menghitung, itu memang keahlianmu. Tidak mengangkat drum. Tidak memotong kaca. Tidak begadang, titik. Yang berat-berat bagian kami berempat."
 
 "Aku setuju," kata Raka cepat. "Dan kalau dokter bilang berhenti, kita berhenti. Lomba bisa dicari lagi. Kamu tidak."
 
@@ -46,4 +46,4 @@ Namun kegembiraan mereka hanya bertahan sebentar. Keesokan paginya, surat undang
 
 Mereka lolos. Tanggal finalnya sudah ditetapkan.
 
-Dan tanggal itu bertepatan persis dengan jadwal kontrol terpenting Fajar — kontrol yang menentukan evaluasi operasinya.
+Dan tanggal itu bertepatan persis dengan jadwal kontrol terpenting Fajar, kontrol yang menentukan evaluasi operasinya.

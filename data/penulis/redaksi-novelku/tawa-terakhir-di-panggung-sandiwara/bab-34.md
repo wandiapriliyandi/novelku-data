@@ -1,4 +1,4 @@
-# Bab 34 — Pengakuan Wiryo
+# Bab 34: Pengakuan Wiryo
 
 Keris bergagang cendana itu masih tergeletak di atas meja ketika Jaka akhirnya berani membuka mulut. "Pak, kenapa keris ini Bapak simpan dua puluh satu tahun, kalau Bapak memang membenci Pak Danu?"
 
@@ -34,10 +34,10 @@ Menjelang magrib, surat itu selesai juga. Hanya satu halaman. Wiryo membacanya s
 
 "Di amplopnya tidak usah ditulis apa-apa," katanya. "Danu akan tahu dari tulisan tanganku. Tulisan jelek ini tidak ada duanya di kabupaten ini."
 
-Malam harinya, setelah isya, Wiryo memanggil Jaka. Ia menyerahkan amplop itu dengan kedua tangan, seperti menyerahkan naskah pusaka. "Antarkan ke rumah Danu. Jangan lewat orang lain. Jangan dibaca. Dan Jaka—"
+Malam harinya, setelah isya, Wiryo memanggil Jaka. Ia menyerahkan amplop itu dengan kedua tangan, seperti menyerahkan naskah pusaka. "Antarkan ke rumah Danu. Jangan lewat orang lain. Jangan dibaca. Dan Jaka…"
 
 "Ya, Pak?"
 
 "Kalau ia menolak menerima, jangan memaksa. Letakkan saja di depan pintunya, lalu pulang. Surat ini bukan tuntutan. Ini orang tua yang akhirnya berani mengetuk."
 
-Jaka mengangguk. Amplop itu ringan, tetapi di tangannya terasa lebih berat daripada tiang panggung yang pernah ia tahan seorang diri. Ia melangkah ke dalam gelap, melewati jalan tanah menuju rumah Danu, dan setiap langkah membuat jantungnya berdentang lebih keras — sebab di ujung jalan itu, sebuah pintu yang tertutup dua puluh satu tahun akan diketuk untuk pertama kalinya.
+Jaka mengangguk. Amplop itu ringan, tetapi di tangannya terasa lebih berat daripada tiang panggung yang pernah ia tahan seorang diri. Ia melangkah ke dalam gelap, melewati jalan tanah menuju rumah Danu, dan setiap langkah membuat jantungnya berdentang lebih keras, sebab di ujung jalan itu, sebuah pintu yang tertutup dua puluh satu tahun akan diketuk untuk pertama kalinya.

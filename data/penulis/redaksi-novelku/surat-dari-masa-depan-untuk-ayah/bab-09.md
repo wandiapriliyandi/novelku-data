@@ -1,8 +1,8 @@
-# Bab 9 — Jaga Dara
+# Bab 9: Jaga Dara
 
 Penemuan di gudang itu membuatku ingin memeriksa ulang semua surat dari awal. Mungkin selama ini ada petunjuk lain yang kulewatkan karena aku terlalu sibuk merasa takut.
 
-Minggu malam, aku mengeluarkan map plastik berisi ketiga surat dari laci meja belajarku. Satu per satu kuangkat ke arah lampu, kuperiksa tepinya, kubalik, kuraba. Surat pertama: satu lembar. Surat kedua: satu lembar. Surat ketiga—
+Minggu malam, aku mengeluarkan map plastik berisi ketiga surat dari laci meja belajarku. Satu per satu kuangkat ke arah lampu, kuperiksa tepinya, kubalik, kuraba. Surat pertama: satu lembar. Surat kedua: satu lembar. Surat ketiga…
 
 Tanganku berhenti.
 
@@ -16,13 +16,13 @@ Lembar kedua itu penuh tulisan. Tanganku gemetar sebelum sempat membaca satu kat
 
 Aku harus duduk. Pengirim tahu namaku. Pengirim tahu kebiasaanku. Selama ini surat-surat itu ditujukan untuk Ayah, tetapi ternyata ada satu lembar yang sejak awal ditulis untukku.
 
-Isinya begini — kurang lebih, karena ada kata-kata yang harus kubaca dua kali dengan mata berkaca-kaca:
+Isinya begini, kurang lebih, karena ada kata-kata yang harus kubaca dua kali dengan mata berkaca-kaca:
 
 "Aku tidak bisa menulis namaku. Sudah kucoba berkali-kali; setiap kali kutuliskan, kata itu tidak pernah sampai. Selalu kosong, selalu pudar, seolah masa depanku belum cukup nyata untuk punya nama. Jadi jangan tanya siapa aku. Kenalilah aku dari yang kulindungi.
 
 Tolong, jaga Dara.
 
-Jaga dia sejak sebelum ia lahir. Jaga ibunya dari setiap kabar buruk yang bisa kalian tahan di luar pintu. Jaga ayahnya dari keputusannya sendiri. Kalau Dara selamat sampai Desember, aku—"
+Jaga dia sejak sebelum ia lahir. Jaga ibunya dari setiap kabar buruk yang bisa kalian tahan di luar pintu. Jaga ayahnya dari keputusannya sendiri. Kalau Dara selamat sampai Desember, aku…"
 
 Kalimat terakhirnya terputus di tengah, seolah penulisnya kehabisan waktu atau kehabisan keberanian. Di bawahnya hanya ada tanda tangan yang sama: "D.P."
 
@@ -34,11 +34,11 @@ Malam itu aku turun ke dapur untuk mengambil air, dan menemukan Ibu masih terjag
 
 "Ibu belum tidur?" tanyaku.
 
-"Tidak bisa. Tadi sore Ibu tidur sebentar, terus mimpi aneh." Ibu mengusap perutnya pelan. "Ibu mimpi ada anak perempuan kecil di halaman rumah kita. Umurnya mungkin lima tahun. Ia lari-lari mengejar kupu-kupu dekat bunga melati Mbah, terus berhenti, menoleh ke Ibu, dan memanggil—" Ibu tertawa kecil, bingung dengan mimpinya sendiri. "Ia memanggil 'Ibu'. Padahal Ibu tidak kenal anak itu. Tapi rasanya... rasanya seperti Ibu sudah kangen padanya bertahun-tahun."
+"Tidak bisa. Tadi sore Ibu tidur sebentar, terus mimpi aneh." Ibu mengusap perutnya pelan. "Ibu mimpi ada anak perempuan kecil di halaman rumah kita. Umurnya mungkin lima tahun. Ia lari-lari mengejar kupu-kupu dekat bunga melati Mbah, terus berhenti, menoleh ke Ibu, dan memanggil…" Ibu tertawa kecil, bingung dengan mimpinya sendiri. "Ia memanggil 'Ibu'. Padahal Ibu tidak kenal anak itu. Tapi rasanya... rasanya seperti Ibu sudah kangen padanya bertahun-tahun."
 
 Aku tidak mengatakan apa-apa. Di lantai atas, di dalam map plastik di laciku, ada selembar kertas dari masa depan yang baru saja memerintahkanku menjaga nama yang sama dengan mimpi Ibu: seorang anak perempuan yang belum lahir, yang belum punya nama di dunia ini.
 
-Atau sebenarnya sudah — hanya kami yang belum tahu.
+Atau sebenarnya sudah, hanya kami yang belum tahu.
 
 Keesokan paginya, sebelum aku sempat memutuskan harus bercerita kepada siapa, telepon rumah berdering. Ibu mengangkatnya di ruang tengah. Aku melihat wajahnya berubah dari tenang menjadi pucat dalam hitungan detik.
 

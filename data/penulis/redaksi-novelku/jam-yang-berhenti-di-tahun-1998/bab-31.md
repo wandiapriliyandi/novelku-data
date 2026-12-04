@@ -1,6 +1,6 @@
-# Bab 31 — Dunia yang Sedikit Berbeda
+# Bab 31: Dunia yang Sedikit Berbeda
 
-Suara itu masih terngiang di telinga Bima ketika ia membuka mata di kamarnya — satu kata, namanya sendiri: "Bima."
+Suara itu masih terngiang di telinga Bima ketika ia membuka mata di kamarnya, satu kata, namanya sendiri: "Bima."
 
 Bukan gumaman. Bukan potongan kata yang patah di tengah, seperti selama lima tahun terakhir. Mbah Wirya memanggil namanya dengan jelas, dari kamar sebelah, sesaat setelah Bima pulang dari malam kebakaran itu.
 
@@ -14,7 +14,7 @@ Di luar, azan subuh belum berkumandang. Rumah masih gelap. Danu dan Rina masih t
 
 Perubahan pertama ia temukan di ruang tengah.
 
-Foto keluarga besar yang tergantung di dinding — foto pernikahan Danu dan Rina, tahun 2000-an — selama ini Bima hafal isinya. Ayah dan ibu muda, tersenyum kaku. Mbah Wirya duduk di kursi depan. Beberapa tetangga berdiri di belakang.
+Foto keluarga besar yang tergantung di dinding, foto pernikahan Danu dan Rina, tahun 2000-an, selama ini Bima hafal isinya. Ayah dan ibu muda, tersenyum kaku. Mbah Wirya duduk di kursi depan. Beberapa tetangga berdiri di belakang.
 
 Sekarang ada satu orang lagi.
 
@@ -40,7 +40,7 @@ Siang harinya, dengan alasan mengantar pesanan kue buatan Rina, Bima berjalan ke
 
 Rumah itu masih di tempat yang sama. Tapi sekarang catnya hijau muda, bersih. Di terasnya ada etalase kaca kecil berisi contoh jahitan: kebaya, seragam sekolah, mukena. Sebuah papan kayu tergantung rapi di pagar.
 
-"Jahit Lastri — Terima Jahitan & Permak."
+"Jahit Lastri, Terima Jahitan & Permak."
 
 Seorang perempuan tua keluar membawa gunting dan kain, lalu berhenti ketika melihat Bima.
 
@@ -52,13 +52,13 @@ Seorang perempuan tua keluar membawa gunting dan kain, lalu berhenti ketika meli
 
 Bima menelan ludah. Di dunia yang lama, kalimat seperti itu tidak pernah terucap.
 
-Sore itu, untuk pertama kalinya, Bima menceritakan semuanya kepada Kira — bukan hanya soal tanah dan arsip, tapi soal jam, soal 13 Mei 1998, soal Marto yang seharusnya tidak pulang malam itu. Kira mendengarkan tanpa menyela, wajahnya berubah-ubah, dan di akhir cerita ia hanya berkata lirih, "Pantas ayahku takut sekali sama jam itu."
+Sore itu, untuk pertama kalinya, Bima menceritakan semuanya kepada Kira, bukan hanya soal tanah dan arsip, tapi soal jam, soal 13 Mei 1998, soal Marto yang seharusnya tidak pulang malam itu. Kira mendengarkan tanpa menyela, wajahnya berubah-ubah, dan di akhir cerita ia hanya berkata lirih, "Pantas ayahku takut sekali sama jam itu."
 
 Malamnya, keluarga makan bersama. Mbah Wirya ikut duduk, dibantu Danu. Suasananya hangat dengan cara yang sudah lama tidak Bima rasakan.
 
 Lalu terdengar ketukan di pintu depan.
 
-Rina membuka pintu — dan membeku di tempatnya berdiri.
+Rina membuka pintu, dan membeku di tempatnya berdiri.
 
 Di ambang pintu, mengenakan kerudung rapi dan membawa kotak kue, berdiri Bu Lastri. Matanya langsung mencari ke dalam rumah, ke arah lelaki tua di kursi roda itu.
 

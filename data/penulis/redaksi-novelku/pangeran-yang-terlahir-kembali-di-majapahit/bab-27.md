@@ -1,4 +1,4 @@
-# Bab 27 — Sumur Tua di Belakang Padepokan
+# Bab 27: Sumur Tua di Belakang Padepokan
 
 Sumur tua di belakang padepokan Empu Wirasakti tampak seperti tempat yang sudah menyerah pada waktu.
 
@@ -42,7 +42,7 @@ Mereka membereskan papan dan batu seperti semula. Sekar menaburkan kembali daun-
 
 Saat itulah angin berhenti.
 
-Dari arah padepokan Empu yang kosong — sang guru sedang dipanggil menghadap Permaisuri sejak pagi, dan tidak ada murid yang tinggal — terdengar suara perempuan.
+Dari arah padepokan Empu yang kosong, sang guru sedang dipanggil menghadap Permaisuri sejak pagi, dan tidak ada murid yang tinggal, terdengar suara perempuan.
 
 Pelan. Jelas. Memanggil dengan nada yang penuh rindu dan takut.
 

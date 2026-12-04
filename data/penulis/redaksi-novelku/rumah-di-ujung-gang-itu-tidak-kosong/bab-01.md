@@ -1,4 +1,4 @@
-# Bab 1 — Tugas Video Terlarang
+# Bab 1: Tugas Video Terlarang
 
 Ketukan itu terdengar tepat ketika azan magrib dari musala gang mulai berkumandang. Tok. Tok. Tok. Tiga kali, pelan tetapi jelas, dari balik pintu rumah nomor tiga belas yang sudah terkunci dua puluh dua tahun. Raka Aditya Pratama membeku di depan gerbang berkarat itu, sementara kamera di tangan Dimas Prasetyo masih merekam, lampu merahnya berkedip di tengah cahaya senja yang memudar.
 
@@ -14,7 +14,7 @@ Rumah nomor tiga belas berdiri paling ujung, hampir berhadapan dengan rumah Raka
 
 "Ulangi ambil gambarnya," kata Raka, berusaha terdengar seperti ketua kelompok yang berani. Padahal lututnya gemetar. Ia memang penakut, dan keberaniannya selama ini sebagian besar hanya akting di depan teman-teman. "Dimas, arahkan ke pintu. Nadia, baca kalimat pembukanya."
 
-Nadia membuka buku catatannya dengan tangan bergetar. "Di ujung Gang Melati, Semarang, berdiri sebuah rumah yang telah kosong selama dua puluh dua tahun. Tidak ada yang tinggal di sana. Tidak ada yang berani masuk. Tetapi warga gang bersumpah, setiap malam Jumat, dari rumah ini terdengar suara orang—"
+Nadia membuka buku catatannya dengan tangan bergetar. "Di ujung Gang Melati, Semarang, berdiri sebuah rumah yang telah kosong selama dua puluh dua tahun. Tidak ada yang tinggal di sana. Tidak ada yang berani masuk. Tetapi warga gang bersumpah, setiap malam Jumat, dari rumah ini terdengar suara orang…"
 
 Suara itu datang sebelum Nadia menyelesaikan kalimatnya.
 

@@ -1,4 +1,4 @@
-# Bab 37 — Bapa Danu
+# Bab 37: Bapa Danu
 
 Lelaki tua itu terus berjalan melewati Yohanis, melewati barisan warga yang menunduk hormat, dan berhenti tepat di depan tangga pesawat. Raka Pradana masih berdiri di sana, satu tangannya menggenggam pegangan pintu, seolah itulah satu-satunya benda yang membuatnya tetap berdiri.
 
@@ -36,4 +36,4 @@ Saat itulah ekspresi Danu berubah. Ia menatap ke arah hulu sungai, ke jalur seta
 
 Raka menegakkan badan. "Ada apa, Bapa?"
 
-"Orang-orang Bram sedang bergerak ke kampung ini. Hari ini juga. Penjaga di hulu sungai melihat perahu dan orang asing sejak kemarin. Mereka datang untuk mengambil sesuatu yang selama dua puluh tahun Bapa jaga — dan untuk memastikan Bapa tidak pernah bercerita."
+"Orang-orang Bram sedang bergerak ke kampung ini. Hari ini juga. Penjaga di hulu sungai melihat perahu dan orang asing sejak kemarin. Mereka datang untuk mengambil sesuatu yang selama dua puluh tahun Bapa jaga, dan untuk memastikan Bapa tidak pernah bercerita."

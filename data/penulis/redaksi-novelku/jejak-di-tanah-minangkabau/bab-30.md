@@ -1,14 +1,14 @@
-# Bab 30 — Pemakaman Nek Ros
+# Bab 30: Pemakaman Nek Ros
 
 Tiga hari setelah utang itu lunas, keluarga akhirnya mengantar Nek Rosmaini ke tempat peristirahatannya yang terakhir.
 
 Sejak pagi, halaman Rumah Gadang Rosmaini tidak pernah seramai itu selama bertahun-tahun. Perempuan-perempuan kaum menyiapkan bunga dan air mawar. Laki-laki menggali dan merapikan pandam keluarga di tanah pemakaman kaum, tidak jauh dari nagari, di bawah naungan pohon-pohon tua yang rindang.
 
-Ratna tiba dari Jakarta sehari sebelumnya. Ia datang membawa koper kecil dan mata yang sembab, lalu langsung memeluk Mak Tuo Asnah lama sekali di beranda — pelukan dua perempuan yang sama-sama kehilangan, sekaligus sama-sama menemukan jalan pulang.
+Ratna tiba dari Jakarta sehari sebelumnya. Ia datang membawa koper kecil dan mata yang sembab, lalu langsung memeluk Mak Tuo Asnah lama sekali di beranda, pelukan dua perempuan yang sama-sama kehilangan, sekaligus sama-sama menemukan jalan pulang.
 
 Prosesi berjalan sederhana, sebagaimana pesan Nek Ros semasa hidup: tidak perlu mewah, yang penting rukun. Abu nenek itu dibawa dari rumah gadang dengan langkah perlahan. Raka berjalan paling depan bersama Mamak Syafril, yang untuk pertama kalinya sejak semua keributan itu tampak tegak kembali.
 
-Datuk Mangkuto memimpin doa. Di antara yang hadir tampak Pak Ilyas dan para penggarap, Sinta bersama anak-anak didiknya yang membawa setangkai bunga masing-masing, bahkan Datuk Rajo Lelo yang dibantu berjalan oleh dua keponakannya — lelaki tua itu datang jauh-jauh dari nagari sebelah untuk mengantar sahabat masa mudanya.
+Datuk Mangkuto memimpin doa. Di antara yang hadir tampak Pak Ilyas dan para penggarap, Sinta bersama anak-anak didiknya yang membawa setangkai bunga masing-masing, bahkan Datuk Rajo Lelo yang dibantu berjalan oleh dua keponakannya, lelaki tua itu datang jauh-jauh dari nagari sebelah untuk mengantar sahabat masa mudanya.
 
 "Ampuni kami, Ros," bisik Rajo Lelo ketika abu itu diturunkan. "Perjalananmu panjang. Sekarang istirahatlah di tanahmu sendiri."
 
@@ -22,7 +22,7 @@ Satu per satu, keluarga dan warga menaburkan bunga. Anak-anak Sinta maju bergant
 
 Sebelum prosesi dimulai, Mak Tuo Asnah sempat berdiri di sisi tempat abu itu akan diturunkan. Dengan suara yang hanya terdengar oleh keluarga terdekat, ia berkata bahwa adiknya itu dulu pernah berpesan sambil tertawa: kalau tiba waktunya, jangan antar ia dengan pertengkaran, antarlah dengan doa dan dengan keluarga yang lengkap. "Hari ini pesannya terkabul," kata Mak Tuo. "Tidak ada satu pun anak kemenakannya yang absen. Bahkan yang paling jauh pun pulang."
 
-Ketika tanah terakhir diratakan dan doa penutup selesai dibacakan, tidak ada lagi pihak yang bersengketa di pandam itu. Yang ada hanya satu keluarga besar yang lelah, lega, dan — untuk pertama kalinya setelah sekian lama — utuh.
+Ketika tanah terakhir diratakan dan doa penutup selesai dibacakan, tidak ada lagi pihak yang bersengketa di pandam itu. Yang ada hanya satu keluarga besar yang lelah, lega, dan, untuk pertama kalinya setelah sekian lama, utuh.
 
 Di perjalanan pulang, Mamak Syafril berjalan sejajar dengan Ratna. Raka mendengar mamaknya berkata lirih, "Maafkan saya, Kak. Saya adik yang tidak bisa menjaga rumah." Ratna menggeleng. "Kita semua tidak menjaganya, Syaf. Mulai sekarang kita jaga sama-sama."
 

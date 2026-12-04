@@ -1,6 +1,6 @@
-# Bab 18 — Peta Gudang Beras
+# Bab 18: Peta Gudang Beras
 
-Jati siuman keesokan paginya, tetapi ingatannya seperti kain yang disobek di tengah. Ia ingat diberi keping perak. Ia ingat disuruh mengantar bubur. Tetapi wajah orang yang menyuruhnya hilang begitu saja dari kepalanya — setiap kali mencoba mengingat, kepalanya berdenyut dan pandangannya berkunang-kunang.
+Jati siuman keesokan paginya, tetapi ingatannya seperti kain yang disobek di tengah. Ia ingat diberi keping perak. Ia ingat disuruh mengantar bubur. Tetapi wajah orang yang menyuruhnya hilang begitu saja dari kepalanya, setiap kali mencoba mengingat, kepalanya berdenyut dan pandangannya berkunang-kunang.
 
 "Itu pengaruh upas lirih dosis kecil yang lama," kata Sekar sambil memeriksa mata Jati. "Racun ini bukan hanya menyerang tubuh, Den. Ia mengaburkan ingatan peminumnya pelan-pelan. Siapa pun yang merancang ini benar-benar paham ramuan."
 
@@ -8,7 +8,7 @@ Arka menatap pemuda yang terbaring lemah itu. Di kehidupan pertama, orang-orang 
 
 Patih Nalendra mengangguk setuju. "Hamba akan menempatkan dua penjaga yang bisa dipercaya."
 
-Namun penyelidikan tidak berhenti pada ingatan Jati yang robek. Lintang membawa bungkusan kain kecil yang ditemukan saat penangkapan — barang-barang pribadi Jati: sebilah pisau dapur, tali, beberapa keping perak, dan selembar daun lontar yang dilipat rapi hingga kecil, disembunyikan di antara lipatan ikat pinggangnya.
+Namun penyelidikan tidak berhenti pada ingatan Jati yang robek. Lintang membawa bungkusan kain kecil yang ditemukan saat penangkapan, barang-barang pribadi Jati: sebilah pisau dapur, tali, beberapa keping perak, dan selembar daun lontar yang dilipat rapi hingga kecil, disembunyikan di antara lipatan ikat pinggangnya.
 
 "Apa ini?" tanya Arka sambil membuka lipatan itu hati-hati.
 
@@ -26,7 +26,7 @@ Arka merasakan tengkuknya meremang. Ia teringat kejadian di tahun pertama: surat
 
 "Untuk dijual mahal saat paceklik?" Sekar menggeleng sebelum Arka menjawab. "Tidak. Kalau hanya untuk laba, tidak perlu serahasia ini."
 
-"Dia menciptakan kelangkaan," kata Arka. "Beras dibeli murah dari desa-desa, ditimbun, lalu pasar dikeringkan. Harga naik, rakyat lapar, dan rakyat yang lapar akan marah — kepada istana. Kepada raja yang dianggap tidak becus memberi makan rakyatnya. Dan di tengah kekacauan itu, siapa yang tampil sebagai penyelamat? Orang yang diam-diam memegang semua beras."
+"Dia menciptakan kelangkaan," kata Arka. "Beras dibeli murah dari desa-desa, ditimbun, lalu pasar dikeringkan. Harga naik, rakyat lapar, dan rakyat yang lapar akan marah, kepada istana. Kepada raja yang dianggap tidak becus memberi makan rakyatnya. Dan di tengah kekacauan itu, siapa yang tampil sebagai penyelamat? Orang yang diam-diam memegang semua beras."
 
 Ruangan itu senyap. Bahkan Lintang yang polos pun tampak memahami besarnya rencana itu. Ini bukan lagi sekadar racun di cawan seorang pangeran. Ini rencana untuk mengguncang takhta dengan perut rakyat sebagai senjatanya.
 
@@ -34,9 +34,9 @@ Ruangan itu senyap. Bahkan Lintang yang polos pun tampak memahami besarnya renca
 
 "Dan kita tidak boleh gegabah," tambah Arka. "Sekali Jayengrana tahu kita memegang peta ini, gudang-gudang itu akan kosong dalam semalam, dan kita tidak punya apa-apa."
 
-Ia menggulung kembali lontar itu dengan hati-hati. Namun sebelum gulungan tertutup sepenuhnya, matanya menangkap sesuatu di sudut bawah peta: sebuah cap kecil, tercetak dengan tinta merah yang sudah memudar. Bentuknya lingkaran dengan motif sulur dan huruf kadipaten di tengahnya — cap resmi yang dipakai untuk mengesahkan perintah.
+Ia menggulung kembali lontar itu dengan hati-hati. Namun sebelum gulungan tertutup sepenuhnya, matanya menangkap sesuatu di sudut bawah peta: sebuah cap kecil, tercetak dengan tinta merah yang sudah memudar. Bentuknya lingkaran dengan motif sulur dan huruf kadipaten di tengahnya, cap resmi yang dipakai untuk mengesahkan perintah.
 
-Arka membekap napas. Ia pernah melihat cap itu. Bukan di peta. Melainkan di surat perintah palsu bersegel tiruan yang memindahkan penjaga gudang beras di tahun pertama — surat yang dulu mereka selidiki bersama Patih Nalendra.
+Arka membekap napas. Ia pernah melihat cap itu. Bukan di peta. Melainkan di surat perintah palsu bersegel tiruan yang memindahkan penjaga gudang beras di tahun pertama, surat yang dulu mereka selidiki bersama Patih Nalendra.
 
 "Patih," katanya dengan suara yang nyaris bergetar. "Cap ini… sama persis dengan cap pada surat perintah palsu itu."
 

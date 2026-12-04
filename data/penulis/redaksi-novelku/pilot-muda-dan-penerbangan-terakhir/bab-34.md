@@ -1,4 +1,4 @@
-# Bab 34 — Terbang ke Enarotali
+# Bab 34: Terbang ke Enarotali
 
 Ketukan itu berhenti setelah pengulangan ketiga, meninggalkan desis kosong di radio. Raka Pradana tidak langsung bicara. Tangannya tetap steady di kemudi, matanya berpindah dari peta ke indikator bahan bakar, lalu ke lapisan awan yang menebal di depan.
 

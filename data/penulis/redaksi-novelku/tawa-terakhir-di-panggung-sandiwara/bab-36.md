@@ -1,12 +1,12 @@
-# Bab 36 — Surat di Bawah Bantal
+# Bab 36: Surat di Bawah Bantal
 
-Sekar tidak tidur malam itu. Dari kamarnya ia mendengar ayahnya pulang larut, langkahnya pelan melewati ruang tengah, lalu pintu kamar orang tuanya tertutup tanpa bunyi bantingan — hal yang aneh bagi Pak Danu yang biasanya menutup pintu saja terdengar sampai dapur.
+Sekar tidak tidur malam itu. Dari kamarnya ia mendengar ayahnya pulang larut, langkahnya pelan melewati ruang tengah, lalu pintu kamar orang tuanya tertutup tanpa bunyi bantingan, hal yang aneh bagi Pak Danu yang biasanya menutup pintu saja terdengar sampai dapur.
 
 Pagi harinya, rumah Bintang Timur sibuk seperti biasa. Bagus memeriksa jadwal, Bu Tien menyiapkan sarapan, dan Danu duduk di beranda memandang halaman tanpa menyentuh kopinya. Ketika Danu berangkat ke balai desa untuk urusan panitia, Sekar memberanikan diri membereskan kamar ayahnya, sesuatu yang jarang ia lakukan.
 
 Di situlah ia menemukannya.
 
-Di bawah bantal ayahnya, tersembunyi rapi, ada selembar kertas penuh coretan — salinan kasar surat Wiryo, ditulis ulang dengan tangan Danu sendiri. Beberapa kata dicoret dan diganti, seolah Danu menyalin sambil berpikir keras, kalimat demi kalimat. Di bagian akhir, tulisan Danu berhenti di tengah baris, tintanya menebal seperti pena yang lama tertahan di satu titik.
+Di bawah bantal ayahnya, tersembunyi rapi, ada selembar kertas penuh coretan, salinan kasar surat Wiryo, ditulis ulang dengan tangan Danu sendiri. Beberapa kata dicoret dan diganti, seolah Danu menyalin sambil berpikir keras, kalimat demi kalimat. Di bagian akhir, tulisan Danu berhenti di tengah baris, tintanya menebal seperti pena yang lama tertahan di satu titik.
 
 Sekar duduk di tepi ranjang dengan kertas itu di pangkuan. Air matanya jatuh tanpa suara. Ayahnya, lelaki bergengsi setinggi atap gedung pertunjukan itu, ternyata membaca surat sahabat lamanya berulang kali sampai menyalinnya dengan tangan sendiri. Pintu yang tertutup dua puluh satu tahun itu ternyata berderit juga, walau baru sejengkal.
 
@@ -38,4 +38,4 @@ Ia baru sampai di ujung halaman ketika hidungnya menangkap sesuatu.
 
 Bau asap. Bukan bau dapur. Bukan bau petromak.
 
-Jaka berbalik. Di belakang panggung, dari celah dinding gudang kostum, menjilat cahaya oranye kecil yang membesar terlalu cepat untuk disebut wajar — dan detik berikutnya, api itu menyambar ke atas, menerangi malam, sementara dari dalam gudang terdengar bunyi kain dan kayu yang mulai dimakan nyala.
+Jaka berbalik. Di belakang panggung, dari celah dinding gudang kostum, menjilat cahaya oranye kecil yang membesar terlalu cepat untuk disebut wajar, dan detik berikutnya, api itu menyambar ke atas, menerangi malam, sementara dari dalam gudang terdengar bunyi kain dan kayu yang mulai dimakan nyala.

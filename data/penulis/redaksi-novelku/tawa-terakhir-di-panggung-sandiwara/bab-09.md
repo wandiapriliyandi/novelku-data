@@ -1,4 +1,4 @@
-# Bab 9 — Penonton Misterius
+# Bab 9: Penonton Misterius
 
 Sejak kabar utusan panitia menyebar, semua orang di Sinar Panggung berubah menjadi mencurigakan di mata Jaka. Penjual kacang yang biasanya berteriak kini berbisik. Tukang parkir dokar menulis sesuatu di sobekan kertas. Bahkan seorang nenek yang membawa cucu ditatap Kang Bejo lama sekali, sampai nenek itu membalas dengan tatapan lebih tajam.
 

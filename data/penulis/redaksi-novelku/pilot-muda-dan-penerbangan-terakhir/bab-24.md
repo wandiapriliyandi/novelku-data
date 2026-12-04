@@ -1,6 +1,6 @@
-# Bab 24 — Sabotase di Apron
+# Bab 24: Sabotase di Apron
 
-Pagi setelah Petrus kabur, Sinta tiba di hanggar satu jam lebih awal dari jadwalnya. Ia tidak memberi tahu siapa pun. Setelah semua yang terjadi — halaman logbook, kaset rekaman, pengintai di CCTV — ia memutuskan satu hal: PK-SRA tidak akan bergerak sejengkal pun sebelum ia memeriksa sendiri setiap selang, setiap sambungan, setiap baut yang penting, dengan tangannya sendiri.
+Pagi setelah Petrus kabur, Sinta tiba di hanggar satu jam lebih awal dari jadwalnya. Ia tidak memberi tahu siapa pun. Setelah semua yang terjadi, halaman logbook, kaset rekaman, pengintai di CCTV, ia memutuskan satu hal: PK-SRA tidak akan bergerak sejengkal pun sebelum ia memeriksa sendiri setiap selang, setiap sambungan, setiap baut yang penting, dengan tangannya sendiri.
 
 "Satu pesawat sudah dirusak dari keluarga kita," katanya kepada Raka yang menyusul tak lama kemudian. "Tidak akan ada pesawat kedua."
 
@@ -8,7 +8,7 @@ Pemeriksaan itu dimulai dari hidung pesawat. Sistem bahan bakar bersih. Pompa ca
 
 Di selang hidrolik utama dekat roda pendaratan, jarinya berhenti.
 
-Sambungannya tidak patah. Tidak bocor. Tetapi klem pengikatnya longgar — dikendurkan dengan rapi, persis setengah putaran dari kencang, cukup untuk terlihat normal pada pemeriksaan visual cepat, dan cukup untuk lepas perlahan ketika tekanan hidrolik bekerja berulang kali saat pesawat terbang dan mendarat.
+Sambungannya tidak patah. Tidak bocor. Tetapi klem pengikatnya longgar, dikendurkan dengan rapi, persis setengah putaran dari kencang, cukup untuk terlihat normal pada pemeriksaan visual cepat, dan cukup untuk lepas perlahan ketika tekanan hidrolik bekerja berulang kali saat pesawat terbang dan mendarat.
 
 "Raka," panggilnya dengan suara yang sangat tenang, pertanda ia sedang menahan sesuatu yang besar. "Jangan sentuh apa-apa. Panggil petugas keamanan. Dan panggil polisi bandara."
 
@@ -16,7 +16,7 @@ Raka melihat sambungan itu dari dekat dan darahnya terasa dingin. Penerbangan la
 
 "Sama seperti ayah kita," bisik Sinta. "Bedanya, kali ini ketahuan sebelum terbang."
 
-Polisi bandara datang dengan tim identifikasi. Area apron di sekitar PK-SRA ditutup dengan garis pembatas. Sidik jari diambil dari klem dan panel. Kamera pengawas apron diperiksa, dan kali ini pelaku tidak seberuntung Petrus: rekaman dini hari menunjukkan seorang lelaki berseragam teknisi kontraktor — seragam yang bukan milik perusahaan mana pun yang terdaftar di bandara — menyelinap di antara bayangan pesawat.
+Polisi bandara datang dengan tim identifikasi. Area apron di sekitar PK-SRA ditutup dengan garis pembatas. Sidik jari diambil dari klem dan panel. Kamera pengawas apron diperiksa, dan kali ini pelaku tidak seberuntung Petrus: rekaman dini hari menunjukkan seorang lelaki berseragam teknisi kontraktor, seragam yang bukan milik perusahaan mana pun yang terdaftar di bandara, menyelinap di antara bayangan pesawat.
 
 Pengejaran kali ini tidak berlangsung lama. Lelaki itu ditemukan bersembunyi di ruang istirahat kontraktor dekat gerbang kargo, masih memakai sarung tangan kerja yang di saku celananya ditemukan kunci khusus untuk klem hidrolik model yang sama persis.
 

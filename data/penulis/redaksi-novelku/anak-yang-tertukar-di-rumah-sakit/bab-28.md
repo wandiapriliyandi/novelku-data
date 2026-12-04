@@ -1,4 +1,4 @@
-# Bab 28 — Janji Dua Saudara
+# Bab 28: Janji Dua Saudara
 
 Sore menjelang mediasi, Galih dan Bimo duduk di taman rumah sakit, tempat yang sama di mana mereka pertama kali berbicara sebagai dua orang asing yang ternyata terhubung oleh malam banjir tujuh belas tahun lalu. Bimo baru selesai kontrol, dan hasil laboratoriumnya ditempel rapi di map yang ia pangku.
 
@@ -12,13 +12,13 @@ Angin sore menggerakkan daun-daun di taman. Seorang perawat mendorong kursi roda
 
 "Janji apa?"
 
-Bimo menatap lurus ke depan. "Apa pun hasil mediasi nanti — siapa diakui sebagai apa, siapa tinggal di mana, siapa dapat apa — kita tetap saudara. Kamu tidak hilang dari Antapani. Aku tidak hilang dari rumahku. Ibu Ratna tetap ibuku, Bu Lastri tetap ibumu, dan kita berdua menjaga keempat orang tua itu. Keempatnya, Galih. Bukan dua-dua."
+Bimo menatap lurus ke depan. "Apa pun hasil mediasi nanti, siapa diakui sebagai apa, siapa tinggal di mana, siapa dapat apa, kita tetap saudara. Kamu tidak hilang dari Antapani. Aku tidak hilang dari rumahku. Ibu Ratna tetap ibuku, Bu Lastri tetap ibumu, dan kita berdua menjaga keempat orang tua itu. Keempatnya, Galih. Bukan dua-dua."
 
 Galih terdiam. Kalimat sederhana itu merangkum semua yang selama ini ia perjuangkan, dan ternyata Bimo memikirkan hal yang persis sama.
 
 "Dan operasi?" tanya Galih pelan.
 
-"Operasi jalan terus karena kamu mau, bukan karena kamu dipaksa. Kalau suatu hari kamu berubah pikiran, aku—"
+"Operasi jalan terus karena kamu mau, bukan karena kamu dipaksa. Kalau suatu hari kamu berubah pikiran, aku…"
 
 "Aku tidak akan berubah pikiran," potong Galih. "Ginjal ini keputusanku. Sama seperti surat penolakan warisan itu keputusanmu. Kita berdua sudah memilih, Bim. Orang dewasa saja yang belum selesai ribut."
 
@@ -32,7 +32,7 @@ Kali ini Galih yang tertawa. Pak Bambang dan Pak Hendra memang sama-sama keras, 
 
 Bimo mengulurkan tangan. "Janji?"
 
-Galih menyambutnya. "Janji. Apa pun yang dibacakan dari surat Nenek, apa pun kata mediator, kita saudara. Aku jaga keluargamu, kamu jaga keluargaku — yang sebenarnya keluarga yang sama."
+Galih menyambutnya. "Janji. Apa pun yang dibacakan dari surat Nenek, apa pun kata mediator, kita saudara. Aku jaga keluargamu, kamu jaga keluargaku, yang sebenarnya keluarga yang sama."
 
 Mereka berjabat tangan lama, seperti dua orang yang sedang menandatangani perjanjian paling penting dalam hidup mereka, jauh lebih penting daripada dokumen warisan mana pun.
 
@@ -42,6 +42,6 @@ Galih baru saja merebahkan kepala ketika teleponnya berdering pukul sebelas mala
 
 Ia mengangkatnya dan langsung duduk tegak, karena yang terdengar bukan suara Ratna yang lembut, melainkan Ratna yang panik dan setengah menangis.
 
-"Galih… Galih, tolong… Bimo pingsan di lantai kamarnya. Badannya panas, dia tidak menjawab waktu Ibu panggil. Ambulans sedang ke sini. Galih, Ibu takut sekali—"
+"Galih… Galih, tolong… Bimo pingsan di lantai kamarnya. Badannya panas, dia tidak menjawab waktu Ibu panggil. Ambulans sedang ke sini. Galih, Ibu takut sekali…"
 
 Di belakang suara Ratna terdengar kegaduhan rumah besar itu dan sirene yang mendekat. Malam sebelum mediasi yang mereka tunggu-tunggu, Bimo kolaps di rumah dan dilarikan ke rumah sakit.

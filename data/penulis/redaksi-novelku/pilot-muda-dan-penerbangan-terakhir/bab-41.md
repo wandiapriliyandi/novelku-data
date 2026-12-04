@@ -1,4 +1,4 @@
-# Bab 41 — Radio yang Akhirnya Menjawab
+# Bab 41: Radio yang Akhirnya Menjawab
 
 Ruang pertemuan di kantor Saireri Air Nabire pagi itu penuh, padahal kursinya hanya belasan. Ada petugas regulator, perwakilan maskapai, aparat, dan wartawan lokal yang memegang perekam kecil. Di meja depan, berkas-berkas tersusun rapi: laporan lama SRA 112, rekaman satelit, peti survei asli, dan kesaksian tertulis Yohanis Kogoya.
 
@@ -52,4 +52,4 @@ Ketika selesai, ia mengembalikan kertas itu hati-hati, seperti mengembalikan ses
 
 Ia menatap ke arah pintu keluar, ke cahaya siang Nabire.
 
-"Raka, Sinta... Bapak ingin bertemu keluarga Harso. Ibu Sinta. Bapak ingin mengucapkan terima kasih — dan minta maaf — langsung, bukan lewat surat."
+"Raka, Sinta... Bapak ingin bertemu keluarga Harso. Ibu Sinta. Bapak ingin mengucapkan terima kasih, dan minta maaf, langsung, bukan lewat surat."

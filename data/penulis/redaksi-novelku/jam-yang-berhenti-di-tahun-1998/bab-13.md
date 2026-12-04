@@ -1,4 +1,4 @@
-# Bab 13 — Ayah Ingin Menjual
+# Bab 13: Ayah Ingin Menjual
 
 Pertengkaran itu pecah di meja makan, sebelum nasi di piring Bima tersentuh.
 
@@ -28,13 +28,13 @@ Tapi Ayah sudah terlanjur tersinggung. "Kamu itu dengar cerita dari mana? Dari k
 
 Suara Bima meninggi tanpa ia sadari. Nadia yang duduk di ujung meja memeluk gelasnya, menatap piring. Ibu menepuk lengan Bima pelan, tetapi Bima sudah berdiri.
 
-"Kakek bukan orang jahat, Yah. Kakek menghapus utang orang-orang miskin di buku kas toko. Kakek membiarkan orang berutang bertahun-tahun tanpa ditagih. Orang seperti itu tidak mungkin—"
+"Kakek bukan orang jahat, Yah. Kakek menghapus utang orang-orang miskin di buku kas toko. Kakek membiarkan orang berutang bertahun-tahun tanpa ditagih. Orang seperti itu tidak mungkin…"
 
 "Kamu tahu apa soal kakekmu?" potong Ayah. "Kamu baru tujuh belas tahun. Ayah yang hidup bersamanya. Ayah yang melihat keluarga ini jatuh setelah toko itu terbakar. Ayah yang ditinggal dengan utang, bukan kamu!"
 
 Meja bergetar ketika Ayah menggebraknya pelan. Map cokelat itu bergeser.
 
-Lalu, untuk pertama kalinya, Ayah membuka alasan yang selama ini hanya berupa keluhan samar. Dengan suara lebih pelan, ia berkata bahwa iuran kuliah Bima tahun depan belum ada pegangannya sama sekali. Nadia juga akan masuk SMP. Dan ada utang koperasi — utang lama yang Ayah ambil bertahun-tahun lalu untuk biaya berobat Ibu, yang cicilannya masih berjalan sampai sekarang dan diam-diam memotong gajinya setiap bulan.
+Lalu, untuk pertama kalinya, Ayah membuka alasan yang selama ini hanya berupa keluhan samar. Dengan suara lebih pelan, ia berkata bahwa iuran kuliah Bima tahun depan belum ada pegangannya sama sekali. Nadia juga akan masuk SMP. Dan ada utang koperasi, utang lama yang Ayah ambil bertahun-tahun lalu untuk biaya berobat Ibu, yang cicilannya masih berjalan sampai sekarang dan diam-diam memotong gajinya setiap bulan.
 
 "Ayah tidak pernah cerita soal utang itu," kata Bima lirih.
 

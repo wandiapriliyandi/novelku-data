@@ -1,8 +1,8 @@
-# Bab 43 — Yayasan Dua Keluarga
+# Bab 43: Yayasan Dua Keluarga
 
 Yayasan Dua Keluarga diluncurkan pada suatu Sabtu pagi yang cerah, tiga bulan sesudah ulang tahun kedelapan belas itu. Kantornya kecil, menyewa ruko dua lantai tidak jauh dari Antapani, dengan papan nama sederhana dan ruang pendampingan yang dicat warna terang. Tidak ada peresmian mewah. Yang ada adalah kursi plastik, konsumsi dari warung Lastri, dan puluhan tamu yang sebagian besar adalah pasien cuci darah beserta keluarga mereka.
 
-Programnya disusun dari pengalaman nyata kedua keluarga: pendampingan pasien gagal ginjal sejak diagnosis, bantuan transportasi ke rumah sakit, kelas kecil untuk keluarga pasien tentang perawatan dan gizi, serta dana darurat yang dikelola terbuka dan dilaporkan setiap bulan. Dana bantuan pasien atas nama Romlah dari rumah sakit menjadi salah satu penyokong pertamanya, dan Adinegoro Propertindo menyalurkan bantuan perusahaan melalui yayasan ini — melalui mekanisme resmi, bukan amplop pribadi.
+Programnya disusun dari pengalaman nyata kedua keluarga: pendampingan pasien gagal ginjal sejak diagnosis, bantuan transportasi ke rumah sakit, kelas kecil untuk keluarga pasien tentang perawatan dan gizi, serta dana darurat yang dikelola terbuka dan dilaporkan setiap bulan. Dana bantuan pasien atas nama Romlah dari rumah sakit menjadi salah satu penyokong pertamanya, dan Adinegoro Propertindo menyalurkan bantuan perusahaan melalui yayasan ini, melalui mekanisme resmi, bukan amplop pribadi.
 
 Bidan Warti hadir sebagai tamu kehormatan. Perempuan tujuh puluh tahun itu kini lebih ringkih, tetapi matanya tetap jernih. Ia duduk di barisan depan, diapit Lastri dan Ratna. Ketika namanya disebut dalam sambutan sebagai saksi yang menjaga kebenaran selama tujuh belas tahun, seluruh ruangan berdiri dan bertepuk tangan. Bu Warti hanya melambaikan tangan kecil-kecilan, malu, lalu berbisik kepada Lastri, "Romlah pasti tertawa melihat ini. Dia paling tidak suka keramaian."
 
@@ -20,4 +20,4 @@ Ruangan bertepuk tangan panjang. Ratna menghapus air matanya. Hendra berdiri pal
 
 Acara ditutup dengan penyerahan kenang-kenangan dari Bimo. Ia maju membawa sebuah bingkai kayu sederhana dan menyerahkannya kepada Galih di hadapan semua tamu. Di dalam bingkai itu, berdampingan di atas kain beludru gelap, tergantung dua gelang bayi kecil dengan nama yang selama tujuh belas tahun tertukar tempatnya.
 
-"Aku minta izin rumah sakit dan kedua ibu kita untuk menyimpan ini," kata Bimo. "Gelang ini dulu memisahkan kita tanpa kita tahu. Sekarang biar dia menyatukan cerita kita — di tempat yang bisa dilihat semua orang, supaya tidak ada lagi yang harus menunggu tujuh belas tahun untuk tahu kebenaran."
+"Aku minta izin rumah sakit dan kedua ibu kita untuk menyimpan ini," kata Bimo. "Gelang ini dulu memisahkan kita tanpa kita tahu. Sekarang biar dia menyatukan cerita kita, di tempat yang bisa dilihat semua orang, supaya tidak ada lagi yang harus menunggu tujuh belas tahun untuk tahu kebenaran."

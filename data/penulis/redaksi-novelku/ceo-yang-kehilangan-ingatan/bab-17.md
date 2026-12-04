@@ -1,4 +1,4 @@
-# Bab 17 — Wajah dalam Ingatan
+# Bab 17: Wajah dalam Ingatan
 
 Tiga hari setelah konferensi pers, Rakha mulai bermimpi dengan cara yang berbeda. Bukan lagi potongan bunyi dan cahaya, melainkan adegan yang hampir utuh, seperti menonton film dari kursi paling belakang.
 

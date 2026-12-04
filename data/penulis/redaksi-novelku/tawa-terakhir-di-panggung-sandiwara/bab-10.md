@@ -1,4 +1,4 @@
-# Bab 10 — Fitnah Sabotase
+# Bab 10: Fitnah Sabotase
 
 Kabar baik dari Sendangrejo belum sempat menghangatkan sarapan ketika kabar buruk datang berlari. Seorang pemuda dari Bintang Timur tiba di tempat menginap Sinar Panggung dengan wajah merah dan napas tersengal. "Properti kami rusak!" teriaknya. "Topeng raja sobek, kursi singgasana patah, dan tali layar dipotong orang!"
 

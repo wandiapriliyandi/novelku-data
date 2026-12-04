@@ -1,4 +1,4 @@
-# Bab 2 — Rute yang Akan Dimatikan
+# Bab 2: Rute yang Akan Dimatikan
 
 Ruang rapat di lantai dua kantor Saireri Air terasa lebih dingin dari biasanya ketika Maya Kusuma, direktur utama yang berumur empat puluh lima tahun, membuka pertemuan dengan kalimat yang sudah Raka duga.
 

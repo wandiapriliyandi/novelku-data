@@ -1,4 +1,4 @@
-# Bab 7 — Kotak Pos Tengah Malam
+# Bab 7: Kotak Pos Tengah Malam
 
 Sejak Jumat sore itu, aku tidak bisa tidur nyenyak. Setiap Ayah memegang ponsel, aku curiga. Setiap ada motor berhenti di depan pagar, jantungku meloncat. Dan di kepalaku hanya ada satu tanggal yang berputar-putar: tanggal 17 Oktober. Surat ketiga.
 
@@ -10,9 +10,9 @@ Rencananya sederhana: duduk di kursi bambu Mbah, menghadap kotak pos tua di paga
 
 Pukul sebelas, jalanan Kawi Atas masih menyisakan suara motor sesekali. Pukul dua belas, lampu-lampu tetangga mulai padam satu per satu. Pukul satu, yang tersisa hanya suara jangkrik dan dengung kulkas dari dapur.
 
-Kotak pos itu tidak bergerak. Aku memeriksanya dua kali — pukul dua belas lewat sepuluh, lalu pukul satu lewat seperempat — dengan membuka penutupnya perlahan. Kosong. Hanya ada brosur kredit motor yang sudah seminggu kubiarkan di sana.
+Kotak pos itu tidak bergerak. Aku memeriksanya dua kali, pukul dua belas lewat sepuluh, lalu pukul satu lewat seperempat, dengan membuka penutupnya perlahan. Kosong. Hanya ada brosur kredit motor yang sudah seminggu kubiarkan di sana.
 
-Pukul setengah dua, mataku mulai berat. Aku menggigit bibir, mencubit lenganku sendiri, menulis apa saja di buku catatan agar tetap terjaga. "01.30 — belum ada apa-apa. Ngantuk sekali." Aku menulis sambil setengah memejam.
+Pukul setengah dua, mataku mulai berat. Aku menggigit bibir, mencubit lenganku sendiri, menulis apa saja di buku catatan agar tetap terjaga. "01.30, belum ada apa-apa. Ngantuk sekali." Aku menulis sambil setengah memejam.
 
 Mungkin aku tertidur beberapa menit. Mungkin hanya beberapa detik. Aku tidak tahu.
 
@@ -22,7 +22,7 @@ Aku langsung tegak. Senter kuarahkan ke pagar.
 
 Tidak ada siapa-siapa. Jalanan kosong, basah oleh embun, berkilat di bawah lampu jalan. Tanganku gemetar saat membuka kotak pos itu.
 
-Amplop cokelat polos tergeletak di dalamnya. Masih agak hangat — atau itu hanya perasaanku. Di sudutnya, cap samar bertuliskan angka yang sudah kukenal: 2045. Di bagian depan, tulisan tangan yang persis tulisan Ayah: "Untuk Danu Prasetyo — dari D.P."
+Amplop cokelat polos tergeletak di dalamnya. Masih agak hangat, atau itu hanya perasaanku. Di sudutnya, cap samar bertuliskan angka yang sudah kukenal: 2045. Di bagian depan, tulisan tangan yang persis tulisan Ayah: "Untuk Danu Prasetyo, dari D.P."
 
 Brosur kredit motor itu masih ada, terlipat di bawah amplop, persis seperti terakhir kulihat. Artinya amplop ini masuk tanpa menggeser apa pun. Atau seseorang sangat, sangat teliti.
 
@@ -32,9 +32,9 @@ Di bawah lampu jalan paling ujung, dekat tikungan menuju gang buntu, berdiri ses
 
 Aku mengangkat senter. Cahayanya tidak sampai sejauh itu. Aku melangkah turun dari beranda, melewati pagar yang kubuka perlahan.
 
-"Permisi—" suaraku tercekat, lebih kecil dari yang kuharapkan.
+"Permisi…" suaraku tercekat, lebih kecil dari yang kuharapkan.
 
-Perempuan itu berbalik. Dalam sekejap — sungguh hanya sekejap, antara satu kedipan dan kedipan berikutnya — ia sudah tidak ada. Bukan berlari. Bukan bersembunyi di balik pohon, karena di sana tidak ada pohon besar. Ia lenyap begitu saja, seperti lampu yang dimatikan.
+Perempuan itu berbalik. Dalam sekejap, sungguh hanya sekejap, antara satu kedipan dan kedipan berikutnya, ia sudah tidak ada. Bukan berlari. Bukan bersembunyi di balik pohon, karena di sana tidak ada pohon besar. Ia lenyap begitu saja, seperti lampu yang dimatikan.
 
 Aku berdiri lama di tengah jalan yang sepi dengan amplop di tangan dan bulu kuduk berdiri. Angin malam Malang menembus jaketku.
 
@@ -42,4 +42,4 @@ Lalu, tepat ketika aku membalik amplop itu di bawah cahaya lampu jalan, hidungku
 
 Aroma melati. Lembut, manis, menempel di kertas cokelat itu.
 
-Aroma yang sama persis dengan minyak rambut yang selalu dipakai Ibu — terutama sejak ia hamil.
+Aroma yang sama persis dengan minyak rambut yang selalu dipakai Ibu, terutama sejak ia hamil.

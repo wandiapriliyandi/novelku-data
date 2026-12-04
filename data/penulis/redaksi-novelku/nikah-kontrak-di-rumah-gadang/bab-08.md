@@ -1,4 +1,4 @@
-# Bab 8 — Mamak yang Belajar Lagi
+# Bab 8: Mamak yang Belajar Lagi
 
 Sore itu, Rahmat duduk bersila di surau dengan mushaf terbuka di pangkuan. Di sebelahnya, Rian yang baru berusia delapan tahun membaca ayat pendek dengan lancar, sementara lidah Rahmat tersangkut di huruf yang sama untuk ketiga kalinya.
 
@@ -14,7 +14,7 @@ Ustaz Hamdan duduk di hadapan mereka, tasbih bergerak perlahan di jarinya. Setel
 
 "Anak-anak itu belajar setiap sore. Kau baru mulai lagi. Iman dan ilmu itu seperti sawah, Nak. Lama tidak digarap, ya mengeras. Tapi tanah yang keras bukan tanah yang mati."
 
-Sejak akad, sesuai perjanjian, Rahmat memang belajar dua hal: mengaji dan adat. Mengaji setiap sore ba'da Asar, belajar adat setiap malam Jumat bersama Ustaz Hamdan dan sesekali Mak Ros. Awalnya ia menjalani semua itu sebagai kewajiban kontrak — dicentang satu per satu seperti daftar tugas kantor. Namun sore demi sore, ada sesuatu yang berubah. Ia mulai hafal nama anak-anak TPA. Ia mulai tahu siapa Salsa yang selalu datang paling awal, siapa Rian yang suka menawar-nawar jumlah ayat.
+Sejak akad, sesuai perjanjian, Rahmat memang belajar dua hal: mengaji dan adat. Mengaji setiap sore ba'da Asar, belajar adat setiap malam Jumat bersama Ustaz Hamdan dan sesekali Mak Ros. Awalnya ia menjalani semua itu sebagai kewajiban kontrak, dicentang satu per satu seperti daftar tugas kantor. Namun sore demi sore, ada sesuatu yang berubah. Ia mulai hafal nama anak-anak TPA. Ia mulai tahu siapa Salsa yang selalu datang paling awal, siapa Rian yang suka menawar-nawar jumlah ayat.
 
 Malam Jumat itu, pelajaran adat terasa lebih berat dari biasanya.
 
@@ -34,7 +34,7 @@ Ustaz Hamdan tersenyum tipis. "Beliau tidak menjelaskan semuanya, bahkan kepadak
 
 Rahmat menegakkan duduknya. "Surat lagi? Untuk siapa?"
 
-"Untuk hari yang tepat, kata beliau. Isinya aku tidak tahu. Beliau hanya menitip pesan: bila saatnya tiba, surat itu akan muncul sendiri — lewat tangan orang yang paling ia percaya."
+"Untuk hari yang tepat, kata beliau. Isinya aku tidak tahu. Beliau hanya menitip pesan: bila saatnya tiba, surat itu akan muncul sendiri, lewat tangan orang yang paling ia percaya."
 
 Jantung Rahmat berdegup lebih cepat. Ia teringat ucapan Baiti di malam akad, tentang peti wasiat yang isinya mungkin tidak seperti yang semua orang kira. Apakah Baiti tahu soal surat ini? Apakah isi peti itu ada hubungannya?
 
@@ -44,4 +44,4 @@ Ustaz Hamdan menggeleng perlahan. "Yang kutahu hanya satu. Datuk tidak pernah me
 
 Rahmat menatap mushaf di pangkuannya lama sekali. Di luar, azan Isya mulai berkumandang dari menara surau.
 
-Sebelum Rahmat pulang, Ustaz Hamdan menepuk bahunya dan berkata, "Kalau surat itu muncul, Nak, banyak yang akan berubah — termasuk mungkin niatmu pulang."
+Sebelum Rahmat pulang, Ustaz Hamdan menepuk bahunya dan berkata, "Kalau surat itu muncul, Nak, banyak yang akan berubah, termasuk mungkin niatmu pulang."

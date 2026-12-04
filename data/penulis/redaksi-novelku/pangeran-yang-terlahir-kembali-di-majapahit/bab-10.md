@@ -1,4 +1,4 @@
-# Bab 10 — Kebakaran Kecil di Perpustakaan Lontar
+# Bab 10: Kebakaran Kecil di Perpustakaan Lontar
 
 Bau asap membangunkan Arka sebelum kentungan berbunyi.
 

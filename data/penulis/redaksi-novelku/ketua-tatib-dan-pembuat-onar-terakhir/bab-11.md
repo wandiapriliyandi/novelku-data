@@ -1,6 +1,6 @@
-# Bab 11 — Suara dari Rekaman Lama
+# Bab 11: Suara dari Rekaman Lama
 
-Rekaman itu tersimpan di kartu memori yang selama ini tidak berani diputar Raka di depan siapa pun — bukan karena takut, katanya, melainkan karena ia menunggu orang yang tepat untuk mendengarnya.
+Rekaman itu tersimpan di kartu memori yang selama ini tidak berani diputar Raka di depan siapa pun, bukan karena takut, katanya, melainkan karena ia menunggu orang yang tepat untuk mendengarnya.
 
 "Kakakku merekam pakai ponsel di loker ruang OSIS," kata Raka malam itu di bengkel Dimas. "Ponselnya disita dan dikosongkan. Tapi sebelum ponsel itu disita, Dimas sempat mengirim potongan rekamannya ke surel lama milikku. Potongan, bukan utuh. Tiga puluh tujuh detik. Aku baru berani membukanya lagi bulan lalu."
 
@@ -10,7 +10,7 @@ Raka menekan tombol putar.
 
 Suara pertama: derit pintu. Suara kertas. Lalu suara laki-laki dewasa, agak jauh, berkata datar: "Kas itu pindahkan sebelum audit. Pakai nama anak itu saja. Anak beasiswa tidak akan ada yang membela."
 
-Kirana merinding. Ia belum pernah mendengar suara itu dalam konteks seperti ini, tetapi ritmenya — tenang, rapi, berwibawa — sangat ia kenal dari rapat-rapat guru yang kadang ia ikuti sebagai notulen OSIS.
+Kirana merinding. Ia belum pernah mendengar suara itu dalam konteks seperti ini, tetapi ritmenya, tenang, rapi, berwibawa, sangat ia kenal dari rapat-rapat guru yang kadang ia ikuti sebagai notulen OSIS.
 
 Suara kedua menjawab, lebih muda, gugup: "Tapi, Pak… kalau anak itu tidak mengaku? Orang tuanya bisa protes ke dinas."
 
@@ -20,7 +20,7 @@ Rekaman berhenti. Tiga puluh tujuh detik yang mengubah bengkel itu menjadi sanga
 
 "Suara kedua," kata Sekar pelan. "Suara kedua itu siapa? Kedengarannya muda. Guru baru?"
 
-Dimas menggeleng. "Aku tidak pernah tahu. Waktu itu aku bersembunyi di balik lemari berkas. Aku hanya mendengar. Ponselku merekam dari loker karena aku menaruhnya di sana sebelum dipanggil — aku memang sudah curiga ada yang tidak beres dengan kas, karena sore itu aku melihat buku kas ada dua: satu di meja, satu di laci."
+Dimas menggeleng. "Aku tidak pernah tahu. Waktu itu aku bersembunyi di balik lemari berkas. Aku hanya mendengar. Ponselku merekam dari loker karena aku menaruhnya di sana sebelum dipanggil, aku memang sudah curiga ada yang tidak beres dengan kas, karena sore itu aku melihat buku kas ada dua: satu di meja, satu di laci."
 
 "Kas ganda. Dua buku." Kirana mengulang catatan Bu Wening. "Itu yang Dimas ceritakan di konseling."
 
@@ -32,11 +32,11 @@ Raka memutarnya lagi. Kali ini mereka mendengarkan dengan daftar pertanyaan tert
 
 Tidak ada yang bicara sesudah itu untuk waktu yang lama. Di luar bengkel, azan Isya terdengar dari musala kecil di ujung gang, dan Dimas mematikan lampu bengkel satu per satu seperti rutinitas biasa, padahal tangannya terlihat bergetar setiap kali meraih saklar.
 
-Suara pertama, mereka semua sepakat tanpa perlu berdebat, adalah suara Pak Hartawan muda — delapan tahun lebih muda, tetapi pola katanya persis sama: rapi, tenang, dan mengerikan.
+Suara pertama, mereka semua sepakat tanpa perlu berdebat, adalah suara Pak Hartawan muda, delapan tahun lebih muda, tetapi pola katanya persis sama: rapi, tenang, dan mengerikan.
 
 Tetapi suara kedua membuat Kirana tidak bisa tidur malam itu. Bukan karena asing. Justru karena terlalu akrab dengan cara yang salah.
 
-Di rumah, ia memutar ulang potongan rekaman yang dikirim Raka ke ponselnya — dengan penyuara kuping, di kamarnya, berulang-ulang. Pada putaran ketujuh, ia mendengar detail yang sebelumnya tertutup derit pintu: di detik ke-29, suara kedua memanggil suara pertama dengan sebutan yang sangat khas. Bukan "Pak Harta". Bukan "Pak Wakasek".
+Di rumah, ia memutar ulang potongan rekaman yang dikirim Raka ke ponselnya, dengan penyuara kuping, di kamarnya, berulang-ulang. Pada putaran ketujuh, ia mendengar detail yang sebelumnya tertutup derit pintu: di detik ke-29, suara kedua memanggil suara pertama dengan sebutan yang sangat khas. Bukan "Pak Harta". Bukan "Pak Wakasek".
 
 "Siap, Pak Mahesa akan saya bereskan."
 

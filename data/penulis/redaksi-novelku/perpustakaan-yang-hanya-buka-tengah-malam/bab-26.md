@@ -1,4 +1,4 @@
-# Bab 26 — Rencana Pembebasan
+# Bab 26: Rencana Pembebasan
 
 Malam berikutnya, Saka tidak datang sendirian.
 
@@ -8,7 +8,7 @@ Laras menunggu di meja besar di ruang baca. Di atas meja sudah terhampar kertas 
 
 "Duduk," kata Laras. "Kita tidak punya banyak malam."
 
-Tania membuka catatannya. Tangannya tegas seperti biasa, walau ujung pensilnya bergetar sedikit. "Kita urutkan dari syaratnya. Laras bebas kalau dua hal terpenuhi. Pertama, Saka membuka ingatan terakhirnya sendiri dengan sukarela. Kedua—" Ia berhenti.
+Tania membuka catatannya. Tangannya tegas seperti biasa, walau ujung pensilnya bergetar sedikit. "Kita urutkan dari syaratnya. Laras bebas kalau dua hal terpenuhi. Pertama, Saka membuka ingatan terakhirnya sendiri dengan sukarela. Kedua…" Ia berhenti.
 
 "Kedua, Saka menitipkan satu ingatan paling berharganya secara permanen," sambung Pak Danu pelan. "Sebagai pengganti titipan Laras."
 
@@ -24,7 +24,7 @@ Pak Danu mengangguk. "Saya akan mengatur jadwal piket malam itu. Sebisa mungkin 
 
 Saka mendengarkan semuanya sambil memandang Buku Nama-nya. Rencana itu terdengar rapi di atas kertas. Garis waktu, tugas masing-masing, jam yang jelas. Namun ada satu baris di catatan Tania yang belum terisi: titipan terakhir.
 
-Tania akhirnya menatap Saka. "Kita harus menyebutnya dengan jelas malam ini, Ka— maksudku, Saka. Perpustakaan tidak menerima titipan yang samar. Ingatan paling berharga milikmu itu apa?"
+Tania akhirnya menatap Saka. "Kita harus menyebutnya dengan jelas malam ini, Ka, maksudku, Saka. Perpustakaan tidak menerima titipan yang samar. Ingatan paling berharga milikmu itu apa?"
 
 Ruang baca menjadi sunyi.
 
@@ -32,7 +32,7 @@ Saka sudah tahu jawabannya sejak Pak Danu mengembalikan halaman bukunya. Sejak b
 
 Suara ibunya menyanyikan lagu pengantar tidur.
 
-Ibunya meninggal saat Saka berusia dua belas tahun, dua tahun setelah kebakaran. Setelah itu, banyak hal tentang ibunya memudar pelan-pelan: wajahnya masih bisa ia lihat dari foto, tetapi suaranya hampir seluruhnya hilang. Hanya satu yang tersisa utuh — lagu pengantar tidur yang dulu dinyanyikan ibunya setiap malam, dengan nada yang sama, dan tepukan pelan di punggungnya sampai ia tertidur. Itu satu-satunya ingatan utuh tentang ibunya yang masih hidup di kepala Saka, bukan dari foto, bukan dari cerita orang lain.
+Ibunya meninggal saat Saka berusia dua belas tahun, dua tahun setelah kebakaran. Setelah itu, banyak hal tentang ibunya memudar pelan-pelan: wajahnya masih bisa ia lihat dari foto, tetapi suaranya hampir seluruhnya hilang. Hanya satu yang tersisa utuh, lagu pengantar tidur yang dulu dinyanyikan ibunya setiap malam, dengan nada yang sama, dan tepukan pelan di punggungnya sampai ia tertidur. Itu satu-satunya ingatan utuh tentang ibunya yang masih hidup di kepala Saka, bukan dari foto, bukan dari cerita orang lain.
 
 "Suara Ibu," kata Saka akhirnya. "Menyanyikan lagu pengantar tidur. Itu ingatan paling berhargaku."
 
@@ -42,7 +42,7 @@ Laras menatap Saka lama sekali. "Kamu mengerti artinya? Titipan ini tidak kembal
 
 "Aku mengerti," kata Saka.
 
-"Ka—"
+"Ka…"
 
 "Ambil saja," potong Saka, terlalu cepat, terlalu keras, seperti orang yang takut berubah pikiran kalau berhenti sejenak. "Ambil saja. Lima tahun kamu di sini. Ini tidak seberapa."
 

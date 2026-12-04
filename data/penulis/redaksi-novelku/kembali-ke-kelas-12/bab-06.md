@@ -1,6 +1,6 @@
-# Bab 6 — Kalimat dari Masa Depan
+# Bab 6: Kalimat dari Masa Depan
 
-"Danu, bukan begitu," kata Bimo cepat. "Kami justru—"
+"Danu, bukan begitu," kata Bimo cepat. "Kami justru…"
 
 "Sudahlah." Danu mengangkat tasnya dan berjalan pergi sebelum Bimo selesai bicara. Bahunya kaku. Sepanjang hari itu, ia tidak menoleh ke arah Bimo sama sekali, bahkan saat Rudi mencoba mencairkan suasana dengan leluconnya yang biasanya selalu berhasil.
 
@@ -30,7 +30,7 @@ Mereka berjalan pulang melewati jalan kampung yang mulai sepi. Suara azan magrib
 
 Lalu Danu berhenti di dekat jembatan kecil dan berbisik sangat pelan, nyaris hanya untuk Bimo.
 
-Ia menyebutkan hal yang mustahil: nama jalan di Semarang yang belum pernah mereka datangi, hujan deras di malam yang belum terjadi, dan rasa sakit yang ia gambarkan seperti kenangan, bukan bayangan — detail tentang malam 20 Juni 2009, tentang motor pinjaman dan truk di Jalan Magelang, peristiwa yang baru akan terjadi bertahun-tahun sesudah 2008 dan tidak mungkin diketahui anak sekolah mana pun hari ini.
+Ia menyebutkan hal yang mustahil: nama jalan di Semarang yang belum pernah mereka datangi, hujan deras di malam yang belum terjadi, dan rasa sakit yang ia gambarkan seperti kenangan, bukan bayangan, detail tentang malam 20 Juni 2009, tentang motor pinjaman dan truk di Jalan Magelang, peristiwa yang baru akan terjadi bertahun-tahun sesudah 2008 dan tidak mungkin diketahui anak sekolah mana pun hari ini.
 
 Darah Bimo terasa berhenti mengalir.
 

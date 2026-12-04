@@ -1,4 +1,4 @@
-# Bab 15 — Suara Ayah
+# Bab 15: Suara Ayah
 
 Kaset itu masih berputar ketika suara muda Pak Broto terdengar dari rekaman, memprotes keras keputusan ayahnya. Protes dari masa lalu itu seperti tamparan bagi lelaki enam puluh tahun yang kini berdiri mematung di teras, basah oleh tempias hujan.
 
@@ -30,7 +30,7 @@ Sebelum pulang, warga tidak langsung bubar. Mereka menyalami Pak Broto satu per 
 
 Bu Laras juga meminta maaf karena selama ini menyembunyikan asal-usulnya dari murid dan warga. "Ibu malu pada janji yang tidak ditepati keluarga Ibu," katanya. Ustaz Fahmi menjawab bahwa malam itu justru menjadi pelajaran paling berharga: aib yang ditutup-tutupi akan membusuk, sedangkan kesalahan yang diakui bisa berubah menjadi kebaikan bersama. Sinta mencatat kalimat itu diam-diam untuk dimasukkan ke naskah video mereka.
 
-Malam semakin larut ketika Raka pulang melewati ujung gang. Langkahnya terhenti di depan rumah nomor tiga belas. Ia menunggu — kebiasaan berminggu-minggu — menunggu suara apa pun dari rumah itu: ketukan, geseran, atau lantunan mengaji dari kaset tua.
+Malam semakin larut ketika Raka pulang melewati ujung gang. Langkahnya terhenti di depan rumah nomor tiga belas. Ia menunggu, kebiasaan berminggu-minggu, menunggu suara apa pun dari rumah itu: ketukan, geseran, atau lantunan mengaji dari kaset tua.
 
 Tidak ada apa-apa. Hening. Untuk pertama kalinya dalam dua puluh dua tahun, rumah itu benar-benar sunyi.
 

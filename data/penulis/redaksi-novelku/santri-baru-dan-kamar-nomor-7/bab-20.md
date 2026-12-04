@@ -1,4 +1,4 @@
-# Bab 20 — Nama yang Dibersihkan
+# Bab 20: Nama yang Dibersihkan
 
 Lelaki tua di gerbang itu tidak langsung masuk. Ia menunggu, seperti seorang tamu yang takut kedatangannya tidak diterima. Kiai Mahmud sendiri yang berjalan menemuinya, melewati halaman yang masih ramai oleh santri, lalu berhenti dua langkah di hadapannya.
 
@@ -8,7 +8,7 @@ Lelaki tua di gerbang itu tidak langsung masuk. Ia menunggu, seperti seorang tam
 
 "Kalau begitu, masuklah. Kamar itu kamarmu dulu. Dan malam ini, namamu harus didengar."
 
-Di serambi masjid, di hadapan seluruh santri, Syauqi bercerita. Tahun 2000, pendiri wafat. Tidak lama sesudahnya, uang pesantren dinyatakan hilang, dan tuduhan diarahkan kepadanya — khadim yang paling dekat dengan pendiri, penghuni Kamar 7, penjaga mushaf tulisan tangan itu. Padahal yang mengincar mushaf sejak awal adalah jaringan perantara barang antik, yang tahu kolektor di luar negeri berani membayar mahal untuk mushaf tulisan tangan lengkap dengan catatan pinggir.
+Di serambi masjid, di hadapan seluruh santri, Syauqi bercerita. Tahun 2000, pendiri wafat. Tidak lama sesudahnya, uang pesantren dinyatakan hilang, dan tuduhan diarahkan kepadanya, khadim yang paling dekat dengan pendiri, penghuni Kamar 7, penjaga mushaf tulisan tangan itu. Padahal yang mengincar mushaf sejak awal adalah jaringan perantara barang antik, yang tahu kolektor di luar negeri berani membayar mahal untuk mushaf tulisan tangan lengkap dengan catatan pinggir.
 
 "Saya bisa membela diri waktu itu," kata Syauqi, suaranya bergetar tetapi jelas. "Tapi kalau saya melawan, pesantren akan gaduh di tahun wafatnya Kiai. Santri akan terbelah. Saya memilih pergi. Saya kunci kamar itu, saya titipkan kuncinya kepada Pak Slamet, supaya mushaf tetap aman sampai ada yang membukanya dengan cara yang benar."
 
@@ -20,7 +20,7 @@ Mushaf tulisan tangan Kiai Haji Abdul Ghoni adalah wakaf untuk Pondok Pesantren 
 
 Hening. Lalu terdengar isak dari bangku tamu.
 
-Haji Bakri Sutrisno berdiri. Pengusaha dari Jakarta itu — keponakan pendiri yang selama ini mengklaim mushaf sebagai warisan keluarga, yang pernah menawarkan donasi bersyarat lima ratus juta rupiah — wajahnya pucat.
+Haji Bakri Sutrisno berdiri. Pengusaha dari Jakarta itu, keponakan pendiri yang selama ini mengklaim mushaf sebagai warisan keluarga, yang pernah menawarkan donasi bersyarat lima ratus juta rupiah, wajahnya pucat.
 
 "Saya dibohongi," katanya terbata. "Fandi yang membawa cerita bahwa wasiat itu tidak ada. Fandi yang menyuruh saya menekan pesantren. Saya kira saya memperjuangkan hak keluarga... ternyata saya dipakai untuk mencuri wakaf."
 
@@ -38,6 +38,6 @@ Pak Slamet maju selangkah dan berlutut di hadapan Syauqi, meminta maaf karena su
 
 Bakri menghampirinya dan menjabat tangannya lama. "Maafkan saya, Kang Syauqi."
 
-Ketika suasana mulai tenang, Syauqi menoleh kepada Fajar — santri baru dari Surabaya yang enam minggu lalu bahkan belum betah di pesantren ini.
+Ketika suasana mulai tenang, Syauqi menoleh kepada Fajar, santri baru dari Surabaya yang enam minggu lalu bahkan belum betah di pesantren ini.
 
 "Nak Fajar," katanya lembut, "karena kamulah kamar itu terbuka dengan cara yang benar. Maukah kamu membacakan halaman pertama mushaf itu pada acara haul malam ini?"

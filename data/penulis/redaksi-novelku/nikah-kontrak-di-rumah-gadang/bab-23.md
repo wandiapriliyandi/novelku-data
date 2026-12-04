@@ -1,12 +1,12 @@
-# Bab 23 — Jalan Hukum dan Jalan Adat
+# Bab 23: Jalan Hukum dan Jalan Adat
 
 Ancaman Mak Bahar bukan gertakan kosong. Seminggu setelah sidang, surat panggilan konsultasi dari kantor pengacara di Bukittinggi benar-benar datang ke rumah gadang. Yusra membacanya dengan wajah tegang, tetapi Rahmat justru tenang.
 
 "Kalau semua surat kita beres, tidak ada yang perlu ditakuti," katanya.
 
-Dan memang beres. Berkas wasiat resmi Datuk Marajo tercatat dan tersimpan rapi. Surat wasiat pendamping yang asli — yang selama ini tersembunyi dalam buntelan songket Mak Ros — mempunyai tanda tangan, cap jempol, dan dua saksi. Akad nikah Rahmat dan Baiti sah secara agama dan tercatat di KUA. Pengacara yang memeriksa berkas itu hanya membutuhkan dua kali pertemuan untuk menyimpulkan hal yang sama: tidak ada celah. Pengakuan Rahmat di depan kerapatan bahkan memperkuat kedudukannya, karena ia memenuhi syarat wasiat dengan terbuka, bukan melanggarnya.
+Dan memang beres. Berkas wasiat resmi Datuk Marajo tercatat dan tersimpan rapi. Surat wasiat pendamping yang asli, yang selama ini tersembunyi dalam buntelan songket Mak Ros, mempunyai tanda tangan, cap jempol, dan dua saksi. Akad nikah Rahmat dan Baiti sah secara agama dan tercatat di KUA. Pengacara yang memeriksa berkas itu hanya membutuhkan dua kali pertemuan untuk menyimpulkan hal yang sama: tidak ada celah. Pengakuan Rahmat di depan kerapatan bahkan memperkuat kedudukannya, karena ia memenuhi syarat wasiat dengan terbuka, bukan melanggarnya.
 
-Di pertemuan terakhir, pengacara itu menutup mapnya. "Secara hukum negara, posisi keponakan Bapak kuat. Yang lemah justru perjanjian gadai sawah pusaka itu — harta pusaka tinggi kaum tidak bisa digadaikan sepihak."
+Di pertemuan terakhir, pengacara itu menutup mapnya. "Secara hukum negara, posisi keponakan Bapak kuat. Yang lemah justru perjanjian gadai sawah pusaka itu, harta pusaka tinggi kaum tidak bisa digadaikan sepihak."
 
 Kabar itu sampai ke Mak Bahar lebih dulu daripada surat resminya. Jalur hukum yang ia banggakan kandas sebelum benar-benar dimulai.
 
@@ -30,4 +30,4 @@ Sore berikutnya, ketika Rahmat baru pulang dari sawah, Yusra berlari menemuinya 
 
 "Ribut?" tanya Rahmat cepat.
 
-Yusra menggeleng. "Tidak. Ia tidak teriak, tidak bawa siapa-siapa. Ia membawa kunci lumbung pusaka — dan sekarang ia berdiri saja di tangga rumah gadang. Sudah lama. Tidak berani naik."
+Yusra menggeleng. "Tidak. Ia tidak teriak, tidak bawa siapa-siapa. Ia membawa kunci lumbung pusaka, dan sekarang ia berdiri saja di tangga rumah gadang. Sudah lama. Tidak berani naik."

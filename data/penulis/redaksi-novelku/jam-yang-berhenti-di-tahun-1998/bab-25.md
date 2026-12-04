@@ -1,4 +1,4 @@
-# Bab 25 — Hari Terakhir Sebelum Api
+# Bab 25: Hari Terakhir Sebelum Api
 
 Pagi itu Bima tidak terbangun dengan panik. Ia terbangun dengan daftar.
 
@@ -44,4 +44,4 @@ Wirya berdiri perlahan. "Kapan terakhir kau lihat jeriken itu di sini?"
 
 Bima menatap lingkaran bersih itu. Rencana yang ia susun semalaman bersama Fajar dan Kira retak di langkah pertama, bahkan sebelum toko ramai sepenuhnya.
 
-Seseorang sudah memindahkan jeriken itu pagi ini — dan tidak ada satu pun dari mereka yang tahu ke mana.
+Seseorang sudah memindahkan jeriken itu pagi ini, dan tidak ada satu pun dari mereka yang tahu ke mana.

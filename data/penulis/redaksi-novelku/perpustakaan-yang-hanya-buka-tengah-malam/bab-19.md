@@ -1,4 +1,4 @@
-# Bab 19 — Halaman yang Dirobek
+# Bab 19: Halaman yang Dirobek
 
 Saka tidak langsung pulang ke ranjangnya malam itu, meski jam di dinding perpustakaan sudah menunjukkan pukul dua lewat empat puluh.
 
@@ -42,11 +42,11 @@ Saka merasakan pergelangan tangan kirinya berdenyut, tepat di bekas luka bakar k
 
 Laras menatap Rak Terkunci. Gembok peraknya memantulkan cahaya lampu baca, dingin dan diam.
 
-"Tanpa halaman itu, bukumu seperti tangga yang kehilangan satu anak tangga di dekat puncak," katanya. "Kamu bisa membaca bab demi bab. Kamu bisa sampai jauh. Tapi ingatan terakhir — malam kebakaran itu sendiri — tidak akan bisa dibuka. Pintunya tidak punya kunci yang utuh."
+"Tanpa halaman itu, bukumu seperti tangga yang kehilangan satu anak tangga di dekat puncak," katanya. "Kamu bisa membaca bab demi bab. Kamu bisa sampai jauh. Tapi ingatan terakhir, malam kebakaran itu sendiri, tidak akan bisa dibuka. Pintunya tidak punya kunci yang utuh."
 
 Saka terdiam lama.
 
-Selama ini ia mengira musuhnya hanya lupa. Ternyata lupa itu punya bentuk, punya tangan, punya nama — hanya saja namanya dicoret tebal.
+Selama ini ia mengira musuhnya hanya lupa. Ternyata lupa itu punya bentuk, punya tangan, punya nama, hanya saja namanya dicoret tebal.
 
 "Kenapa namanya dicoret?" tanya Saka. "Siapa yang mencoret?"
 
@@ -98,4 +98,4 @@ Saka menatap daftar yang tertutup itu sekali lagi, lalu menatap Laras.
 
 Ia memasukkan kartu anggota hitamnya ke saku.
 
-"Kalau begitu aku cari sendiri. Dan Laras — perobeknya masih di sekolah ini, kan? Berarti mulai besok, aku tahu harus memperhatikan siapa."
+"Kalau begitu aku cari sendiri. Dan Laras, perobeknya masih di sekolah ini, kan? Berarti mulai besok, aku tahu harus memperhatikan siapa."

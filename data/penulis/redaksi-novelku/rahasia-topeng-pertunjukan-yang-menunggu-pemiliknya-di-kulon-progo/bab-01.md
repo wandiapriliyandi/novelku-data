@@ -1,4 +1,4 @@
-# Bab 1 — Seragam yang Berbunyi Tengah Malam
+# Bab 1: Seragam yang Berbunyi Tengah Malam
 
 Anak kecil itu muncul begitu saja di tangga balai desa, memeluk seragam abu-abu yang dilipat rapi, lalu menyerahkannya kepada Maya seolah mereka sudah janjian sejak kemarin.
 
@@ -12,7 +12,7 @@ Maya Wibowo berdiri mematung dengan seragam di tangan. Di dada kiri seragam itu 
 
 "Seragam siapa ini?"
 
-"Penjaga balai desa zaman dulu. Sudah tiga puluh tahun tidak ada yang berani menyentuhnya." Danang menyerahkan tehnya. "Selamat datang di Kulon Progo, Bu Jaksa. Berkas sengketa tanah kami di lemari kedua. Kamar arsipnya terkunci, dan kuncinya—"
+"Penjaga balai desa zaman dulu. Sudah tiga puluh tahun tidak ada yang berani menyentuhnya." Danang menyerahkan tehnya. "Selamat datang di Kulon Progo, Bu Jaksa. Berkas sengketa tanah kami di lemari kedua. Kamar arsipnya terkunci, dan kuncinya…"
 
 "Kuncinya kenapa?"
 
@@ -26,7 +26,7 @@ Maya menatapnya datar. Ia datang jauh-jauh dari kantor kejaksaan dengan satu tas
 
 Sebelum Maya sempat menjawab, seorang laki-laki berbatik rapi yang sejak tadi duduk di warung seberang balai desa menghampiri mereka. "Bu Maya, ya? Saya Suroso, dari pihak yang mengajukan sengketa. Bisa bicara sebentar? Sebentar saja."
 
-Di samping tugu desa, jauh dari telinga Danang dan Mbah Wiryo, laki-laki itu mengeluarkan amplop cokelat tebal dari tasnya. "Ini hanya tanda perkenalan. Berkas tanah ini sebenarnya sederhana — desa yang salah urus. Kalau Ibu berkenan tidak terlalu... mendalami, dan menyerahkan penilaian Ibu minggu ini juga, kami sangat berterima kasih. Tidak ada yang perlu tahu."
+Di samping tugu desa, jauh dari telinga Danang dan Mbah Wiryo, laki-laki itu mengeluarkan amplop cokelat tebal dari tasnya. "Ini hanya tanda perkenalan. Berkas tanah ini sebenarnya sederhana, desa yang salah urus. Kalau Ibu berkenan tidak terlalu... mendalami, dan menyerahkan penilaian Ibu minggu ini juga, kami sangat berterima kasih. Tidak ada yang perlu tahu."
 
 Maya menatap amplop itu, lalu menatap wajahnya. Tangannya tidak bergerak.
 
@@ -34,9 +34,9 @@ Maya menatap amplop itu, lalu menatap wajahnya. Tangannya tidak bergerak.
 
 Wajah laki-laki itu berubah. Amplop itu masuk kembali ke tasnya dengan tergesa, dan ia pergi tanpa pamit. Di tangga balai desa, Danang yang ternyata melihat dari jauh mengangkat alis. "Ditolak mentah-mentah."
 
-"Memang harus begitu," kata Maya. "Kalau saya terima, berkas siapa pun yang saya sentuh sesudah ini tidak akan pernah bersih lagi — termasuk berkas saya sendiri."
+"Memang harus begitu," kata Maya. "Kalau saya terima, berkas siapa pun yang saya sentuh sesudah ini tidak akan pernah bersih lagi, termasuk berkas saya sendiri."
 
-Maya memandangi balai desa itu: bangunan tua dengan dinding papan, foto besar berbingkai hitam di dinding utama — foto rombongan topeng desa dari masa lalu, belasan orang berbaris memegang topeng masing-masing. Entah kenapa, Maya merasa foto itu... salah. Ia tidak tahu di mana salahnya.
+Maya memandangi balai desa itu: bangunan tua dengan dinding papan, foto besar berbingkai hitam di dinding utama, foto rombongan topeng desa dari masa lalu, belasan orang berbaris memegang topeng masing-masing. Entah kenapa, Maya merasa foto itu... salah. Ia tidak tahu di mana salahnya.
 
 "Saya pikir-pikir dulu," katanya.
 
@@ -46,7 +46,7 @@ Tepat pukul 00.00, seragam itu berbunyi.
 
 Bukan bunyi besar. Bunyi lirih, teratur, seperti detak jam kecil yang sangat tua: tik... tik... tik... dari saku dada seragam, di balik jahitan nama MAYA yang baru.
 
-Maya bangun perlahan. Dengan ujung pensil, ia membuka lipatan seragam itu. Di saku dalamnya, terjahit rapi, ada sebuah jam saku kecil yang masih berdetak — dan di tutup dalamnya terukir tanggal sidang sengketa tanah desa ini, yang seharusnya baru diumumkan minggu depan.
+Maya bangun perlahan. Dengan ujung pensil, ia membuka lipatan seragam itu. Di saku dalamnya, terjahit rapi, ada sebuah jam saku kecil yang masih berdetak, dan di tutup dalamnya terukir tanggal sidang sengketa tanah desa ini, yang seharusnya baru diumumkan minggu depan.
 
 Tidak ada seorang pun yang boleh tahu tanggal itu. Bahkan Maya sendiri baru akan menerimanya besok pagi.
 

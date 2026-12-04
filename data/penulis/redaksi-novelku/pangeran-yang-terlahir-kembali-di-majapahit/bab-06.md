@@ -1,4 +1,4 @@
-# Bab 6 — Cawan Perak yang Sama
+# Bab 6: Cawan Perak yang Sama
 
 Kabar dari Ki Suta membuat Arka tidak bisa tidur semalaman.
 
@@ -26,7 +26,7 @@ Tangannya bergerak hati-hati di atas setiap lembar, takut merusak lontar yang su
 
 Ia juga mencatat hal lain: di daftar tahun-tahun sebelumnya, nama penyaji selalu ditulis lengkap beserta asal desanya. Hanya satu lembar yang berbeda. Hanya satu nama yang diperlakukan seolah tidak pantas lagi dibaca oleh siapa pun.
 
-Di kehidupan pertama, seminggu setelah kematiannya — berita ini ia dengar samar-samar entah dari mana dalam ingatan kematiannya yang kabur di tepi, seperti bisikan yang tertinggal — seorang penyaji ditemukan tewas. Saat itu tidak ada yang menghubungkannya dengan kematian putra mahkota. Sekarang, berdiri di gudang ini tiga tahun lebih awal, Arka ingin tahu siapa penyaji itu, dan apakah namanya ada di daftar ini.
+Di kehidupan pertama, seminggu setelah kematiannya, berita ini ia dengar samar-samar entah dari mana dalam ingatan kematiannya yang kabur di tepi, seperti bisikan yang tertinggal, seorang penyaji ditemukan tewas. Saat itu tidak ada yang menghubungkannya dengan kematian putra mahkota. Sekarang, berdiri di gudang ini tiga tahun lebih awal, Arka ingin tahu siapa penyaji itu, dan apakah namanya ada di daftar ini.
 
 Jemarinya berhenti pada daftar penyaji Jamuan Panen kecil tahun lalu.
 

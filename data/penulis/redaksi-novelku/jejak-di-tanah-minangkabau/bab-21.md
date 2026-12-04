@@ -1,4 +1,4 @@
-# Bab 21 — Rantai Baru di Kolong Rumah
+# Bab 21: Rantai Baru di Kolong Rumah
 
 Kata-kata Mak Tuo semalam membuat Raka tidak bisa tidur nyenyak. Sunyi yang dibuat-buat. Pagi-pagi sekali, sebelum matahari naik, ia sudah turun ke halaman Rumah Gadang Rosmaini dengan senter kecil dan sarung dililitkan di leher untuk menahan dingin.
 

@@ -1,4 +1,4 @@
-# Bab 3 — Suara di Waktu Magrib
+# Bab 3: Suara di Waktu Magrib
 
 Penyelidikan resmi dimulai hari Sabtu, pada jam yang disetujui Pak Slamet: pukul sepuluh pagi, matahari terang, gang ramai oleh suara anak kecil dan penjual bakso keliling. Tidak ada alasan untuk takut pada jam seperti itu. Begitu kata Raka berulang-ulang, terutama untuk dirinya sendiri.
 

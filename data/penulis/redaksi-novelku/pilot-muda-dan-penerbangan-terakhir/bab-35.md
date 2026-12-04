@@ -1,4 +1,4 @@
-# Bab 35 — Dinding Awan di Atas Lembah
+# Bab 35: Dinding Awan di Atas Lembah
 
 "Jangan panik. Kerjakan daftar periksa," kata Raka Pradana, dan suaranya sendiri terdengar lebih tenang daripada perasaannya.
 
@@ -22,7 +22,7 @@ Masalah yang lebih besar kini berdiri tepat di depan mereka. Enarotali, yang dua
 
 Raka menatap indikator bahan bakar. Dedi benar. Menunggu berarti mempertaruhkan sisa bahan bakar untuk celah yang belum tentu datang. Pulang ke Nabire masih mungkin, tetapi tipis jika angin kepala menguat.
 
-"Diversion," kata Raka tegas. "Kita alihkan. SRA 214 ke Nabire, beri tahu menara—"
+"Diversion," kata Raka tegas. "Kita alihkan. SRA 214 ke Nabire, beri tahu menara…"
 
 "Kapten, tunggu."
 
@@ -30,7 +30,7 @@ Yohanis Kogoya telah melepaskan sabuknya dan berdiri di ambang kokpit, berpegang
 
 "Saya kenal lembah ini," katanya. "Dua puluh tahun saya memandangnya dari bawah. Kalau kita putar balik sekarang, bahan bakar habis di tengah pegunungan. Tapi di bawah sana ada Arowe. Lapangan rumput Bapa Danu. Pesawat kecil bisa turun di sana, dulu ia membuktikannya."
 
-"Itu lapangan rumput kampung, Pak," kata Dedi cepat. "Tidak ada lampu, tidak ada petugas, kabut setebal ini—"
+"Itu lapangan rumput kampung, Pak," kata Dedi cepat. "Tidak ada lampu, tidak ada petugas, kabut setebal ini…"
 
 "Belok di sungai yang bercabang tiga," kata Yohanis, tidak memedulikan potongan itu. Ia menunjuk ke celah kabut yang membuka sesaat. "Lihat. Sungai besar akan pecah jadi tiga seperti akar pohon. Ambil cabang tengah, ikuti sampai pohon beringin besar di tikungan. Dari sana, lapangan itu lurus ke depan, di punggung tanah yang paling rata. Bapa Danu membersihkannya bersama warga setiap musim. Saya hafal, Kapten. Saya hafal seperti hafal jalan pulang."
 

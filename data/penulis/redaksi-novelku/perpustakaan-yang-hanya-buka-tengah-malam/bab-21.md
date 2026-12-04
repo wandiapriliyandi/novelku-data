@@ -1,4 +1,4 @@
-# Bab 21 — Pengakuan Pak Danu
+# Bab 21: Pengakuan Pak Danu
 
 Mereka tidak bicara di lorong. Pak Danu mengajak Saka duduk di bangku dekat tangga darurat, tempat yang tidak terlihat dari kamar-kamar asrama.
 
@@ -8,7 +8,7 @@ Lima tahun lalu, Pak Danu adalah guru muda berusia tiga puluh enam tahun, baru d
 
 "Dan aku jatuh hati," katanya, tersenyum pahit. "Bukan pada orangnya dulu. Pada tempatnya. Rak-rak itu. Buku-buku itu. Setiap malam aku meminjam satu ingatan dan menitipkan satu ingatan kecil. Rasanya seperti hidup berkali-kali."
 
-Di sanalah ia mengenal Laras, siswi kelas 12, ketua klub literasi, yang malam-malam suka membaca di perpustakaan itu sebagai pengunjung — saat itu Laras belum menjadi Penjaga. Mereka bicara tentang buku. Hanya itu. Tapi bagi Pak Danu, perpustakaan itu menjadi satu-satunya tempat ia merasa pulang.
+Di sanalah ia mengenal Laras, siswi kelas 12, ketua klub literasi, yang malam-malam suka membaca di perpustakaan itu sebagai pengunjung, saat itu Laras belum menjadi Penjaga. Mereka bicara tentang buku. Hanya itu. Tapi bagi Pak Danu, perpustakaan itu menjadi satu-satunya tempat ia merasa pulang.
 
 "Lalu aku melakukan kesalahan pertama," katanya. "Aku penasaran pada Buku Nama Laras."
 
@@ -18,7 +18,7 @@ Saka menegakkan badan. "Buku Nama Laras? Bukan buku saya?"
 
 "Malam kebakaran itu," lanjut Pak Danu, suaranya menurun, "aku masuk seperti biasa. Lalu bau asap masuk dari dunia luar. Rak-rak mulai bergetar. Aku panik, Saka. Aku benar-benar panik."
 
-Di tengah kepanikan itu, Pak Danu berlari ke ruang terdalam, berharap menemukan Laras. Rak Terkunci terbuka karena guncangan — atau karena perpustakaan sendiri sedang kacau malam itu. Buku-buku nama bergeser. Ia meraih sembarang pegangan untuk menahan tubuhnya saat lantai miring oleh hentakan dari luar.
+Di tengah kepanikan itu, Pak Danu berlari ke ruang terdalam, berharap menemukan Laras. Rak Terkunci terbuka karena guncangan, atau karena perpustakaan sendiri sedang kacau malam itu. Buku-buku nama bergeser. Ia meraih sembarang pegangan untuk menahan tubuhnya saat lantai miring oleh hentakan dari luar.
 
 Yang teraih tangannya adalah buku Saka.
 
@@ -48,4 +48,4 @@ Saka tidak bisa berkata apa-apa. Amarah yang ia siapkan sejak kemarin runtuh, di
 
 Pak Danu mengangguk pelan.
 
-"Masih. Kusimpan sampai hari ini. Di dalam buku agenda tuaku — agenda tahun kebakaran itu, yang tidak pernah kubuka lagi sejak malam itu."
+"Masih. Kusimpan sampai hari ini. Di dalam buku agenda tuaku, agenda tahun kebakaran itu, yang tidak pernah kubuka lagi sejak malam itu."

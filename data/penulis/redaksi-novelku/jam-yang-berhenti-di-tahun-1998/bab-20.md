@@ -1,10 +1,10 @@
-# Bab 20 — Marto, Penjaga Malam
+# Bab 20: Marto, Penjaga Malam
 
 Bima tidak menjawab pertanyaan itu dengan dusta. "Bapak selamat," katanya. "Bapak hidup sampai umur delapan puluh. Tapi ada yang tidak selamat malam ini, Pak. Dan selama dua puluh delapan tahun, Bapak menyalahkan diri sendiri karenanya."
 
 Wirya duduk kembali. "Marto."
 
-Bima mengangguk. "Dalam sejarah yang saya tahu, Marto terjebak di gudang belakang. Namanya yang tercatat sebagai satu-satunya korban. Bapak menyuruhnya—" Bima berhenti, memilih kata. "Orang-orang di masa saya bahkan menuduh Bapak yang membakar toko ini. Ayah saya sendiri percaya itu."
+Bima mengangguk. "Dalam sejarah yang saya tahu, Marto terjebak di gudang belakang. Namanya yang tercatat sebagai satu-satunya korban. Bapak menyuruhnya…" Bima berhenti, memilih kata. "Orang-orang di masa saya bahkan menuduh Bapak yang membakar toko ini. Ayah saya sendiri percaya itu."
 
 Wirya memandang tangannya sendiri lama sekali. "Maka kita ubah," katanya akhirnya, dengan ketegasan seorang pemilik toko yang biasa mengambil keputusan sebelum toko buka. "Malam ini Marto tidak boleh berjaga sendirian di gudang belakang. Titik. Kita pikirkan caranya sekarang."
 
@@ -26,17 +26,17 @@ Bima menatap catatan cicilan itu dan tenggorokannya tercekat. Di masa depan, mes
 
 Di sela istirahat, Marto menunjukkan sudut kecilnya di gudang belakang: dipan kayu sempit, bantal kapuk, sarung yang terlipat rapi, dan sebuah radio kecil yang suaranya cempreng. "Ini kamar saya kalau malam," katanya bangga. "Penjaga malam itu kerjanya kelihatan sepele, Mas. Duduk, ngopi, sesekali keliling. Tapi toko sebesar ini tidurnya nyenyak karena ada yang melek. Pak Wirya percaya sama saya. Kepercayaan itu yang saya jaga, bukan cuma barangnya."
 
-Bima memandang dipan itu dan membayangkan api menjalar dari sudut ruangan pada pukul 23.47. Ia membayangkan Marto terbangun oleh asap di tempat yang ia sebut rumah kedua ini. Tangannya mengepal tanpa sadar. Apa pun yang terjadi, malam ini dipan itu harus kosong — atau setidaknya Marto tidak boleh sendirian menghadapinya.
+Bima memandang dipan itu dan membayangkan api menjalar dari sudut ruangan pada pukul 23.47. Ia membayangkan Marto terbangun oleh asap di tempat yang ia sebut rumah kedua ini. Tangannya mengepal tanpa sadar. Apa pun yang terjadi, malam ini dipan itu harus kosong, atau setidaknya Marto tidak boleh sendirian menghadapinya.
 
-"Pak Marto," kata Bima hati-hati, "malam ini… bagaimana kalau Bapak tidak usah berjaga di gudang belakang? Saya saja yang—"
+"Pak Marto," kata Bima hati-hati, "malam ini… bagaimana kalau Bapak tidak usah berjaga di gudang belakang? Saya saja yang…"
 
 "Lho, kenapa?" Marto mengerutkan kening.
 
-"Perasaan saya tidak enak saja. Gudang belakang pengap, barangnya bertumpuk. Kalau ada apa-apa—"
+"Perasaan saya tidak enak saja. Gudang belakang pengap, barangnya bertumpuk. Kalau ada apa-apa…"
 
 Marto tertawa dan menepuk bahu Bima. "Anak Semarang ini hatinya lembut rupanya. Tenang saja. Gudang belakang itu rumah kedua saya. Saya hafal di luar kepala, gelap-gelapan pun saya bisa jalan."
 
-"Tapi tetap saja, Pak. Malam ini biar Pak Wirya saja yang jaga seperti biasa, atau kita bergantian—"
+"Tapi tetap saja, Pak. Malam ini biar Pak Wirya saja yang jaga seperti biasa, atau kita bergantian…"
 
 Senyum Marto surut. Ia menatap Bima dengan heran, lalu menggeleng pelan, dan kalimat yang keluar dari mulutnya membuat nasi di mulut Bima terasa seperti pasir.
 

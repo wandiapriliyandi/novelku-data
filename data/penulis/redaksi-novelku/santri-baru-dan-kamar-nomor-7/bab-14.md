@@ -1,4 +1,4 @@
-# Bab 14 — Surat di Langgar Tua
+# Bab 14: Surat di Langgar Tua
 
 Kabar dari penjaga makam membuat Fajar gelisah semalaman. Ahmad Syauqi masih hidup. Ia selalu datang pada malam haul, tetapi hanya dari jauh. Berarti selama dua puluh lima tahun, orang yang difitnah itu tetap setia memandang pesantren yang tidak bisa ia masuki lagi.
 
@@ -8,7 +8,7 @@ Kabar dari penjaga makam membuat Fajar gelisah semalaman. Ahmad Syauqi masih hid
 
 Ilham Saputra membalik halaman catatannya. "Pak Slamet. Semua jalan kembali ke Pak Slamet. Kunci dititipkan ke beliau. Surat juga, kalau ada, pasti lewat beliau."
 
-Malam itu, pada waktu tahajud, mereka berempat pergi ke langgar tua di belakang asrama dengan izin diam-diam yang mereka minta dari Rizki Maulana sebagai ketua kamar — bukan izin resmi, dan Fajar tahu itu. Hatinya tidak tenang. Namun Pak Slamet memang ada di sana, seperti malam-malam sebelumnya, duduk bersila mengaji dengan suara pelan.
+Malam itu, pada waktu tahajud, mereka berempat pergi ke langgar tua di belakang asrama dengan izin diam-diam yang mereka minta dari Rizki Maulana sebagai ketua kamar, bukan izin resmi, dan Fajar tahu itu. Hatinya tidak tenang. Namun Pak Slamet memang ada di sana, seperti malam-malam sebelumnya, duduk bersila mengaji dengan suara pelan.
 
 Mereka menunggu sampai Pak Slamet selesai dan menutup mushaf kecilnya. Fajar memberanikan diri mendekat.
 
@@ -34,14 +34,14 @@ Syauqi menulis: kunci itu ia titipkan untuk disembunyikan "di tempat yang memang
 
 "Bukan," kata Ilham cepat, matanya berbinar. "Di langgar, yang memanggil orang bangun itu kentongan. Dulu sebelum ada pengeras suara, kentongan dipukul untuk membangunkan santri tahajud dan sahur."
 
-Dimas mengangguk-angguk. "Betul! Kentongan itu bunyinya memanggil. Tempat yang memanggil orang untuk bangun malam — kentongan langgar ini!"
+Dimas mengangguk-angguk. "Betul! Kentongan itu bunyinya memanggil. Tempat yang memanggil orang untuk bangun malam, kentongan langgar ini!"
 
 Mereka semua menoleh ke sudut langgar, tempat kentongan biasanya digantung di dekat pintu.
 
-Namun sudut itu kosong. Di tiang kayu hanya ada paku besar dan bekas lingkaran debu yang lebih terang daripada kayu di sekitarnya — tanda sesuatu pernah lama tergantung di sana dan sudah tidak ada lagi.
+Namun sudut itu kosong. Di tiang kayu hanya ada paku besar dan bekas lingkaran debu yang lebih terang daripada kayu di sekitarnya, tanda sesuatu pernah lama tergantung di sana dan sudah tidak ada lagi.
 
 Di luar langgar, azan Subuh belum lama lagi, dan ayam-ayam di belakang dapur mulai berkokok. Waktu terasa berjalan jauh lebih cepat daripada biasanya bagi mereka berempat.
 
 Pak Slamet menatap paku kosong itu, wajahnya memucat.
 
-"Kentongan tua langgar sudah diganti lima tahun lalu — yang lama entah di mana."
+"Kentongan tua langgar sudah diganti lima tahun lalu, yang lama entah di mana."

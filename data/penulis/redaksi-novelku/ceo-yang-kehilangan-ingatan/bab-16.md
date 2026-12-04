@@ -1,4 +1,4 @@
-# Bab 16 — Konferensi Pers Paling Jujur
+# Bab 16: Konferensi Pers Paling Jujur
 
 Semalaman, ruang rapat lantai sembilan tidak pernah benar-benar gelap. Dimas tidur dua jam di sofa dengan dasi masih terpasang miring. Tania menyusun daftar pertanyaan yang mungkin diajukan wartawan. Sinta menghitung dampak keuangan dari setiap kemungkinan jawaban.
 

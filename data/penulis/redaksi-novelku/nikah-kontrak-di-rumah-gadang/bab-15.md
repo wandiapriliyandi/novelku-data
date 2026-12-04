@@ -1,4 +1,4 @@
-# Bab 15 — Surat yang Tak Pernah Dibacakan
+# Bab 15: Surat yang Tak Pernah Dibacakan
 
 Kalimat di buku catatan itu tidak mau pergi dari kepala Rahmat.
 
@@ -12,7 +12,7 @@ Baiti duduk di sisi dipan, mengganti kain kompres di kening suaminya dengan tela
 
 Yusra membeku di ambang pintu. Mak Ros pura-pura tidak mendengar dan sibuk merapikan selimut, tetapi tangannya berhenti sesaat.
 
-Baiti menatap wajah Rahmat lama sekali. Kata "kontrak" itu, yang selama ini hanya hidup di selembar kertas di laci, kini keluar dari mulut Rahmat sendiri dalam keadaan tidak sadar — seperti hati yang sudah terlalu lelah menyimpan rahasia.
+Baiti menatap wajah Rahmat lama sekali. Kata "kontrak" itu, yang selama ini hanya hidup di selembar kertas di laci, kini keluar dari mulut Rahmat sendiri dalam keadaan tidak sadar, seperti hati yang sudah terlalu lelah menyimpan rahasia.
 
 "Bang Rahmat istirahatlah," bisik Baiti, lebih kepada dirinya sendiri. "Tidak usah dipikirkan malam ini."
 
@@ -24,7 +24,7 @@ Menjelang subuh demamnya turun sedikit. Rahmat membuka mata, melihat Baiti masih
 
 Surat yang tak pernah dibacakan kepada siapa pun.
 
-Surat yang isinya bisa menyelamatkan Rahmat — atau menghancurkannya, tergantung siapa yang mengucapkannya lebih dulu.
+Surat yang isinya bisa menyelamatkan Rahmat, atau menghancurkannya, tergantung siapa yang mengucapkannya lebih dulu.
 
 "Kenapa menatapku begitu?" tanya Rahmat lemah.
 
@@ -32,7 +32,7 @@ Baiti menggeleng. "Tidak apa-apa. Abang demam tinggi tadi. Banyak mengigau."
 
 "Mengigau apa?"
 
-Sejenak, hanya sejenak, Baiti ingin menjawab sejujurnya. Ia ingin berkata: Abang menyebut kontrak, dan saya tahu persis kenapa kata itu menghantui Abang, karena saya yang menulis surat yang akan menilai kita berdua. Ia ingin mengaku bahwa selama ini ia bukan sekadar istri di atas kertas — ia adalah penjaga kejujuran yang dititipkan Datuk, dan setiap hari Rahmat menyembunyikan sesuatu, hatinya ikut menanggungnya.
+Sejenak, hanya sejenak, Baiti ingin menjawab sejujurnya. Ia ingin berkata: Abang menyebut kontrak, dan saya tahu persis kenapa kata itu menghantui Abang, karena saya yang menulis surat yang akan menilai kita berdua. Ia ingin mengaku bahwa selama ini ia bukan sekadar istri di atas kertas, ia adalah penjaga kejujuran yang dititipkan Datuk, dan setiap hari Rahmat menyembunyikan sesuatu, hatinya ikut menanggungnya.
 
 Tetapi amanah Datuk terngiang jelas: pengakuan itu harus datang dari Rahmat sendiri. Bila Baiti yang membocorkan, pengakuan itu tidak sah di mata wasiat. Lebih dari itu, ia tidak ingin Rahmat jujur karena diseret-seret; ia ingin Rahmat jujur karena hatinya sendiri yang memilih.
 
@@ -48,7 +48,7 @@ Di luar bilik, Yusra menyusul Baiti ke serambi. "Kak, tadi Abang menyebut kata k
 
 Baiti tidak menjawab. Ia hanya merapikan selimut yang terlipat di pangkuannya, lalu berkata, "Jaga Abangmu sebentar. Saya buatkan bubur. Sebentar lagi subuh, perutnya tidak boleh kosong."
 
-Baiti keluar ke dapur untuk membuatkan bubur. Rumah gadang masih gelap dan sepi. Ia menyalakan lampu, mengambil beras dari tempayan, lalu — entah kenapa — matanya tertumbuk pada dinding dekat tungku, tempat kunci cadangan peti wasiat biasa tergantung pada sebuah paku kecil, tersembunyi di balik kalender lama.
+Baiti keluar ke dapur untuk membuatkan bubur. Rumah gadang masih gelap dan sepi. Ia menyalakan lampu, mengambil beras dari tempayan, lalu, entah kenapa, matanya tertumbuk pada dinding dekat tungku, tempat kunci cadangan peti wasiat biasa tergantung pada sebuah paku kecil, tersembunyi di balik kalender lama.
 
 Kalender itu miring.
 
@@ -56,4 +56,4 @@ Baiti mendekat. Jantungnya berdegup tidak wajar. Ia menyibak kalender itu perlah
 
 Paku itu kosong.
 
-Kunci cadangan peti wasiat — kunci yang selama puluhan tahun tidak pernah berpindah dari tempatnya — hilang dari tempatnya di dapur.
+Kunci cadangan peti wasiat, kunci yang selama puluhan tahun tidak pernah berpindah dari tempatnya, hilang dari tempatnya di dapur.

@@ -1,4 +1,4 @@
-# Bab 5 — Musala di Garasi
+# Bab 5: Musala di Garasi
 
 Sore harinya, Sinta mengajak kelompoknya salat magrib di Musala Al-Ikhlas. Alasannya sederhana: sejak kejadian suara itu, ia ingin mereka berhenti sejenak dan menenangkan diri. Alasan lainnya tidak ia ucapkan: musala itu adalah satu-satunya tempat di gang yang membuat semua orang berani bercerita jujur.
 

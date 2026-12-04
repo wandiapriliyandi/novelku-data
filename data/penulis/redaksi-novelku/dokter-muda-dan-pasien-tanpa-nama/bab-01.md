@@ -1,4 +1,4 @@
-# Bab 1 — Pasien Tanpa Nama
+# Bab 1: Pasien Tanpa Nama
 
 Pintu IGD RSUD Harapan Bangsa terbuka keras tepat ketika hujan mencapai puncaknya, dan brankar itu masuk dengan roda berdecit, membawa seorang laki-laki berlumur lumpur dan darah yang tidak membawa satu pun kartu identitas.
 
@@ -18,7 +18,7 @@ Bu Lastri, perawat senior yang malam itu bertugas di triase, mengangguk sambil m
 
 "Tidak ada siapa-siapa, Bu. Untuk sementara dia pasien kita. Pasien tanpa nama."
 
-Brankar didorong ke ruang resusitasi. Di luar, hujan menghantam atap seng rumah sakit kabupaten itu seperti ribuan paku. Nadia memeriksa dada pasien: napasnya dangkal, ada memar panjang melintang yang bentuknya aneh — terlalu lurus untuk benturan dengan aspal. Pikirannya mencatatnya, tetapi tangannya terus bekerja. Di IGD, pertanyaan selalu kalah dulu oleh tindakan.
+Brankar didorong ke ruang resusitasi. Di luar, hujan menghantam atap seng rumah sakit kabupaten itu seperti ribuan paku. Nadia memeriksa dada pasien: napasnya dangkal, ada memar panjang melintang yang bentuknya aneh, terlalu lurus untuk benturan dengan aspal. Pikirannya mencatatnya, tetapi tangannya terus bekerja. Di IGD, pertanyaan selalu kalah dulu oleh tindakan.
 
 "Infus jalan. Tekanan naik ke sembilan puluh," lapor Sari lega.
 
@@ -36,11 +36,11 @@ Telepon IGD berdering. Bu Lastri mengangkatnya, lalu menutupnya dengan wajah ber
 
 "Jawab saja: pasien sedang ditangani, identitas belum diketahui. Tidak lebih dari itu," kata Nadia tegas. Ia tidak suka wartawan yang datang lebih cepat daripada keluarga.
 
-CT scan selesai dalam dua puluh menit. Nadia berdiri di depan layar bersama dokter jaga radiologi, dan jantungnya turun ke perut. Ada perdarahan di dalam tengkorak pasien — hematoma epidural di sisi kiri, belum terlalu besar, tetapi letaknya berbahaya. Pasien ini butuh dokter bedah saraf, dan dokter bedah saraf terdekat ada di rumah sakit ini juga, dua lantai di atas ruang operasi.
+CT scan selesai dalam dua puluh menit. Nadia berdiri di depan layar bersama dokter jaga radiologi, dan jantungnya turun ke perut. Ada perdarahan di dalam tengkorak pasien, hematoma epidural di sisi kiri, belum terlalu besar, tetapi letaknya berbahaya. Pasien ini butuh dokter bedah saraf, dan dokter bedah saraf terdekat ada di rumah sakit ini juga, dua lantai di atas ruang operasi.
 
 "Telepon dr. Bimo," kata Nadia. "Bilang ada pasien tanpa nama, hematoma epidural, GCS delapan. Kalau dia tanya kenapa harus dia yang turun malam-malam begini, bilang karena pasien ini tidak punya siapa-siapa selain kita."
 
-Sambil menunggu, Nadia kembali ke sisi brankar. Ia memasang kembali selang oksigen yang bergeser, lalu tanpa sadar melirik liontin perak di dalam kantong barang berharga yang tergantung di ujung tempat tidur. Liontin itu tipis, sederhana, jelas sudah lama dipakai — bukan perhiasan orang kaya. Di bagian belakangnya ada goresan huruf yang hampir hilang.
+Sambil menunggu, Nadia kembali ke sisi brankar. Ia memasang kembali selang oksigen yang bergeser, lalu tanpa sadar melirik liontin perak di dalam kantong barang berharga yang tergantung di ujung tempat tidur. Liontin itu tipis, sederhana, jelas sudah lama dipakai, bukan perhiasan orang kaya. Di bagian belakangnya ada goresan huruf yang hampir hilang.
 
 Ia baru akan memiringkan kantong itu ke cahaya ketika monitor di atas kepala pasien menjerit panjang.
 

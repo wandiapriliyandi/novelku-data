@@ -1,4 +1,4 @@
-# Bab 26 — Bensin di Botol Sirup
+# Bab 26: Bensin di Botol Sirup
 
 Lingkaran bersih di lantai gudang belakang itu terus terbayang di kepala Bima sepanjang pagi.
 

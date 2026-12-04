@@ -1,4 +1,4 @@
-# Bab 5 — Nama Itu Muncul Lagi
+# Bab 5: Nama Itu Muncul Lagi
 
 Keesokan paginya Raka kembali ke ruang penjualan tiket dengan alasan memeriksa ulang muatan, padahal yang ia cari hanya satu hal: siapa sebenarnya pemesan kursi 4A atas nama Danu Pradana.
 

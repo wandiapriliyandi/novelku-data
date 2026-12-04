@@ -1,4 +1,4 @@
-# Bab 27 — Buku Resep Asli
+# Bab 27: Buku Resep Asli
 
 Ballroom Hotel Arunika Grand hening sepenuhnya. Kamera media masih menyala. Ratusan pasang mata tertuju pada Kirana, lalu pada lelaki bercelemek yang berdiri di samping Tim Raka.
 
@@ -38,7 +38,7 @@ Hendra Kusumo tertawa. Tidak keras, tetapi cukup untuk membuat seluruh ruangan m
 
 Ruangan kembali riuh. Bram menatap Hendra, lalu menatap berkas-berkas itu, wajahnya sulit dibaca.
 
-Hendra menunjuk Bara. "Mana bukti aslinya? Mana saksi yang melihat saya mengambil apa pun? Tidak ada, karena memang tidak pernah—"
+Hendra menunjuk Bara. "Mana bukti aslinya? Mana saksi yang melihat saya mengambil apa pun? Tidak ada, karena memang tidak pernah…"
 
 Kalimatnya terputus.
 

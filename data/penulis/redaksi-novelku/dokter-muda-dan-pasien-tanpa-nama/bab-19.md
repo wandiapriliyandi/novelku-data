@@ -1,20 +1,20 @@
-# Bab 19 — Operasi Kecil di Malam Hari
+# Bab 19: Operasi Kecil di Malam Hari
 
 Pukul dua dini hari, monitor Bagas memberi peringatan yang sudah seminggu ditakutkan Bimo: tekanan darah naik tajam, pupil kanan membesar lagi, dan hasil CT ulang menunjukkan hematoma epiduralnya membesar melewati batas aman.
 
 "Kita tidak bisa menunggu lagi," kata Bimo, sudah memakai baju operasi. "Saya evakuasi hematomanya malam ini. Kecil, cepat, tapi tetap operasi di kepala orang yang sedang dikejar pembunuh. Kamu siap?"
 
-Nadia mengangguk. Di saku jasnya, microSD itu terbungkus plastik klip kecil — ia belum sempat menitipkannya ke siapa pun sejak sore, dan sekarang ia akan berdiri berjam-jam di ruang operasi dengan benda paling diburu di kabupaten ini berada dua senti dari jantungnya sendiri.
+Nadia mengangguk. Di saku jasnya, microSD itu terbungkus plastik klip kecil, ia belum sempat menitipkannya ke siapa pun sejak sore, dan sekarang ia akan berdiri berjam-jam di ruang operasi dengan benda paling diburu di kabupaten ini berada dua senti dari jantungnya sendiri.
 
-Operasi berjalan dalam keheningan yang hanya dipecahkan bunyi alat dan instruksi pendek Bimo. Nadia bukan ahli bedah saraf, tetapi ia berdiri sebagai asisten dan dokter penanggung jawab pasien, menyerahkan alat, membaca monitor, dan menjaga agar setiap angka di layar tetap berada di pihak mereka. Tangan Bimo bekerja dengan ketenangan yang hampir tidak manusiawi — bor kecil, tulang dibuka sebesar koin besar, gumpalan darah gelap diangkat perlahan seperti mengangkat sesuatu yang rapuh dan berharga.
+Operasi berjalan dalam keheningan yang hanya dipecahkan bunyi alat dan instruksi pendek Bimo. Nadia bukan ahli bedah saraf, tetapi ia berdiri sebagai asisten dan dokter penanggung jawab pasien, menyerahkan alat, membaca monitor, dan menjaga agar setiap angka di layar tetap berada di pihak mereka. Tangan Bimo bekerja dengan ketenangan yang hampir tidak manusiawi, bor kecil, tulang dibuka sebesar koin besar, gumpalan darah gelap diangkat perlahan seperti mengangkat sesuatu yang rapuh dan berharga.
 
-"Hematomanya lebih tua dari yang saya kira," gumam Bimo di tengah operasi. "Lihat warnanya. Cedera ini bukan cuma dari malam kecelakaan. Ada perdarahan kecil yang lebih dulu — mungkin sehari atau dua hari sebelumnya. Orang ini sudah pernah dipukul di kepala sebelum malam itu."
+"Hematomanya lebih tua dari yang saya kira," gumam Bimo di tengah operasi. "Lihat warnanya. Cedera ini bukan cuma dari malam kecelakaan. Ada perdarahan kecil yang lebih dulu, mungkin sehari atau dua hari sebelumnya. Orang ini sudah pernah dipukul di kepala sebelum malam itu."
 
 Nadia menatap gumpalan itu. Jadi pengejaran Bagas bukan peristiwa satu malam. Ia sudah diburu berhari-hari, sudah terluka, dan tetap berlari sambil menjaga liontin di lehernya.
 
 "Dia bertahan sejauh ini untuk menyampaikan sesuatu," kata Nadia pelan. "Kita tidak boleh menyia-nyiakannya."
 
-Operasi selesai menjelang subuh. Hematoma terangkat, tekanan di dalam kepala turun, pupil Bagas kembali simetris. Secara medis, itu kemenangan. Tetapi jam-jam berlalu, obat bius habis, dan Bagas tetap tidak membuka mata. Skor kesadarannya naik sedikit — lalu berhenti di angka yang sama, seperti pendaki yang kehabisan tenaga di tengah tebing.
+Operasi selesai menjelang subuh. Hematoma terangkat, tekanan di dalam kepala turun, pupil Bagas kembali simetris. Secara medis, itu kemenangan. Tetapi jam-jam berlalu, obat bius habis, dan Bagas tetap tidak membuka mata. Skor kesadarannya naik sedikit, lalu berhenti di angka yang sama, seperti pendaki yang kehabisan tenaga di tengah tebing.
 
 "Dia butuh waktu," kata Bimo di ruang pemulihan, melepas maskernya. Wajahnya pucat oleh lelah. "Otak bukan saklar lampu, Nadia. Kita sudah membuang bebannya. Sekarang giliran dia memutuskan mau kembali atau tidak."
 

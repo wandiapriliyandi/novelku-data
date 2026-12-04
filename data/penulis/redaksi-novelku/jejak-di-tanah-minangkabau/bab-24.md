@@ -1,4 +1,4 @@
-# Bab 24 — Pengakuan Mamak
+# Bab 24: Pengakuan Mamak
 
 "Kalau begitu jelaskan, Mamak. Malam ini juga. Supaya kami mengerti."
 

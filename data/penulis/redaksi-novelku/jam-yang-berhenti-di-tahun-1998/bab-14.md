@@ -1,6 +1,6 @@
-# Bab 14 — Kira dan Berkas Tanah
+# Bab 14: Kira dan Berkas Tanah
 
-Keesokan harinya di sekolah, Bima tidak bisa menahan diri untuk tidak bercerita — bukan soal jam, tentu saja, hanya soal tanah.
+Keesokan harinya di sekolah, Bima tidak bisa menahan diri untuk tidak bercerita, bukan soal jam, tentu saja, hanya soal tanah.
 
 "Jadi ayahmu benar-benar mau menjualnya?" tanya Kira sambil menutup buku catatannya. Bel istirahat baru berbunyi, dan kantin mulai ramai.
 
@@ -12,7 +12,7 @@ Bima menatapnya. "Kamu mau membantuku? Padahal yang mau membeli itu perusahaan a
 
 "Ayahku pengusaha. Urusan dia urusannya sendiri." Kira menjawab tanpa ragu, tapi Bima menangkap jeda kecil sebelum kalimat itu keluar. "Aku cuma ingin tahu yang benar. Lagipula, kalau memang semua bersih, kamu tidak perlu curiga lagi, kan?"
 
-Kelurahan Karangreja siang itu sepi. Bau kertas tua dan minyak kayu menyambut dari ruang arsip di belakang. Petugasnya, Pak Lurah tidak ada, yang menjaga seorang staf tua bernama Pak Bejo, berkacamata tebal, yang tampaknya senang ada anak sekolah datang bertanya soal arsip — hal yang jarang terjadi.
+Kelurahan Karangreja siang itu sepi. Bau kertas tua dan minyak kayu menyambut dari ruang arsip di belakang. Petugasnya, Pak Lurah tidak ada, yang menjaga seorang staf tua bernama Pak Bejo, berkacamata tebal, yang tampaknya senang ada anak sekolah datang bertanya soal arsip, hal yang jarang terjadi.
 
 "Tanah bekas Toko Sinar Jaya?" Pak Bejo mengulang sambil bangkit menuju lemari besi berderet. "Wah, itu berkas legendaris di sini. Tidak pernah selesai dari dulu."
 
@@ -26,7 +26,7 @@ Pada kolom keterangan, tertulis dengan tinta yang mulai pudar: *Surat asli tidak
 
 "Sejak setelah kebakaran itu," jawab Pak Bejo. "Dulu keluarga Atmaja melapor suratnya hilang. Dicari ke mana-mana tidak ketemu. Padahal tanah sebesar itu, suratnya itu nyawanya. Tanpa surat asli, tidak ada yang bisa menjual secara sah, tidak ada yang bisa menggugat secara kuat juga. Makanya menggantung dua puluh delapan tahun."
 
-Bima dan Kira berpandangan. Inilah sebabnya Darmawan — lewat PT Darma Propertindo — menyodorkan syarat aneh itu: penyerahan seluruh benda dan dokumen peninggalan toko. Ia tidak hanya membeli tanah. Ia memastikan tidak ada bukti yang tersisa di tangan keluarga.
+Bima dan Kira berpandangan. Inilah sebabnya Darmawan, lewat PT Darma Propertindo, menyodorkan syarat aneh itu: penyerahan seluruh benda dan dokumen peninggalan toko. Ia tidak hanya membeli tanah. Ia memastikan tidak ada bukti yang tersisa di tangan keluarga.
 
 "Pak," kata Bima hati-hati, "dulu surat aslinya disimpan di mana? Maksud saya, sebelum hilang, tercatatnya bagaimana?"
 
@@ -34,7 +34,7 @@ Pak Bejo membuka halaman terakhir berkas, membacanya lewat kacamata yang diturun
 
 "Nah, ini. Catatan petugas tahun 1998, sebelum kebakaran. Tertulis di sini surat asli terakhir tercatat…" Ia mendekatkan berkas itu ke cahaya. "…'disimpan pemilik di dalam toko.'"
 
-Dada Bima berdegup. Di dalam toko. Di toko yang terbakar habis pada malam 13 Mei 1998. Kalau surat itu memang di sana, masuk akal ia tidak pernah ditemukan — dianggap ikut hangus. Tapi kalau seseorang sempat menyembunyikannya di tempat yang tidak tersentuh api…
+Dada Bima berdegup. Di dalam toko. Di toko yang terbakar habis pada malam 13 Mei 1998. Kalau surat itu memang di sana, masuk akal ia tidak pernah ditemukan, dianggap ikut hangus. Tapi kalau seseorang sempat menyembunyikannya di tempat yang tidak tersentuh api…
 
 Bima menelan ludah. "Pak Bejo, terima kasih. Ini sangat membantu tugas kami."
 

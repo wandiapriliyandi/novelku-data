@@ -1,6 +1,6 @@
-# Bab 31 — Musim Kuliah
+# Bab 31: Musim Kuliah
 
-Musim kuliah datang bersama hujan pertama di bulan September. Bimo berangkat dari Kotagede dengan ransel berisi buku gambar, penggaris, dan bekal dari Ibu Ratna yang selalu berlebihan. Kosnya kecil, tidak jauh dari kampus, dan kebetulan Danu kos di gang sebelah — dekat sekali, sampai mereka masih bisa saling berteriak soal jadwal kelas dari teras masing-masing.
+Musim kuliah datang bersama hujan pertama di bulan September. Bimo berangkat dari Kotagede dengan ransel berisi buku gambar, penggaris, dan bekal dari Ibu Ratna yang selalu berlebihan. Kosnya kecil, tidak jauh dari kampus, dan kebetulan Danu kos di gang sebelah, dekat sekali, sampai mereka masih bisa saling berteriak soal jadwal kelas dari teras masing-masing.
 
 Hari-hari awal Arsitektur jauh dari bayangan mudah. Bimo begadang menggambar garis lurus sampai tangannya pegal, ditegur dosen karena perspektifnya miring, dan belajar bahwa memilih jalan sendiri bukan berarti jalan itu bebas kesulitan. Tapi setiap lelahnya terasa jujur. Ini lelah yang ia pilih, bukan lelah karena menjalani hidup orang lain.
 
@@ -14,7 +14,7 @@ Editor majalah, seorang kakak tingkat bernama Mbak Laras, menyukai naskah itu. C
 
 "Kritik diterima," kata Bimo tertawa. "Penulisnya juga masih belajar."
 
-Bimo menulis bukan untuk membuktikan apa pun kepada siapa pun. Ia menulis karena untuk pertama kalinya, masa lalunya — yang lama maupun yang baru — bisa menjadi cerita, bukan lagi penjara. Setiap bab yang ia tulis terasa seperti surat terima kasih kepada tahun 2008 yang memberinya kesempatan kedua.
+Bimo menulis bukan untuk membuktikan apa pun kepada siapa pun. Ia menulis karena untuk pertama kalinya, masa lalunya, yang lama maupun yang baru, bisa menjadi cerita, bukan lagi penjara. Setiap bab yang ia tulis terasa seperti surat terima kasih kepada tahun 2008 yang memberinya kesempatan kedua.
 
 Pada suatu malam, Danu menginap di kos Bimo karena kosnya sedang diperbaiki. Mereka memasak mi instan, membicarakan gambar rumah pertama yang sedang Bimo rancang untuk tugas kuliah, dan tertawa mengingat betapa takutnya mereka menghadapi ujian dulu. Bimo menatap sahabatnya yang tertidur di tikar dengan buku terbuka di dada, lalu menatap meja belajarnya sendiri yang penuh sketsa. Tidak ada lagi tanggal yang menghantuinya di kalender. Yang ada hanya tenggat tugas, janji makan bersama Ibu hari Minggu, dan cerita bersambung yang menunggu diselesaikan dengan jujur sampai halaman terakhirnya nanti.
 

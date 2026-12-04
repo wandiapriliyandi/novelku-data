@@ -1,4 +1,4 @@
-# Bab 2 — Penjaga Bernama Laras
+# Bab 2: Penjaga Bernama Laras
 
 Saka berdiri lama di depan pintu hitam itu, memegang kartu anggota bertuliskan namanya.
 
@@ -44,7 +44,7 @@ Saka melirik jam dinding di atas meja. Pukul 00.19. Jam itu berdetak normal, ber
 
 "Laras," ulang Saka. Nama itu terasa akrab dan asing sekaligus, seperti lagu yang pernah ia dengar dalam tidur. "Kelas berapa? Aku tidak pernah melihatmu di sekolah."
 
-"Pertanyaan bagus. Jawabannya panjang." Laras berdiri dan berjalan ke rak terdekat, langkahnya tak bersuara. "Aturannya dulu. Pertama, setiap buku di sini bukan karangan. Setiap buku berisi ingatan seseorang — yang dititipkan, dilupakan, atau ditinggalkan pemiliknya."
+"Pertanyaan bagus. Jawabannya panjang." Laras berdiri dan berjalan ke rak terdekat, langkahnya tak bersuara. "Aturannya dulu. Pertama, setiap buku di sini bukan karangan. Setiap buku berisi ingatan seseorang, yang dititipkan, dilupakan, atau ditinggalkan pemiliknya."
 
 Saka mengikuti arah pandang Laras. Buku-buku di rak tidak memiliki judul di punggungnya. Hanya nama-nama orang, ditulis dengan huruf kecil yang rapi.
 
@@ -84,6 +84,6 @@ Saka menatap rak-rak yang menjulang itu. Entah di mana, di antara ribuan nama or
 
 Saka membeku di ambang pintu.
 
-"Ka" adalah nama kecilnya masa kanak-kanak — hanya pernah dipakai keluarganya di rumah, bertahun-tahun lalu.
+"Ka" adalah nama kecilnya masa kanak-kanak, hanya pernah dipakai keluarganya di rumah, bertahun-tahun lalu.
 
 Tidak pernah dipakai siapa pun di sekolah ini.

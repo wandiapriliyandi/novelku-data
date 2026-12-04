@@ -1,4 +1,4 @@
-# Bab 5 — Maaf untuk Pelayan Tua
+# Bab 5: Maaf untuk Pelayan Tua
 
 Sore itu Arka memanggil Ki Suta ke padepokannya, bukan untuk menyuruh sesuatu, melainkan untuk duduk.
 
@@ -10,7 +10,7 @@ Ki Suta tertegun. "Tidak pantas, Bhre. Hamba pelayan."
 
 "Bagi saya, Ki Suta bukan sekadar pelayan. Ki Suta yang menggendong saya waktu kecil, yang menunggu di depan pintu saat saya demam, yang tahu saya takut gelap sampai umur sepuluh tahun." Arka menarik napas dalam. "Dan saya belum pernah berterima kasih dengan benar."
 
-Ada alasan lain yang tidak bisa ia ceritakan. Di kehidupan pertama, tiga tahun dari sekarang — atau lebih tepatnya, dalam ingatan Arka, belum lama berselang — ia telah mengusir Ki Suta dari padepokan hanya karena lelaki tua itu meletakkan cawan teh di sisi yang salah saat ia sedang kesal. Kata-katanya waktu itu kasar. Ia memanggil Ki Suta pikun dan tidak berguna di depan pelayan lain. Ki Suta pergi sambil membungkuk, tanpa membela diri, dan Arka tidak pernah meminta maaf. Beberapa bulan kemudian ia mati diracun, membawa penyesalan kecil itu tanpa pernah memperbaikinya.
+Ada alasan lain yang tidak bisa ia ceritakan. Di kehidupan pertama, tiga tahun dari sekarang, atau lebih tepatnya, dalam ingatan Arka, belum lama berselang, ia telah mengusir Ki Suta dari padepokan hanya karena lelaki tua itu meletakkan cawan teh di sisi yang salah saat ia sedang kesal. Kata-katanya waktu itu kasar. Ia memanggil Ki Suta pikun dan tidak berguna di depan pelayan lain. Ki Suta pergi sambil membungkuk, tanpa membela diri, dan Arka tidak pernah meminta maaf. Beberapa bulan kemudian ia mati diracun, membawa penyesalan kecil itu tanpa pernah memperbaikinya.
 
 Kali ini tidak. Kali ini ia diberi kesempatan untuk memperbaiki bahkan hal yang paling memalukan sekalipun.
 
@@ -38,4 +38,4 @@ Arka menunduk, dadanya hangat sekaligus sesak. Ibunya memang selalu seperti itu:
 
 Setelah Permaisuri pergi, Arka mengantar Ki Suta sampai ke pintu padepokan. Langit sore mulai jingga. Lelaki tua itu membungkuk hendak pamit, tetapi lalu berhenti, seolah teringat sesuatu. Wajahnya berubah serius.
 
-"Bhre, ada hal kecil yang mengganggu pikiran hamba sejak pagi," katanya pelan. "Semalam, waktu hamba memeriksa dapur istana, ada orang yang tidak hamba kenal berdiri di dekat pintu belakang. Ia bertanya kepada juru dapur tentang jadwal penyaji minuman istana — siapa yang bertugas membawakan minuman untuk keluarga raja, dan pada jamuan apa saja."
+"Bhre, ada hal kecil yang mengganggu pikiran hamba sejak pagi," katanya pelan. "Semalam, waktu hamba memeriksa dapur istana, ada orang yang tidak hamba kenal berdiri di dekat pintu belakang. Ia bertanya kepada juru dapur tentang jadwal penyaji minuman istana, siapa yang bertugas membawakan minuman untuk keluarga raja, dan pada jamuan apa saja."

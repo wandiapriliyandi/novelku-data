@@ -1,4 +1,4 @@
-# Bab 22 — Pengukuran Terakhir
+# Bab 22: Pengukuran Terakhir
 
 Kabar itu datang dari mulut ke mulut sebelum mobil-mobil itu tiba. Orang-orang perusahaan Rudi akan melakukan pengukuran terakhir pagi ini, sebelum tenggat jual beli berakhir. Begitu yang disampaikan petugas yang kemarin sore berkeliling nagari.
 

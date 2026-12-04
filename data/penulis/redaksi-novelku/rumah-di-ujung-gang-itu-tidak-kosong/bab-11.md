@@ -1,4 +1,4 @@
-# Bab 11 — Orang di Dalam Rumah
+# Bab 11: Orang di Dalam Rumah
 
 Bunyi dari rumah nomor tiga belas malam itu tidak hanya didengar Raka. Dalam waktu singkat, lampu teras beberapa rumah menyala, dan Pak Slamet datang tergesa dengan senter besar, diikuti Pak Ridwan, Ustaz Fahmi, dan beberapa warga yang masih terjaga.
 

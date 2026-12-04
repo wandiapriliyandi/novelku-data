@@ -1,4 +1,4 @@
-# Bab 14 — Pilihan Rahmat
+# Bab 14: Pilihan Rahmat
 
 Panggilan sidang gugatan tanah wakaf itu masih terlipat di saku kemeja Rahmat ketika Jefri datang lagi ke rumah gadang, sore itu, bersama Mak Bahar.
 

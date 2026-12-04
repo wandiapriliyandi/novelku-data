@@ -1,6 +1,6 @@
-# Bab 41 — Tangan yang Memotong Kabel
+# Bab 41: Tangan yang Memotong Kabel
 
-Berita tentang Jumali menyebar lebih cepat dari api di jerami kering. Pentas dihentikan sementara. Penonton tidak disuruh pulang — mereka justru berkerumun mendekat, sebab bagi warga Waringinrejo, keributan di belakang panggung kadang lebih seru daripada lakon itu sendiri.
+Berita tentang Jumali menyebar lebih cepat dari api di jerami kering. Pentas dihentikan sementara. Penonton tidak disuruh pulang, mereka justru berkerumun mendekat, sebab bagi warga Waringinrejo, keributan di belakang panggung kadang lebih seru daripada lakon itu sendiri.
 
 Jumali diseret Bagus ke hadapan Pak Sastro dan para panitia, di bawah cahaya petromak yang berjejer. Tang pemotong itu kini tergeletak di atas meja panitia, menjadi bukti yang tidak bisa bicara tetapi mengatakan segalanya.
 
@@ -10,7 +10,7 @@ Jumali diseret Bagus ke hadapan Pak Sastro dan para panitia, di bawah cahaya pet
 
 Jumali menelan ludah. Matanya melirik ke arah kerumunan, ke tempat Haji Somad berdiri dengan kopiah miring dan wajah yang berusaha tetap tenang. "Disuruh… memotong kabel generator Sinar Panggung. Katanya cuma supaya pentasnya berhenti sebentar. Saya diberi upah, Pak. Saya tidak tahu bakal jadi begini."
 
-Suasana mendidih. Pemain Sinar Panggung maju selangkah, pemain Bintang Timur pun maju — sebab malam ini, entah bagaimana, kehormatan kedua rombongan terasa seperti kehormatan yang sama. Kang Bejo yang biasanya tidak bisa diam kini diam, dan kediamannya lebih menakutkan daripada teriakannya.
+Suasana mendidih. Pemain Sinar Panggung maju selangkah, pemain Bintang Timur pun maju, sebab malam ini, entah bagaimana, kehormatan kedua rombongan terasa seperti kehormatan yang sama. Kang Bejo yang biasanya tidak bisa diam kini diam, dan kediamannya lebih menakutkan daripada teriakannya.
 
 Haji Somad melangkah maju dengan senyum yang dipaksakan. "Saudara-saudara, harap tenang. Orang ini… saya tidak kenal. Mungkin dia memang pernah masuk toko saya, entahlah. Toko saya terbuka untuk siapa saja. Kalau dia menyebut nama saya, itu fitnah orang ketakutan."
 
@@ -28,7 +28,7 @@ Wajah Somad berubah. Ia membuka mulut, tetapi sebelum kata-katanya keluar, dari 
 
 "Cukup. Malam ini malam perayaan, bukan malam pengadilan di alun-alun."
 
-Semua menoleh. Seorang lelaki tua berjas rapi berjalan perlahan di antara kerumunan yang menyibak memberi jalan. Pak Bupati Waringinrejo. Beliau hadir sejak sore dengan pakaian biasa, duduk di antara warga, menonton seperti penonton lainnya — dan tidak seorang pun menyadarinya. Panitia tergopoh-gopoh membungkuk. Pak Sastro sampai menjatuhkan buku catatannya.
+Semua menoleh. Seorang lelaki tua berjas rapi berjalan perlahan di antara kerumunan yang menyibak memberi jalan. Pak Bupati Waringinrejo. Beliau hadir sejak sore dengan pakaian biasa, duduk di antara warga, menonton seperti penonton lainnya, dan tidak seorang pun menyadarinya. Panitia tergopoh-gopoh membungkuk. Pak Sastro sampai menjatuhkan buku catatannya.
 
 "Soal kabel yang dipotong, ada jalurnya," kata Pak Bupati tenang. "Besok Jumali dan majikannya akan dimintai keterangan resmi di kantor kabupaten. Malam ini, tidak ada yang main hakim sendiri. Mengerti?"
 
@@ -40,8 +40,8 @@ Pak Bupati memandang panggung yang gelap, memandang dua rombongan yang berdiri b
 
 Beliau berhenti sejenak, lalu mengucapkan keputusan yang membuat seluruh alun-alun menahan napas.
 
-"Malam penentuan diulang besok malam, tujuh belas Agustus. Dan kali ini, kedua rombongan tidak tampil bergantian. Kalian tampil BERSAMA — membawakan 'Purnama di Atas Bengawan'. Versi yang utuh."
+"Malam penentuan diulang besok malam, tujuh belas Agustus. Dan kali ini, kedua rombongan tidak tampil bergantian. Kalian tampil BERSAMA, membawakan 'Purnama di Atas Bengawan'. Versi yang utuh."
 
 Suara gemuruh meledak dari kerumunan. Pak Wiryo mencengkeram tongkatnya sampai buku jarinya memutih. Pak Danu, di seberang sana, berdiri tegak seperti patung, wajahnya tidak terbaca.
 
-Satu lakon. Dua rombongan. Satu malam. Dan naskah utuh itu — semua orang di kedua rombongan tahu — tidak pernah ada lagi sejak tahun 1955.
+Satu lakon. Dua rombongan. Satu malam. Dan naskah utuh itu, semua orang di kedua rombongan tahu, tidak pernah ada lagi sejak tahun 1955.

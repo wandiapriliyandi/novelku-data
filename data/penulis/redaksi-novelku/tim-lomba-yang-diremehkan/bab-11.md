@@ -1,4 +1,4 @@
-# Bab 11 — Telepon dari Ibu Fajar
+# Bab 11: Telepon dari Ibu Fajar
 
 Setelah rahasia itu terbuka, tim bekerja dengan cara yang sama sekali baru.
 
@@ -12,7 +12,7 @@ Hasil akhirnya membuat mereka berlima saling berpandangan.
 
 "Tiga koma dua liter per hari," kata Putri pelan, lalu mengulanginya lebih keras. "Satu unit SULING PESISIR: 3,2 liter per hari! Ini hasil uji penuh kita yang tertinggi!"
 
-Dimas bersorak dengan caranya yang kaku — kedua tangan terangkat, lalu ia segera membetulkan sensor seolah malu sendiri. Fajar tersenyum dari kursi di tempat teduh, buku gambar bersampul cokelat terbuka di pangkuannya, memeriksa hitungan efisiensi untuk terakhir kalinya.
+Dimas bersorak dengan caranya yang kaku, kedua tangan terangkat, lalu ia segera membetulkan sensor seolah malu sendiri. Fajar tersenyum dari kursi di tempat teduh, buku gambar bersampul cokelat terbuka di pangkuannya, memeriksa hitungan efisiensi untuk terakhir kalinya.
 
 "Angka ini yang akan kita bawa ke provinsi," kata Bu Ratna. "Bukan janji. Data."
 
@@ -20,11 +20,11 @@ Persiapan Bila tidak kalah berat. Peran presentasi desain inti sebenarnya milik 
 
 "Kamu pernah membeku di lomba pidato, Bil," kata Fajar dari kursinya. "Tapi alat ini bukan pidato orang lain. Ini ide yang kamu tulis sendiri makalahnya. Kamu tahu setiap katanya."
 
-Bila menghapus air matanya dan mulai lagi dari awal. Hari itu, untuk pertama kalinya, ia menyelesaikan presentasi penuh tanpa teks — dengan suara yang bergetar di awal, lalu mantap sampai akhir.
+Bila menghapus air matanya dan mulai lagi dari awal. Hari itu, untuk pertama kalinya, ia menyelesaikan presentasi penuh tanpa teks, dengan suara yang bergetar di awal, lalu mantap sampai akhir.
 
 Kejutan lain datang dua hari sebelum final. Di perpustakaan kota, tempat semua finalis mengambil nomor urut, Kevin dari SMA Cendrawasih menghampiri meja mereka. Tanpa banyak bicara, ia meletakkan selembar kertas berisi data pembanding: hasil uji alat penyuling sejenis dari lomba tahun sebelumnya, lengkap dengan angka efisiensinya.
 
-"Timku mengumpulkan ini waktu riset," kata Kevin. "Ambil saja. Data kalian — 3,2 liter dari barang bekas — itu kuat. Lebih kuat dari yang kukira waktu aku mengejek alat kalian di lomba kota. Aku minta maaf soal itu."
+"Timku mengumpulkan ini waktu riset," kata Kevin. "Ambil saja. Data kalian, 3,2 liter dari barang bekas, itu kuat. Lebih kuat dari yang kukira waktu aku mengejek alat kalian di lomba kota. Aku minta maaf soal itu."
 
 Raka menatap kertas itu, lalu mengulurkan tangan. "Di provinsi nanti, kita tetap lawan."
 

@@ -1,10 +1,10 @@
-# Bab 1 — Amplop Tanpa Perangko
+# Bab 1: Amplop Tanpa Perangko
 
 Amplop itu sudah ada di kotak pos ketika aku membuka tutup besinya pagi 17 Agustus, jam setengah enam, saat jalanan di depan rumah masih basah oleh embun. Aku sebenarnya hanya disuruh Ibu mengambil koran dan mengecek apakah ada tagihan listrik. Koran tidak ada. Tagihan tidak ada. Yang ada hanya satu amplop cokelat polos, tergeletak miring, tanpa perangko, tanpa nama pengirim, tanpa cap pos seperti surat pada umumnya.
 
-Di bagian depannya tertulis dengan tinta hitam: *Untuk Danu Prasetyo — dari D.P.*
+Di bagian depannya tertulis dengan tinta hitam: *Untuk Danu Prasetyo, dari D.P.*
 
-Tanganku langsung berhenti. Danu Prasetyo itu Ayahku. Tapi siapa D.P.? Di keluarga kami, di Jalan Kawi Atas ini, aku tidak kenal siapa pun berinisial itu selain Ayah sendiri. D.P. — Danu Prasetyo. Persis sama.
+Tanganku langsung berhenti. Danu Prasetyo itu Ayahku. Tapi siapa D.P.? Di keluarga kami, di Jalan Kawi Atas ini, aku tidak kenal siapa pun berinisial itu selain Ayah sendiri. D.P., Danu Prasetyo. Persis sama.
 
 Aku menoleh ke kanan dan kiri. Jalan masih sepi. Hanya ada penjual jamu yang lewat dengan sepeda, dan suara bendera kecil di pagar tetangga berkibar pelan karena angin pagi. Hari itu memang 17 Agustus, hari kemerdekaan, dan sebentar lagi warga akan sibuk menyiapkan lomba. Tidak ada kurir. Tidak ada motor berhenti. Tidak ada siapa pun yang terlihat baru saja memasukkan sesuatu ke kotak pos tua di pagar rumah kami.
 

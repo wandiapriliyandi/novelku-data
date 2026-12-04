@@ -1,4 +1,4 @@
-# Bab 23 — Galian di Tengah Malam
+# Bab 23: Galian di Tengah Malam
 
 Raka tidak langsung menyalakan lampu. Ia bangkit perlahan, menahan bunyi papan lantai dengan menumpukan berat badannya sedikit demi sedikit, lalu mengintip dari celah jendela kamar depan.
 

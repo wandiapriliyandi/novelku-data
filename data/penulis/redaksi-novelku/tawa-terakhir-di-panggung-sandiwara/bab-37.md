@@ -1,8 +1,8 @@
-# Bab 37 — Kebakaran Kecil
+# Bab 37: Kebakaran Kecil
 
 "Api! Gudang kostum terbakar!"
 
-Teriakan Jaka membangunkan seluruh kampung di sekitar lapangan latihan. Ia berlari kembali sambil menyambar ember kosong di dekat sumur. Kang Bejo muncul dari tenda pemain hanya memakai sarung dan kaus, rambutnya berdiri ke segala arah, tetapi kakinya bergerak lebih cepat daripada mulutnya — kali ini.
+Teriakan Jaka membangunkan seluruh kampung di sekitar lapangan latihan. Ia berlari kembali sambil menyambar ember kosong di dekat sumur. Kang Bejo muncul dari tenda pemain hanya memakai sarung dan kaus, rambutnya berdiri ke segala arah, tetapi kakinya bergerak lebih cepat daripada mulutnya, kali ini.
 
 Dalam sekejap, halaman itu penuh orang. Warga berdatangan membawa ember, gayung, bahkan panci. Air disiram bergantian dari sumur, membentuk rantai manusia dari tangan ke tangan. Minul menangis sambil memegangi ember yang lebih besar dari badannya, tetapi tidak mau disuruh minggir. Yang datang berlari kemudian adalah Pak Wiryo, tertatih dengan lutut sakitnya, wajahnya pucat pasi.
 
@@ -18,7 +18,7 @@ Bu Lastri datang tergopoh membawa senter. Ia berlutut di depan peti yang selamat
 
 Tidak ada yang sanggup menjawab. Wiryo berdiri memandang gudang yang berasap, rahangnya bergerak-gerak, tetapi untuk pertama kalinya dalam hidup Jaka, lelaki itu tidak mengeluarkan satu perintah pun. Ia hanya berdiri, kalah oleh sesuatu yang lebih besar dari suaranya.
 
-"Siapa yang tega…" gumam Bagus — ia dan beberapa orang Bintang Timur ternyata ikut datang membantu memadamkan api, lengan bajunya basah sampai siku. Tidak ada yang menanggapi tuduhan yang belum terucap itu. Semua terlalu lelah. Dan entah kenapa, malam itu, tidak seorang pun dari kedua rombongan saling menuduh. Mereka hanya berdiri bersama di halaman becek, memandang sisa asap naik ke langit.
+"Siapa yang tega…" gumam Bagus, ia dan beberapa orang Bintang Timur ternyata ikut datang membantu memadamkan api, lengan bajunya basah sampai siku. Tidak ada yang menanggapi tuduhan yang belum terucap itu. Semua terlalu lelah. Dan entah kenapa, malam itu, tidak seorang pun dari kedua rombongan saling menuduh. Mereka hanya berdiri bersama di halaman becek, memandang sisa asap naik ke langit.
 
 Mbah Karto datang paling akhir, dipapah Minul. Ia memandang gudang hitam itu lama, lalu berkata pendek, "Kostum bisa dijahit lagi. Yang tidak boleh terbakar itu niat orang."
 
@@ -30,4 +30,4 @@ Pagi harinya, ketika matahari baru naik dan para pemain masih tertidur kelelahan
 
 "Paket untuk siapa ini?" tanya Minul mengucek mata.
 
-Di atas karung itu tertempel selembar catatan kecil. Jaka membukanya dan membaca tulisan tangan di dalamnya — dan jantungnya berhenti berdetak sesaat, karena tulisan miring yang sangat dikenalnya itu pernah ia lihat menatapnya dari peti tua Wiryo. Bukan tulisan Wiryo. Melainkan tulisan tangan lain, yang selama ini hanya ia kenal dari separuh naskah lama.
+Di atas karung itu tertempel selembar catatan kecil. Jaka membukanya dan membaca tulisan tangan di dalamnya, dan jantungnya berhenti berdetak sesaat, karena tulisan miring yang sangat dikenalnya itu pernah ia lihat menatapnya dari peti tua Wiryo. Bukan tulisan Wiryo. Melainkan tulisan tangan lain, yang selama ini hanya ia kenal dari separuh naskah lama.

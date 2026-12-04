@@ -1,4 +1,4 @@
-# Bab 13 — Jebakan Hendra
+# Bab 13: Jebakan Hendra
 
 Berita itu meledak sebelum sarapan selesai disajikan.
 
@@ -20,7 +20,7 @@ Bima menatap daftar itu. Memang daftar asli. Ia tahu persis siapa yang terakhir 
 
 "Bisa. Tapi ada cara yang lebih sederhana. Artikel itu memuat foto daftar tema, bukan hasil pindai. Kalau Bapak perhatikan, di sudut kanan bawah foto ada bayangan jam dinding dan sepotong lengan jas. Jas abu-abu."
 
-Ruangan hening sesaat. Bram melirik jasnya sendiri — abu-abu. Hendra mengerutkan kening.
+Ruangan hening sesaat. Bram melirik jasnya sendiri, abu-abu. Hendra mengerutkan kening.
 
 "Itu bukan bukti," kata Hendra. "Itu tebakan."
 
@@ -34,17 +34,17 @@ Kirana memandangi foto di layar tablet, lalu menatap Hendra lama. "Chef Hendra, 
 
 Bram bersandar, tersenyum tipis. "Kata-kata mudah diucapkan, Pak Bima. Yang sulit adalah membuktikan Bapak tidak terlibat. Media sudah menulis. Dewan direksi menelepon saya sejak subuh."
 
-Di luar ruang rapat, kabar pemanggilan itu menyebar lebih cepat daripada bunyi lonceng layanan. Dua koki muda yang berpapasan dengan Bima di koridor menunduk dan berbisik; seorang staf administrasi pura-pura sibuk dengan mapnya. Di dapur utama, gosip sudah sampai lebih dulu: konsultan anonim itu ternyata pembocor, katanya. Ada yang menggeleng prihatin, ada pula yang diam-diam senang — tidak semua orang menyukai kehadiran penilai dari luar.
+Di luar ruang rapat, kabar pemanggilan itu menyebar lebih cepat daripada bunyi lonceng layanan. Dua koki muda yang berpapasan dengan Bima di koridor menunduk dan berbisik; seorang staf administrasi pura-pura sibuk dengan mapnya. Di dapur utama, gosip sudah sampai lebih dulu: konsultan anonim itu ternyata pembocor, katanya. Ada yang menggeleng prihatin, ada pula yang diam-diam senang, tidak semua orang menyukai kehadiran penilai dari luar.
 
 Bima melewati semua itu dengan langkah tetap. Enam tahun lalu ia pernah merasakan hal yang sama: tatapan yang berubah dalam semalam, dari rekan menjadi tersangka. Bedanya, kali ini ia tidak sendirian, dan kali ini ia tahu siapa yang bermain.
 
 Kirana mengangkat tangan, menghentikan perdebatan. Ia menatap Bima lekat-lekat, seperti menimbang sesuatu yang lebih besar daripada sekadar artikel pagi ini.
 
-"Kompetisi tidak boleh berhenti," katanya akhirnya. "Tapi saya juga tidak bisa membiarkan tuduhan ini menggantung. Pak Bima, saya beri Bapak waktu dua puluh empat jam. Besok jam sembilan pagi, saya ingin bukti bahwa Bapak bersih — bukti, bukan penjelasan. Kalau tidak ada, dengan berat hati kontrak konsultan Bapak saya akhiri, dan Arunika akan mengumumkan pemutusan itu ke media."
+"Kompetisi tidak boleh berhenti," katanya akhirnya. "Tapi saya juga tidak bisa membiarkan tuduhan ini menggantung. Pak Bima, saya beri Bapak waktu dua puluh empat jam. Besok jam sembilan pagi, saya ingin bukti bahwa Bapak bersih, bukti, bukan penjelasan. Kalau tidak ada, dengan berat hati kontrak konsultan Bapak saya akhiri, dan Arunika akan mengumumkan pemutusan itu ke media."
 
 Bima mengangguk pelan. "Baik, Bu Kirana. Dua puluh empat jam."
 
-Keluar dari ruang rapat, Bima berhenti sejenak di koridor. Hendra melewatinya, dan untuk sepersekian detik lelaki itu tersenyum — senyum orang yang merasa jebakannya sudah mengunci.
+Keluar dari ruang rapat, Bima berhenti sejenak di koridor. Hendra melewatinya, dan untuk sepersekian detik lelaki itu tersenyum, senyum orang yang merasa jebakannya sudah mengunci.
 
 Bima membalas senyum itu dalam hati. Hendra lupa satu hal: orang yang memasang jebakan selalu meninggalkan jejak di sekitar jebakannya sendiri.
 

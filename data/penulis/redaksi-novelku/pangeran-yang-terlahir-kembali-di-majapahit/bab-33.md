@@ -1,4 +1,4 @@
-# Bab 33 — Obat yang Berbau Pahit
+# Bab 33: Obat yang Berbau Pahit
 
 Ruang obat istana malam itu hanya diterangi dua pelita kecil. Di atas meja kayu, daun kepel segar ditumpuk rapi, susu kerbau hangat mengepul di dalam mangkuk tanah, dan lesung batu berdenting pelan di tangan Nyai Rarasati.
 
@@ -26,7 +26,7 @@ Nyai Rarasati mengangkat wajah. "Lingkaran kita harus kecil, Pangeran. Yang tahu
 
 "Ibu Paduka sudah tahu Baginda diracun, tetapi biarlah beliau hanya tahu Baginda sedang diobati. Semakin sedikit yang tahu rinciannya, semakin aman."
 
-Sekar menuang ramuan pertama ke cawan kecil. Cairannya berwarna hijau pucat, dan begitu tutupnya dibuka, bau pahit samar tercium — pahit seperti almond, nyaris sama dengan bau racunnya sendiri.
+Sekar menuang ramuan pertama ke cawan kecil. Cairannya berwarna hijau pucat, dan begitu tutupnya dibuka, bau pahit samar tercium, pahit seperti almond, nyaris sama dengan bau racunnya sendiri.
 
 Arka menahan napas. "Bau obatnya..."
 
@@ -46,4 +46,4 @@ Arka pulang ke padepokannya dengan langkah yang dipaksakan berat. Di balairung, 
 
 Namun keesokan paginya, sebelum matahari naik, Sekar datang tergesa dengan wajah pucat. Tangannya kosong. Suaranya bergetar ketika akhirnya bicara.
 
-"Pangeran, penawar kedua yang semalam saya siapkan di meja ramuan... hilang. Mangkuknya masih ada. Isinya lenyap. Seseorang masuk ke ruang obat kita malam ini — seseorang yang tahu persis apa yang harus ia ambil."
+"Pangeran, penawar kedua yang semalam saya siapkan di meja ramuan... hilang. Mangkuknya masih ada. Isinya lenyap. Seseorang masuk ke ruang obat kita malam ini, seseorang yang tahu persis apa yang harus ia ambil."

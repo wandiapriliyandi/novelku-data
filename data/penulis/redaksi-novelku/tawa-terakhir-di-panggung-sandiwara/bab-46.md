@@ -1,4 +1,4 @@
-# Bab 46 — Mendung di Hari Kemerdekaan
+# Bab 46: Mendung di Hari Kemerdekaan
 
 Pagi hari pentas, 17 Agustus 1976, langit Waringinrejo tidak biru seperti bendera yang akan dikibarkan. Mendung tebal menggantung rendah, dan angin dari arah utara membawa bau tanah yang akan basah.
 

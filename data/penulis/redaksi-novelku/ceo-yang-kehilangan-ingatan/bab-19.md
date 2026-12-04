@@ -1,4 +1,4 @@
-# Bab 19 — Orang yang Paling Kupercaya
+# Bab 19: Orang yang Paling Kupercaya
 
 Keesokan harinya, Rakha meminta Ayu menemaninya meninjau gudang Cikarang. Bukan kunjungan resmi dengan rombongan, hanya berdua dan seorang sopir, karena Rakha ingin melihat tempat itu seperti karyawan melihatnya setiap hari.
 
@@ -40,7 +40,7 @@ Ayu membeku. "Bapak ingat siapa yang menyodorkan berkas itu?"
 
 "Belum. Wajahnya masih gelap. Tapi ada rasa yang sangat kuat setiap ingatan itu datang." Rakha menatap lurus ke depan, suaranya menurun. "Anehnya, aku merasa harus minta maaf pada orang yang belum kutemui. Pada perempuan dalam rapat video itu. Aku bahkan tidak tahu namanya, tapi rasa bersalahku padanya lebih besar daripada kepada siapa pun di daftar orang yang pernah kusakiti."
 
-Ayu menggenggam tabletnya erat-erat sampai ujung jarinya memutih. Mengaku sekarang berarti mengaku kepada lelaki yang sedang setengah jalan mengingat — dan pengakuan itu bisa terdengar seperti serangan, bisa merusak ingatan yang sedang pulih, bisa membuat semua bukti yang ia kumpulkan terlihat seperti rekayasa balas dendam.
+Ayu menggenggam tabletnya erat-erat sampai ujung jarinya memutih. Mengaku sekarang berarti mengaku kepada lelaki yang sedang setengah jalan mengingat, dan pengakuan itu bisa terdengar seperti serangan, bisa merusak ingatan yang sedang pulih, bisa membuat semua bukti yang ia kumpulkan terlihat seperti rekayasa balas dendam.
 
 Belum sekarang, batinnya berteriak. Buktikan dulu. Nama baikmu tidak dibersihkan oleh pengakuan yang tergesa, tapi oleh bukti yang tidak bisa dibantah.
 

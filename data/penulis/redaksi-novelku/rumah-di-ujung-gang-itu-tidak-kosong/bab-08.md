@@ -1,4 +1,4 @@
-# Bab 8 — Nadia Demam
+# Bab 8: Nadia Demam
 
 Senin pagi Nadia tidak masuk sekolah. Kabar itu datang lewat pesan singkat ibunya kepada Bu Laras, lalu menyebar pelan di kelas 8B sampai akhirnya sampai ke telinga Raka saat istirahat pertama.
 

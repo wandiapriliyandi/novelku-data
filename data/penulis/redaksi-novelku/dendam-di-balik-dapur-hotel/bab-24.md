@@ -1,4 +1,4 @@
-# Bab 24 — Salinan Karbon
+# Bab 24: Salinan Karbon
 
 Bara tidak tidur malam itu.
 

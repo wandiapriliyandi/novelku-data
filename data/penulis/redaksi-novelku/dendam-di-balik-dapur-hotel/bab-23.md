@@ -1,4 +1,4 @@
-# Bab 23 — Ancaman Terakhir
+# Bab 23: Ancaman Terakhir
 
 Pertemuan itu diatur Bram di ruang rapat kecil lantai manajemen, sore hari, tanpa sekretaris dan tanpa notulen.
 

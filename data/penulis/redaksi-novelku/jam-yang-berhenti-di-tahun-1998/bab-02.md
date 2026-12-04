@@ -1,4 +1,4 @@
-# Bab 2 — Toko yang Sudah Hangus
+# Bab 2: Toko yang Sudah Hangus
 
 Bima berdiri terpaku di tengah jalan sampai sebuah sepeda motor bebek tua membunyikan klakson keras-keras dan pengendaranya mengumpat, "Mas, minggir! Mau ketabrak?"
 
@@ -14,13 +14,13 @@ Rabu, 13 Mei 1998.
 
 "Mas mau beli?" tanya penjaga kios, seorang bapak berkumis yang menatapnya heran. "Lima ratus rupiah saja."
 
-Lima ratus rupiah. Bima merogoh sakunya dengan panik. Dompetnya ada. Ponselnya ada — ia mengeluarkannya dengan harapan liar, tapi layarnya menunjukkan tulisan yang membuat harapannya padam: tidak ada sinyal. Baterai 67 persen. Jam di sudut layar membeku di pukul 15.12, waktu ia memutar mahkota jam tadi, dan tidak bergerak lagi meski Bima menatapnya lama.
+Lima ratus rupiah. Bima merogoh sakunya dengan panik. Dompetnya ada. Ponselnya ada, ia mengeluarkannya dengan harapan liar, tapi layarnya menunjukkan tulisan yang membuat harapannya padam: tidak ada sinyal. Baterai 67 persen. Jam di sudut layar membeku di pukul 15.12, waktu ia memutar mahkota jam tadi, dan tidak bergerak lagi meski Bima menatapnya lama.
 
 Di saku tangannya yang lain, jam saku kuningan itu masih tergenggam. Jarumnya tetap di 23.47.
 
 Bima menelan ludah. Ia anak yang pandai memperbaiki barang elektronik; otaknya terbiasa berpikir runtut. Baik. Baik. Anggap ini nyata dulu. Kalau ini 13 Mei 1998, maka toko itu…
 
-Ia menoleh ke Toko Sinar Jaya. Papan namanya sama persis dengan yang ada di foto hitam-putih di ruang tengah rumahnya — hanya saja ini berwarna. Ini hidup.
+Ia menoleh ke Toko Sinar Jaya. Papan namanya sama persis dengan yang ada di foto hitam-putih di ruang tengah rumahnya, hanya saja ini berwarna. Ini hidup.
 
 "Kalau toko ini terbakar malam ini," bisik Bima, "berarti sekarang masih pagi. Masih ada waktu… waktu untuk apa?"
 
@@ -36,7 +36,7 @@ Seorang pegawai muda menghampirinya. Usianya mungkin dua puluh lima tahun, rambu
 
 Nama itu seperti pernah Bima dengar, tapi ia tidak bisa mengingat dari mana.
 
-"Saya… cuma lihat-lihat dulu, Mas," jawab Bima kaku. Bahasa yang keluar dari mulutnya terdengar aneh di telinganya sendiri. Ia sadar pakaiannya — kaus, celana jins, dan sepatu kets dari tahun 2026 — mungkin terlihat ganjil di sini. Beberapa pengunjung meliriknya.
+"Saya… cuma lihat-lihat dulu, Mas," jawab Bima kaku. Bahasa yang keluar dari mulutnya terdengar aneh di telinganya sendiri. Ia sadar pakaiannya, kaus, celana jins, dan sepatu kets dari tahun 2026, mungkin terlihat ganjil di sini. Beberapa pengunjung meliriknya.
 
 "Silakan. Kalau perlu apa-apa, panggil saya saja." Darmawan tersenyum dan kembali ke rak, menyusun kaleng-kaleng susu dengan teliti.
 
@@ -46,11 +46,11 @@ Suara langkah terdengar dari arah ruang belakang. Pintu kayu di balik meja kasir
 
 Seorang pria keluar dari sana. Usianya sekitar lima puluhan, tubuhnya tegap, rambutnya mulai memutih di pelipis, dan ia mengenakan kemeja batik lengan pendek dengan bolpoin terselip di saku dada. Langkahnya mantap. Wibawanya membuat dua pegawai yang sedang berbincang langsung tegak dan kembali bekerja. Di tangannya ada buku catatan tebal bersampul kain.
 
-Bima mengenal wajah itu. Ia melihatnya setiap hari di rumah — hanya saja versi yang ia kenal terbaring lemah, keriput, dan tidak bisa bicara jelas. Wajah ini dua puluh tujuh tahun lebih muda, sehat, dan bernyawa.
+Bima mengenal wajah itu. Ia melihatnya setiap hari di rumah, hanya saja versi yang ia kenal terbaring lemah, keriput, dan tidak bisa bicara jelas. Wajah ini dua puluh tujuh tahun lebih muda, sehat, dan bernyawa.
 
 Wirya Atmaja. Mbah Wirya. Kakeknya.
 
-Pria itu berhenti melangkah. Matanya — mata yang sama yang tadi pagi menatap kosong dari lantai ruang tengah — kini menatap Bima tajam dan lama. Alisnya berkerut, seperti orang yang berusaha mengingat sesuatu yang sangat penting.
+Pria itu berhenti melangkah. Matanya, mata yang sama yang tadi pagi menatap kosong dari lantai ruang tengah, kini menatap Bima tajam dan lama. Alisnya berkerut, seperti orang yang berusaha mengingat sesuatu yang sangat penting.
 
 Ia berjalan mendekat, melewati meja kasir, dan berhenti tepat di depan Bima.
 

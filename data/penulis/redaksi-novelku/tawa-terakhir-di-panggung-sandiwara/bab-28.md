@@ -1,4 +1,4 @@
-# Bab 28 — Alun-Alun yang Dibeli
+# Bab 28: Alun-Alun yang Dibeli
 
 Pengumuman itu ditempel di papan kantor kabupaten pada hari Selasa pagi, di bawah selembar foto penerimaan sumbangan televisi dari Haji Somad. Jaka membacanya dua kali, berharap matanya yang salah. Tetapi kalimatnya tetap sama, hitam di atas putih, dengan cap panitia perayaan yang masih basah.
 

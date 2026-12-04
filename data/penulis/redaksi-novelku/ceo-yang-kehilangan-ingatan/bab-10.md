@@ -1,8 +1,8 @@
-# Bab 10 — Ingatan yang Datang Bersama Hujan
+# Bab 10: Ingatan yang Datang Bersama Hujan
 
 Hujan turun mendadak sore itu, seperti seseorang menumpahkan ember raksasa di atas Jakarta.
 
-Rakha dan Ayu baru saja keluar dari lobi kantor ketika langit runtuh. Satpam berlari membawakan payung, tetapi Rakha justru berhenti di bawah kanopi, menatap deru air dan genangan yang cepat meninggi di halaman. Dari parkiran terdengar suara motor kurir dipanaskan—brom, brom—disusul bunyi klakson pendek.
+Rakha dan Ayu baru saja keluar dari lobi kantor ketika langit runtuh. Satpam berlari membawakan payung, tetapi Rakha justru berhenti di bawah kanopi, menatap deru air dan genangan yang cepat meninggi di halaman. Dari parkiran terdengar suara motor kurir dipanaskan, brom, brom, disusul bunyi klakson pendek.
 
 Lalu dunia miring.
 
@@ -32,7 +32,7 @@ Lalu ingatan itu terputus, digantikan bunyi hujan yang sebenarnya.
 
 Mereka masuk kembali ke lobi dan duduk di sofa dekat jendela. Hujan memukul kaca tanpa ampun. Rakha menceritakan serpihan itu pelan-pelan, seperti orang menyusun kaca yang pecah: ruangan rapat video, tumpukan surat, suara seorang laki-laki, dan tangannya sendiri yang menandatangani tanpa membaca.
 
-"dr. Sarah pernah bilang ingatan bisa kembali lewat pemicu," kata Ayu hati-hati. "Suara, bau, tempat. Mungkin hujan dan suara motor tadi—"
+"dr. Sarah pernah bilang ingatan bisa kembali lewat pemicu," kata Ayu hati-hati. "Suara, bau, tempat. Mungkin hujan dan suara motor tadi…"
 
 "Motor kurir," kata Rakha. "Di ingatan itu juga ada bunyi hujan di atap seng. Mungkin itu gudang. Atau cabang." Ia menatap tangannya. "Aku menandatangani banyak sekali surat, Ayu. Tanpa membaca satu pun. Kalau satu saja di antaranya surat yang menyakiti orang..."
 
@@ -46,10 +46,10 @@ Rakha mengangguk. "Kamu selalu serapi ini?"
 
 Mereka tertawa kecil, dan ketegangan lumer sedikit. Di luar, hujan mulai reda, menyisakan tetesan dari kanopi dan bau tanah basah yang anehnya menenangkan.
 
-Namun malamnya, di rumah, ketika Rakha merebahkan diri dan memejamkan mata, serpihan itu kembali—lebih panjang dari sebelumnya.
+Namun malamnya, di rumah, ketika Rakha merebahkan diri dan memejamkan mata, serpihan itu kembali, lebih panjang dari sebelumnya.
 
 Layar rapat video menyala. Kotak-kotak kecil berisi wajah dari berbagai cabang. Map terakhir disodorkan. Ia menandatangani. Lalu dari salah satu kotak di layar, terdengar isak tertahan, dan seorang perempuan muda berkata dengan suara bergetar, "Pak, saya tidak mengambil uang itu... tolong periksa dulu..."
 
 Rakha terbangun dengan jantung berdentum.
 
-Ia ingat sekarang. Ia pernah menandatangani sesuatu—di tengah tumpukan itu, di hari hujan seperti ini—yang membuat seorang perempuan menangis di layar.
+Ia ingat sekarang. Ia pernah menandatangani sesuatu, di tengah tumpukan itu, di hari hujan seperti ini, yang membuat seorang perempuan menangis di layar.

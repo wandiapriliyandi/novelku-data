@@ -1,4 +1,4 @@
-# Bab 22 — Dua Finalis
+# Bab 22: Dua Finalis
 
 Pengumuman finalis Kompetisi Dapur Arunika dilakukan di ruang serbaguna dengan cara yang lebih resmi dari biasanya. Ada layar besar, bunga meja, dan barisan kursi untuk direksi. Kirana sendiri yang membacakan hasilnya, didampingi Nadia yang mengatur dokumentasi.
 

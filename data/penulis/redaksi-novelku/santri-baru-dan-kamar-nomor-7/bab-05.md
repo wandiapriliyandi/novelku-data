@@ -1,4 +1,4 @@
-# Bab 5 — Tamu dari Jakarta
+# Bab 5: Tamu dari Jakarta
 
 Pada minggu kedua Fajar di pesantren, datang tamu yang membuat seluruh Darul Huda sibuk sejak pagi.
 
@@ -10,7 +10,7 @@ Dua mobil bagus berhenti di halaman depan ndalem. Dari mobil pertama turun seora
 
 "Katanya peneliti kitab lama," jawab Rizki. "Namanya Fandi Wijaya. Atau donatur. Aku juga tidak jelas. Gosipnya sih beliau-beliau ini mau bantu pesantren besar-besaran."
 
-Para santri memang sudah mendengar kabar itu sejak kemarin: ada tamu dari Jakarta yang berjanji memberi donasi besar untuk pesantren, termasuk untuk memperbaiki atap asrama yang bocor — atap yang membuat Kamar 4 dan Kamar 5 harus menampung air dengan ember setiap hujan deras.
+Para santri memang sudah mendengar kabar itu sejak kemarin: ada tamu dari Jakarta yang berjanji memberi donasi besar untuk pesantren, termasuk untuk memperbaiki atap asrama yang bocor, atap yang membuat Kamar 4 dan Kamar 5 harus menampung air dengan ember setiap hujan deras.
 
 Kiai Haji Mahmud Ghoni, pengasuh pesantren yang berusia lima puluh delapan tahun, menyambut kedua tamu itu di ndalem dengan hangat. Fajar dan teman-temannya hanya bisa melihat dari jauh: Kiai Mahmud yang lembut dan berwibawa menjamu keponakan ayahnya, tertawa kecil di beberapa bagian percakapan.
 
@@ -32,4 +32,4 @@ Rombongan itu bergerak masuk ke lorong asrama untuk melihat kondisi kamar-kamar.
 
 Saat rombongan melewati lorong Asrama Al-Falah, semua orang berjalan lurus mengikuti Ustaz Hamzah. Semua, kecuali satu orang.
 
-Fandi Wijaya tertinggal beberapa langkah di belakang rombongan. Ia berhenti tepat di depan Kamar 7. Lalu, dengan gerakan cepat dan hati-hati, ia mengangkat kamera kecilnya dan diam-diam memotret pintu kamar yang berantai itu — dua kali — sebelum bergegas menyusul rombongan seolah tidak terjadi apa-apa.
+Fandi Wijaya tertinggal beberapa langkah di belakang rombongan. Ia berhenti tepat di depan Kamar 7. Lalu, dengan gerakan cepat dan hati-hati, ia mengangkat kamera kecilnya dan diam-diam memotret pintu kamar yang berantai itu, dua kali, sebelum bergegas menyusul rombongan seolah tidak terjadi apa-apa.

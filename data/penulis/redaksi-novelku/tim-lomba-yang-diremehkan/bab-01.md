@@ -1,4 +1,4 @@
-# Bab 1 — Lima Nama yang Tidak Dipanggil
+# Bab 1: Lima Nama yang Tidak Dipanggil
 
 Suara pengeras di lapangan SMA Tanjung Bunga berderak, lalu nama-nama itu dibacakan satu per satu di depan seluruh siswa yang berbaris di bawah matahari pagi Makassar.
 
@@ -16,9 +16,9 @@ Raka menoleh setengah. Tuduhan itu lagi. Alat laboratorium yang retak itu sudah 
 
 Bila, si anak bawang yang pernah membeku di tengah lomba pidato, meremas mapnya makin kuat. Putri mendengar namanya disebut pelan oleh teman sekelasnya, "Itu yang percobaannya pernah meletup, ya?" Dimas dipanggil "anak radio bekas" oleh dua anak di barisan belakang, lalu mereka tertawa kecil. Fajar tidak mendengar apa-apa, atau berpura-pura tidak mendengar.
 
-Upacara selesai. Barisan bubar. Sebagian besar siswa bergerak ke kelas, sebagian lagi mengerumuni lima nama terpilih untuk memberi selamat. Raka tidak ikut ke kelas. Ia berjalan ke papan pengumuman di dekat kantin, mengeluarkan selembar formulir pendaftaran lomba dari tasnya — formulir fotokopian yang ia minta dari tata usaha kemarin — lalu menempelkannya di papan dengan selotip, tepat di samping pengumuman tim resmi.
+Upacara selesai. Barisan bubar. Sebagian besar siswa bergerak ke kelas, sebagian lagi mengerumuni lima nama terpilih untuk memberi selamat. Raka tidak ikut ke kelas. Ia berjalan ke papan pengumuman di dekat kantin, mengeluarkan selembar formulir pendaftaran lomba dari tasnya, formulir fotokopian yang ia minta dari tata usaha kemarin, lalu menempelkannya di papan dengan selotip, tepat di samping pengumuman tim resmi.
 
-Di bawah formulir itu, ia menulis dengan spidol hitam: "TIM KEDUA. KAMI IKUT SELEKSI ULANG. — Raka, Bila, Dimas, Putri, Fajar."
+Di bawah formulir itu, ia menulis dengan spidol hitam: "TIM KEDUA. KAMI IKUT SELEKSI ULANG., Raka, Bila, Dimas, Putri, Fajar."
 
 Belum lima menit, kerumunan kecil terbentuk. Bukan untuk membaca, melainkan untuk menertawakan.
 
@@ -38,6 +38,6 @@ Siang harinya, ejekan itu masih terngiang di kepala Raka saat bel pulang berbuny
 
 "Raka, Bila, Dimas, Putri, Fajar dicari Bu Ratna. Ke laboratorium. Sore ini juga."
 
-Di laboratorium, Bu Ratna Sari sudah menunggu dengan map cokelat di tangan dan formulir fotokopian Raka tergeletak di meja guru — formulir yang sama yang tadi ditempel di papan pengumuman.
+Di laboratorium, Bu Ratna Sari sudah menunggu dengan map cokelat di tangan dan formulir fotokopian Raka tergeletak di meja guru, formulir yang sama yang tadi ditempel di papan pengumuman.
 
 "Sekolah boleh mengirim tim kedua," kata Bu Ratna tanpa basa-basi, menatap kelimanya satu per satu. "Asal kalian membuktikan diri dalam seleksi ulang. Jadi, tunjukkan pada Ibu: kalian mau membawa apa?"

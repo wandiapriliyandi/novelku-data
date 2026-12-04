@@ -1,4 +1,4 @@
-# Bab 8 — Arsip yang Hilang di BPN
+# Bab 8: Arsip yang Hilang di BPN
 
 Kantor Pertanahan Jakarta Utara di pagi hari adalah lautan manusia dan map. Anya mengantre sejak pukul delapan dengan nomor antrean di tangan, membawa surat kuasa dan daftar dokumen yang ia butuhkan: arsip surat ukur dan buku tanah yang menjadi dasar terbitnya SHM 2147, serta catatan pengukuran bidang-bidang Marunda tahun 2010.
 
@@ -10,7 +10,7 @@ Petugas loket memeriksa permintaannya lama, lalu menghilang ke ruang belakang. I
 
 Petugas itu mengangkat bahu dengan cara yang sudah terlatih. "Saya hanya menyampaikan yang ada di sistem, Mbak. Silakan ajukan permohonan resmi tertulis, nanti dijawab secara resmi."
 
-Anya mengajukan permohonan tertulis itu juga — ia tahu jawaban resminya kemungkinan besar sama, tetapi jejak kertasnya penting. Setiap penolakan resmi adalah bukti bahwa arsip itu memang tidak ada, dan ketiadaan yang selektif adalah cerita tersendiri.
+Anya mengajukan permohonan tertulis itu juga, ia tahu jawaban resminya kemungkinan besar sama, tetapi jejak kertasnya penting. Setiap penolakan resmi adalah bukti bahwa arsip itu memang tidak ada, dan ketiadaan yang selektif adalah cerita tersendiri.
 
 Di luar gedung, di bawah pohon rindang tempat orang-orang menunggu ojek, seorang perempuan paruh baya menghampirinya. Ia memakai kemeja rapi dan membawa map plastik; wajahnya tampak sudah lama mengamati Anya.
 
@@ -32,6 +32,6 @@ Angin siang berembus menggoyangkan daun-daun pohon. Di tangan Anya, surat permoh
 
 "Karena dulu saya mengetik akta-akta itu dan saya tahu ada yang tidak beres, tapi saya diam saja. Lima belas tahun saya diam." Dewi menghela napas. "Diam itu ternyata beratnya tidak berkurang. Malah bertambah."
 
-Sebelum berpisah, Dewi sempat bercerita sedikit tentang masa itu: kantor notaris tempatnya bekerja menangani banyak akta Graha Cipta, dan pada tahun-tahun itu perusahaan tersebut seperti raksasa yang tidak pernah kalah — tanah warga berubah status dengan kecepatan yang membuat pegawai rendahan seperti dirinya bertanya-tanya, tetapi tidak berani bersuara. "Kami ini hanya staf, Nak," katanya. "Kalau kami bicara, kami yang hilang pekerjaan. Tapi saya selalu ingat satu hal: tidak ada arsip yang hilang sendiri. Arsip selalu dihilangkan oleh seseorang yang tahu persis isinya."
+Sebelum berpisah, Dewi sempat bercerita sedikit tentang masa itu: kantor notaris tempatnya bekerja menangani banyak akta Graha Cipta, dan pada tahun-tahun itu perusahaan tersebut seperti raksasa yang tidak pernah kalah, tanah warga berubah status dengan kecepatan yang membuat pegawai rendahan seperti dirinya bertanya-tanya, tetapi tidak berani bersuara. "Kami ini hanya staf, Nak," katanya. "Kalau kami bicara, kami yang hilang pekerjaan. Tapi saya selalu ingat satu hal: tidak ada arsip yang hilang sendiri. Arsip selalu dihilangkan oleh seseorang yang tahu persis isinya."
 
-Ia menyelipkan selembar kertas kecil berisi nomor telepon ke tangan Anya, lalu berjalan pergi, lenyap di antara kerumunan pencari keadilan di halaman kantor pertanahan — meninggalkan Anya dengan satu kepastian baru: berkas ayahnya dan arsip tanah warga hilang di tempat yang sama, oleh tangan yang sama.
+Ia menyelipkan selembar kertas kecil berisi nomor telepon ke tangan Anya, lalu berjalan pergi, lenyap di antara kerumunan pencari keadilan di halaman kantor pertanahan, meninggalkan Anya dengan satu kepastian baru: berkas ayahnya dan arsip tanah warga hilang di tempat yang sama, oleh tangan yang sama.

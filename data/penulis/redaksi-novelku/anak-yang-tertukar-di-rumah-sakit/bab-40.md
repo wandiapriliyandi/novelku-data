@@ -1,4 +1,4 @@
-# Bab 40 — Nama yang Dibersihkan
+# Bab 40: Nama yang Dibersihkan
 
 Sebulan sesudah operasi, proses hukum atas Bram berjalan resmi. Ia dicopot dari jabatannya di Adinegoro Propertindo melalui rapat pemegang saham yang hasilnya diumumkan terbuka. Dugaan suap saksi, pemalsuan keterangan, dan upaya merebut surat dari Bidan Warti diproses sesuai hukum. Hendra sendiri yang menandatangani laporan perusahaan dan bersaksi tanpa melindungi adiknya.
 
@@ -18,7 +18,7 @@ Galih ikut bersuara dalam pertemuan persiapan dengan pihak rumah sakit. Ia memin
 
 Farhan, yang kini menjadi penasihat hukum keluarga secara independen, mengawal proses itu. Bidan Warti memberikan kesaksian tertulis. Register pribadi Romlah dan surat pengakuannya menjadi dasar yang tidak terbantahkan.
 
-Hasilnya diumumkan dalam pertemuan resmi yang dihadiri kedua keluarga. Pihak rumah sakit menyampaikan permintaan maaf secara tertulis dan lisan. Mereka juga menyetujui pembentukan dana bantuan pasien miskin atas nama Romlah — dana yang akan membantu pasien tidak mampu yang membutuhkan cuci darah dan pendampingan transplantasi, agar nama perawat itu dikenang bukan karena kesalahannya, melainkan karena penebusannya.
+Hasilnya diumumkan dalam pertemuan resmi yang dihadiri kedua keluarga. Pihak rumah sakit menyampaikan permintaan maaf secara tertulis dan lisan. Mereka juga menyetujui pembentukan dana bantuan pasien miskin atas nama Romlah, dana yang akan membantu pasien tidak mampu yang membutuhkan cuci darah dan pendampingan transplantasi, agar nama perawat itu dikenang bukan karena kesalahannya, melainkan karena penebusannya.
 
 Lastri menerima map berisi surat permintaan maaf itu dengan kedua tangan, lalu memeluknya seperti memeluk ibunya sendiri. "Sudah, Bu," bisiknya. "Sudah bersih. Ibu boleh istirahat sekarang."
 

@@ -1,4 +1,4 @@
-# Bab 28 — Pengakuan di Depan Semua Orang
+# Bab 28: Pengakuan di Depan Semua Orang
 
 Rekaman itu diputar tanpa suara, tetapi ballroom terasa lebih sunyi daripada kuburan.
 

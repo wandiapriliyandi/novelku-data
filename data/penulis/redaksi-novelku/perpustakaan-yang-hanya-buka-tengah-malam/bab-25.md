@@ -1,4 +1,4 @@
-# Bab 25 — Buku Nama Laras
+# Bab 25: Buku Nama Laras
 
 Malam itu Laras tidak membuka buku apa pun.
 

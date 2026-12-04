@@ -1,4 +1,4 @@
-# Bab 35 — Bram Terbongkar
+# Bab 35: Bram Terbongkar
 
 Dua petugas kepolisian masuk ke ruang mediasi dengan sopan, tanpa borgol, tanpa kegaduhan. Mereka hanya meminta izin memeriksa berkas yang diserahkan Farhan dan mencatat keterangan awal. Namun bagi Bram, kehadiran mereka seperti palu yang jatuh di meja kaca. Untuk pertama kalinya, ia tidak lagi memegang kendali ruangan.
 

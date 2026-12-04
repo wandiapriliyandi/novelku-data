@@ -1,4 +1,4 @@
-# Bab 25 — Yang Sebenarnya Terjadi
+# Bab 25: Yang Sebenarnya Terjadi
 
 Hujan masih mengetuk atap warung Bu Painem tanpa henti. Di luar, Jalan Magelang gelap dan licin, hanya sesekali diterangi lampu motor yang lewat dengan hati-hati. Di dalam, bau kopi tubruk dan gorengan hangat membuat udara terasa lebih aman, meski dada Bimo masih berdebar keras.
 
@@ -30,7 +30,7 @@ Danu menunduk. Air dari rambutnya jatuh ke meja.
 
 "Jadi selama ini aku membenci orang yang salah dengan cara yang salah?" gumamnya.
 
-"Tidak sepenuhnya salah," kata Bimo cepat. "Aku tidak menuduhmu, Dan. Aku lebih buruk dari itu: aku diam. Orang yang menuduh bisa saja tidak tahu yang sebenarnya. Tapi aku tahu. Aku sahabatmu, aku tahu kau tidak mencuri, dan aku tetap diam. Kalau aku bicara hari itu, mungkin semuanya berbeda. Kau tidak perlu pindah dengan hati sehancur itu. Kau tidak perlu—"
+"Tidak sepenuhnya salah," kata Bimo cepat. "Aku tidak menuduhmu, Dan. Aku lebih buruk dari itu: aku diam. Orang yang menuduh bisa saja tidak tahu yang sebenarnya. Tapi aku tahu. Aku sahabatmu, aku tahu kau tidak mencuri, dan aku tetap diam. Kalau aku bicara hari itu, mungkin semuanya berbeda. Kau tidak perlu pindah dengan hati sehancur itu. Kau tidak perlu…"
 
 Bimo tidak sanggup melanjutkan. Di ingatannya, malam seperti ini pernah berakhir dengan kabar yang tidak pernah bisa ia tarik kembali.
 
@@ -38,6 +38,6 @@ Danu menangis tanpa suara dulu, bahunya bergetar. Lalu amarahnya pecah bersama t
 
 "Aku juga benci diriku yang itu," jawab Bimo. "Makanya aku kembali. Bukan untuk terlihat jadi pahlawan. Aku hanya tidak mau diam dua kali."
 
-Hujan di luar sedikit mereda, tapi belum berhenti. Danu menyeka wajahnya dengan lengan baju yang basah, napasnya tersengal. Untuk pertama kalinya sejak mereka kembali, Bimo merasa Danu tidak sedang berbicara dengan bayangan pengkhianat, melainkan dengan dirinya yang sebenarnya — pengecut yang sedang belajar berani.
+Hujan di luar sedikit mereda, tapi belum berhenti. Danu menyeka wajahnya dengan lengan baju yang basah, napasnya tersengal. Untuk pertama kalinya sejak mereka kembali, Bimo merasa Danu tidak sedang berbicara dengan bayangan pengkhianat, melainkan dengan dirinya yang sebenarnya, pengecut yang sedang belajar berani.
 
-Danu hendak mengatakan sesuatu. Ponsel Danu berdering — Pakdenya dari Semarang menelepon: jangan berangkat malam ini, ada truk terguling dan longsor di jalur Magelang.
+Danu hendak mengatakan sesuatu. Ponsel Danu berdering, Pakdenya dari Semarang menelepon: jangan berangkat malam ini, ada truk terguling dan longsor di jalur Magelang.

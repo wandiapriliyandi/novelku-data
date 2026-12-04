@@ -1,6 +1,6 @@
-# Bab 16 — Pengakuan Pak Slamet
+# Bab 16: Pengakuan Pak Slamet
 
-Kabar soal orang asing itu cepat menyebar, tetapi Ustaz Hamzah menenangkan asrama. Petugas keamanan pesantren sudah memeriksa kebun belakang dan gerbang. Tidak ada yang ditemukan selain jejak sepatu baru di tanah basah dekat gubuk tua — jejak yang sama seperti yang pernah dilihat Fajar.
+Kabar soal orang asing itu cepat menyebar, tetapi Ustaz Hamzah menenangkan asrama. Petugas keamanan pesantren sudah memeriksa kebun belakang dan gerbang. Tidak ada yang ditemukan selain jejak sepatu baru di tanah basah dekat gubuk tua, jejak yang sama seperti yang pernah dilihat Fajar.
 
 Malam harinya, Pak Slamet Riyadi meminta bertemu. Bukan di langgar tua, melainkan di serambi masjid setelah Isya, disaksikan Ustaz Hamzah. Fajar, Rizki Maulana, Dimas Prasetyo, dan Ilham Saputra duduk melingkar. Untuk pertama kalinya, Pak Slamet bercerita tanpa menghindar.
 

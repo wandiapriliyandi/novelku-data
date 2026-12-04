@@ -1,8 +1,8 @@
-# Bab 28 — Janji Empu Wirasakti
+# Bab 28: Janji Empu Wirasakti
 
 Suara di padepokan kosong itu tidak pernah mereka temukan sumbernya.
 
-Arka dan Sekar memeriksa dapur kecil, ruang latihan dalam, dan bilik tidur Empu Wirasakti sore itu juga, dengan alasan mencari guru. Tidak ada orang. Hanya ada tikar tergulung, kendi air, dan sehelai kain tenun setengah jadi yang tergeletak di dekat jendela — tenunan yang tidak pernah Arka lihat sebelumnya, dengan benang merah membentuk garis terputus-putus seperti jalan yang belum selesai.
+Arka dan Sekar memeriksa dapur kecil, ruang latihan dalam, dan bilik tidur Empu Wirasakti sore itu juga, dengan alasan mencari guru. Tidak ada orang. Hanya ada tikar tergulung, kendi air, dan sehelai kain tenun setengah jadi yang tergeletak di dekat jendela, tenunan yang tidak pernah Arka lihat sebelumnya, dengan benang merah membentuk garis terputus-putus seperti jalan yang belum selesai.
 
 Ia tidak menyentuh tenunan itu. Ada hal yang lebih mendesak daripada teka-teki sore ini: malam ini, ia harus bicara dengan gurunya.
 
@@ -14,7 +14,7 @@ Sang guru menatapnya lama, lalu duduk bersila di tikar. Tangan kanannya bertumpu
 
 "Ada apa, Ngger?"
 
-Arka sudah menyiapkan kalimat ini berhari-hari. Ia tidak bisa mengatakan yang sebenarnya — bahwa ia mati diracun dan hidup kembali. Kebenaran sebesar itu bisa membuat gurunya menganggapnya sakit, atau lebih buruk, membuat rahasia itu bocor ke telinga yang salah. Tetapi ia juga tidak bisa terus berpura-pura tidak tahu apa-apa, sementara Wulan disandera dan kotak bukti sudah berpindah dari sumur ke tangan Patih.
+Arka sudah menyiapkan kalimat ini berhari-hari. Ia tidak bisa mengatakan yang sebenarnya, bahwa ia mati diracun dan hidup kembali. Kebenaran sebesar itu bisa membuat gurunya menganggapnya sakit, atau lebih buruk, membuat rahasia itu bocor ke telinga yang salah. Tetapi ia juga tidak bisa terus berpura-pura tidak tahu apa-apa, sementara Wulan disandera dan kotak bukti sudah berpindah dari sumur ke tangan Patih.
 
 "Guru," katanya perlahan, "aku bermimpi. Bukan mimpi biasa. Mimpi yang sangat nyata, berulang, dengan akhir yang sama."
 
@@ -42,7 +42,7 @@ Empu memejamkan mata lama sekali. Ketika ia bicara, setiap kata seperti diangkat
 
 Arka menarik napas panjang. Di kehidupan pertama, ia mati tanpa mengetahui semua ini. Kemarahannya dulu hanya mengenal satu wajah pengkhianat. Sekarang wajah itu pecah menjadi gambaran yang lebih menyakitkan: seorang ayah yang diperas dengan nyawa anaknya.
 
-"Kalau begitu mulai malam ini, Guru tetap tampak menurut kepadanya," kata Arka. "Sampaikan laporan yang ia minta — laporan yang kita susun bersama. Jadilah mata kami di dalam lingkaran Jayengrana, dan jadilah matanya yang kita beri lihat hanya apa yang perlu ia lihat. Dengan begitu Wulan tetap aman, dan kita bisa menyiapkan pembebasannya."
+"Kalau begitu mulai malam ini, Guru tetap tampak menurut kepadanya," kata Arka. "Sampaikan laporan yang ia minta, laporan yang kita susun bersama. Jadilah mata kami di dalam lingkaran Jayengrana, dan jadilah matanya yang kita beri lihat hanya apa yang perlu ia lihat. Dengan begitu Wulan tetap aman, dan kita bisa menyiapkan pembebasannya."
 
 Empu menatapnya tidak percaya. "Kau memercayaiku? Setelah mimpimu itu?"
 

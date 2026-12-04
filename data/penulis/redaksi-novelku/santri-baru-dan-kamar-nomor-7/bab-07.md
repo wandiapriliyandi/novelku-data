@@ -1,4 +1,4 @@
-# Bab 7 — Buku Induk Tahun 2000
+# Bab 7: Buku Induk Tahun 2000
 
 Semua bermula dari buku tulis kecil milik Ilham.
 
@@ -42,7 +42,7 @@ Ilham buru-buru mencatat temuan itu di buku tulisnya, lengkap dengan tanggal dan
 
 "Apa yang kalian lakukan?"
 
-Empat kepala menoleh serentak. Ustaz Hamzah berdiri di pintu ruang tata usaha, sorban tersampir di bahu, wajahnya tidak marah — dan justru itu yang lebih menakutkan.
+Empat kepala menoleh serentak. Ustaz Hamzah berdiri di pintu ruang tata usaha, sorban tersampir di bahu, wajahnya tidak marah, dan justru itu yang lebih menakutkan.
 
 Rizki berdiri paling dulu. "Kami... mencari data alumni, Ustaz."
 
@@ -54,6 +54,6 @@ Ustaz Hamzah melangkah mendekat, melihat buku induk yang terbuka, lalu melihat h
 
 Buku induk ditutup. Mereka keluar dengan kepala tertunduk.
 
-Namun sebelum buku itu dimasukkan kembali ke lemari, Fajar sempat melihat sesuatu yang membuat langkahnya terhenti — sesuatu yang bahkan belum sempat dilihat Ilham.
+Namun sebelum buku itu dimasukkan kembali ke lemari, Fajar sempat melihat sesuatu yang membuat langkahnya terhenti, sesuatu yang bahkan belum sempat dilihat Ilham.
 
 Halaman terakhir buku induk tahun 2000, halaman yang seharusnya mencatat penutup tahun itu, telah robek. Sobekannya tidak rapi, seperti ditarik tergesa-gesa, dan sisa kertasnya masih bergerigi di jilidan buku.

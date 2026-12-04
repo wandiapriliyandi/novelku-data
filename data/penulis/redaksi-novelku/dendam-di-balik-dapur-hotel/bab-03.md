@@ -1,4 +1,4 @@
-# Bab 3 — Rasa yang Tidak Asing
+# Bab 3: Rasa yang Tidak Asing
 
 Pertanyaan Hendra kemarin sore hanya dijawab Bara dengan senyum sopan dan kalimat aman, "Mungkin di acara kuliner, Chef," lalu ia pergi sebelum percakapan itu berjalan lebih jauh.
 

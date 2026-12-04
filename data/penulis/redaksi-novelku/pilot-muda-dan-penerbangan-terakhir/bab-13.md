@@ -1,4 +1,4 @@
-# Bab 13 — Lelaki dari Lembah
+# Bab 13: Lelaki dari Lembah
 
 Kafe kecil di seberang terminal Nabire itu hampir kosong pada siang yang terik. Kipas langit-langit berputar malas, dan dari jendela, Raka bisa melihat ekor Cessna 208B Grand Caravan PK-SRA yang akan ia terbangkan lusa. Ia sudah menunggu dua puluh menit ketika lelaki itu masuk.
 

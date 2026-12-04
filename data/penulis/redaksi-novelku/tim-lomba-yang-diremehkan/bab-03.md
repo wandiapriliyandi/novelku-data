@@ -1,4 +1,4 @@
-# Bab 3 — Air yang Tidak Menetes
+# Bab 3: Air yang Tidak Menetes
 
 Aula SMA Tanjung Bunga penuh sesak pada hari seleksi internal. Kursi plastik berderet sampai ke pintu, spanduk lomba karya ilmiah terbentang di panggung, dan di meja juri duduk Pak Hendra Wijaya, wakil kepala sekolah bidang kesiswaan, bersama dua guru lain. Tim resmi tampil lebih dulu dengan alat penyaring air sumur bertenaga listrik. Presentasi mereka mulus, slide mereka rapi, tepuk tangan terdengar panjang.
 
@@ -20,7 +20,7 @@ Tidak ada yang menetes.
 
 Sepuluh menit. Embun di kaca menebal, tetapi tidak mengalir ke mana-mana. Botol penampung tetap kering. Bisik-bisik di aula berubah menjadi tawa terbuka. Seseorang di belakang berseru, "Airnya malu keluar!" dan tawa itu meledak ke seluruh ruangan.
 
-Raka memeriksa sambungan pipa dengan tangan gemetar. Dimas mengecek sensor suhunya, bergumam bahwa panasnya kurang. Putri mencatat dengan wajah pucat: uji seleksi — nol tetes. Nol.
+Raka memeriksa sambungan pipa dengan tangan gemetar. Dimas mengecek sensor suhunya, bergumam bahwa panasnya kurang. Putri mencatat dengan wajah pucat: uji seleksi, nol tetes. Nol.
 
 "Baik," kata Pak Hendra akhirnya, berdiri dari meja juri dengan wajah keras. "Saya kira cukup. Sekolah ini sekolah pinggiran, reputasi kita tidak banyak. Mengirim tim yang alatnya bahkan tidak bekerja hanya akan membuat kita bahan tertawaan sekota Makassar. Tim kedua saya bubarkan sore ini juga, supaya tidak ada waktu dan biaya yang terbuang."
 

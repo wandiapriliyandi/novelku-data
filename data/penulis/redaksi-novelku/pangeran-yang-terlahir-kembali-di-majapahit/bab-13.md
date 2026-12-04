@@ -1,4 +1,4 @@
-# Bab 13 — Sumpah di Candi Bayu
+# Bab 13: Sumpah di Candi Bayu
 
 Tahun berganti, dan Arka memasuki tahun kedua kehidupan keduanya dengan satu kesadaran yang pahit: ingatannya tidak lagi cukup.
 

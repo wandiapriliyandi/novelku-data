@@ -1,10 +1,10 @@
-# Bab 1 — Telepon dari Kampung
+# Bab 1: Telepon dari Kampung
 
 Telepon Nadia berdering pukul dua dini hari, dan sebelum ia menjawab pun ia sudah tahu: kabar dari kampung tidak pernah datang tengah malam kecuali kabar buruk.
 
 "Uni Nadia, ini Sari." Suara sepupunya bergetar di seberang sana. "Nenek jatuh di surau sore tadi. Sekarang di rumah sakit di Bukittinggi. Dokter bilang… keluarga sebaiknya pulang."
 
-Nadia duduk tegak di tepi ranjang. Di luar jendela apartemennya di Jakarta, kota masih menyala, tetapi pikirannya sudah melayang ke sebuah rumah gadang tua di lereng Agam — rumah dengan gonjong menjulang yang dulu menjadi seluruh dunianya setiap liburan sekolah.
+Nadia duduk tegak di tepi ranjang. Di luar jendela apartemennya di Jakarta, kota masih menyala, tetapi pikirannya sudah melayang ke sebuah rumah gadang tua di lereng Agam, rumah dengan gonjong menjulang yang dulu menjadi seluruh dunianya setiap liburan sekolah.
 
 "Kondisi Nenek bagaimana sekarang?"
 
@@ -18,7 +18,7 @@ Di perjalanan, Sari bercerita dengan suara rendah. Sebulan terakhir kampung mema
 
 Nadia memandang keluar jendela. Sawah berundak-undak hijau seperti permadani, surau kecil di tepi jalan, anak-anak berseragam berjalan beriringan. Semua yang dulu terasa biasa kini terasa seperti sesuatu yang bisa hilang. Ia teringat kata Nenek bertahun-tahun lalu, ketika ia kecil dan bertanya mengapa rumah mereka besar sekali tetapi penghuninya sedikit. "Rumah gadang bukan diukur dari penghuninya, Nak," kata Nenek waktu itu. "Ia diukur dari berapa generasi yang masih mau pulang kepadanya."
 
-Mobil berbelok memasuki jalan nagari. Dari kejauhan, gonjong rumah gadang keluarga mereka tampak seperti dulu — gagah menantang langit. Tetapi semakin dekat, Nadia merasakan sesuatu yang ganjil. Di halaman depan, di antara pohon rambutan dan bunga kertas yang dulu dirawat Nenek dengan tangannya sendiri, ada benda-benda asing.
+Mobil berbelok memasuki jalan nagari. Dari kejauhan, gonjong rumah gadang keluarga mereka tampak seperti dulu, gagah menantang langit. Tetapi semakin dekat, Nadia merasakan sesuatu yang ganjil. Di halaman depan, di antara pohon rambutan dan bunga kertas yang dulu dirawat Nenek dengan tangannya sendiri, ada benda-benda asing.
 
 Patok-patok kayu dicat merah. Tali ukur terentang dari pagar sampai ke tangga rumah. Di dekat sawah pusaka, dua orang laki-laki berbaju lapangan sedang membentangkan peta besar di atas kap mobil, dan salah seorang di antaranya menancapkan papan kecil bertuliskan angka-angka yang tidak Nadia mengerti.
 
@@ -26,7 +26,7 @@ Patok-patok kayu dicat merah. Tali ukur terentang dari pagar sampai ke tangga ru
 
 Sari menghentikan mobil. Wajahnya berubah pucat, seolah baru pertama kali ia berani mengatakannya keras-keras. "Orang pengembang, Uni. Sudah tiga kali datang bulan ini. Kata orang kampung… tanah kita mau dibeli untuk hotel."
 
-Nadia turun dari mobil dengan langkah yang tiba-tiba berat. Ia menatap rumah gadang itu — rumah tempat Nenek membesarkan empat anak, rumah yang menurut adat tidak akan pernah bisa dijual oleh siapa pun.
+Nadia turun dari mobil dengan langkah yang tiba-tiba berat. Ia menatap rumah gadang itu, rumah tempat Nenek membesarkan empat anak, rumah yang menurut adat tidak akan pernah bisa dijual oleh siapa pun.
 
 "Siapa yang mengizinkan mereka mengukur halaman rumah Nenek?" tanyanya pelan.
 

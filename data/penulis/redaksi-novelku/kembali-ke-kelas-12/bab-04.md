@@ -1,4 +1,4 @@
-# Bab 4 — Kunci Loker Terakhir
+# Bab 4: Kunci Loker Terakhir
 
 "Aku percaya Danu tidak mengambilnya," kata Bimo akhirnya, berdiri dari bangkunya.
 
@@ -20,7 +20,7 @@ Danu duduk kembali, tetapi wajahnya masih tegang. Saat jam istirahat, ia mengham
 
 "Kamu yakin sekali."
 
-"Karena aku kenal kamu sejak SMP," jawab Bimo. Itu alasan yang aman. Alasan sebenarnya — bahwa ia sudah pernah melihat hidup Danu hancur karena tuduhan ini — tidak mungkin ia ucapkan.
+"Karena aku kenal kamu sejak SMP," jawab Bimo. Itu alasan yang aman. Alasan sebenarnya, bahwa ia sudah pernah melihat hidup Danu hancur karena tuduhan ini, tidak mungkin ia ucapkan.
 
 Siang itu Bimo tidak bisa berkonsentrasi pada pelajaran. Ia memikirkan detail-detail yang dulu luput dari perhatiannya. Dulu ia terlalu sibuk takut dan menghindar, sehingga tidak pernah benar-benar melihat kasus ini. Sekarang ia memaksa dirinya mengamati.
 
@@ -36,10 +36,10 @@ Ia menahan napas dan mengaduk sampah itu dengan penggaris. Bau kertas dan sisa m
 
 Bimo menariknya hati-hati dan membuka lipatannya di atas meja guru.
 
-Itu bukan struk fotokopi. Itu struk pembayaran dari sebuah tempat pembayaran utang — kop surat koperasi simpan pinjam, nominal besar, tanggal kemarin. Di kolom nama tertulis jelas nama belakang yang sangat ia kenal, dengan nama depan kakak laki-laki Fajar.
+Itu bukan struk fotokopi. Itu struk pembayaran dari sebuah tempat pembayaran utang, kop surat koperasi simpan pinjam, nominal besar, tanggal kemarin. Di kolom nama tertulis jelas nama belakang yang sangat ia kenal, dengan nama depan kakak laki-laki Fajar.
 
 Jantung Bimo berdegup. Ia belum punya bukti lengkap. Struk ini tidak membuktikan Fajar mengambil uang kas. Tetapi tanggalnya kemarin, jumlahnya mencurigakan, dan Fajar membuangnya pagi ini, tepat sesudah mengumumkan uang hilang.
 
 Ia melipat kembali struk itu dan menyimpannya di antara halaman buku catatan berkodenya. Tangannya gemetar bukan karena takut, melainkan karena untuk pertama kalinya, kasus yang dulu hanya ia saksikan dari jauh mulai menunjukkan celah.
 
-Di tempat sampah dekat loker, Bimo menemukan struk pembayaran utang bertanggal kemarin — atas nama kakak Fajar.
+Di tempat sampah dekat loker, Bimo menemukan struk pembayaran utang bertanggal kemarin, atas nama kakak Fajar.

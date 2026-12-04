@@ -1,4 +1,4 @@
-# Bab 2 — Gang Melati dan Rumah Nomor Tiga Belas
+# Bab 2: Gang Melati dan Rumah Nomor Tiga Belas
 
 Keesokan paginya, sebelum bel masuk berbunyi, kelompok itu resmi dibentuk di kelas 8B. Bu Laras menulis nama-nama kelompok di papan tulis untuk tugas video dokumenter "Lingkungan Tempat Tinggalku", dan kelompok Raka tercatat paling akhir: Raka sebagai ketua, Dimas kamerawan, Nadia penulis naskah, dan Sinta peneliti lapangan.
 

@@ -1,4 +1,4 @@
-# Bab 24 — Pertengkaran di Rumah Besar
+# Bab 24: Pertengkaran di Rumah Besar
 
 Telepon Hendra berdering sebelum mobil Ratna memasuki garasi. Di ujung sana, suara Bram terdengar santai, tetapi setiap katanya seperti disusun untuk menusuk.
 
@@ -8,7 +8,7 @@ Hendra berdiri di ruang keluarga ketika Ratna masuk. Wajahnya gelap. "Kamu ke ru
 
 Ratna meletakkan tasnya perlahan. Ia sudah menduga hari ini akan datang, dan anehnya ia tidak merasa takut seperti biasanya. "Iya. Aku ke warung Bu Lastri."
 
-"Kamu sadar apa yang kamu lakukan? Kita sedang berhadapan secara hukum dengan keluarga itu! Kamu duduk makan di sana, berpegangan tangan — Bram punya rekamannya!"
+"Kamu sadar apa yang kamu lakukan? Kita sedang berhadapan secara hukum dengan keluarga itu! Kamu duduk makan di sana, berpegangan tangan, Bram punya rekamannya!"
 
 "Aku tidak melakukan kejahatan, Hendra. Aku menemui perempuan yang membesarkan anak kandungku."
 
@@ -24,13 +24,13 @@ Hendra tertegun. "Apa maksudmu?"
 
 "Diam, Ratna."
 
-"Tidak. Kali ini aku tidak diam." Air mata Ratna mengalir, tetapi ia tidak mundur selangkah pun. "Tujuh belas tahun aku diam. Aku diam waktu kamu memutuskan segalanya sendiri. Aku diam waktu kamu mengirim somasi ke rumah orang yang tidak bersalah. Tapi aku tidak akan diam waktu kamu memperlakukan dua anak — dua-duanya anak kita — seperti barang yang bisa ditukar di toko!"
+"Tidak. Kali ini aku tidak diam." Air mata Ratna mengalir, tetapi ia tidak mundur selangkah pun. "Tujuh belas tahun aku diam. Aku diam waktu kamu memutuskan segalanya sendiri. Aku diam waktu kamu mengirim somasi ke rumah orang yang tidak bersalah. Tapi aku tidak akan diam waktu kamu memperlakukan dua anak, dua-duanya anak kita, seperti barang yang bisa ditukar di toko!"
 
 Suara Ratna menggema di rumah besar yang selama ini selalu terlalu sunyi. Pembantu di dapur membeku. Di lantai atas, pintu kamar Bimo yang baru pulang dari rumah sakit terbuka sedikit, dan Bimo mendengarkan semuanya dengan wajah pucat.
 
-Hendra berjalan mondar-mandir. "Kamu tidak mengerti beban memimpin perusahaan. Adinegoro Propertindo dibangun ayahku dengan—"
+Hendra berjalan mondar-mandir. "Kamu tidak mengerti beban memimpin perusahaan. Adinegoro Propertindo dibangun ayahku dengan…"
 
-"Perusahaan lagi!" potong Ratna. "Bimo terbaring dengan selang di lengannya, dan kamu bicara perusahaan. Galih bersedia memberikan ginjalnya untuk menyelamatkan Bimo — anak yang bahkan baru dikenalnya — sementara ayahnya sendiri masih sibuk menghitung gengsi. Kamu tidak malu pada anak tujuh belas tahun itu, Hendra? Aku malu."
+"Perusahaan lagi!" potong Ratna. "Bimo terbaring dengan selang di lengannya, dan kamu bicara perusahaan. Galih bersedia memberikan ginjalnya untuk menyelamatkan Bimo, anak yang bahkan baru dikenalnya, sementara ayahnya sendiri masih sibuk menghitung gengsi. Kamu tidak malu pada anak tujuh belas tahun itu, Hendra? Aku malu."
 
 Kata-kata itu menghantam Hendra lebih keras daripada bantahan mana pun. Namun rasa malu pada laki-laki seperti Hendra sering berubah menjadi amarah, karena amarah lebih mudah daripada pengakuan.
 
@@ -40,10 +40,10 @@ Kata-kata itu menghantam Hendra lebih keras daripada bantahan mana pun. Namun ra
 
 Keheningan yang mengikuti kalimat itu terasa seperti bunyi sesuatu yang retak.
 
-Hendra menatap istrinya lama sekali, seolah baru pertama kali melihatnya. Kemudian ia mengambil telepon, menghubungi seseorang — pengacaranya — dengan suara yang dibuat setenang mungkin, padahal tangannya bergetar.
+Hendra menatap istrinya lama sekali, seolah baru pertama kali melihatnya. Kemudian ia mengambil telepon, menghubungi seseorang, pengacaranya, dengan suara yang dibuat setenang mungkin, padahal tangannya bergetar.
 
 "Siapkan perubahan dokumen keluarga," katanya, cukup keras agar Ratna mendengar setiap kata. "Dan dengarkan baik-baik, Ratna. Kalau kamu terus membangkang dan mempermalukan keluarga ini, aku tidak punya pilihan lain."
 
 Ia berhenti sejenak, lalu mengucapkan ancaman yang membuat Ratna memucat dan Bimo di lantai atas menggenggam pegangan tangga erat-erat.
 
-"Aku akan mencabut nama Bimo dari daftar waris — dan dari kartu keluarga — untuk selamanya."
+"Aku akan mencabut nama Bimo dari daftar waris, dan dari kartu keluarga, untuk selamanya."

@@ -1,4 +1,4 @@
-# Bab 44 — Sayap Baru Saireri
+# Bab 44: Sayap Baru Saireri
 
 Syarat dari Sinta ternyata sederhana, dan sangat Sinta.
 
@@ -42,10 +42,10 @@ Malamnya, ketika hanggar mulai sepi, Sinta menghampiri Raka yang sedang menutup 
 
 "Terima kasih, Teknisi Kepala Kehidupan Saya," goda Raka.
 
-Sinta tidak membalas godaan itu. Ia justru mengeluarkan sebuah buku bersampul biru tua dari tasnya — logbook baru, masih kaku, belum ada lipatan. Ia menyerahkannya dengan dua tangan.
+Sinta tidak membalas godaan itu. Ia justru mengeluarkan sebuah buku bersampul biru tua dari tasnya, logbook baru, masih kaku, belum ada lipatan. Ia menyerahkannya dengan dua tangan.
 
 "Ini bukan logbook pesawat. Ini logbook saya sendiri. Baru. Punya saya pribadi."
 
 Raka membuka sampulnya perlahan. Halaman pertama tidak kosong.
 
-Sudah ada tulisan tangan Sinta di sana, rapi dan tegas, memenuhi baris-baris awal — dan Raka membacanya dengan jantung berdetak lebih cepat dari bunyi mesin saat dinyalakan.
+Sudah ada tulisan tangan Sinta di sana, rapi dan tegas, memenuhi baris-baris awal, dan Raka membacanya dengan jantung berdetak lebih cepat dari bunyi mesin saat dinyalakan.

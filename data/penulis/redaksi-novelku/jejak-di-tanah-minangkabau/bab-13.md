@@ -1,4 +1,4 @@
-# Bab 13 — Abu yang Menunggu
+# Bab 13: Abu yang Menunggu
 
 Pagi pertama dari hitungan empat belas hari itu dimulai dengan pertengkaran di beranda Rumah Gadang Rosmaini.
 

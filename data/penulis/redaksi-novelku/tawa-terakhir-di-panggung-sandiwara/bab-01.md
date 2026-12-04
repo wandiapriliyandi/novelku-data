@@ -1,6 +1,6 @@
-# Bab 1 — Panggung Roboh di Pasar Malam
+# Bab 1: Panggung Roboh di Pasar Malam
 
-Panggung itu roboh tepat ketika Jaka Pramudya mengangkat keris kayu dan berseru, “Demi keadilan, aku tidak akan mundur!” Tiang kanan berderit, papan di bawah kakinya miring, lalu seluruh panggung di pasar malam Desa Karanganyar ambruk perlahan seperti kue yang kebanyakan air. Penonton menjerit, anak-anak tertawa, dan Jaka — entah bagaimana — masih berdiri di atas papan yang melorot, satu tangan menahan tiang bambu, satu tangan lagi tetap memegang keris ke udara.
+Panggung itu roboh tepat ketika Jaka Pramudya mengangkat keris kayu dan berseru, “Demi keadilan, aku tidak akan mundur!” Tiang kanan berderit, papan di bawah kakinya miring, lalu seluruh panggung di pasar malam Desa Karanganyar ambruk perlahan seperti kue yang kebanyakan air. Penonton menjerit, anak-anak tertawa, dan Jaka, entah bagaimana, masih berdiri di atas papan yang melorot, satu tangan menahan tiang bambu, satu tangan lagi tetap memegang keris ke udara.
 
 “Tenang, para penonton!” seru Jaka sambil menahan tiang yang makin condong. “Ini adegan baru. Judulnya: pahlawan menahan langit!”
 

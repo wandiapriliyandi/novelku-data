@@ -1,4 +1,4 @@
-# Bab 4 — Wali Kelas yang Berubah Wajah
+# Bab 4: Wali Kelas yang Berubah Wajah
 
 Hari Senin, Bu Laras meminta setiap kelompok menunjukkan draf awal video mereka di kelas. Kelompok Raka memutar rekaman berdurasi tiga menit: gambar gang di siang hari, wawancara singkat dengan ayah Dimas di warung, dan foto-foto rumah nomor tiga belas yang mereka ambil dari luar pagar.
 

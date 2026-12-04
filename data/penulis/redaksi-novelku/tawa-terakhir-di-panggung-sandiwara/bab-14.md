@@ -1,4 +1,4 @@
-# Bab 14 — Wiryo Terbaring
+# Bab 14: Wiryo Terbaring
 
 Pagi itu balai desa Sendangrejo lebih ramai daripada biasanya, tetapi di rumah singgah rombongan Sinar Panggung suasananya muram. Pak Wiryo terbaring di atas dipan bambu, lutut kirinya dibalut kain hangat yang baru saja diganti Bu Lastri. Semalam, sepulang dari menyepakati aturan adu lakon, lutut itu kambuh parah. Setiap kali digerakkan sedikit saja, wajah Pak Wiryo meringis menahan nyeri.
 
@@ -30,13 +30,13 @@ Jaka menarik napas panjang. Ia teringat pesan Pak Wiryo: sutradara adalah yang p
 
 Siang itu juga Jaka mengatur ulang cara berlatih. Pak Gepeng ia minta menunjukkan cara masuk panggung yang paling berwibawa menurut pengalamannya, lalu mereka sepakati bersama kecepatannya. Bejo diberi satu tempat khusus untuk improvisasi, tidak lebih. Minul berlatih dialognya berpasangan dengan Jaka, diulang sampai lancar sambil diselingi tawa.
 
-Menjelang sore, latihan berjalan jauh lebih tertib. Dari dipannya, Pak Wiryo mendengarkan suara tawa pemain dari kejauhan. Bu Lastri duduk di sampingnya, menjahit kostum baru untuk Minul — kain lurik yang ia potong dari persediaan terbaiknya. Tangannya tidak berhenti, meski sesekali ia melirik suaminya dengan cemas.
+Menjelang sore, latihan berjalan jauh lebih tertib. Dari dipannya, Pak Wiryo mendengarkan suara tawa pemain dari kejauhan. Bu Lastri duduk di sampingnya, menjahit kostum baru untuk Minul, kain lurik yang ia potong dari persediaan terbaiknya. Tangannya tidak berhenti, meski sesekali ia melirik suaminya dengan cemas.
 
 "Kamu tidak usah ikut begadang menjahit, Lastri," kata Pak Wiryo.
 
 "Kalau kostumnya belum jadi, siapa yang begadang? Petromaknya?" jawab Bu Lastri tanpa mengangkat kepala, dan Pak Wiryo tersenyum tipis untuk pertama kalinya hari itu.
 
-Sore harinya, kabar dari kubu seberang datang lewat Minul, yang baru pulang dari membeli minyak tanah di warung. Bintang Timur, katanya, berlatih tertutup di pendopo rumah Pak Lurah, dan dari luar saja sudah terdengar tepuk tangan para pemainnya sendiri. "Rapi sekali, Kak. Seperti prajurit mau upacara," lapor Minul. Beberapa pemain Sinar Panggung saling pandang dengan wajah ciut. Jaka buru-buru berdiri. "Rapi itu bagus," katanya lantang, "tapi penonton pasar malam tidak datang mencari barisan upacara. Mereka datang mencari tawa. Dan tawa adalah keahlian kita sejak dulu." Kata-kata itu ia ucapkan untuk rombongannya — dan diam-diam juga untuk dirinya sendiri.
+Sore harinya, kabar dari kubu seberang datang lewat Minul, yang baru pulang dari membeli minyak tanah di warung. Bintang Timur, katanya, berlatih tertutup di pendopo rumah Pak Lurah, dan dari luar saja sudah terdengar tepuk tangan para pemainnya sendiri. "Rapi sekali, Kak. Seperti prajurit mau upacara," lapor Minul. Beberapa pemain Sinar Panggung saling pandang dengan wajah ciut. Jaka buru-buru berdiri. "Rapi itu bagus," katanya lantang, "tapi penonton pasar malam tidak datang mencari barisan upacara. Mereka datang mencari tawa. Dan tawa adalah keahlian kita sejak dulu." Kata-kata itu ia ucapkan untuk rombongannya, dan diam-diam juga untuk dirinya sendiri.
 
 Malamnya, Jaka datang melaporkan hasil latihan. Ia bercerita jujur: masih ada adegan yang kaku, masih ada dialog yang tertukar. Pak Wiryo mendengarkan dengan mata terpejam.
 

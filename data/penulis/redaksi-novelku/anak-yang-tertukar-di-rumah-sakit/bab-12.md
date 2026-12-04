@@ -1,4 +1,4 @@
-# Bab 12 — Bimo Menolak Menjadi Harga
+# Bab 12: Bimo Menolak Menjadi Harga
 
 Suster jaga baru menyadari kursi roda Bimo kosong ketika tirai ruang rawatnya tersingkap angin. Selang infus tergantung rapi di tiang, sandal rumah sakit tergeletak di bawah ranjang, dan di atas bantal ada secarik kertas bertuliskan satu kalimat: *Jangan cari aku dulu. Aku cuma mau jadi anak biasa sebentar.*
 
@@ -22,7 +22,7 @@ Galih tidak langsung membantah. Ia tahu nada ketus itu bukan untuknya. Kemarin, 
 
 "Semuanya. Aku ini seperti kesalahan kirim yang mau dikembalikan ke alamat asal." Bimo tertawa kecil, tetapi tawanya pecah di tengah. "Padahal aku tidak pernah minta lahir di rumah itu. Aku juga tidak pernah minta sakit."
 
-Angin sore menggoyang daun ketapang. Dari kejauhan terdengar pengumuman rumah sakit memanggil nama pasien poli anak. Galih menatap gelang pasien di pergelangan Bimo, lalu teringat gelang bayi dalam cerita ibunya — benda kecil yang tujuh belas tahun lalu menentukan hidup dua anak tanpa bertanya pada siapa pun.
+Angin sore menggoyang daun ketapang. Dari kejauhan terdengar pengumuman rumah sakit memanggil nama pasien poli anak. Galih menatap gelang pasien di pergelangan Bimo, lalu teringat gelang bayi dalam cerita ibunya, benda kecil yang tujuh belas tahun lalu menentukan hidup dua anak tanpa bertanya pada siapa pun.
 
 "Cuci darahnya jangan ditunda," kata Galih. "Kamu boleh marah. Kamu boleh menolak semua syarat itu. Tapi jangan hukum tubuhmu sendiri."
 

@@ -1,4 +1,4 @@
-# Bab 19 — Rakyat di Luar Tembok
+# Bab 19: Rakyat di Luar Tembok
 
 Arka keluar istana tanpa iring-iringan. Ia memakai baju lurik sederhana milik Lintang, mengikat rambutnya seperti pemuda desa, dan membawa keranjang kosong di punggung. Hanya Lintang yang menemaninya, juga berpakaian biasa, dengan pedang disembunyikan di bawah kain panjang.
 
@@ -20,28 +20,28 @@ Perempuan itu menggeleng lemah. "Bukan tidak mau menjual, Nak. Beras kami memang
 
 Arka dan Lintang berpandangan. Cerita yang sama mereka dengar di rumah kedua, lalu ketiga. Harga murah yang tidak bisa ditolak. Surat dari kadipaten. Gerobak-gerobak yang datang menjelang malam dan pergi sebelum fajar.
 
-Di balai desa, Arka mengeluarkan bekal cadangan latihan panen yang ia bawa diam-diam dari padepokan — beberapa karung beras yang sebenarnya jatah latihan para murid. Ia membagikannya kepada keluarga-keluarga yang paling kekurangan, dibantu Lintang yang sigap mengangkat karung.
+Di balai desa, Arka mengeluarkan bekal cadangan latihan panen yang ia bawa diam-diam dari padepokan, beberapa karung beras yang sebenarnya jatah latihan para murid. Ia membagikannya kepada keluarga-keluarga yang paling kekurangan, dibantu Lintang yang sigap mengangkat karung.
 
 "Ini tidak banyak," kata Arka kepada warga yang berkumpul. "Tapi dengarlah. Istana akan membuka gudang beras untuk rakyat. Harganya akan diatur supaya terjangkau. Bila ada yang memaksa membeli panen kalian dengan harga tidak wajar, catat namanya, dan sampaikan ke penjaga gerbang istana. Sampaikan bahwa… seorang kawan di istana yang menyuruh kalian."
 
-Ia tidak menyebut namanya. Belum saatnya. Tetapi janji itu harus ia ucapkan, sebab ia tahu janji seorang pangeran — sekalipun disampaikan tanpa nama — adalah utang yang akan ditagih takdir.
+Ia tidak menyebut namanya. Belum saatnya. Tetapi janji itu harus ia ucapkan, sebab ia tahu janji seorang pangeran, sekalipun disampaikan tanpa nama, adalah utang yang akan ditagih takdir.
 
 Warga mengucapkan terima kasih berulang-ulang. Seorang lelaki tua, yang sejak tadi diam memperhatikan, maju perlahan. Keriput wajahnya dalam, tetapi matanya tajam. Ia menatap Arka lama, lalu berlutut begitu saja di tanah.
 
 "Ampun, Den Pangeran," katanya dengan suara bergetar.
 
-Arka terkejut. "Mbah salah orang. Saya hanya—"
+Arka terkejut. "Mbah salah orang. Saya hanya…"
 
 "Saya pernah mengantar kayu ke istana bertahun-tahun, Den. Saya kenal wajah putra mahkota, meski berpakaian lurik." Lelaki tua itu, kepala desa, menunduk dalam-dalam. "Ampunkan rakyat kecil ini yang lancang. Tapi ada yang harus Den dengar sebelum pulang."
 
 Arka membantunya berdiri. "Katakan, Mbah. Saya datang memang untuk mendengar."
 
-Kepala desa menelan ludah. "Den datang terlambat satu musim. Utusan Wengker sudah lebih dulu datang ke desa kami — dan desa-desa tetangga. Mereka membeli seluruh panen kami dengan harga murah paksa, memakai surat kadipaten. Yang menolak, sumurnya ditimbuni batu pada malam hari. Yang melawan, anaknya diambil untuk kerja paksa di gudang jauh."
+Kepala desa menelan ludah. "Den datang terlambat satu musim. Utusan Wengker sudah lebih dulu datang ke desa kami, dan desa-desa tetangga. Mereka membeli seluruh panen kami dengan harga murah paksa, memakai surat kadipaten. Yang menolak, sumurnya ditimbuni batu pada malam hari. Yang melawan, anaknya diambil untuk kerja paksa di gudang jauh."
 
 "Gudang jauh…" Arka menggenggam keranjang kosongnya erat-erat. "Gudang di dekat sungai, di perbatasan?"
 
 Mata kepala desa membesar. "Den sudah tahu?"
 
-Arka tidak menjawab. Ia memandang lumbung desa yang kosong, lesung yang masih berbunyi pelan, dan mangkuk anak kecil yang lebih banyak airnya daripada nasinya. Di balik tembok istana, para adipati berbicara tentang kehormatan dan takhta. Di luar tembok, orang-orang kelaparan dalam diam — dan kelaparan itu sedang disiapkan seseorang menjadi senjata.
+Arka tidak menjawab. Ia memandang lumbung desa yang kosong, lesung yang masih berbunyi pelan, dan mangkuk anak kecil yang lebih banyak airnya daripada nasinya. Di balik tembok istana, para adipati berbicara tentang kehormatan dan takhta. Di luar tembok, orang-orang kelaparan dalam diam, dan kelaparan itu sedang disiapkan seseorang menjadi senjata.
 
 Dalam perjalanan pulang, Arka berjalan lebih cepat daripada saat berangkat. Ia tahu sekarang: membuka gudang istana bukan lagi sekadar rencana. Itu perlombaan melawan waktu.

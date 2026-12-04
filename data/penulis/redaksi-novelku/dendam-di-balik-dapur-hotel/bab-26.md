@@ -1,4 +1,4 @@
-# Bab 26 — Rasa yang Mengembalikan Nama
+# Bab 26: Rasa yang Mengembalikan Nama
 
 Waktu memasak berakhir. Dua piring Iga Arunika kini terhidang di meja juri, tampak mirip sekilas, tetapi semua orang di ballroom tahu keduanya tidak sama.
 
@@ -36,7 +36,7 @@ Bisik-bisik meledak di seluruh ruangan. Nama Sekar Larasati, nama yang selama ti
 
 Nyai Ratna menoleh ke arah Hendra. Tatapannya tidak marah, hanya lelah dan kecewa. "Keluarga Wijanarko tidak pernah menciptakan hidangan ini, Hendra. Kami yang punya hotelnya. Sekar yang punya rasanya. Sejak kapan kita berani mengaku-aku karya orang yang sudah tiada?"
 
-Wajah Hendra menegang. "Nyai, mohon jangan terbawa suasana. Resep resmi sudah tercatat—"
+Wajah Hendra menegang. "Nyai, mohon jangan terbawa suasana. Resep resmi sudah tercatat…"
 
 "Resep bisa dicatat siapa saja," potong Nyai Ratna. "Rasa tidak bisa bohong."
 

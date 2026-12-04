@@ -1,4 +1,4 @@
-# Bab 9 — Halaman yang Hilang
+# Bab 9: Halaman yang Hilang
 
 Logbook itu tergeletak terbuka di meja hanggar, di bawah lampu neon yang berdengung pelan. Di luar, hujan gerimis mengetuk atap seng Nabire, tetapi di dalam, perhatian Raka Pradana hanya tertuju pada satu hal: jahitan benang di tengah logbook teknis Twin Otter PK-SRD yang renggang.
 

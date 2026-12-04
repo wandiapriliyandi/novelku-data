@@ -1,4 +1,4 @@
-# Bab 28 — Negosiasi di Menara
+# Bab 28: Negosiasi di Menara
 
 Rapat itu digelar di ruang menara pengatur lalu lintas udara Bandara Nabire, ruangan berdinding kaca yang menghadap langsung ke landasan. Dari tempat duduknya, Raka bisa melihat PK-SRA terparkir di apron, diam dan menunggu, seperti ikut mendengarkan perundingan tentang nasibnya sendiri.
 

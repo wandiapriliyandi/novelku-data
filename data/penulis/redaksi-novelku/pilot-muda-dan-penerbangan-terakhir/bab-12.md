@@ -1,4 +1,4 @@
-# Bab 12 — Penumpang Bernama Danu Pradana
+# Bab 12: Penumpang Bernama Danu Pradana
 
 Dua hari lagi penerbangan terakhir SRA 214 akan berangkat, dan suasana di kantor Saireri Air Nabire terasa seperti rumah yang sedang bersiap ditinggalkan selamanya. Sebagian perabot sudah dibungkus plastik. Papan jadwal lama diturunkan dari dinding. Rute Nabire ke Enarotali, rute perintis yang dibuka generasi ayah Raka, akan resmi ditutup setelah penerbangan yang ia komandani sendiri.
 

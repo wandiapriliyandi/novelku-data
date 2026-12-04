@@ -1,4 +1,4 @@
-# Bab 4 — Rumah Gadang yang Sunyi
+# Bab 4: Rumah Gadang yang Sunyi
 
 Sinta membuka pintu pagar pelan, seolah plang besar itu memalukan dan ia berharap Raka tak melihatnya lama.
 

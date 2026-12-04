@@ -1,10 +1,10 @@
-# Bab 12 — Dipanggil ke Ndalem
+# Bab 12: Dipanggil ke Ndalem
 
 Panggilan itu datang pada malam Jumat, seusai pembacaan tahlil.
 
 Seorang santri senior mengetuk pintu Kamar 6 dan berkata pendek, "Fajar Ramadhan. Dipanggil Kiai ke ndalem. Sekarang."
 
-Perut Fajar langsung mulas. Dipanggil ke ndalem — rumah pengasuh — bukan hal yang biasa dialami santri baru. Sepanjang jalan melewati halaman yang sepi, pikirannya dipenuhi kemungkinan terburuk: Kiai sudah tahu soal buku induk. Soal langgar tua. Soal gubuk di kebun belakang. Ia akan dimarahi, atau lebih buruk, dikeluarkan — seperti nama yang dicoret tinta merah itu.
+Perut Fajar langsung mulas. Dipanggil ke ndalem, rumah pengasuh, bukan hal yang biasa dialami santri baru. Sepanjang jalan melewati halaman yang sepi, pikirannya dipenuhi kemungkinan terburuk: Kiai sudah tahu soal buku induk. Soal langgar tua. Soal gubuk di kebun belakang. Ia akan dimarahi, atau lebih buruk, dikeluarkan, seperti nama yang dicoret tinta merah itu.
 
 Rizki sempat berbisik dari pintu kamar, "Jujur saja, Jar. Apa pun yang ditanya, jujur."
 
@@ -26,7 +26,7 @@ Di tengah cerita, Kiai Mahmud hanya bertanya dua kali. Pertama, ketika Fajar men
 
 "Bagus. Keberanian itu baik, tapi keberanian yang sopan tahu kapan harus melapor." Kiai Mahmud tersenyum sekilas mendengar kata-katanya sendiri dikutip balik oleh keadaan. "Lanjutkan ceritamu."
 
-Kiai Mahmud mendengarkan tanpa sekali pun memotong. Wajahnya berubah perlahan — bukan marah, melainkan seperti orang yang mendengar kabar lama yang selama ini hanya berani ia pikirkan sendirian.
+Kiai Mahmud mendengarkan tanpa sekali pun memotong. Wajahnya berubah perlahan, bukan marah, melainkan seperti orang yang mendengar kabar lama yang selama ini hanya berani ia pikirkan sendirian.
 
 Ketika Fajar selesai, ruangan itu hening lama. Terdengar suara jam dinding dan sayup-sayup santri mengaji dari masjid.
 
@@ -34,10 +34,10 @@ Ketika Fajar selesai, ruangan itu hening lama. Terdengar suara jam dinding dan s
 
 Kiai Mahmud menatap foto ayahnya di dinding. Matanya berkaca-kaca.
 
-"Malam sebelum wafat, ayahanda memanggil Kiai. Beliau sudah lemah, suaranya hampir tidak terdengar. Tapi satu kalimat itu Kiai ingat jelas sampai hari ini, dan kalimat itu yang membuat Kiai tidak pernah berani menuduh Syauqi — dan tidak pernah menyerahkan urusan mushaf kepada siapa pun."
+"Malam sebelum wafat, ayahanda memanggil Kiai. Beliau sudah lemah, suaranya hampir tidak terdengar. Tapi satu kalimat itu Kiai ingat jelas sampai hari ini, dan kalimat itu yang membuat Kiai tidak pernah berani menuduh Syauqi, dan tidak pernah menyerahkan urusan mushaf kepada siapa pun."
 
 Fajar menahan napas. Teh di gelasnya bergetar pelan.
 
 Kiai Mahmud menoleh kepadanya, dan mengucapkan kalimat yang membuat seluruh penelusuran mereka berminggu-minggu berubah menjadi sesuatu yang jauh lebih besar:
 
-"Ayahanda berpesan mushaf itu wakaf. Tapi buktinya ada di kamar itu — dan kuncinya hilang bersama Syauqi."
+"Ayahanda berpesan mushaf itu wakaf. Tapi buktinya ada di kamar itu, dan kuncinya hilang bersama Syauqi."

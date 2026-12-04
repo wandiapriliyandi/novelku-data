@@ -1,10 +1,10 @@
-# Bab 7 — Tujuh Menit di Aula
+# Bab 7: Tujuh Menit di Aula
 
 Aula SMA Tanjung Bunga penuh sesak. Seleksi ulang terbuka itu digelar di depan seluruh sekolah: barisan siswa memenuhi kursi plastik, guru-guru duduk di sisi panggung, dan di meja juri duduk Pak Malik, Pak Hendra, serta dua guru senior.
 
-Di atas panggung, dua alat berdiri berdampingan. Milik tim resmi — mengilap, dibeli dari dana sekolah. Di sebelahnya, SULING PESISIR dengan drum bekasnya yang dicat ulang seadanya.
+Di atas panggung, dua alat berdiri berdampingan. Milik tim resmi, mengilap, dibeli dari dana sekolah. Di sebelahnya, SULING PESISIR dengan drum bekasnya yang dicat ulang seadanya.
 
-Bila berdiri di belakang panggung dengan kertas presentasi di tangan. Tangannya dingin. Tujuh menit — hanya tujuh menit untuk membuktikan semuanya, dan ia yang harus bicara paling banyak.
+Bila berdiri di belakang panggung dengan kertas presentasi di tangan. Tangannya dingin. Tujuh menit, hanya tujuh menit untuk membuktikan semuanya, dan ia yang harus bicara paling banyak.
 
 "Kamu ingat lomba pidato dulu?" bisik Putri cemas.
 
@@ -18,7 +18,7 @@ Lalu nama tim kedua dipanggil.
 
 Menit pertama, suara Bila bergetar. Satu kalimat tersangkut di tenggorokannya, aula hening, dan keringat dingin mengalir di pelipisnya. Di barisan depan, seseorang terkekeh pelan.
 
-Namun Bila menarik napas, menatap botol penampung di samping alat, dan teringat Pak RT di kampung Raka yang mengecap air itu dua kali. Suaranya kembali — pelan, tetapi jelas.
+Namun Bila menarik napas, menatap botol penampung di samping alat, dan teringat Pak RT di kampung Raka yang mengecap air itu dua kali. Suaranya kembali, pelan, tetapi jelas.
 
 "Alat ini dibuat dari drum bekas, kaca bekas, dan pipa bekas pendingin ruangan. Tetapi masalah yang ingin kami selesaikan bukan barang bekas. Di kampung Tanjung Bunga, warga membeli air bersih dengan jeriken karena sumur mereka payau. Satu unit alat kami menghasilkan sekitar satu liter air tawar per hari dari air laut, hanya dengan panas matahari."
 
@@ -30,7 +30,7 @@ Menit ketujuh, Bila menutup dengan suara yang akhirnya mantap. "Kami memang tim 
 
 Aula meledak oleh tepuk tangan.
 
-Pengumuman dibacakan sepuluh menit kemudian. Nilai presentasi tim resmi lebih tinggi. Nilai kebaruan alat hampir imbang. Tetapi pada aspek dampak bagi masyarakat — aspek yang bobotnya paling besar — SULING PESISIR unggul jauh. Total akhir: tim kedua menang tipis, dua poin saja.
+Pengumuman dibacakan sepuluh menit kemudian. Nilai presentasi tim resmi lebih tinggi. Nilai kebaruan alat hampir imbang. Tetapi pada aspek dampak bagi masyarakat, aspek yang bobotnya paling besar, SULING PESISIR unggul jauh. Total akhir: tim kedua menang tipis, dua poin saja.
 
 Raka mengepalkan tangan ke udara. Putri memeluk bukunya, Dimas tertawa kikuk, dan Fajar duduk sebentar di tepi panggung sambil tersenyum lega, wajahnya agak pucat tetapi bahagia.
 
@@ -44,7 +44,7 @@ Sore harinya, surat resmi dari panitia tingkat kota tiba di sekolah dan diserahk
 
 Tetapi senyum di wajah Bu Ratna memudar saat ia membaca lembar kedua surat itu.
 
-"Anak-anak," katanya pelan, "sekolah mendukung penuh. Hanya saja… dana kegiatan sekolah semester ini sudah habis. Transport, bahan perbaikan alat, dan keperluan lomba di kota — semuanya tidak ter-cover."
+"Anak-anak," katanya pelan, "sekolah mendukung penuh. Hanya saja… dana kegiatan sekolah semester ini sudah habis. Transport, bahan perbaikan alat, dan keperluan lomba di kota, semuanya tidak ter-cover."
 
 Ia menatap kelima siswanya satu per satu.
 

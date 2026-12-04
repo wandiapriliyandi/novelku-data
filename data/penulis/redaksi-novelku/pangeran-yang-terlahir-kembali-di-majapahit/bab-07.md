@@ -1,4 +1,4 @@
-# Bab 7 — Sekar, Putri Tabib
+# Bab 7: Sekar, Putri Tabib
 
 Nama yang dicoret itu menghantui Arka sepanjang hari.
 
@@ -10,7 +10,7 @@ Di antara rak-rak itu, seorang gadis muda sedang menumbuk daun di lesung batu. U
 
 "Bhre Arkananta," katanya. "Ada yang bisa hamba bantu? Ibu sedang mengantar ramuan ke balairung."
 
-Gadis itu Sekar Arum, putri Nyai Rarasati, tabib istana. Di kehidupan pertama, Arka hampir tidak pernah berbicara dengannya. Ia hanya tahu Sekar ada, seperti ia tahu ada ratusan orang lain di istana: sebagai latar, bukan sebagai manusia yang perlu ia kenal. Sekarang gadis itu menatapnya dengan mata jernih yang tidak menunjukkan rasa takut berlebihan — hanya kewaspadaan yang sopan.
+Gadis itu Sekar Arum, putri Nyai Rarasati, tabib istana. Di kehidupan pertama, Arka hampir tidak pernah berbicara dengannya. Ia hanya tahu Sekar ada, seperti ia tahu ada ratusan orang lain di istana: sebagai latar, bukan sebagai manusia yang perlu ia kenal. Sekarang gadis itu menatapnya dengan mata jernih yang tidak menunjukkan rasa takut berlebihan, hanya kewaspadaan yang sopan.
 
 "Saya ingin belajar tentang tanaman obat," kata Arka. "Terutama... tanaman yang berbahaya. Seorang pemimpin harus tahu apa yang tidak boleh masuk ke dapurnya."
 
@@ -18,7 +18,7 @@ Sekar menatapnya lebih lama dari yang sopan. "Bhre ingin belajar racun?"
 
 Pertanyaan langsung itu membuat Arka tersentak. "Mengapa kau berkata begitu?"
 
-"Karena orang yang ingin belajar obat biasanya bertanya tentang demam, luka, dan pegal," kata Sekar sambil kembali duduk di depan lesungnya, seolah memberi Arka pilihan untuk pergi atau jujur. "Orang yang bertanya tentang tanaman berbahaya, dengan suara pelan dan mata melihat ke pintu, biasanya sedang mencari racun — atau sedang takut pada racun."
+"Karena orang yang ingin belajar obat biasanya bertanya tentang demam, luka, dan pegal," kata Sekar sambil kembali duduk di depan lesungnya, seolah memberi Arka pilihan untuk pergi atau jujur. "Orang yang bertanya tentang tanaman berbahaya, dengan suara pelan dan mata melihat ke pintu, biasanya sedang mencari racun, atau sedang takut pada racun."
 
 Arka terdiam. Gadis ini jauh lebih tajam daripada yang ia bayangkan.
 

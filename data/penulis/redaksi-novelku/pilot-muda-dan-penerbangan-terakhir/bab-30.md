@@ -1,4 +1,4 @@
-# Bab 30 — Saksi yang Akhirnya Bicara
+# Bab 30: Saksi yang Akhirnya Bicara
 
 Malam itu Raka hampir tidak tidur. Ia, Sinta, dan Dedi menyisir daftar kenalan yang mungkin didatangi Yohanis Kogoya, sementara pihak hotel diminta menyimpan kamar berantakan itu apa adanya untuk dilaporkan ke polisi. Raka menolak langsung menyimpulkan bahwa Yohanis diculik. Orang yang selamat dari peristiwa sebesar SRA 112 pasti belajar membaca bahaya lebih cepat daripada orang lain.
 

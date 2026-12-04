@@ -1,4 +1,4 @@
-# Bab 4 — Latihan yang Berbeda
+# Bab 4: Latihan yang Berbeda
 
 Keesokan paginya, Arka datang ke lapangan latihan sebelum Empu Wirasakti tiba.
 

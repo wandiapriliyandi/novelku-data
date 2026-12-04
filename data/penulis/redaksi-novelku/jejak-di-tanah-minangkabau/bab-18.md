@@ -1,8 +1,8 @@
-# Bab 18 — Surat yang Tak Pernah Dibuka
+# Bab 18: Surat yang Tak Pernah Dibuka
 
 Telepon itu datang pukul sembilan malam, ketika Raka baru saja merebahkan badan.
 
-Nama "Ibu" berkedip di layar. Raka mengangkatnya dengan heran — biasanya ibunyalah yang menunggu ditelepon, dan jarang sekali menelepon lebih dulu, apalagi semalam ini.
+Nama "Ibu" berkedip di layar. Raka mengangkatnya dengan heran, biasanya ibunyalah yang menunggu ditelepon, dan jarang sekali menelepon lebih dulu, apalagi semalam ini.
 
 "Raka," kata Ratna dari Jakarta. Suaranya tidak seperti biasa. Tidak ada nada praktis yang selalu ia pakai untuk urusan sehari-hari. "Kau belum tidur? Ibu mau bicara. Kali ini bicara sungguhan. Jangan dipotong dulu."
 
@@ -12,7 +12,7 @@ Di seberang sana terdengar tarikan napas panjang. "Sinta mengirim foto padaku so
 
 "Bu..."
 
-"Dengarkan dulu." Suara Ratna bergetar, tetapi ia melanjutkan. "Dua puluh tahun lalu, Ibu pergi dari rumah gadang itu bukan karena Ibu membenci kampung. Ibu pergi karena bertengkar hebat dengan nenekmu. Soal tanah ini juga. Waktu itu ada orang yang menawari membeli sebagian tanah kaum, dan Ibu — Ibu yang masih muda dan lelah hidup susah — sempat membela tawaran itu. Ibu bilang tanah tidak bisa dimakan, sementara hidup di kota butuh uang."
+"Dengarkan dulu." Suara Ratna bergetar, tetapi ia melanjutkan. "Dua puluh tahun lalu, Ibu pergi dari rumah gadang itu bukan karena Ibu membenci kampung. Ibu pergi karena bertengkar hebat dengan nenekmu. Soal tanah ini juga. Waktu itu ada orang yang menawari membeli sebagian tanah kaum, dan Ibu, Ibu yang masih muda dan lelah hidup susah, sempat membela tawaran itu. Ibu bilang tanah tidak bisa dimakan, sementara hidup di kota butuh uang."
 
 Raka menahan napas. Ini cerita yang tidak pernah ia dengar seumur hidupnya.
 
@@ -20,13 +20,13 @@ Raka menahan napas. Ini cerita yang tidak pernah ia dengar seumur hidupnya.
 
 "Bu," kata Raka pelan, "kenapa baru sekarang Ibu cerita?"
 
-"Karena Ibu malu, Nak. Selama ini Ibu malu." Terdengar isak yang ditahan. "Bertahun-tahun Ibu tidak menelepon beliau. Beliau yang menelepon, Ibu jawab pendek-pendek. Sampai suatu hari, datang sepucuk surat dari Bukittinggi. Tulisan tangan nenekmu. Ibu tahu itu surat penting — mungkin surat maaf, mungkin surat teguran. Ibu tidak sanggup membukanya. Ibu simpan surat itu, dan setiap tahun Ibu bilang pada diri sendiri, tahun depan Ibu buka, tahun depan Ibu pulang. Dua puluh tahun, Raka. Surat itu tidak pernah Ibu buka, sampai nenekmu meninggal dan tidak ada lagi yang bisa Ibu mintai maaf."
+"Karena Ibu malu, Nak. Selama ini Ibu malu." Terdengar isak yang ditahan. "Bertahun-tahun Ibu tidak menelepon beliau. Beliau yang menelepon, Ibu jawab pendek-pendek. Sampai suatu hari, datang sepucuk surat dari Bukittinggi. Tulisan tangan nenekmu. Ibu tahu itu surat penting, mungkin surat maaf, mungkin surat teguran. Ibu tidak sanggup membukanya. Ibu simpan surat itu, dan setiap tahun Ibu bilang pada diri sendiri, tahun depan Ibu buka, tahun depan Ibu pulang. Dua puluh tahun, Raka. Surat itu tidak pernah Ibu buka, sampai nenekmu meninggal dan tidak ada lagi yang bisa Ibu mintai maaf."
 
-Raka memejamkan mata. Rasa bersalah yang selama ini ia simpan sendiri — jarangnya ia menelepon Nek Ros semasa hidup beliau — ternyata ibunya memikulnya jauh lebih berat dan jauh lebih lama.
+Raka memejamkan mata. Rasa bersalah yang selama ini ia simpan sendiri, jarangnya ia menelepon Nek Ros semasa hidup beliau, ternyata ibunya memikulnya jauh lebih berat dan jauh lebih lama.
 
 "Suratnya masih ada, Bu?" tanyanya hati-hati.
 
-"Masih. Di laci meja rias Ibu, di dalam amplop cokelat." Ratna terdiam lama, dan ketika ia bicara lagi, suaranya berubah — ada ketegangan baru di dalamnya. "Tapi malam ini, sesudah melihat foto itu, Ibu akhirnya memberanikan diri. Ibu membuka surat itu, Raka. Baru saja. Dengan tangan gemetar."
+"Masih. Di laci meja rias Ibu, di dalam amplop cokelat." Ratna terdiam lama, dan ketika ia bicara lagi, suaranya berubah, ada ketegangan baru di dalamnya. "Tapi malam ini, sesudah melihat foto itu, Ibu akhirnya memberanikan diri. Ibu membuka surat itu, Raka. Baru saja. Dengan tangan gemetar."
 
 "Apa isinya, Bu?"
 
@@ -38,10 +38,10 @@ Jantung Raka berdegup. "Apa kata Nek, Bu?"
 
 Raka terdiam. Anak yang paling keras kepala. Tidak ada keraguan siapa yang dimaksud Nek Ros.
 
-"Raka," kata Ratna, dan kini suaranya mendesak, "sesudah membaca itu, Ibu langsung berdiri dan mengambil Al-Qur'an lama Ibu dari lemari — Al-Qur'an peninggalan ayahmu yang selalu Ibu simpan dan tidak pernah Ibu pindahkan. Ibu membukanya lembar demi lembar. Dan di antara halaman-halaman tengahnya, terselip sesuatu yang selama ini tidak pernah Ibu sadari ada di sana."
+"Raka," kata Ratna, dan kini suaranya mendesak, "sesudah membaca itu, Ibu langsung berdiri dan mengambil Al-Qur'an lama Ibu dari lemari, Al-Qur'an peninggalan ayahmu yang selalu Ibu simpan dan tidak pernah Ibu pindahkan. Ibu membukanya lembar demi lembar. Dan di antara halaman-halaman tengahnya, terselip sesuatu yang selama ini tidak pernah Ibu sadari ada di sana."
 
 Raka bangkit dari tempat tidur tanpa sadar. "Apa, Bu?"
 
 "Selembar kertas kulit tua, Nak. Sobek di satu sisinya. Bergambar garis-garis dan sebuah pohon besar."
 
-Di kamar bilik rumah gadang itu, Raka menggenggam teleponnya erat-erat. Separuh peta pusaka yang hilang selama ini ternyata tidak pernah hilang. Ia ada di Jakarta, terselip di dalam Al-Qur'an lama ibunya — dan ibunya baru saja menemukannya.
+Di kamar bilik rumah gadang itu, Raka menggenggam teleponnya erat-erat. Separuh peta pusaka yang hilang selama ini ternyata tidak pernah hilang. Ia ada di Jakarta, terselip di dalam Al-Qur'an lama ibunya, dan ibunya baru saja menemukannya.

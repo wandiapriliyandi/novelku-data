@@ -1,4 +1,4 @@
-# Bab 4 — Surat Kedua
+# Bab 4: Surat Kedua
 
 Setelah tanggal 25 Agustus, rumah kami terasa seperti gelas retak yang masih dipakai minum. Dari luar utuh, tapi semua orang berhati-hati memegangnya. Ayah tidak lagi membentakku, tapi ia juga hampir tidak bicara padaku. Ia pulang lebih malam, makan sedikit, lalu masuk kamar. Ibu memandang kami bergantian dengan cemas, tidak tahu apa yang sebenarnya terjadi di kafe hari itu.
 
@@ -14,7 +14,7 @@ Jam lima pagi, dengan senter ponsel, aku membuka tutup kotak pos itu.
 
 Amplop cokelat kedua sudah ada di dalamnya.
 
-Tanganku gemetar saat mengambilnya. Polos, tanpa perangko, dengan cap samar 2045 di sudut yang sama. Di depannya tertulis lagi: *Untuk Danu Prasetyo — dari D.P.* Tulisan yang sama. Kertas yang sama. Seolah surat pertama tidak pernah selesai berbicara.
+Tanganku gemetar saat mengambilnya. Polos, tanpa perangko, dengan cap samar 2045 di sudut yang sama. Di depannya tertulis lagi: *Untuk Danu Prasetyo, dari D.P.* Tulisan yang sama. Kertas yang sama. Seolah surat pertama tidak pernah selesai berbicara.
 
 Kali ini aku tidak membukanya sendirian di kamar. Aku menunggu rumah bangun, lalu meletakkannya di meja makan di depan Ayah, Ibu, dan Mbah. "Surat kedua," kataku. "Datang tadi pagi. Tanggal tujuh belas lagi."
 
@@ -36,7 +36,7 @@ Tujuh puluh delapan juta. Rp78 juta. Aku mengulang angka itu di kepala dan rasan
 
 Ibu meletakkan gelasnya perlahan. "Dan," katanya, suaranya bergetar tapi terkendali, "utang apa ini?"
 
-"Ratri, ini pasti fitnah lagi—" Ayah mencoba tersenyum, tapi senyumnya gagal. "Surat ini tahu terlalu banyak hal yang mengarang—"
+"Ratri, ini pasti fitnah lagi…" Ayah mencoba tersenyum, tapi senyumnya gagal. "Surat ini tahu terlalu banyak hal yang mengarang…"
 
 "Jumlahnya persis, Yah?" potongku. Aku tidak tahan lagi. "Kalau mengarang, kenapa Ayah pucat?"
 
@@ -44,7 +44,7 @@ Ayah menatapku tajam, tapi kali ini tidak ada bentakan. Yang ada hanya kelelahan
 
 Mbah Sastro, yang sejak tadi diam, berkata pelan, "Kotak pos itu tidak pernah salah alamat, Dan."
 
-Ayah menunduk. Tangannya yang memegang surat itu bergetar halus. Ia tidak mengaku dengan kata-kata hari itu — gengsinya terlalu tinggi untuk itu. Tapi ia juga tidak membantah lagi. Ia melipat surat kedua, memasukkannya kembali ke amplop, dan berkata lirih, "Bapak perlu waktu."
+Ayah menunduk. Tangannya yang memegang surat itu bergetar halus. Ia tidak mengaku dengan kata-kata hari itu, gengsinya terlalu tinggi untuk itu. Tapi ia juga tidak membantah lagi. Ia melipat surat kedua, memasukkannya kembali ke amplop, dan berkata lirih, "Bapak perlu waktu."
 
 Ibu bangkit dan masuk kamar tanpa sepatah kata. Ayah duduk membeku di meja makan. Aku memandangi amplop cokelat itu dan merasakan sesuatu yang lebih menakutkan daripada surat dari masa depan.
 

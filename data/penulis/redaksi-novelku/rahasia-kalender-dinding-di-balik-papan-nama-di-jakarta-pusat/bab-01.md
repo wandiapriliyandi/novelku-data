@@ -1,6 +1,6 @@
-# Bab 1 — Penelepon Setiap Tanggal Satu
+# Bab 1: Penelepon Setiap Tanggal Satu
 
-Aku sudah terjaga sebelum telepon itu berdering. Setiap tanggal satu aku selalu bangun lebih dulu — bukan karena rajin, melainkan karena aku benci dibangunkan olehnya: dering telepon tua berwarna krem di lantai bawah Rumah Singgah Cahaya, tepat pukul tiga, dari seseorang yang tidak pernah mau menyebutkan namanya.
+Aku sudah terjaga sebelum telepon itu berdering. Setiap tanggal satu aku selalu bangun lebih dulu, bukan karena rajin, melainkan karena aku benci dibangunkan olehnya: dering telepon tua berwarna krem di lantai bawah Rumah Singgah Cahaya, tepat pukul tiga, dari seseorang yang tidak pernah mau menyebutkan namanya.
 
 "Haji Cahaya..." Suaranya serak, jauh, seperti datang dari ujung lorong yang panjang. "Haji Cahaya, dapurnya... jangan lupa dapurnya."
 
@@ -14,7 +14,7 @@ Hening. Lalu suara itu, lebih jelas sedikit: "Aditya... anak lukis. Tanggal dua 
 
 Klik. Sambungan mati.
 
-Aku menatap gagang telepon seperti orang menatap ular. Di lantai bawah, kulihat Pak Darma, penjaga malam kami, duduk di kursi plastiknya dengan mata terpejam dan kedua tangan terlipat rapi — postur orang yang sangat terjaga tetapi sangat berlatih berpura-pura tidur.
+Aku menatap gagang telepon seperti orang menatap ular. Di lantai bawah, kulihat Pak Darma, penjaga malam kami, duduk di kursi plastiknya dengan mata terpejam dan kedua tangan terlipat rapi, postur orang yang sangat terjaga tetapi sangat berlatih berpura-pura tidur.
 
 "Pak Darma dengar telepon bunyi?" tanyaku sambil turun tangga.
 
@@ -22,17 +22,17 @@ Aku menatap gagang telepon seperti orang menatap ular. Di lantai bawah, kulihat 
 
 Itu, tentu saja, adalah cara Pak Darma mengatakan: ia mendengar semuanya.
 
-Pagi harinya, sebelum aku sempat menceritakan telepon itu kepada siapa pun, masalah lain sudah berdiri di depan pagar: tiga orang berseragam perusahaan properti memotret mural besar di dinding luar rumah singgah — mural yang dilukis bersama olehku dan sebelas penghuni rumah ini selama dua bulan. Salah satu dari mereka mengukur dinding dengan meteran laser.
+Pagi harinya, sebelum aku sempat menceritakan telepon itu kepada siapa pun, masalah lain sudah berdiri di depan pagar: tiga orang berseragam perusahaan properti memotret mural besar di dinding luar rumah singgah, mural yang dilukis bersama olehku dan sebelas penghuni rumah ini selama dua bulan. Salah satu dari mereka mengukur dinding dengan meteran laser.
 
 "Buat apa, Mas?" tanyaku.
 
 "Pendataan, Bang. Mural ini mau dipakai jadi latar promosi proyek apartemen di sebelah. Bagus, sih, warnanya. Punya siapa, ya? Kayaknya karya komunitas, jadi bebas dipakai, kan?"
 
-Dulu, kalimat seperti itu pernah membuatku kehilangan lukisan pertamaku: dipakai sebuah kafe tanpa izin, tanpa nama, tanpa sepeser pun. Sejak itu aku belajar — bukan dari ceramah, melainkan dari sakit hati — dan kebiasaan arsipku di rumah ini lahir dari pelajaran itu.
+Dulu, kalimat seperti itu pernah membuatku kehilangan lukisan pertamaku: dipakai sebuah kafe tanpa izin, tanpa nama, tanpa sepeser pun. Sejak itu aku belajar, bukan dari ceramah, melainkan dari sakit hati, dan kebiasaan arsipku di rumah ini lahir dari pelajaran itu.
 
-"Bebas dipakai itu tidak ada, Mas," kataku sambil mengeluarkan map arsip dari ruang depan. "Mural ini karya dua belas orang. Begitu selesai diwujudkan, karya itu otomatis dilindungi hak cipta — tidak perlu didaftarkan dulu. Ini foto prosesnya, bertanggal, dari hari pertama sampai selesai. Ini daftar nama semua pelukisnya. Kalau perusahaan Mas mau memakai untuk promosi, itu pemakaian komersial: harus ada izin tertulis, lisensi, dari para penciptanya. Tanpa itu, namanya pelanggaran, dan kami punya bukti tanggal siapa yang lebih dulu membuat."
+"Bebas dipakai itu tidak ada, Mas," kataku sambil mengeluarkan map arsip dari ruang depan. "Mural ini karya dua belas orang. Begitu selesai diwujudkan, karya itu otomatis dilindungi hak cipta, tidak perlu didaftarkan dulu. Ini foto prosesnya, bertanggal, dari hari pertama sampai selesai. Ini daftar nama semua pelukisnya. Kalau perusahaan Mas mau memakai untuk promosi, itu pemakaian komersial: harus ada izin tertulis, lisensi, dari para penciptanya. Tanpa itu, namanya pelanggaran, dan kami punya bukti tanggal siapa yang lebih dulu membuat."
 
-Orang itu menatap map di tanganku, lalu menatap meteran lasernya, lalu menelepon atasannya dengan suara yang jauh lebih pelan daripada tadi. Sepuluh menit kemudian mereka pergi — dan aku tahu mereka akan kembali dengan cara yang lebih halus, karena perusahaan itu milik Om Bram, orang yang juga mengincar tanah rumah ini.
+Orang itu menatap map di tanganku, lalu menatap meteran lasernya, lalu menelepon atasannya dengan suara yang jauh lebih pelan daripada tadi. Sepuluh menit kemudian mereka pergi, dan aku tahu mereka akan kembali dengan cara yang lebih halus, karena perusahaan itu milik Om Bram, orang yang juga mengincar tanah rumah ini.
 
 Siang harinya, aku menceritakan telepon pukul tiga itu kepada Bu Sartini sambil membantunya mengupas bawang.
 
@@ -44,6 +44,6 @@ Kami melepas papan nama itu berdua, dengan obeng dan rasa bersalah. Di baliknya,
 
 Bu Sartini memegang lenganku. Tangannya dingin. "Resep yang hilang separuh itu... separuhnya lagi hilang pada malam dapur ini terbakar, puluhan tahun lalu. Semua orang bilang kecelakaan." Ia menatap kalender itu. "Tapi kalau Haji Cahaya sendiri yang melingkari tanggal ini... berarti beliau tidak pernah percaya itu kecelakaan."
 
-Aku memotret kalender itu — lengkap dengan tanggal hari ini di layar ponselku, seperti yang selalu kulakukan pada setiap karya dan bukti di rumah ini. Kebiasaan kecil. Tetapi sore itu aku belum tahu bahwa kebiasaan kecil itulah yang kelak menyelamatkan rumah ini.
+Aku memotret kalender itu, lengkap dengan tanggal hari ini di layar ponselku, seperti yang selalu kulakukan pada setiap karya dan bukti di rumah ini. Kebiasaan kecil. Tetapi sore itu aku belum tahu bahwa kebiasaan kecil itulah yang kelak menyelamatkan rumah ini.
 
 Telepon di ruang depan berdering lagi. Pukul sembilan pagi. Di luar jadwalnya. Dan itu belum pernah terjadi sebelumnya.

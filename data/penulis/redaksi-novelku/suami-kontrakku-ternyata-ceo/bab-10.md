@@ -1,4 +1,4 @@
-# Bab 10 — Cemburu yang Tidak Diakui
+# Bab 10: Cemburu yang Tidak Diakui
 
 Tiga hari setelah Rizky datang, kontrakan mereka di Bogor berubah menjadi rumah paling sunyi di gang itu.
 
@@ -28,7 +28,7 @@ Keesokan harinya, di rumah sakit, Bu Sari menyambut mereka dengan wajah jauh leb
 
 Laras tersipu. "Tidak apa-apa, Bu."
 
-"Nak Damar," lanjut Bu Sari, "Laras itu kalau kesal dipendam. Nanti meledaknya sekali, susah dibujuk. Dan kamu, Ras — laki-laki itu kadang diam bukan karena tidak peduli. Justru karena peduli tapi tidak tahu caranya bilang."
+"Nak Damar," lanjut Bu Sari, "Laras itu kalau kesal dipendam. Nanti meledaknya sekali, susah dibujuk. Dan kamu, Ras, laki-laki itu kadang diam bukan karena tidak peduli. Justru karena peduli tapi tidak tahu caranya bilang."
 
 Damar menunduk, mengusap tengkuknya. "Ibu benar. Saya yang salah, Bu. Saya diam tiga hari. Seharusnya saya bicara."
 
@@ -46,8 +46,8 @@ Sebelum tidur, Laras menelepon Rani dan menceritakan semuanya dengan suara berbi
 
 Laras mematikan telepon dan menatap pintu ruang depan yang tertutup, tempat Damar tidur di sofa seperti biasa, menjaga jarak yang mereka sepakati sejak hari pertama.
 
-Malamnya, Laras membuka buku catatan kecil tempat ia menandai hari-hari kontrak dengan stabilo — kebiasaan akuntan amatir, katanya pada diri sendiri. Ia menghitung ulang dari tanggal akad. Halaman kalender di ponselnya menegaskan angka yang sama, dan Laras menatapnya lama.
+Malamnya, Laras membuka buku catatan kecil tempat ia menandai hari-hari kontrak dengan stabilo, kebiasaan akuntan amatir, katanya pada diri sendiri. Ia menghitung ulang dari tanggal akad. Halaman kalender di ponselnya menegaskan angka yang sama, dan Laras menatapnya lama.
 
 Sisa kontrak mereka: empat puluh lima hari. Tepat separuh jalan.
 
-Separuh jalan, dan aturan nomor satu — aturan yang diucapkan Damar pada malam tanda tangan itu, *jangan jatuh cinta* — sudah Laras langgar tanpa bisa ia tarik kembali.
+Separuh jalan, dan aturan nomor satu, aturan yang diucapkan Damar pada malam tanda tangan itu, *jangan jatuh cinta*, sudah Laras langgar tanpa bisa ia tarik kembali.

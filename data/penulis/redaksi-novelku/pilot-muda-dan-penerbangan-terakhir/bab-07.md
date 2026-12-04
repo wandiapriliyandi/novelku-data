@@ -1,4 +1,4 @@
-# Bab 7 — Tiket Terakhir SRA 112
+# Bab 7: Tiket Terakhir SRA 112
 
 Malam itu Raka tidak bisa tidur. Cerita Pak Yonas tentang lelaki penabur bunga terus berputar di kepalanya, bercampur dengan catatan cuaca cerah di logbook Harso dan nama ayahnya di manifest SRA 214. Ia merasa semua petunjuk mengarah ke satu pintu yang belum ia buka: berkas asli penerbangan SRA 112.
 
@@ -12,7 +12,7 @@ Martinus terdiam sejenak. "Berkas itu sudah lama tidak ada yang menyentuh, Nak. 
 
 "Itu cukup," kata Raka. "Saya hanya ingin memastikan daftar nama penumpangnya."
 
-Martinus mengangguk dan berjalan ke rak paling belakang. Ia menarik sebuah map tipis berlabel pudar: SRA 112 — PK-SRD — 14/03/2006. Map itu jauh lebih tipis dari yang Raka bayangkan untuk sebuah peristiwa yang mengubah hidup banyak keluarga.
+Martinus mengangguk dan berjalan ke rak paling belakang. Ia menarik sebuah map tipis berlabel pudar: SRA 112, PK-SRD, 14/03/2006. Map itu jauh lebih tipis dari yang Raka bayangkan untuk sebuah peristiwa yang mengubah hidup banyak keluarga.
 
 Di meja kecil dekat jendela, Raka membuka map itu dengan hati-hati. Ada ringkasan jadwal, salinan release yang ditandatangani Harso Wibowo, catatan bahan bakar, dan selembar manifest penumpang yang sudah menguning.
 

@@ -1,4 +1,4 @@
-# Bab 6 — Peta di Lipatan Songket
+# Bab 6: Peta di Lipatan Songket
 
 Malam itu Raka tidak bisa tidur, dan bukan hanya karena cerita Sinta tentang amplop tebal yang selalu ditinggalkan orang dari Padang untuk mamaknya.
 

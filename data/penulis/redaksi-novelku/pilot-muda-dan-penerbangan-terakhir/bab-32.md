@@ -1,4 +1,4 @@
-# Bab 32 — Kursi Nomor Tiga Kosong Lagi
+# Bab 32: Kursi Nomor Tiga Kosong Lagi
 
 Syarat pembatalan satu penumpang itu membuat Raka tidak bisa tidur semalaman. Di daftar awal SRA 214, Yohanis Kogoya tercatat di kursi nomor tiga, persis di belakang kokpit, kursi yang mudah menjangkau pemandu dan memudahkan lelaki tua itu turun lebih dulu di Enarotali. Kini kursi itu diminta dikosongkan lagi, seolah sejarah ingin mengulang dirinya sendiri.
 

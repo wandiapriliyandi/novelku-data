@@ -1,4 +1,4 @@
-# Bab 2 — Songket yang Dijahit
+# Bab 2: Songket yang Dijahit
 
 Raka tidak membuka lipatan songket itu malam itu juga, bukan karena tidak penasaran, melainkan karena Ibu berdiri di ambang pintu kamar dan menggeleng pelan.
 

@@ -1,4 +1,4 @@
-# Bab 13 — Empat Menit Terlambat
+# Bab 13: Empat Menit Terlambat
 
 Jam di dinding perpustakaan menunjukkan pukul 02.51 ketika Saka akhirnya menemukan Galih.
 

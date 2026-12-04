@@ -1,4 +1,4 @@
-# Bab 13 — Jadwal Jaga yang Bocor
+# Bab 13: Jadwal Jaga yang Bocor
 
 Keesokan harinya, Nadia menerima kabar yang membuatnya berhenti di tengah lorong dengan infus di tangan.
 
@@ -10,15 +10,15 @@ Sari menunjukkan pesan itu dengan tangan gemetar di ruang ganti perawat. "Dok, s
 
 "Siapa yang bertanya, Sari?"
 
-Sari menunduk lama. Air matanya jatuh sebelum suaranya keluar. "Orang gudang farmasi, Dok. Namanya Pak Dedi — bukan Dedi yang kemarin, Dedi gudang, staf logistik. Dia sering menitip makanan ke IGD. Minggu lalu dia tanya sambil bercanda: 'Dokter Nadia jaga malam terus ya, kapan liburnya?' Saya jawab asal… saya sebutkan hari-hari jaga Dokter minggu ini. Saya tidak tahu, Dok. Saya sungguh tidak tahu itu akan dipakai begini."
+Sari menunduk lama. Air matanya jatuh sebelum suaranya keluar. "Orang gudang farmasi, Dok. Namanya Pak Dedi, bukan Dedi yang kemarin, Dedi gudang, staf logistik. Dia sering menitip makanan ke IGD. Minggu lalu dia tanya sambil bercanda: 'Dokter Nadia jaga malam terus ya, kapan liburnya?' Saya jawab asal… saya sebutkan hari-hari jaga Dokter minggu ini. Saya tidak tahu, Dok. Saya sungguh tidak tahu itu akan dipakai begini."
 
-Nadia memegang bahu perawat muda itu. Kemarahan yang naik di dadanya bukan untuk Sari — melainkan untuk orang-orang yang memakai kebaikan kecil seorang perawat sebagai peta untuk meneror.
+Nadia memegang bahu perawat muda itu. Kemarahan yang naik di dadanya bukan untuk Sari, melainkan untuk orang-orang yang memakai kebaikan kecil seorang perawat sebagai peta untuk meneror.
 
 "Dengar, Sari. Ini bukan salahmu. Tapi mulai sekarang, jadwal jaga kita adalah rahasia medis, sama seperti isi rekam medis. Dan kamu harus menceritakan ini ke Pak Danu, persis seperti kamu ceritakan ke saya. Berani?"
 
 Sari mengangguk sambil menangis. "Berani, Dok. Saya malu sekali, tapi saya berani."
 
-Siang itu juga Nadia meminta perubahan mendadak: jadwal jaganya diacak, namanya di papan jaga ICU diganti inisial, dan perawat yang masuk ke bed satu dibatasi pada tim kecil — dirinya, Bimo, Bu Lastri, dan Sari. Direktur Ratna menyetujui tanpa banyak tanya, hanya berkata pendek, "Lakukan apa yang perlu untuk pasien itu, Dokter Nadia. Saya tanggung di rapat manajemen." Kalimat itu membuat Nadia menatapnya — ada sesuatu di mata direktur itu yang bukan permusuhan. Lebih mirip kelelahan orang yang sudah lama ditekan dari banyak arah.
+Siang itu juga Nadia meminta perubahan mendadak: jadwal jaganya diacak, namanya di papan jaga ICU diganti inisial, dan perawat yang masuk ke bed satu dibatasi pada tim kecil, dirinya, Bimo, Bu Lastri, dan Sari. Direktur Ratna menyetujui tanpa banyak tanya, hanya berkata pendek, "Lakukan apa yang perlu untuk pasien itu, Dokter Nadia. Saya tanggung di rapat manajemen." Kalimat itu membuat Nadia menatapnya, ada sesuatu di mata direktur itu yang bukan permusuhan. Lebih mirip kelelahan orang yang sudah lama ditekan dari banyak arah.
 
 Malamnya, ICU lebih senyap dari biasanya. Bimo datang membawa dua gelas kopi dan duduk di seberang meja perawat, memeriksa grafik Bagas yang perlahan membaik: hematoma tidak membesar, tekanan stabil, respons nyeri mulai ada.
 
@@ -32,7 +32,7 @@ Malamnya, ICU lebih senyap dari biasanya. Bimo datang membawa dua gelas kopi dan
 
 "Itu pertanyaan manusia. Jawab saja."
 
-Nadia tertawa kecil dan mengaku belum. Bimo mendorong sebungkus roti ke arahnya tanpa komentar, dan mereka makan dalam diam yang anehnya menenangkan — dua orang yang berjaga di antara hidup dan mati, di sebuah ruangan yang lampunya tidak pernah padam.
+Nadia tertawa kecil dan mengaku belum. Bimo mendorong sebungkus roti ke arahnya tanpa komentar, dan mereka makan dalam diam yang anehnya menenangkan, dua orang yang berjaga di antara hidup dan mati, di sebuah ruangan yang lampunya tidak pernah padam.
 
 Ketenangan itu pecah pukul sebelas malam, ketika Sari masuk dengan wajah pucat dan sebuah kantong obat di tangan.
 

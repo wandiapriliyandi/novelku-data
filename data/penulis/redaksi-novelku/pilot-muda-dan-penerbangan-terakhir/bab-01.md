@@ -1,4 +1,4 @@
-# Bab 1 — Manifest dengan Nama Ayahku
+# Bab 1: Manifest dengan Nama Ayahku
 
 Raka Pradana membaca manifest itu untuk kedua kalinya, lalu ketiga kalinya, dan tangannya mulai gemetar di atas meja briefing. Pada baris ketujuh daftar penumpang penerbangan SRA 214, rute Nabire menuju Enarotali, tertulis sebuah nama yang seharusnya sudah terkubur dua puluh tahun: Danu Pradana.
 
