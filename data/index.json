@@ -1,6 +1,6 @@
 {
   "aplikasi": "NovelKu",
-  "diperbarui": "2026-12-03",
+  "diperbarui": "2026-12-04",
   "penulis": [
     {
       "avatar": "",
@@ -12,6 +12,7 @@
           "cover": "sampul.jpg",
           "genre": [
             "Remaja",
+            "Sekolah",
             "Religi"
           ],
           "judul": "Senja di Serambi",
@@ -22,6 +23,23 @@
           "sinopsis": "Nadia, santri baru yang pemalu, tiba di pesantren dengan hati berat dan hafalan yang tak kunjung hafal. Bersama Zahra dan teman-teman sekamarnya, ia belajar bahwa rumah bisa bertambah tanpa mengurangi yang lama — satu ayat, satu surat, dan satu senja dalam satu waktu. (Novel contoh pembuka NovelKu, karangan original.)",
           "slug": "senja-di-serambi",
           "status": "berlanjut",
+          "unggulan": true
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Romansa",
+            "Pernikahan Kontrak",
+            "Miliarder & CEO"
+          ],
+          "judul": "Suami Kontrakku Ternyata CEO",
+          "jumlah_bab": 24,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-04",
+          "sinopsis": "Laras Prameswari menandatangani pernikahan kontrak 90 hari dengan Damar, sopir yang ia kenal dari katering tempatnya bekerja, demi biaya operasi jantung ibunya. Di rumah keluarga Wijaya ia diremehkan sebagai istri sopir — sampai tanda-tanda aneh bermunculan: suaminya ternyata Damar Aditya Wijaya, CEO Wijaya Nusantara Group. Diremehkan, difitnah, dan diuji wasiat keluarga, Laras membuktikan harga dirinya bukan dengan harta, melainkan dengan ketelitian, kejujuran, dan keberanian. Novel ringan pola miniseri: 24 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "suami-kontrakku-ternyata-ceo",
+          "status": "tamat",
           "unggulan": true
         }
       ],
