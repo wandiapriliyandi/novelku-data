@@ -177,6 +177,23 @@
           "slug": "warung-kopi-ayah",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Miliarder & CEO",
+            "Romansa",
+            "Komedi"
+          ],
+          "judul": "CEO yang Kehilangan Ingatan",
+          "jumlah_bab": 28,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Rakha Aditama, CEO muda startup logistik SigapKirim, terbangun dari kecelakaan dengan ingatan yang mundur tiga tahun — ia lupa masa ketika dirinya adalah bos dingin yang memecat orang tanpa memeriksa. Satu-satunya orang yang ia percaya adalah asisten barunya, Ayu, tanpa tahu Ayu adalah mantan karyawan cabang yang dulu ia pecat tidak adil dan kini kembali untuk membersihkan namanya. Sementara dewan direksi berebut kuasa dan menyiapkan rapat luar biasa untuk menggulingkannya, Rakha belajar menjadi pemimpin — dan manusia — dari nol lagi.",
+          "slug": "ceo-yang-kehilangan-ingatan",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"
