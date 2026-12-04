@@ -143,6 +143,23 @@
           "slug": "jejak-di-tanah-minangkabau",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Keluarga",
+            "Drama",
+            "Balas Dendam"
+          ],
+          "judul": "Anak yang Tertukar di Rumah Sakit",
+          "jumlah_bab": 44,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Tes DNA untuk mencari donor ginjal bagi Bimo Adinegoro membongkar kebenaran yang terkubur 17 tahun: Bimo bukan anak kandung keluarga pengusaha kaya Adinegoro, dan Galih — anak penjual nasi kuning di Antapani, Bandung — adalah pewaris yang sebenarnya. Keluarga Adinegoro menuntut pertukaran paksa demi citra dan warisan, tetapi keluarga Sutrisno melawan dengan cara terhormat: bukan dengan kekerasan, melainkan dengan surat pengakuan seorang perawat, kesaksian bidan tua, dan jalur hukum. Di tengah tekanan itu, Galih justru bersedia mendonorkan ginjalnya untuk menyelamatkan Bimo — saudara yang tidak pernah ia kenal. Novel ringan pola miniseri: 44 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "anak-yang-tertukar-di-rumah-sakit",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"
