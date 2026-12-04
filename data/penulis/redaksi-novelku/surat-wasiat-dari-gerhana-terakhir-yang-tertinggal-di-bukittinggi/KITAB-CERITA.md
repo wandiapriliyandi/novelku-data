@@ -87,7 +87,7 @@ Zahran Sekarini adalah perias jenazah terakhir dari keluarga Sekarini, keluarga 
 | pola_twist | rendah (1 per 8-10 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | tokoh + benda status |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | literasi keuangan |
 | unsur_ilmu_sisipan | geografi dan alam |
 | nilai_akhlak_diusung | amanah/tanggung jawab |

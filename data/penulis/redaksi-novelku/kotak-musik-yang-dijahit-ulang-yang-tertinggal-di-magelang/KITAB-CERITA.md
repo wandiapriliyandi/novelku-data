@@ -87,7 +87,7 @@ Lukman Yuwono adalah pemandu wisata yang hafal semua legenda Magelang tetapi tak
 | pola_twist | rendah (1 per 8-10 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | tipografi dominan |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | akhlak dan ibadah terapan |
 | unsur_ilmu_sisipan | teknologi dan digital |
 | nilai_akhlak_diusung | bakti |

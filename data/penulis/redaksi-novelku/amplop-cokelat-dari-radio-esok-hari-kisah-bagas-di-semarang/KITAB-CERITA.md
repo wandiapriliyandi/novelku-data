@@ -88,7 +88,7 @@ Bagas Effendi, akuntan perfeksionis yang takut pada angka 13, bekerja paruh wakt
 | pola_twist | rendah (1 per 8-10 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | frasa relasi |
-| gaya_visual_kover | kolase adegan |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | bakti dan tanggung jawab keluarga |
 | unsur_ilmu_sisipan | hukum dasar |
 | nilai_akhlak_diusung | bakti |

@@ -92,7 +92,7 @@ Tiara Oktaviani, montir yang bisa memperbaiki apa pun kecuali hubungannya dengan
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul profesi + rahasia |
-| gaya_visual_kover | kolase adegan |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | akhlak dan ibadah terapan |
 | unsur_ilmu_sisipan | teknologi dan digital |
 | nilai_akhlak_diusung | bakti |

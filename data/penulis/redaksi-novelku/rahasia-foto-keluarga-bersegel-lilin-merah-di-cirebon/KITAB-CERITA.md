@@ -90,7 +90,7 @@ Zulfa Elisa, dosen muda bahasa Indonesia yang dulu pernah gagal mempertahankan a
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | frasa relasi |
-| gaya_visual_kover | ilustrasi tempat/latar |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | kejujuran |
 | unsur_ilmu_sisipan | bahasa dan sastra |
 | nilai_akhlak_diusung | kejujuran |

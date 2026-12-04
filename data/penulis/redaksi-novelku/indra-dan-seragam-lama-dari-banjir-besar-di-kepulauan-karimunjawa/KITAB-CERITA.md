@@ -92,7 +92,7 @@ Dalam cerita, pengetahuan inilah yang dipakai Indra memahami "gangguan aneh" di 
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | remaja awal (13-15) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | simbol/benda tunggal |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | keadilan |
 | unsur_ilmu_sisipan | biologi/sains alam |
 | nilai_akhlak_diusung | keadilan |

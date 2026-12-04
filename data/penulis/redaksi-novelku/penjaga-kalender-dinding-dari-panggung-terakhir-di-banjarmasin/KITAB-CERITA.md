@@ -88,7 +88,7 @@ Puspita Dewantara, penjaga mercusuar yang bertahun-tahun menunggu satu kapal yan
 | pola_twist | tinggi (1 per 2-3 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul profesi + rahasia |
-| gaya_visual_kover | ilustrasi tempat/latar |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | cinta lingkungan |
 | unsur_ilmu_sisipan | kelautan |
 | nilai_akhlak_diusung | rasa syukur |

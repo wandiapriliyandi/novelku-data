@@ -92,7 +92,7 @@ Dalam cerita, pengetahuan inilah yang menjadi senjata Irfan: ia menolak menandat
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | premis satu frasa |
-| gaya_visual_kover | simbol/benda tunggal |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | keberanian moral |
 | unsur_ilmu_sisipan | hukum dasar |
 | nilai_akhlak_diusung | keberanian berbuat benar |

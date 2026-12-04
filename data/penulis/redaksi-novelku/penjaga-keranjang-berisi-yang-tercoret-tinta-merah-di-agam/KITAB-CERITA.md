@@ -90,7 +90,7 @@ Maya Prabowo, masinis muda yang diam-diam takut gelap, pulang ke rumah gadang ka
 | pola_twist | rendah (1 per 8-10 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | nama tempat/konsep |
-| gaya_visual_kover | ilustrasi tempat/latar |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | keberanian moral |
 | unsur_ilmu_sisipan | hukum dasar |
 | nilai_akhlak_diusung | keberanian berbuat benar |

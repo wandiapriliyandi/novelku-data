@@ -91,7 +91,7 @@ Gilang Wirayudha, penulis pidato yang kehilangan suaranya selama sebulan setelah
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | ilustrasi tempat/latar |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | cinta lingkungan |
 | unsur_ilmu_sisipan | geografi dan alam |
 | nilai_akhlak_diusung | rasa syukur |

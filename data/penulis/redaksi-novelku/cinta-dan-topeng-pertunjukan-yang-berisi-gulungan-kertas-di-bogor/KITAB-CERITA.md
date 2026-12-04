@@ -88,7 +88,7 @@ Cinta Firmansyah, penyelam sungai yang mencari barang hilang milik orang-orang d
 | pola_twist | rendah (1 per 8-10 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | kolase adegan |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | toleransi dan empati |
 | unsur_ilmu_sisipan | matematika dan logika |
 | nilai_akhlak_diusung | sifat pemaaf |

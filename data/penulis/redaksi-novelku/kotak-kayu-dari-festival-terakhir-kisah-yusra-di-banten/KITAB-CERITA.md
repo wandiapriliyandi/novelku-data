@@ -91,7 +91,7 @@ Yusra Yudha, pandai besi terakhir di desanya yang juga masih bersekolah, bekerja
 | pola_twist | rendah (1 per 8-10 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | kolase adegan |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | hidup sehat |
 | unsur_ilmu_sisipan | sejarah Nusantara |
 | nilai_akhlak_diusung | rasa syukur |

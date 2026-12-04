@@ -91,7 +91,7 @@ Wulan Erlangga, petugas arsip bandara perintis di Wamena yang menemukan ruang ya
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | simbol/benda tunggal |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | bakti dan tanggung jawab keluarga |
 | unsur_ilmu_sisipan | keuangan dan usaha |
 | nilai_akhlak_diusung | bakti |

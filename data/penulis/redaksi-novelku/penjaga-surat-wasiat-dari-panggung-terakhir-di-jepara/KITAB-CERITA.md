@@ -88,7 +88,7 @@ Gilang Hakim, petugas pemadam kebakaran yang diam-diam takut pada api kecil — 
 | pola_twist | rendah (1 per 8-10 bab) |
 | target_usia_pembaca | semua umur/keluarga |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | ilustrasi tempat/latar |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | hidup sehat |
 | unsur_ilmu_sisipan | hukum dasar |
 | nilai_akhlak_diusung | rasa syukur |

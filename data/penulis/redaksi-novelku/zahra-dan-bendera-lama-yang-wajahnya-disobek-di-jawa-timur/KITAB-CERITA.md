@@ -87,7 +87,7 @@ Zahra Jatmiko, siswi kelas sebelas yang baru sehari menjadi bendahara kelas, keh
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | nama tempat/konsep |
-| gaya_visual_kover | kolase adegan |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | persahabatan setia |
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | kesetiaan |

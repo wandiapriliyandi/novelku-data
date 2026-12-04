@@ -88,7 +88,7 @@ Fauzi Jayakusuma, pustakawan keliling yang bukunya selalu kembali dengan catatan
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | remaja awal (13-15) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | ilustrasi tempat/latar |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | hidup sehat |
 | unsur_ilmu_sisipan | teknologi dan digital |
 | nilai_akhlak_diusung | rasa syukur |

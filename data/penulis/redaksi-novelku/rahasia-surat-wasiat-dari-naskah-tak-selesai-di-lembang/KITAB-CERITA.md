@@ -91,7 +91,7 @@ Edo Kartika, teknisi menara pandang di kawasan wisata hutan pinus Lembang yang i
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | siluet tokoh |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | cinta lingkungan |
 | unsur_ilmu_sisipan | biologi/sains alam |
 | nilai_akhlak_diusung | rasa syukur |

@@ -88,7 +88,7 @@ Oscar Paramitha, siswa SMA di Bandung yang selama ini hanya dikenal sebagai pema
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | nama tempat/konsep |
-| gaya_visual_kover | kolase adegan |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | tanggung jawab pribadi |
 | unsur_ilmu_sisipan | teknologi dan digital |
 | nilai_akhlak_diusung | amanah/tanggung jawab |

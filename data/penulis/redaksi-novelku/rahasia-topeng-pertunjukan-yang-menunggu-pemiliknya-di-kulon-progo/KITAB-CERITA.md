@@ -90,7 +90,7 @@ Maya Wibowo, jaksa muda yang sedang meragukan berkas perkara pertamanya, ditugas
 | pola_twist | tinggi (1 per 2-3 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | siluet tokoh |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | keberanian moral |
 | unsur_ilmu_sisipan | hukum dasar |
 | nilai_akhlak_diusung | keberanian berbuat benar |

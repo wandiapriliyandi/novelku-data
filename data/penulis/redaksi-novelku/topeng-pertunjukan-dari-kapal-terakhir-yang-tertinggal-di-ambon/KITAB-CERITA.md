@@ -88,7 +88,7 @@ Namaku Fitri Sastrawan, siswi penerima beasiswa di Ambon yang menyembunyikan ala
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | tipografi dominan |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | kejujuran |
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | kejujuran |

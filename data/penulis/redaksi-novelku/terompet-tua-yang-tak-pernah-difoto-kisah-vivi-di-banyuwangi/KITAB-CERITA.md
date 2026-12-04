@@ -90,7 +90,7 @@ Vivi Basuki, mantan atlet lari yang kariernya berhenti karena cedera lutut, kini
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | kolase adegan |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | toleransi dan empati |
 | unsur_ilmu_sisipan | geografi dan alam |
 | nilai_akhlak_diusung | sifat pemaaf |

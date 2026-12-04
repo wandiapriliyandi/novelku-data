@@ -93,7 +93,7 @@ Aditya Mahar, seniman jalanan yang lukisannya diam-diam dicari seorang kolektor 
 | pola_twist | rendah (1 per 8-10 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | nama tempat/konsep |
-| gaya_visual_kover | siluet tokoh |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | keadilan |
 | unsur_ilmu_sisipan | geografi dan alam |
 | nilai_akhlak_diusung | keadilan |

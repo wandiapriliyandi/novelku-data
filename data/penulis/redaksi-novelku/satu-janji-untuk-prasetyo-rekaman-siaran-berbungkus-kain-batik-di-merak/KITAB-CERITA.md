@@ -87,7 +87,7 @@ Prasetyo Danendra, dosen muda ilmu komunikasi, pulang ke Merak sebagai pembina F
 | pola_twist | rendah (1 per 8-10 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | nama tempat/konsep |
-| gaya_visual_kover | ilustrasi tempat/latar |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | cinta lingkungan |
 | unsur_ilmu_sisipan | kelautan |
 | nilai_akhlak_diusung | rasa syukur |

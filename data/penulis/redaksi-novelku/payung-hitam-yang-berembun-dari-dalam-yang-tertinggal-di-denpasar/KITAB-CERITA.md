@@ -90,7 +90,7 @@ Danang Effendi, pegawai kecamatan di Denpasar yang pernah menemukan berkas ganda
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa muda (20-30) |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | tipografi dominan |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | keadilan |
 | unsur_ilmu_sisipan | hukum dasar |
 | nilai_akhlak_diusung | keadilan |

@@ -88,7 +88,7 @@ Irfan Harini adalah bidan desa yang mencatat semuanya — setiap kelahiran, seti
 | pola_twist | sedang (1 per 4-5 bab) |
 | target_usia_pembaca | dewasa umum |
 | gaya_judul | judul benda khas |
-| gaya_visual_kover | tipografi dominan |
+| gaya_visual_kover | ilustrasi penuh per novel |
 | unsur_mendidik | hidup sehat |
 | unsur_ilmu_sisipan | kuliner dan gizi |
 | nilai_akhlak_diusung | rasa syukur |
