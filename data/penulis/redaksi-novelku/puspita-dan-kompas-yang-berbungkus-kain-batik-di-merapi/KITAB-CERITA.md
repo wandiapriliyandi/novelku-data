@@ -37,3 +37,61 @@ Puspita Aditama, tukang pos keliling lereng Merapi yang hafal semua alamat dari 
 - **Fase tengah:** Puspita menyampaikan surat itu dengan caranya sendiri — membacakannya di makam neneknya — lalu mulai menelusuri arsip pos lama dan daftar penumpang kapal yang hilang dari catatan pelabuhan Cilacap. Rangga ternyata adalah cucu nakhoda kapal itu yang juga mencari kebenaran. Mbah Wiryo mulai memberi isyarat lewat botol-botol kosong yang ia susun setiap pagi. Status Merapi perlahan naik; posko bersiap evakuasi.
 - **Klimaks (bab 19–21):** Saat erupsi mengancam dan daftar evakuasi dibacakan, Mbah Wiryo menolak pergi sebelum botol itu dibuka. Puspita memilih kembali ke rumah Mbah Wiryo untuk menyelamatkannya — keputusan yang membahayakan rombongan evakuasi — dan di sana, untuk pertama kalinya, Mbah Wiryo bicara: ia membuka botol itu dan membaca nama kapal yang tidak pernah tercatat, beserta nama nenek Puspita di gulungan kertasnya.
 - **Akhir:** Semua warga selamat; nama kapal dan nama Siti Maryam akhirnya dicatat secara resmi dalam buku sejarah desa dan dibacakan pada peringatan erupsi. Puspita melepas seragamnya sejenak di makam neneknya, lalu memakainya lagi keesokan pagi — mengantar surat seperti biasa, tetapi kini dengan namanya sendiri yang utuh.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ENTP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ESFP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan | Pembuka dominan: benda bukti | Pita dialog: D3 narasi menonjol 35-45%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Religi |
+| genre_pendamping | Misteri & Thriller |
+| trope_inti | identitas tersembunyi |
+| konflik_inti | menyelamatkan keluarga |
+| jenis_rahasia_tokoh | masa lalu kelam/kriminal |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | dibuka di awal (inverted — ketegangan dari konsekuensi) |
+| mekanisme_waktu_fantasi_khusus | realis tanpa aturan khusus |
+| pemicu_cerita | surat/panggilan misterius |
+| tipe_akhir_cerita | misteri terjawab relasi terbuka |
+| nada_emosi_dominan | hangat mengharukan |
+| arketipe_tokoh_utama | ibu yang bangkit |
+| mbti_tokoh_utama | ENTP |
+| mbti_lawan_pasangan_dinamika | ESFP |
+| profesi_tokoh_utama | pelajar/santri |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | tetangga |
+| tipe_antagonis | atasan atau elite lawan |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | menantu |
+| hobi_keterampilan_khas_tokoh | membaca/menulis |
+| pola_nama_tokoh | nama campuran antar generasi |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Indonesia umum/nasional |
+| motif_benda_khas | kunci |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | tahun ajaran baru |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | bergelombang |
+| rasio_dialog_narasi | D3 narasi menonjol 35-45% |
+| jenis_pembuka_bab | benda bukti |
+| jenis_cliffhanger | kedatangan tokoh |
+| alat_plot_khas | benda bukti/pusaka |
+| bentuk_kerangka_prolog_epilog | surat/dokumen sebagai pembuka |
+| jumlah_bab | 21-28 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | tinggi (1 per 2-3 bab) |
+| target_usia_pembaca | dewasa umum |
+| gaya_judul | nama tempat/konsep |
+| gaya_visual_kover | kolase adegan |
+| unsur_mendidik | keberanian moral |
+| unsur_ilmu_sisipan | geografi dan alam |
+| nilai_akhlak_diusung | keberanian berbuat benar |
+| elemen_pendukung_khas | tidak ada elemen pendukung khas |

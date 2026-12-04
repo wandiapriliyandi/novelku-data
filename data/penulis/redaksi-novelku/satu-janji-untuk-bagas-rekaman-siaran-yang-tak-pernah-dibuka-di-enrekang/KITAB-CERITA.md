@@ -38,3 +38,61 @@ Bagas Hastuti, apoteker yang meracik obat sambil bernyanyi dan tinggal bersama k
 - **Fase tengah:** Bagas menelusuri nama yang diketik mesin itu lewat arsip bus perpustakaan dan meja makan keluarganya; Nenek Salma menghindar, Rina menemukan rekaman-rekaman lama perpustakaan, dan Fajar belajar P3K dari Bagas sambil membantu di apotek. Setiap malam berhujan, mesin ketik menambah satu baris. Pak Dullah pulih dan mengulangi syarat mustahilnya — dan Bagas menyadari lagu yang dimaksud adalah lagu yang selalu dinyanyikan ibunya saat meracik obat, lagu yang kini ia nyanyikan tanpa sadar setiap hari.
 - **Klimaks (bab 23–26):** Pada malam peringatan perpustakaan keliling, di hadapan warga dan keluarganya, Bagas menyanyikan lagu itu sampai selesai tanpa salah nada; Pak Dullah akhirnya bicara dan membenarkan bahwa penjaga tak tercatat itu adalah kakek buyut Bagas, yang namanya dihapus karena ia menanggung tuduhan kehilangan arsip pada masa kacau — tuduhan yang mesin ketik itu, baris demi baris, ternyata sedang membantahnya.
 - **Akhir:** Nama kakek buyut Bagas dipulihkan dan dicatatkan kembali dalam daftar penjaga perpustakaan keliling; ukiran nama pada mesin ketik itu dilengkapi kembali oleh Bagas sendiri. Perpustakaan keliling mendapat penjaga tercatat pertamanya dalam dua generasi — Bagas — yang menutup hari pertamanya dengan mengajari anak-anak kampung cara menghentikan perdarahan dengan kain bersih, sambil bernyanyi.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ESTJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ENFP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: aksi di tengah kejadian | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Fantasi |
+| genre_pendamping | Misteri & Thriller |
+| trope_inti | identitas tersembunyi |
+| konflik_inti | perebutan warisan/takhta |
+| jenis_rahasia_tokoh | identitas asli disembunyikan |
+| jenis_alur | alur mundur (retrospektif penuh) |
+| pola_tangga_wahyu | dibuka di awal (inverted — ketegangan dari konsekuensi) |
+| mekanisme_waktu_fantasi_khusus | satu kekuatan supernatural |
+| pemicu_cerita | kehilangan pekerjaan/kebangkrutan |
+| tipe_akhir_cerita | lingkaran penuh |
+| nada_emosi_dominan | hangat mengharukan |
+| arketipe_tokoh_utama | ahli jenius yang diremehkan |
+| mbti_tokoh_utama | ESTJ |
+| mbti_lawan_pasangan_dinamika | ENFP |
+| profesi_tokoh_utama | jurnalis |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | rekan kerja terpaksa |
+| tipe_antagonis | waktu/takdir |
+| jumlah_tokoh_utama | 1 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | wali/pengasuh keluarga |
+| hobi_keterampilan_khas_tokoh | berdagang kecil |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Bugis-Makassar |
+| motif_benda_khas | tusuk konde/keris pusaka |
+| skala_taruhan_cerita | komunitas/sekolah |
+| musim_waktu_khas_cerita | musim kemarau |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya tapi terbatas pengetahuannya |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | cepat |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | aksi di tengah kejadian |
+| jenis_cliffhanger | pengakuan terpotong |
+| alat_plot_khas | tanpa alat plot khusus |
+| bentuk_kerangka_prolog_epilog | prolog masa lalu |
+| jumlah_bab | 29-36 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa umum |
+| gaya_judul | frasa relasi |
+| gaya_visual_kover | simbol/benda tunggal |
+| unsur_mendidik | hidup sehat |
+| unsur_ilmu_sisipan | kesehatan/medis |
+| nilai_akhlak_diusung | rasa syukur |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

@@ -37,3 +37,61 @@ Fauzi Firmansyah, wartawan magang yang selalu datang paling dulu, ditempatkan me
 - **Fase tengah:** Fauzi memakai siaran esok hari untuk mencegah beberapa peristiwa buruk, sambil belajar bahwa mengubah satu berita mengubah berita berikutnya. Ia menggali sejarah rumah sakit dan lonceng kecilnya, berhadapan dengan Direktur Wijaya yang ingin menghapus tradisi lama demi modernisasi, dan mendekati saksi peristiwa lama lewat Pak Haji Mahmud, jaksa pensiunan yang dulu menuntut orang yang kini ia bela.
 - **Klimaks (bab 41–47):** Radio menyiarkan berita terakhir: lonceng kecil tidak berbunyi pada awal bulan ini dan tradisi berhenti selamanya. Fauzi harus memenuhi syarat mustahil sang saksi, membunyikan lonceng pada waktu yang tidak biasa di hadapan warga dan direksi, dan membuka alasan sebenarnya tradisi itu dijaga.
 - **Akhir cerita:** Tradisi lonceng kecil tetap berjalan dengan makna yang dipahami generasi baru, rumah sakit kabupaten mempertahankan program imunisasinya, dan radio tua itu berhenti menangkap siaran esok hari — karena untuk pertama kalinya, Fauzi tidak lagi membutuhkannya untuk melakukan hal yang benar.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **INFJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INFP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: benda bukti | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Miliarder & CEO |
+| genre_pendamping | Fantasi |
+| trope_inti | sahabat jadi cinta |
+| konflik_inti | perebutan warisan/takhta |
+| jenis_rahasia_tokoh | masa lalu kelam/kriminal |
+| jenis_alur | alur episodik (kasus/satuan per bab) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | perjanjian/kontrak gaib |
+| pemicu_cerita | surat/panggilan misterius |
+| tipe_akhir_cerita | twist akhir |
+| nada_emosi_dominan | pahit realistis |
+| arketipe_tokoh_utama | detektif amatir |
+| mbti_tokoh_utama | INFJ |
+| mbti_lawan_pasangan_dinamika | INFP |
+| profesi_tokoh_utama | jurnalis |
+| kelas_sosial_tokoh | menengah bawah |
+| jenis_hubungan_tokoh_utama | sahabat jadi cinta |
+| tipe_antagonis | pengkhianat dari dalam |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa |
+| kondisi_keluarga_tokoh | anak angkat |
+| hobi_keterampilan_khas_tokoh | catur/logika |
+| pola_nama_tokoh | nama Islami |
+| setting_tempat | rumah sakit |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Jawa |
+| motif_benda_khas | telepon/walkie lama |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | tanpa penanda musim kuat |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | retrospeksi dekat |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | bergelombang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | benda bukti |
+| jenis_cliffhanger | kedatangan tokoh |
+| alat_plot_khas | peta/silsilah |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 49-60 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | tipografi dominan |
+| unsur_mendidik | hidup sehat |
+| unsur_ilmu_sisipan | kesehatan/medis |
+| nilai_akhlak_diusung | rasa syukur |
+| elemen_pendukung_khas | tidak ada elemen pendukung khas |

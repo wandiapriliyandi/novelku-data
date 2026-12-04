@@ -34,3 +34,61 @@ Maya Adiwangsa adalah petugas pemadam kebakaran yang diam-diam takut pada api ke
 - **Fase tengah:** Maya dan Raka menelusuri sejarah gedung: sekolah teater yang tutup karena kebakaran kecil bertahun-tahun lalu, hutang lama studio yang tiba-tiba ditagih keluarga penjaga, dan deretan nama di buku tamu yang ternyata adalah nama-nama korban selamat kebakaran-kebakaran di Tangerang. Bu Sari menyembunyikan sesuatu tentang malam kebakaran sekolah itu. Paralel dengan itu, kampung tambak Maya di Mauk terancam pengurukan mangrove oleh perusahaan yang ternyata terhubung dengan penagih hutang studio — dan pengetahuan Maya tentang mangrove menjadi kunci membuktikan bahwa tanah pesisir itu, seperti gedung ini, selama ini dijaga oleh orang yang sama.
 - **Klimaks (bab 14–16):** Pada malam hujan terbesar, Maya menandatangani buku tamu dengan namanya sendiri dan menjadi penjaga semalam; ia bertanya kepada topeng dan menemukan identitas penjaga sesungguhnya — guru pertama sekolah itu, yang meninggal menyelamatkan murid-muridnya dan tidak pernah tercatat sebagai pegawai karena ia mengajar tanpa gaji.
 - **Akhir cerita:** Hutang lama dilunasi dengan cara yang terhormat, nama sang guru akhirnya dipasang resmi di dinding gedung, dan Maya — untuk pertama kalinya — berani menyalakan dan memadamkan api kecil dengan tangannya sendiri.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ESTP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISFJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan | Pembuka dominan: aksi di tengah kejadian | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Misteri & Thriller |
+| genre_pendamping | Horor |
+| trope_inti | balas dendam sesudah jatuh |
+| konflik_inti | membuktikan diri |
+| jenis_rahasia_tokoh | identitas asli disembunyikan |
+| jenis_alur | alur mundur (retrospektif penuh) |
+| pola_tangga_wahyu | wahyu ganda (satu rahasia membuka rahasia lebih besar) |
+| mekanisme_waktu_fantasi_khusus | realis tanpa aturan khusus |
+| pemicu_cerita | kecelakaan/penyakit |
+| tipe_akhir_cerita | tragis |
+| nada_emosi_dominan | tegang mencekam |
+| arketipe_tokoh_utama | ibu yang bangkit |
+| mbti_tokoh_utama | ESTP |
+| mbti_lawan_pasangan_dinamika | ISFJ |
+| profesi_tokoh_utama | guru |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | rival sekelas/sekerja |
+| tipe_antagonis | norma masyarakat |
+| jumlah_tokoh_utama | 1 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa |
+| kondisi_keluarga_tokoh | anak tengah |
+| hobi_keterampilan_khas_tokoh | memasak |
+| pola_nama_tokoh | nama daerah klasik |
+| setting_tempat | studio/panggung seni |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Betawi |
+| motif_benda_khas | sertifikat tanah |
+| skala_taruhan_cerita | komunitas/sekolah |
+| musim_waktu_khas_cerita | libur panjang |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya tapi terbatas pengetahuannya |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | cepat |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | aksi di tengah kejadian |
+| jenis_cliffhanger | fakta membalik dugaan |
+| alat_plot_khas | ramalan/tanda berulang |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 16-20 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | siluet tokoh |
+| unsur_mendidik | cinta lingkungan |
+| unsur_ilmu_sisipan | kelautan |
+| nilai_akhlak_diusung | rasa syukur |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

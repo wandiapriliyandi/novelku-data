@@ -35,3 +35,61 @@ Fauzi Jayakusuma, pustakawan keliling yang bukunya selalu kembali dengan catatan
 - **Fase tengah:** Di ruang terkunci itu Fauzi menemukan buku induk pelayaran pertama sekolah dan menemukan kesalahan sejarah resmi: nama pendiri yang selama ini diajarkan ternyata bukan nama yang tercatat, dan satu taruna pertama dihapus dari daftar. Perebutan kursi kehormatan upacara tahunan membuat semua pihak — kepala sekolah, alumni, dan yayasan — ingin membuka atau justru menutup kembali ruang itu. Catatan-catatan pembaca di buku-buku perpustakaan keliling menjadi petunjuk tambahan yang menghubungkan keluarga taruna masa kini dengan taruna pertama yang terhapus.
 - **Klimaks (bab 28–31):** Menjelang upacara tahunan, buku induk asli dibuka di hadapan seluruh sekolah: sejarah resmi dikoreksi, nama yang terhapus dikembalikan ke daftar resmi, dan kursi kehormatan yang diperebutkan itu akhirnya diisi sesuai catatan yang benar — bukan sesuai keinginan pihak yang paling berkuasa.
 - **Akhir cerita:** Perpustakaan lama dibuka kembali sebagai ruang baca dan arsip sekolah, dengan satu aturan baru yang ditulis Fauzi di pintunya: periksa dulu, baru bagikan — untuk buku, dan untuk berita. Kunci kuningan itu akhirnya mendapat gantungan: kartu nama perpustakaan, ditulis tangan oleh taruna angkatan terbaru.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **INTP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ENFJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: aksi di tengah kejadian | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Remaja |
+| genre_pendamping | Fantasi |
+| trope_inti | nikah kontrak/kilat |
+| konflik_inti | menyembuhkan luka lama |
+| jenis_rahasia_tokoh | masa lalu kelam/kriminal |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | satu kekuatan supernatural |
+| pemicu_cerita | kedatangan orang baru |
+| tipe_akhir_cerita | kemenangan moral tanpa romansa |
+| nada_emosi_dominan | misterius puitis |
+| arketipe_tokoh_utama | perundung/ketua geng bertobat |
+| mbti_tokoh_utama | INTP |
+| mbti_lawan_pasangan_dinamika | ENFJ |
+| profesi_tokoh_utama | pelajar/santri |
+| kelas_sosial_tokoh | menengah atas |
+| jenis_hubungan_tokoh_utama | pasangan kontrak |
+| tipe_antagonis | masa lalu dan luka tokoh sendiri |
+| jumlah_tokoh_utama | 1 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa |
+| kondisi_keluarga_tokoh | menantu |
+| hobi_keterampilan_khas_tokoh | berkebun/bertani |
+| pola_nama_tokoh | nama Islami |
+| setting_tempat | sekolah elit |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Indonesia umum/nasional |
+| motif_benda_khas | kunci |
+| skala_taruhan_cerita | kota/institusi besar |
+| musim_waktu_khas_cerita | musim hujan |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | retrospeksi dekat |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | aksi di tengah kejadian |
+| jenis_cliffhanger | reveal setengah |
+| alat_plot_khas | benda bukti/pusaka |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 37-48 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | remaja awal (13-15) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | ilustrasi tempat/latar |
+| unsur_mendidik | hidup sehat |
+| unsur_ilmu_sisipan | teknologi dan digital |
+| nilai_akhlak_diusung | rasa syukur |
+| elemen_pendukung_khas | foto/arsip keluarga |

@@ -39,3 +39,61 @@ Dalam cerita, pengetahuan inilah yang dipakai Aisyah menyelesaikan konflik nelay
 - **Fase tengah:** Aisyah menyelam ke sungai di belakang pasar dan menemukan petunjuk arah ke tempat buku itu disembunyikan, sementara Baskara mulai mendekati kedua keluarga dengan tawaran berbeda-beda. Di Danau Maninjau, pemasok ikan kedua keluarga, ikan-ikan mati massal dan dua kelompok nelayan saling menuduh; Aisyah menyelam ke dasar danau, menemukan bekas penangkapan dengan racun oleh pihak luar, dan memaparkan di depan para nelayan bagaimana racun memutus rantai makanan — plankton, anakan bilih, sampai ikan besar — sehingga kesepakatan zona dan musim tangkap disetujui kedua kelompok. Pak Salim mengakui ia yang terakhir melihat buku itu, dan benang emas pada kain pusaka mulai "memandu" Aisyah dari los ke los. Kedua keluarga semakin panas, tetapi tawaran Baskara yang diam-diam hendak menggusur seluruh pasar membuat Ratna dan Bandaro mulai bertanya-tanya siapa musuh mereka sebenarnya.
 - **Klimaks (bab 21–24):** Buku catatan bersampul kain ditemukan di tempat yang ditunjukkan benang emas. Isinya membuktikan los utama adalah milik bersama kedua keluarga yang diikat perjanjian lama, dan bahwa nama yang dilarang disebut adalah nama perantara perjanjian itu — yang hilang bukan karena diculik, melainkan karena pergi menjaga salinan perjanjian. Di depan musyawarah kaum, kedua keluarga menolak tawaran Baskara bersama-sama.
 - **Akhir:** Pasar Induk dipertahankan sebagai pasar rakyat dengan perjanjian baru yang ditandatangani kedua keluarga; Baskara justru menjadi mitra pemasaran daring para pedagang. Aisyah menyerahkan kotak musik dari dasar sungai kepada pemilik sahnya — dan dari dalam kotak itu terdengar lagu pasar malam terakhir untuk pertama kalinya lagi.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ESFP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISFP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: benda bukti | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Miliarder & CEO |
+| genre_pendamping | Komedi |
+| trope_inti | bayi/anak rahasia |
+| konflik_inti | membalas pengkhianatan |
+| jenis_rahasia_tokoh | karya/identitas pena rahasia |
+| jenis_alur | alur episodik (kasus/satuan per bab) |
+| pola_tangga_wahyu | semua wahyu di akhir |
+| mekanisme_waktu_fantasi_khusus | aturan adat desa yang mengikat |
+| pemicu_cerita | penemuan benda/rahasia |
+| tipe_akhir_cerita | misteri terjawab relasi terbuka |
+| nada_emosi_dominan | hangat mengharukan |
+| arketipe_tokoh_utama | CEO dingin berhati luka |
+| mbti_tokoh_utama | ESFP |
+| mbti_lawan_pasangan_dinamika | ISFP |
+| profesi_tokoh_utama | jurnalis |
+| kelas_sosial_tokoh | kaya/elite |
+| jenis_hubungan_tokoh_utama | rival sekelas/sekerja |
+| tipe_antagonis | masa lalu dan luka tokoh sendiri |
+| jumlah_tokoh_utama | 3 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | anak tengah |
+| hobi_keterampilan_khas_tokoh | olahraga/bela diri |
+| pola_nama_tokoh | nama Islami |
+| setting_tempat | pasar dan warung/UMKM |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Minangkabau |
+| motif_benda_khas | lukisan |
+| skala_taruhan_cerita | pribadi |
+| musim_waktu_khas_cerita | musim ujian/lomba |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | benda bukti |
+| jenis_cliffhanger | reveal setengah |
+| alat_plot_khas | kode/sandi |
+| bentuk_kerangka_prolog_epilog | surat/dokumen sebagai pembuka |
+| jumlah_bab | 21-28 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | tinggi (1 per 2-3 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | dua tokoh berhadapan |
+| unsur_mendidik | kejujuran |
+| unsur_ilmu_sisipan | kelautan |
+| nilai_akhlak_diusung | kejujuran |
+| elemen_pendukung_khas | foto/arsip keluarga |

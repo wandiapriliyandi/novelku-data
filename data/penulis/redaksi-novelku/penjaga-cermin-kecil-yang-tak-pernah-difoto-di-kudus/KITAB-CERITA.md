@@ -39,3 +39,61 @@ Dalam cerita, pengetahuan inilah yang menjadi senjata Irfan: ia menolak menandat
 - **Fase tengah:** Irfan, Bu Tini, dan Nadia menelusuri daftar hadir festival terakhir, catatan kantin lama, dan ingatan para alumni sekolah, sementara sidang pengesahan pembongkaran berjalan di Pengadilan Negeri Kudus. Cermin kecil mulai menunjukkan bayangan malam kebakaran sedikit demi sedikit: seseorang berdiri di dekat panggung festival, bukan untuk membakar, melainkan untuk menyelamatkan sesuatu. Hendra mempercepat jadwal pembongkaran begitu tahu Irfan membaca berkas lama.
 - **Klimaks (bab 39–44):** Di sidang terakhir, Irfan menghadirkan bukti dari cermin dan catatan pintu air: kebakaran festival disebabkan korsleting instalasi yang dipasang panitia — termasuk ayahnya yang justru tewas saat berusaha memadamkannya — dan wajah yang disobek dari foto adalah wajah Pak Harjo muda, yang merobek fotonya sendiri karena malu sebagai ketua panitia yang lalai. Orang yang selama ini dicari Irfan ternyata tetangga terdekatnya sendiri, yang selama sembilan tahun menyapu halaman subuh-subuh sebagai penebusan diam-diam.
 - **Akhir:** Pembongkaran pintu air dibatalkan dan rumah jaga dijadikan museum kecil sekolah dan sungai; jam saku berhenti berdetak mundur tepat saat Irfan memaafkan Pak Harjo di tepi pintu air. Dendam Irfan berakhir bukan dengan pembalasan, melainkan dengan kebenaran — dan foto lama itu dipasang kembali, utuh, dengan wajah yang akhirnya berani ditunjukkan.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ENTP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INTJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: dialog meledak | Pita dialog: D3 narasi menonjol 35-45%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Balas Dendam |
+| genre_pendamping | Sekolah |
+| trope_inti | perundung jadi pelindung |
+| konflik_inti | membuktikan diri |
+| jenis_rahasia_tokoh | identitas asli disembunyikan |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | wahyu ganda (satu rahasia membuka rahasia lebih besar) |
+| mekanisme_waktu_fantasi_khusus | aturan adat desa yang mengikat |
+| pemicu_cerita | bencana/krisis komunitas |
+| tipe_akhir_cerita | tragis |
+| nada_emosi_dominan | gelap sinis |
+| arketipe_tokoh_utama | ibu yang bangkit |
+| mbti_tokoh_utama | ENTP |
+| mbti_lawan_pasangan_dinamika | INTJ |
+| profesi_tokoh_utama | pelajar/santri |
+| kelas_sosial_tokoh | menengah atas |
+| jenis_hubungan_tokoh_utama | saudara tiri/angkat |
+| tipe_antagonis | keluarga tiri/ibu tiri |
+| jumlah_tokoh_utama | ansambel kecil 4-5 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa |
+| kondisi_keluarga_tokoh | anak sulung |
+| hobi_keterampilan_khas_tokoh | olahraga/bela diri |
+| pola_nama_tokoh | nama + marga/klan |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Indonesia umum/nasional |
+| motif_benda_khas | jam |
+| skala_taruhan_cerita | pribadi |
+| musim_waktu_khas_cerita | musim panen |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D3 narasi menonjol 35-45% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | bahaya fisik |
+| alat_plot_khas | rekaman/foto bukti |
+| bentuk_kerangka_prolog_epilog | epilog lingkaran penuh |
+| jumlah_bab | 49-60 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa umum |
+| gaya_judul | premis satu frasa |
+| gaya_visual_kover | simbol/benda tunggal |
+| unsur_mendidik | keberanian moral |
+| unsur_ilmu_sisipan | hukum dasar |
+| nilai_akhlak_diusung | keberanian berbuat benar |
+| elemen_pendukung_khas | foto/arsip keluarga |

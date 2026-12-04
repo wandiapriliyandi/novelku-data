@@ -34,3 +34,61 @@ Kirana Lubna adalah barista yang hafal pesanan semua pelanggan tetap Kedai Kopi 
 - **Fase tengah:** Panen dipercepat terbukti menyelamatkan biji kopi keluarga saat hujan barat datang lebih awal; pemilik tanah menagih perjanjian lama — pernikahan kontrak satu tahun dengan Teuku Fajar sebagai syarat sewa kedai dilanjutkan. Kirana membaca surat-surat lama satu per satu setiap panen selesai, menemukan bahwa kakeknya dulu menunda menyampaikan surat terpentingnya, dan bahwa tulisan catatan lama di buku tamu kedai semakin mirip tulisannya sendiri.
 - **Klimaks (bab 19–21):** Pada panen terakhir, Kirana membuka surat terlarang itu: kakeknya menulis bahwa "penjaga kedai" selalu kembali dalam wujud keturunannya — dan nama penulis catatan lama itu adalah Kirana sendiri, dari masa sebelum ia lahir, ditulis oleh neneknya yang juga bernama Kirana.
 - **Akhir cerita:** Kirana menulis catatan pertama dengan namanya sendiri, pernikahan kontrak ditinjau ulang menjadi perjanjian usaha yang adil, dan kedai memasuki musim baru dengan papan nama yang di baliknya kini kosong — semua surat sudah terkirim.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ENFP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INTP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan | Pembuka dominan: dialog meledak | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Pernikahan Kontrak |
+| genre_pendamping | Terlahir Kembali |
+| trope_inti | perjodohan |
+| konflik_inti | membuktikan diri |
+| jenis_rahasia_tokoh | karya/identitas pena rahasia |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | dibuka di awal (inverted — ketegangan dari konsekuensi) |
+| mekanisme_waktu_fantasi_khusus | loop waktu terbatas |
+| pemicu_cerita | surat/panggilan misterius |
+| tipe_akhir_cerita | tragis |
+| nada_emosi_dominan | melankolis |
+| arketipe_tokoh_utama | ibu yang bangkit |
+| mbti_tokoh_utama | ENFP |
+| mbti_lawan_pasangan_dinamika | INTP |
+| profesi_tokoh_utama | pedagang/pemilik warung |
+| kelas_sosial_tokoh | menengah bawah |
+| jenis_hubungan_tokoh_utama | pasangan perjodohan |
+| tipe_antagonis | keluarga tiri/ibu tiri |
+| jumlah_tokoh_utama | ansambel kecil 4-5 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | anak angkat |
+| hobi_keterampilan_khas_tokoh | menjahit/kerajinan |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | pasar dan warung/UMKM |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | campuran/diaspora |
+| motif_benda_khas | surat |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | musim kemarau |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | kedatangan tokoh |
+| alat_plot_khas | surat/dokumen rahasia |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 21-28 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | simbol/benda tunggal |
+| unsur_mendidik | tanggung jawab pribadi |
+| unsur_ilmu_sisipan | teknologi dan digital |
+| nilai_akhlak_diusung | amanah/tanggung jawab |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

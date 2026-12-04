@@ -39,3 +39,61 @@ Tiara Oktaviani, montir yang bisa memperbaiki apa pun kecuali hubungannya dengan
 - **Fase tengah:** Tiara dan Galih yang semula berseberangan soal masa depan toko mulai menelusuri nama berulang di buku tamu itu. Jejaknya mengarah ke seorang anak yang dihapus dari silsilah batik keluarga: kakak ayahnya yang dianggap pergi dan tidak pernah diakui lagi. Generasi tua ingin menutup cerita itu selamanya, generasi muda ingin membukanya, dan toko jam menjadi taruhannya. Tiara membenahi bengkel toko satu per satu — instalasi listrik, rak jam, prosedur kerja — dan setiap pembenahan menggagalkan satu "ramalan buruk" buku tamu. Di sela itu, jam saku masa kecil Tiara mulai berdetak lagi setiap kali nama itu disebut.
 - **Klimaks (bab 23–26):** Pada tanggal kemunculan nama tahunan, penulis buku tamu akhirnya datang dan terlihat untuk pertama kalinya — membawa kain silsilah asli dan kebenaran tentang penghapusan nama itu, tepat ketika penandatanganan penjualan toko akan dilakukan. Pak Harjo harus memilih antara harga diri lama dan keluarganya yang utuh, dan untuk pertama kalinya ia mengakui kecelakaan masa lalu yang menimpa kakaknya terjadi karena bengkel lama mereka mengabaikan keselamatan kerja.
 - **Akhir cerita:** Nama yang terhapus ditulis kembali ke silsilah batik keluarga dengan benang emas, toko jam diselamatkan sebagai bengkel sekaligus ruang belajar kampung batik — lengkap dengan papan prosedur aman dan kotak APD di pintu masuk — dan hubungan Tiara dengan ayahnya diperbaiki pelan-pelan, seperti jam tua: tidak langsung tepat, tetapi berdetak lagi. Buku tamu ditutup dengan satu nama baru tahun ini: nama Tiara sendiri, sebagai penjaga berikutnya.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ENTP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INTP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: benda bukti | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Romansa |
+| genre_pendamping | Komedi |
+| trope_inti | perjodohan |
+| konflik_inti | menyelamatkan keluarga |
+| jenis_rahasia_tokoh | anak tertukar |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | realis tanpa aturan khusus |
+| pemicu_cerita | penemuan benda/rahasia |
+| tipe_akhir_cerita | bahagia penuh |
+| nada_emosi_dominan | romantis manis |
+| arketipe_tokoh_utama | ahli jenius yang diremehkan |
+| mbti_tokoh_utama | ENTP |
+| mbti_lawan_pasangan_dinamika | INTP |
+| profesi_tokoh_utama | jurnalis |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | pasangan perjodohan |
+| tipe_antagonis | pengkhianat dari dalam |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | anak sulung |
+| hobi_keterampilan_khas_tokoh | melukis/kaligrafi |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | desa pertanian |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Jawa |
+| motif_benda_khas | buku resep/catatan |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | musim kemarau |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya tapi terbatas pengetahuannya |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | benda bukti |
+| jenis_cliffhanger | bahaya fisik |
+| alat_plot_khas | kode/sandi |
+| bentuk_kerangka_prolog_epilog | epilog lingkaran penuh |
+| jumlah_bab | 29-36 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul profesi + rahasia |
+| gaya_visual_kover | dua tokoh berhadapan |
+| unsur_mendidik | akhlak dan ibadah terapan |
+| unsur_ilmu_sisipan | teknologi dan digital |
+| nilai_akhlak_diusung | bakti |
+| elemen_pendukung_khas | resep/buku warisan |

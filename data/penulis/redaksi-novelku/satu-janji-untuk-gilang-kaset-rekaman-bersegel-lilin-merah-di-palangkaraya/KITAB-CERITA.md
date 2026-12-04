@@ -38,3 +38,61 @@ Gilang Wirayudha, penulis pidato yang kehilangan suaranya selama sebulan setelah
 - **Fase tengah:** Rombongan berpindah dari kampung ke kampung, dan di setiap kampung ada warga tua yang bereaksi sama terhadap lencana nomor tujuh: diam, lalu pergi. Reno membandingkan denah pos singgah dari berbagai tahun dan membuktikan ada ruang yang hilang. Mbah Darso, saksi terakhir, menetapkan syarat mustahil bagi kesaksiannya, sementara kejadian-kejadian ganjil di rawa gambut diselingi kekacauan jenaka rombongan perpustakaan. Di sela itu, Gilang terus memimpin warga mempertahankan sumber air kampung dari rencana kanal perusahaan, dan perdebatan soal air ternyata terhubung dengan ruang yang hilang: ruang itu adalah tempat catatan muka air rawa disimpan sejak zaman pendiri.
 - **Klimaks (bab 34–39):** Pada malam pasang tertinggi rawa, rombongan kembali ke pos singgah lama; Gilang memenuhi syarat Mbah Darso, membuka ruang yang dihapus dari denah, dan menemukan apa yang membuat pendiri perpustakaan keliling menghilang — serta alasan suaranya sendiri ikut hilang.
 - **Akhir cerita:** Kesaksian Mbah Darso tercatat, ruang lama dibuka kembali sebagai ruang baca anak kampung, dan Gilang mengucapkan kata pertamanya setelah sekian lama bukan untuk pidato, melainkan untuk membacakan cerita kepada anak-anak tepi rawa.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **INTP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISFJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: dialog meledak | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Horor |
+| genre_pendamping | Komedi |
+| trope_inti | identitas tersembunyi |
+| konflik_inti | perebutan warisan/takhta |
+| jenis_rahasia_tokoh | pewaris asli |
+| jenis_alur | alur mundur (retrospektif penuh) |
+| pola_tangga_wahyu | wahyu ganda (satu rahasia membuka rahasia lebih besar) |
+| mekanisme_waktu_fantasi_khusus | kutukan turun-temurun |
+| pemicu_cerita | surat/panggilan misterius |
+| tipe_akhir_cerita | lingkaran penuh |
+| nada_emosi_dominan | tegang mencekam |
+| arketipe_tokoh_utama | perantau |
+| mbti_tokoh_utama | INTP |
+| mbti_lawan_pasangan_dinamika | ISFJ |
+| profesi_tokoh_utama | seniman/penulis |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | saudara tiri/angkat |
+| tipe_antagonis | masa lalu dan luka tokoh sendiri |
+| jumlah_tokoh_utama | ansambel kecil 4-5 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa |
+| kondisi_keluarga_tokoh | anak bungsu |
+| hobi_keterampilan_khas_tokoh | menjahit/kerajinan |
+| pola_nama_tokoh | nama satu kata khas |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Dayak |
+| motif_benda_khas | cap/stempel |
+| skala_taruhan_cerita | kota/institusi besar |
+| musim_waktu_khas_cerita | musim panen |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | cepat |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | bahaya fisik |
+| alat_plot_khas | kode/sandi |
+| bentuk_kerangka_prolog_epilog | surat/dokumen sebagai pembuka |
+| jumlah_bab | 37-48 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | ilustrasi tempat/latar |
+| unsur_mendidik | cinta lingkungan |
+| unsur_ilmu_sisipan | geografi dan alam |
+| nilai_akhlak_diusung | rasa syukur |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

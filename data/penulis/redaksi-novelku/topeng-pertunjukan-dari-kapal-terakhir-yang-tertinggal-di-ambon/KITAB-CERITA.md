@@ -35,3 +35,61 @@ Namaku Fitri Sastrawan, siswi penerima beasiswa di Ambon yang menyembunyikan ala
 - **Fase tengah:** Fitri dan Rizal memeriksa tanggul dan menemukan retakan yang dicat ulang agar tampak baru; laporan proyek ternyata dipalsukan. Siaran-siaran hujan berikutnya memberi petunjuk kepingan demi kepingan tentang penjaga tak tercatat itu, sementara obat-obat "pasien tak dikenal" dari Pak Umar ternyata selama ini dikirim untuk keluarga penjaga tersebut. Fitri juga harus menghadapi risiko beasiswanya ketika alamat rumah aslinya hampir terbongkar di sekolah.
 - **Klimaks (bab 15–17):** Badai besar datang lebih cepat dari perkiraan; siaran terakhir dari masa lalu menyebutkan nama penjaga tak tercatat itu — kakek buyut Fitri sendiri, yang dulu menyelamatkan kampung dari banjir lalu memilih tidak tercatat demi menghindari pujian. Dengan bukti retakan tanggul dan kesaksian warga, Om Bram dipaksa membuka laporan asli dan perbaikan darurat dilakukan bersama seluruh kampung sebelum air pasang mencapai titik tertinggi.
 - **Akhir:** Tanggul diperbaiki secara terbuka, nama pendiri dan penjaga tak tercatat diabadikan di papan stasiun, dan Fitri berhenti menyembunyikan alamat rumahnya — ia justru mengundang teman-teman beasiswanya berkunjung. Di hujan terakhir musim itu, topeng pertunjukan meneteskan air sekali lagi, dan dari radio terdengar suara samar mengucapkan terima kasih sebelum frekuensi kembali sunyi.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **INFP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISTP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan | Pembuka dominan: dialog meledak | Pita dialog: D1 dialog berat 60-75%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Romansa |
+| genre_pendamping | Religi |
+| trope_inti | sahabat jadi cinta |
+| konflik_inti | bertahan hidup |
+| jenis_rahasia_tokoh | identitas asli disembunyikan |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | wahyu ganda (satu rahasia membuka rahasia lebih besar) |
+| mekanisme_waktu_fantasi_khusus | realis tanpa aturan khusus |
+| pemicu_cerita | bencana/krisis komunitas |
+| tipe_akhir_cerita | bahagia pahit |
+| nada_emosi_dominan | hangat mengharukan |
+| arketipe_tokoh_utama | anak beasiswa gigih |
+| mbti_tokoh_utama | INFP |
+| mbti_lawan_pasangan_dinamika | ISTP |
+| profesi_tokoh_utama | jurnalis |
+| kelas_sosial_tokoh | menengah bawah |
+| jenis_hubungan_tokoh_utama | sahabat jadi cinta |
+| tipe_antagonis | waktu/takdir |
+| jumlah_tokoh_utama | 1 |
+| jenis_kelamin_usia_tokoh_utama | perempuan remaja |
+| kondisi_keluarga_tokoh | anak bungsu |
+| hobi_keterampilan_khas_tokoh | memancing/kelautan |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | perjalanan antar kota |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | campuran/diaspora |
+| motif_benda_khas | lukisan |
+| skala_taruhan_cerita | komunitas/sekolah |
+| musim_waktu_khas_cerita | musim panen |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | menyembunyikan satu hal dari pembaca |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D1 dialog berat 60-75% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | fakta membalik dugaan |
+| alat_plot_khas | saksi kunci |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 16-20 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | tipografi dominan |
+| unsur_mendidik | kejujuran |
+| unsur_ilmu_sisipan | kesehatan/medis |
+| nilai_akhlak_diusung | kejujuran |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

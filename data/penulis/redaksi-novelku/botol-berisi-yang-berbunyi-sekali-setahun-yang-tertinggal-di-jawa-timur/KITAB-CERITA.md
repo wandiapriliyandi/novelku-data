@@ -38,3 +38,61 @@ Seno Elang, kepala desa termuda di desanya di Jawa Timur — terpilih hanya kare
 - **Fase tengah:** Musyawarah demi musyawarah menyusun ulang festival: jadwal dibagi, lapak diundi secara terbuka, tugas dibagi menurut kemampuan. Seno berlatih memerankan tokoh wasit legendaris dibimbing Bu Painem, sambil membaca buku catatan yang berpendar itu halaman demi halaman dan menemukan petunjuk lokasi kaset rekaman festival terakhir. Sebagian warga menentang perombakan dan menyebarkan isu Seno memihak anak muda; Dewi membantunya menjaga arsip keputusan agar semua kesepakatan tercatat dan tidak bisa diputarbalikkan.
 - **Klimaks (bab 35–40):** Pada malam festival, listrik padam total di tengah acara dan dua pihak lama hampir kembali bertikai di depan ribuan pengunjung; Seno — dalam kostum wasit legendaris — memimpin musyawarah terbuka singkat di panggung, lalu memutar kaset rekaman festival terakhir di hadapan seluruh warga: terbukti wasit yang menghilang dulu pergi untuk menanggung kesalahan panitia, dan kedua kubu yang bertikai sekarang adalah keturunan dari dua orang yang dulu sama-sama ia selamatkan.
 - **Akhir:** Festival selesai sebagai yang terbesar dalam sejarah desa; wasiat terpenuhi dan hak membuka festival tetap di desa itu. Buku catatan berpendar diserahkan Seno kepada Dewi untuk diarsipkan, dan di halaman terakhirnya Seno menulis keputusan pertamanya sebagai kepala desa: "Mulai sekarang, semua hal besar di desa ini diputuskan dengan cara yang sama — didengar dulu, baru diputuskan bersama."
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ESFP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISTJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan + batin gaul remaja | Pembuka dominan: aksi di tengah kejadian | Pita dialog: D1 dialog berat 60-75%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Remaja |
+| genre_pendamping | Sejarah |
+| trope_inti | cinta segitiga |
+| konflik_inti | bertahan hidup |
+| jenis_rahasia_tokoh | masa lalu kelam/kriminal |
+| jenis_alur | alur campuran (maju + kilas balik) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | aturan adat desa yang mengikat |
+| pemicu_cerita | penemuan benda/rahasia |
+| tipe_akhir_cerita | tragis |
+| nada_emosi_dominan | romantis manis |
+| arketipe_tokoh_utama | anak beasiswa gigih |
+| mbti_tokoh_utama | ESFP |
+| mbti_lawan_pasangan_dinamika | ISTJ |
+| profesi_tokoh_utama | pedagang/pemilik warung |
+| kelas_sosial_tokoh | menengah bawah |
+| jenis_hubungan_tokoh_utama | ayah-anak |
+| tipe_antagonis | penyakit/kondisi medis |
+| jumlah_tokoh_utama | 3 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | anak tengah |
+| hobi_keterampilan_khas_tokoh | olahraga/bela diri |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | pasar dan warung/UMKM |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Indonesia umum/nasional |
+| motif_benda_khas | buku resep/catatan |
+| skala_taruhan_cerita | kota/institusi besar |
+| musim_waktu_khas_cerita | tahun ajaran baru |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan + batin gaul remaja |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D1 dialog berat 60-75% |
+| jenis_pembuka_bab | aksi di tengah kejadian |
+| jenis_cliffhanger | keputusan terpotong |
+| alat_plot_khas | rekaman/foto bukti |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 37-48 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | rendah (1 per 8-10 bab) |
+| target_usia_pembaca | remaja awal (13-15) |
+| gaya_judul | nama tempat/konsep |
+| gaya_visual_kover | kolase adegan |
+| unsur_mendidik | persahabatan setia |
+| unsur_ilmu_sisipan | pertanian |
+| nilai_akhlak_diusung | kesetiaan |
+| elemen_pendukung_khas | resep/buku warisan |

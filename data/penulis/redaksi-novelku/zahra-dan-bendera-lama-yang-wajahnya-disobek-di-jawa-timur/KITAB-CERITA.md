@@ -34,3 +34,61 @@ Zahra Jatmiko, siswi kelas sebelas yang baru sehari menjadi bendahara kelas, keh
 - **Fase tengah:** Zahra menelusuri buku kain catatan kelahiran Bude Ratmi dan bendera lama rombongan yang satu wajah di fotonya disobek, berpindah dari kota ke kota mengikuti jadwal pasar malam. Ia berusaha mengganti uang kas yang hilang sambil menyembunyikan kebenaran dari Bagas dan wali kelasnya. Setiap ia menyelamatkan satu orang dari masalah, orang lain terseret ke dalam masalah baru, dan penelpon tengah malam semakin sering datang.
 - **Klimaks (bab 38–42):** Pada malam pasar malam terbesar di pengujung musim, hujan turun, topeng menangis di depan semua orang, dan Zahra dipaksa memilih: menyebut nama terlarang itu keras-keras untuk menyelamatkan rombongan, atau diam dan membiarkan satu orang dikorbankan seperti puluhan tahun lalu.
 - **Akhir cerita:** Identitas penelpon tengah malam terungkap sebagai orang yang selama ini menjaga nama itu tetap hidup, uang kas dan nama baik Zahra dipulihkan dengan harga sebuah perpisahan, dan Zahra menulis nama lengkapnya sendiri di buku kain Bude Ratmi sebagai saksi bahwa kesempatan kedua tidak datang dua kali.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ISTP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISFJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: benda bukti | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Terlahir Kembali |
+| genre_pendamping | Drama |
+| trope_inti | mentor-murid |
+| konflik_inti | menyelamatkan keluarga |
+| jenis_rahasia_tokoh | identitas asli disembunyikan |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | dibuka di awal (inverted — ketegangan dari konsekuensi) |
+| mekanisme_waktu_fantasi_khusus | loop waktu terbatas |
+| pemicu_cerita | penemuan benda/rahasia |
+| tipe_akhir_cerita | bahagia pahit |
+| nada_emosi_dominan | romantis manis |
+| arketipe_tokoh_utama | pewaris menyamar |
+| mbti_tokoh_utama | ISTP |
+| mbti_lawan_pasangan_dinamika | ISFJ |
+| profesi_tokoh_utama | guru |
+| kelas_sosial_tokoh | menengah atas |
+| jenis_hubungan_tokoh_utama | mentor-murid |
+| tipe_antagonis | makhluk/kekuatan supernatural |
+| jumlah_tokoh_utama | ansambel kecil 4-5 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | anak sulung |
+| hobi_keterampilan_khas_tokoh | memasak |
+| pola_nama_tokoh | nama Islami |
+| setting_tempat | pasar dan warung/UMKM |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Indonesia umum/nasional |
+| motif_benda_khas | amplop cokelat |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | tanpa penanda musim kuat |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | cepat |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | benda bukti |
+| jenis_cliffhanger | bahaya fisik |
+| alat_plot_khas | identitas samaran |
+| bentuk_kerangka_prolog_epilog | surat/dokumen sebagai pembuka |
+| jumlah_bab | 49-60 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | nama tempat/konsep |
+| gaya_visual_kover | tipografi dominan |
+| unsur_mendidik | persahabatan setia |
+| unsur_ilmu_sisipan | kesehatan/medis |
+| nilai_akhlak_diusung | kesetiaan |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

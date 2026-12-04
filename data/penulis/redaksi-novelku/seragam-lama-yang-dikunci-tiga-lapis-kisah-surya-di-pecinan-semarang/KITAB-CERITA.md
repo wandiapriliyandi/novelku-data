@@ -37,3 +37,61 @@ Surya Teguh, penjahit tua di Pecinan Semarang yang hafal ukuran semua pelanggan 
 - **Fase tengah:** Pembacaan wasiat tahap demi tahap memaksa Surya membuka peti seragam; surat-surat tak terkirim di keranjang Nek Siu Lan mengungkap hubungan pendiri dengan seorang guru sekolah; Pak Darmawan mulai menghalangi dengan cara-cara halus — memindahkan arsip, mengganti kunci gudang, menyebarkan isu Surya pikun. Surya dan Larasati, yang semula saling curiga, perlahan menjadi sekutu.
 - **Klimaks (bab 12–14):** Lapisan ketiga seragam dibuka di depan notaris; separuh jurnal yang hilang ternyata dijahit di dalamnya, berisi pengakuan pendiri dan nama pewaris sebenarnya — bukan keluarga Wijaya. Pada malam yang sama, gudang arsip terbakar dan Pak Darmawan menghilang bersama peti kosong.
 - **Akhir:** Kebakaran berhasil dipadamkan dan jurnal utuh terbaca; tanah apotek ternyata diwakafkan untuk apotek rakyat, bukan untuk korporasi. Larasati memilih menentang keluarganya sendiri demi menjalankan wasiat kakek buyutnya, Pak Darmawan ditangkap di pelabuhan, dan Surya — untuk pertama kalinya — menjahit seragam baru untuk apotek yang lahir kembali, sambil tersenyum pada foto pendiri yang kini tergantung lurus.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ESFJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISTP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: kilas balik mikro | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Miliarder & CEO |
+| genre_pendamping | Fantasi |
+| trope_inti | sahabat jadi cinta |
+| konflik_inti | bertahan hidup |
+| jenis_rahasia_tokoh | karya/identitas pena rahasia |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | perjanjian/kontrak gaib |
+| pemicu_cerita | kecelakaan/penyakit |
+| tipe_akhir_cerita | kemenangan moral tanpa romansa |
+| nada_emosi_dominan | hangat mengharukan |
+| arketipe_tokoh_utama | CEO dingin berhati luka |
+| mbti_tokoh_utama | ESFJ |
+| mbti_lawan_pasangan_dinamika | ISTP |
+| profesi_tokoh_utama | pelajar/santri |
+| kelas_sosial_tokoh | kaya/elite |
+| jenis_hubungan_tokoh_utama | sahabat jadi cinta |
+| tipe_antagonis | waktu/takdir |
+| jumlah_tokoh_utama | ansambel kecil 4-5 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa |
+| kondisi_keluarga_tokoh | anak tengah |
+| hobi_keterampilan_khas_tokoh | berdagang kecil |
+| pola_nama_tokoh | nama satu kata khas |
+| setting_tempat | rumah sakit |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Jawa |
+| motif_benda_khas | surat |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | musim hujan |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | retrospeksi dekat |
+| keandalan_narator | dapat dipercaya tapi terbatas pengetahuannya |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | cepat |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | kilas balik mikro |
+| jenis_cliffhanger | keputusan terpotong |
+| alat_plot_khas | surat/dokumen rahasia |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 16-20 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | tinggi (1 per 2-3 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | siluet tokoh |
+| unsur_mendidik | tanggung jawab pribadi |
+| unsur_ilmu_sisipan | kesehatan/medis |
+| nilai_akhlak_diusung | amanah/tanggung jawab |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

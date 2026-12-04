@@ -38,3 +38,61 @@ Sumber acuan: Badan Pengawas Obat dan Makanan (BPOM) RI — kampanye Cek KLIK da
 - **Fase tengah:** Bimo dan Ratri menelusuri petunjuk surat itu: ruang arsip banjir tahun 1979, berkas yang dipindahkan ke gudang obat, daftar pasien lama. Dimas sang konsultan menekan direksi dan menawarkan Bimo pekerjaan di mercusuar wisata milik pengembang. Pak Haji Mahmud mengingat bahwa berkas wakaf asli tidak pernah hilang — ia "dititipkan kepada orang yang paling setia menunggu".
 - **Klimaks (bab 13–14):** Pada malam cermin kecil pos jaga berdenting, Bimo menyadari surat-surat tanpa nama itu ditulis ibunya sebelum meninggal dan diantarkan bertahun-tahun oleh Pak Haji Mahmud sesuai amanat; petunjuk terakhir menuntunnya ke menara mercusuar tua tempat ayahnya dulu bertugas — berkas wakaf asli disimpan di dalam peti sinyal mercusuar.
 - **Akhir:** Berkas wakaf ditemukan sehari sebelum tenggat; rumah sakit batal ditutup dan statusnya sebagai rumah sakit wakaf rakyat ditegaskan kembali. Bimo meletakkan lencana nomor tujuh di meja arsip sebagai penanda penjaga baru — dirinya sendiri — dan untuk pertama kalinya berhenti menunggu kapal yang tidak datang, lalu menerima ajakan Ratri minum kopi di kantin sebagai awal yang baru.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **INFJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISTP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan | Pembuka dominan: aksi di tengah kejadian | Pita dialog: D3 narasi menonjol 35-45%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Drama |
+| genre_pendamping | Sejarah |
+| trope_inti | bayi/anak rahasia |
+| konflik_inti | menyelamatkan keluarga |
+| jenis_rahasia_tokoh | karya/identitas pena rahasia |
+| jenis_alur | alur mundur (retrospektif penuh) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | realis tanpa aturan khusus |
+| pemicu_cerita | kecelakaan/penyakit |
+| tipe_akhir_cerita | lingkaran penuh |
+| nada_emosi_dominan | hangat mengharukan |
+| arketipe_tokoh_utama | perundung/ketua geng bertobat |
+| mbti_tokoh_utama | INFJ |
+| mbti_lawan_pasangan_dinamika | ISTP |
+| profesi_tokoh_utama | pelajar/santri |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | ayah-anak |
+| tipe_antagonis | norma masyarakat |
+| jumlah_tokoh_utama | 3 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | anak bungsu |
+| hobi_keterampilan_khas_tokoh | memasak |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | rumah sakit |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Jawa |
+| motif_benda_khas | cap/stempel |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | libur panjang |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya tapi terbatas pengetahuannya |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D3 narasi menonjol 35-45% |
+| jenis_pembuka_bab | aksi di tengah kejadian |
+| jenis_cliffhanger | fakta membalik dugaan |
+| alat_plot_khas | surat/dokumen rahasia |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 16-20 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | nama tempat/konsep |
+| gaya_visual_kover | simbol/benda tunggal |
+| unsur_mendidik | persahabatan setia |
+| unsur_ilmu_sisipan | kesehatan/medis |
+| nilai_akhlak_diusung | kesetiaan |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

@@ -39,3 +39,61 @@ Udin Santika, penjual bunga di Jepara yang selalu tahu kabar kota sebelum koran 
 - **Fase tengah:** Udin menahan ayahnya dan, bersama Laras, membedah dokumen pinjaman itu baris demi baris: bunga yang disembunyikan, biaya layanan, dan denda harian yang membuat total utang membengkak berkali lipat. Laras mengusulkan jalan sehat — kredit koperasi dengan bunga jelas — yang mensyaratkan status pernikahan untuk skema keluarga penenun, sehingga lahir kesepakatan pernikahan kontrak yang terbuka. Sementara itu Rendi menekan dengan tenggat baru dan menyebarkan kabar miring, dan Udin mulai kehilangan ingatan-ingatan kecil setiap kali ia mengubah kejadian. Bukti perjanjian pinjol pertama keluarga — yang bisa membuktikan pola penipuan Rendi — tersimpan di balik cermin lama yang selalu ditutup kain.
 - **Klimaks (bab 27–31):** Menjelang bunyi terompet tahunan, Udin membuka cermin lama di hadapan keluarga dan perangkat desa: di baliknya tersimpan perjanjian asli dan kunci kuningan berisi catatan pembayaran keluarga-keluarga lain yang dijerat Rendi. Dengan bukti itu dan perhitungan total biaya yang dipaparkan Laras di depan warga, praktik pinjol ilegal Rendi terbongkar dan dilaporkan ke pihak berwenang serta OJK; kredit koperasi yang sehat disetujui tepat waktu.
 - **Akhir:** Bengkel tenun keluarga selamat dan beralih ke pembukuan yang rapi; pernikahan kontrak Udin dan Laras berakhir sesuai kesepakatan — dengan keduanya memilih membicarakan kelanjutannya secara jujur tanpa kontrak. Cermin lama akhirnya dibuka kainnya dan dipakai kembali, karena tidak ada lagi yang perlu disembunyikan, dan terompet tua berbunyi sekali lagi sebagai penanda tahun baru yang bebas utang.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ENFJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ENTJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: batin satu kalimat | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Pernikahan Kontrak |
+| genre_pendamping | Terlahir Kembali |
+| trope_inti | mentor-murid |
+| konflik_inti | mengungkap kejahatan/rahasia besar |
+| jenis_rahasia_tokoh | kemampuan indigo/supernatural |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | loop waktu terbatas |
+| pemicu_cerita | kematian anggota keluarga |
+| tipe_akhir_cerita | kemenangan moral tanpa romansa |
+| nada_emosi_dominan | romantis manis |
+| arketipe_tokoh_utama | ibu yang bangkit |
+| mbti_tokoh_utama | ENFJ |
+| mbti_lawan_pasangan_dinamika | ENTJ |
+| profesi_tokoh_utama | pedagang/pemilik warung |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | mentor-murid |
+| tipe_antagonis | atasan atau elite lawan |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | anak tunggal |
+| hobi_keterampilan_khas_tokoh | melukis/kaligrafi |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Indonesia umum/nasional |
+| motif_benda_khas | buku resep/catatan |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | musim ujian/lomba |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | batin satu kalimat |
+| jenis_cliffhanger | fakta membalik dugaan |
+| alat_plot_khas | surat/dokumen rahasia |
+| bentuk_kerangka_prolog_epilog | surat/dokumen sebagai pembuka |
+| jumlah_bab | 29-36 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | dua tokoh berhadapan |
+| unsur_mendidik | bakti dan tanggung jawab keluarga |
+| unsur_ilmu_sisipan | keuangan dan usaha |
+| nilai_akhlak_diusung | bakti |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

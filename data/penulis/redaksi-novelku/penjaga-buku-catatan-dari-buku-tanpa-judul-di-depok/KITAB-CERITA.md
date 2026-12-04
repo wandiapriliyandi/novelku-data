@@ -38,3 +38,61 @@ Ilham Lestari, guru pengganti yang terlalu jujur untuk berbohong soal apa pun �
 - **Fase tengah:** Generasi tua (Pak Harsa dan para alumni) ingin menempuh jalur arsip dan adat, generasi muda ingin viral dan demonstrasi; Ilham menyatukan keduanya dalam satu jadwal. Nadia mengubah cara belajarnya dan mulai menang dalam simulasi; Rafi belajar datang tepat waktu dengan membagi paginya menjadi blok-blok kecil. Ilham menelusuri arsip tanah dengan jadwal ketat, sementara Pak Harsa — lewat gerakan bidak — menunjukkan bahwa posisi catur dalam kotak nomor tujuh adalah kunci membaca dokumen wakaf.
 - **Klimaks (bab 15–17):** Kotak nomor tujuh dibuka di hadapan dua generasi: di dalamnya bidak-bidak tersusun dalam posisi partai yang belum selesai beserta akta wakaf asli atas nama pendiri klub. Pada hari yang sama, tim klub bertanding di final turnamen kota dengan persiapan pengulangan berjarak mereka — dan menang tipis pada partai terakhir yang posisinya persis seperti susunan bidak dalam kotak.
 - **Akhir:** Akta wakaf membatalkan pengosongan; gedung klub ditetapkan sebagai ruang belajar warga. Ilham menyerahkan buku catatannya kepada Nadia sebagai penjaga berikutnya, dan untuk pertama kalinya menulis satu blok waktu tanpa agenda apa pun: "Istirahat. Sudah dijadwalkan."
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **INTJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISFJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan + batin gaul remaja | Pembuka dominan: dialog meledak | Pita dialog: D3 narasi menonjol 35-45%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Sekolah |
+| genre_pendamping | Fantasi |
+| trope_inti | pacar/suami sewaan |
+| konflik_inti | menyelamatkan keluarga |
+| jenis_rahasia_tokoh | pewaris asli |
+| jenis_alur | alur mundur (retrospektif penuh) |
+| pola_tangga_wahyu | wahyu ganda (satu rahasia membuka rahasia lebih besar) |
+| mekanisme_waktu_fantasi_khusus | satu kekuatan supernatural |
+| pemicu_cerita | kematian anggota keluarga |
+| tipe_akhir_cerita | lingkaran penuh |
+| nada_emosi_dominan | gelap sinis |
+| arketipe_tokoh_utama | guru/dokter muda idealis |
+| mbti_tokoh_utama | INTJ |
+| mbti_lawan_pasangan_dinamika | ISFJ |
+| profesi_tokoh_utama | guru |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | tetangga |
+| tipe_antagonis | keluarga tiri/ibu tiri |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | wali/pengasuh keluarga |
+| hobi_keterampilan_khas_tokoh | catur/logika |
+| pola_nama_tokoh | nama + marga/klan |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Betawi |
+| motif_benda_khas | peta |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | tahun ajaran baru |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan + batin gaul remaja |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D3 narasi menonjol 35-45% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | bahaya fisik |
+| alat_plot_khas | peta/silsilah |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 16-20 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | remaja awal (13-15) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | siluet tokoh |
+| unsur_mendidik | kerja keras dan mimpi pendidikan |
+| unsur_ilmu_sisipan | matematika dan logika |
+| nilai_akhlak_diusung | kesabaran |
+| elemen_pendukung_khas | foto/arsip keluarga |

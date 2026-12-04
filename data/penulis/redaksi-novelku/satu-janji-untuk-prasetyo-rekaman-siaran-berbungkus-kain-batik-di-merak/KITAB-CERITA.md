@@ -34,3 +34,61 @@ Prasetyo Danendra, dosen muda ilmu komunikasi, pulang ke Merak sebagai pembina F
 - **Fase tengah:** Prasetyo dan Laras menelusuri dua syarat lain lewat kaset-kaset Bang Udin dan ingatan Pak Haji Dulah, sementara skandal kebohongannya menyebar dan sponsor mengancam mundur. Di saat yang sama, pihak yang ingin menimbun hutan mangrove di belakang dermaga untuk lahan parkir dan gudang memakai skandal itu untuk melemahkan Prasetyo; ia mempertahankan mangrove dan tambak warga dengan data pasang surut, fungsi akar bakau penahan abrasi, dan kesaksian nelayan. Kejadian-kejadian aneh festival terbukti mengikuti pola pelanggaran syarat. Hubungan Prasetyo dan Laras bergerak dari guru–murid menjadi mitra yang saling menguji kejujuran.
 - **Klimaks (bab 32–37):** Pada malam terakhir festival, di atas panggung dermaga, Prasetyo mengakui kebohongannya di depan seluruh kota — tepat sebelum pengeras suara mengulanginya — dan membacakan syarat asli ketiga yang baru ditemukan: festival hanya boleh diteruskan oleh orang yang berani mengaku salah di tempat ia berbohong.
 - **Akhir cerita:** Festival Dermaga diteruskan dengan aturan baru yang transparan, kaset wasit diserahkan ke museum kampung, dan Prasetyo memulai bab baru bersama Laras — kali ini tanpa satu pun kalimat karangan.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ISTJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISFP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan | Pembuka dominan: dialog meledak | Pita dialog: D1 dialog berat 60-75%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Romansa |
+| genre_pendamping | Horor |
+| trope_inti | cinta segitiga |
+| konflik_inti | memilih cinta vs kewajiban |
+| jenis_rahasia_tokoh | surat/wasiat tersembunyi |
+| jenis_alur | alur paralel (dua garis tokoh bergantian) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | aturan adat desa yang mengikat |
+| pemicu_cerita | penemuan benda/rahasia |
+| tipe_akhir_cerita | kemenangan moral tanpa romansa |
+| nada_emosi_dominan | hangat mengharukan |
+| arketipe_tokoh_utama | ahli jenius yang diremehkan |
+| mbti_tokoh_utama | ISTJ |
+| mbti_lawan_pasangan_dinamika | ISFP |
+| profesi_tokoh_utama | pelajar/santri |
+| kelas_sosial_tokoh | menengah atas |
+| jenis_hubungan_tokoh_utama | rival sekelas/sekerja |
+| tipe_antagonis | atasan atau elite lawan |
+| jumlah_tokoh_utama | ansambel kecil 4-5 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | anak sulung |
+| hobi_keterampilan_khas_tokoh | otomotif/elektronik |
+| pola_nama_tokoh | nama campuran antar generasi |
+| setting_tempat | pelabuhan dan pesisir |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Jawa |
+| motif_benda_khas | obat |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | musim hujan |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | campuran |
+| keandalan_narator | menyembunyikan satu hal dari pembaca |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D1 dialog berat 60-75% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | kedatangan tokoh |
+| alat_plot_khas | surat/dokumen rahasia |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 37-48 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | rendah (1 per 8-10 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | nama tempat/konsep |
+| gaya_visual_kover | siluet tokoh |
+| unsur_mendidik | cinta lingkungan |
+| unsur_ilmu_sisipan | kelautan |
+| nilai_akhlak_diusung | rasa syukur |
+| elemen_pendukung_khas | tidak ada elemen pendukung khas |

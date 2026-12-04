@@ -35,3 +35,61 @@ Bagas Effendi, akuntan perfeksionis yang takut pada angka 13, bekerja paruh wakt
 - **Fase tengah:** Bagas mencocokkan catatan itu dengan arsip banjir resmi dan menemukan selisih daftar penerima bantuan yang mengarah pada tanah kosong tempat pasar malam lama berdiri — tanah yang kini hendak dibeli perusahaan Prasetyo. Siaran "radio esok hari" mulai terdengar menjelang gerhana, memberi potongan peringatan yang hanya masuk akal keesokan harinya. Bu Wening menemukan bahwa berkas pembanding kunci telah diselipkan ke daftar musnah dengan berita acara yang nomornya tidak berurutan — cacat prosedur yang hanya terlihat oleh orang yang teliti membaca dokumen.
 - **Klimaks (bab 15–17):** Pada malam gerhana dan malam pasar malam "terbuka", Bagas menghadirkan dokumen asli, catatan pembanding, dan analisis tanda tangan di hadapan warga dan petugas arsip: penulis catatan lama itu adalah petugas muda yang sengaja tidak menamai dirinya agar daftar bantuan tidak bisa diubah atas namanya — dan paraf di halaman terakhir adalah paraf muda dari orang yang selama ini paling dihormati di lingkungan arsip. Skema Prasetyo untuk menghapus bukti status tanah terbongkar lewat dokumen-dokumen itu sendiri.
 - **Akhir:** Berkas kunci dibatalkan dari daftar musnah secara sah, status tanah pasar malam lama diakui sebagai tanah warga, dan buku catatan bersampul kain batik dipajang di ruang baca arsip dengan nama penulisnya yang akhirnya tercantum. Bagas, untuk pertama kalinya, menandatangani berita acara penyelamatan arsip itu — pada tanggal tiga belas, tanpa ragu.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ENTJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INTP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan | Pembuka dominan: batin satu kalimat | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Misteri & Thriller |
+| genre_pendamping | Fiksi Ilmiah |
+| trope_inti | identitas tersembunyi |
+| konflik_inti | membuktikan diri |
+| jenis_rahasia_tokoh | karya/identitas pena rahasia |
+| jenis_alur | alur episodik (kasus/satuan per bab) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | realis tanpa aturan khusus |
+| pemicu_cerita | bencana/krisis komunitas |
+| tipe_akhir_cerita | twist akhir |
+| nada_emosi_dominan | misterius puitis |
+| arketipe_tokoh_utama | ahli jenius yang diremehkan |
+| mbti_tokoh_utama | ENTJ |
+| mbti_lawan_pasangan_dinamika | INTP |
+| profesi_tokoh_utama | guru |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | ayah-anak |
+| tipe_antagonis | rival sebaya |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | anak sulung |
+| hobi_keterampilan_khas_tokoh | memancing/kelautan |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Jawa |
+| motif_benda_khas | buku resep/catatan |
+| skala_taruhan_cerita | pribadi |
+| musim_waktu_khas_cerita | musim panen |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya tapi terbatas pengetahuannya |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | cepat |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | batin satu kalimat |
+| jenis_cliffhanger | kedatangan tokoh |
+| alat_plot_khas | ramalan/tanda berulang |
+| bentuk_kerangka_prolog_epilog | surat/dokumen sebagai pembuka |
+| jumlah_bab | 16-20 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | rendah (1 per 8-10 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | frasa relasi |
+| gaya_visual_kover | ilustrasi tempat/latar |
+| unsur_mendidik | bakti dan tanggung jawab keluarga |
+| unsur_ilmu_sisipan | hukum dasar |
+| nilai_akhlak_diusung | bakti |
+| elemen_pendukung_khas | resep/buku warisan |

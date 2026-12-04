@@ -40,3 +40,61 @@ Aditya Mahar, seniman jalanan yang lukisannya diam-diam dicari seorang kolektor 
 - **Fase tengah:** Setiap awal bulan membuka satu lingkaran merah di kalender: penghuni lama yang hilang kabarnya, lukisan Aditya yang ternyata menggambarkan malam kejadian lama, dan tekanan keluarga yang makin keras menyuruhnya pulang. Aditya membantu para penghuni mencatatkan dan mengarsipkan karya-karya mereka agar tidak lagi diambil orang seenaknya. Bu Sartini membuka dapur kenangan lewat buku resep yang hilang separuh halamannya, dan Pak Darma yang selalu "tidak mendengar apa pun" ternyata menyimpan potongan ingatan terpenting tentang malam kebakaran dapur puluhan tahun lalu — kejadian yang selama ini disebut kecelakaan.
 - **Klimaks (bab 14–15):** Pada tanggal lingkaran merah terakhir, bukti-bukti bulan-bulan sebelumnya menyatu: pelaku kejadian lama itu terungkap, bukan orang jauh, melainkan pihak yang selama ini diuntungkan oleh diamnya semua orang dan kini ingin membeli tanah rumah singgah serta menguasai karya-karya di dalamnya. Arsip karya bertanggal milik Aditya menjadi bukti penentu yang menggagalkan klaim perusahaan itu. Aditya harus memilih membongkar semuanya di depan warga atau menerima tawaran pulang yang aman dari keluarganya.
 - **Akhir cerita:** Kebenaran dibuka dengan cara yang memulihkan nama pendiri dan nama rumah singgah; karya komunitas resmi terarsip dan terlindungi, dan keluarga Aditya datang melihat sendiri rumah itu dan memahami pilihannya. Kalender di balik papan nama diganti kalender baru — dan pada tanggal 1 bulan berikutnya, telepon berdering lagi, kali ini dengan suara yang mengucapkan terima kasih.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ISTJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INTJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: sastra terukur | Pembuka dominan: dialog meledak | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Sejarah |
+| genre_pendamping | Fiksi Ilmiah |
+| trope_inti | pacar/suami sewaan |
+| konflik_inti | menyelamatkan keluarga |
+| jenis_rahasia_tokoh | masa lalu kelam/kriminal |
+| jenis_alur | alur sirkular/loop (akhir kembali ke titik awal) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | aturan adat desa yang mengikat |
+| pemicu_cerita | surat/panggilan misterius |
+| tipe_akhir_cerita | bahagia pahit |
+| nada_emosi_dominan | pahit realistis |
+| arketipe_tokoh_utama | santri/pelajar baru naif |
+| mbti_tokoh_utama | ISTJ |
+| mbti_lawan_pasangan_dinamika | INTJ |
+| profesi_tokoh_utama | pedagang/pemilik warung |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | rival sekelas/sekerja |
+| tipe_antagonis | rival sebaya |
+| jumlah_tokoh_utama | 1 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | anak sulung |
+| hobi_keterampilan_khas_tokoh | otomotif/elektronik |
+| pola_nama_tokoh | nama satu kata khas |
+| setting_tempat | metropolitan Jakarta |
+| setting_zaman | era kemerdekaan |
+| latar_budaya_daerah | Betawi |
+| motif_benda_khas | buku resep/catatan |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | musim ujian/lomba |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | sastra terukur |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | kedatangan tokoh |
+| alat_plot_khas | ramalan/tanda berulang |
+| bentuk_kerangka_prolog_epilog | surat/dokumen sebagai pembuka |
+| jumlah_bab | 16-20 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | rendah (1 per 8-10 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | nama tempat/konsep |
+| gaya_visual_kover | tokoh + benda status |
+| unsur_mendidik | keadilan |
+| unsur_ilmu_sisipan | geografi dan alam |
+| nilai_akhlak_diusung | keadilan |
+| elemen_pendukung_khas | resep/buku warisan |

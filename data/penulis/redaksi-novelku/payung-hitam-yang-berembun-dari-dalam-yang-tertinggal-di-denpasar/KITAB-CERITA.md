@@ -37,3 +37,61 @@ Danang Effendi, pegawai kecamatan di Denpasar yang pernah menemukan berkas ganda
 - **Fase tengah:** Setiap malam Jumat, mesin ketik menghasilkan satu halaman: daftar hadir paruman tahun 1994, kuitansi yang tidak pernah ada, nama saksi yang sudah meninggal. Danang menelusuri halaman-halaman itu sambil menghadapi tekanan Ida Bagus Rai yang ingin membeli tanah balai dan laporan-laporan palsu yang mulai menyeret namanya. Pak Wayan mengantarnya menemui saksi-saksi lama yang hanya mau bicara di dalam bus malam. Ni Luh Sariasih, yang semula memusuhinya, menemukan di rumahnya sendiri sebuah foto pernikahan yang tidak pernah diakui kedua keluarga.
 - **Klimaks (bab 34–39):** Pada paruman penentuan, mesin ketik menghasilkan halaman terakhir pada malam sebelum sidang — akta perkawinan rahasia antara putra Griya Taman dan putri Puri Sari, yang membuat tanah balai sebenarnya adalah harta bersama kedua keluarga. Ida Bagus Rai mencoba membakar ruang arsip; Danang menyelamatkan mesin ketik itu sementara salinan pembandingnya muncul dari tempat yang tidak terduga: bagasi bus Pak Wayan.
 - **Akhir:** Paruman memutuskan balai banjar menjadi milik bersama kedua keluarga, nama ayah Danang dibersihkan secara adat, dan Ida Bagus Rai kehilangan dukungan keluarganya sendiri. Pada malam Jumat terakhir, mesin ketik itu diam — dan payung hitam di beranda akhirnya tidak pernah muncul lagi.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ISFJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ENTP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: dialog meledak | Pita dialog: D3 narasi menonjol 35-45%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Balas Dendam |
+| genre_pendamping | Misteri & Thriller |
+| trope_inti | cinta segitiga |
+| konflik_inti | membalas pengkhianatan |
+| jenis_rahasia_tokoh | hubungan masa lalu |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | realis tanpa aturan khusus |
+| pemicu_cerita | kedatangan orang baru |
+| tipe_akhir_cerita | lingkaran penuh |
+| nada_emosi_dominan | tegang mencekam |
+| arketipe_tokoh_utama | perundung/ketua geng bertobat |
+| mbti_tokoh_utama | ISFJ |
+| mbti_lawan_pasangan_dinamika | ENTP |
+| profesi_tokoh_utama | seniman/penulis |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | rekan kerja terpaksa |
+| tipe_antagonis | rival sebaya |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | anak sulung |
+| hobi_keterampilan_khas_tokoh | memasak |
+| pola_nama_tokoh | nama campuran antar generasi |
+| setting_tempat | pasar dan warung/UMKM |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Bali |
+| motif_benda_khas | foto lama |
+| skala_taruhan_cerita | komunitas/sekolah |
+| musim_waktu_khas_cerita | tahun ajaran baru |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D3 narasi menonjol 35-45% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | pengakuan terpotong |
+| alat_plot_khas | rekaman/foto bukti |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 37-48 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | potret tokoh tunggal |
+| unsur_mendidik | keadilan |
+| unsur_ilmu_sisipan | hukum dasar |
+| nilai_akhlak_diusung | keadilan |
+| elemen_pendukung_khas | foto/arsip keluarga |

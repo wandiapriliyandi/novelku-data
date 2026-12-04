@@ -35,3 +35,61 @@ Candra Indrawati, perias pengantin yang terbiasa mendengar cerita terakhir setia
 - **Fase tengah:** Candra dan Bagas yang semula berseberangan mulai menelusuri jejak donatur anonim dari tahun ke tahun: tiket kereta, terompet tua peninggalan band sekolah pertama, dan catatan Mbah Wiryo. Candra menemukan bukti bahwa Bu Ratri, mentornya, memulai karier dengan mencuri hasil karya orang lain pada lomba perias puluhan tahun lalu — dan orang yang dicuri karyanya itu berkaitan dengan donatur anonim. Di sekolah, Sinta nyaris berhenti, dan sidang demi sidang di Pengadilan Negeri Kudus makin menekan posisi sekolah.
 - **Klimaks (bab 41–47):** Ekspedisi kecil Candra menemukan lokasi bangunan penanda yang hilang dari peta, dan di sana identitas donatur anonim akhirnya terbuka — seseorang yang selama ini dekat, kaya raya, dan punya alasan pribadi menebus kesalahan masa muda. Di ruang sidang terakhir, bukti itu membalikkan perkara, sementara Bu Ratri harus mengakui kecurangannya di depan umum.
 - **Akhir cerita:** Sekolah terselamatkan dan beasiswa donatur anonim diteruskan dengan nama yang akhirnya boleh disebut. Candra mengucapkan janji baru di depan piala: setiap tahun, ia sendiri yang akan menjadi "donatur tak bernama" bagi satu murid — dan nama pertama yang ia tulis di buku janji itu adalah nama Sinta.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ENTJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INFP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan | Pembuka dominan: benda bukti | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Miliarder & CEO |
+| genre_pendamping | Sekolah |
+| trope_inti | identitas tersembunyi |
+| konflik_inti | mengejar mimpi/pendidikan |
+| jenis_rahasia_tokoh | identitas asli disembunyikan |
+| jenis_alur | alur mundur (retrospektif penuh) |
+| pola_tangga_wahyu | wahyu ganda (satu rahasia membuka rahasia lebih besar) |
+| mekanisme_waktu_fantasi_khusus | realis tanpa aturan khusus |
+| pemicu_cerita | penghinaan di depan umum |
+| tipe_akhir_cerita | lingkaran penuh |
+| nada_emosi_dominan | tegang mencekam |
+| arketipe_tokoh_utama | pewaris menyamar |
+| mbti_tokoh_utama | ENTJ |
+| mbti_lawan_pasangan_dinamika | INFP |
+| profesi_tokoh_utama | seniman/penulis |
+| kelas_sosial_tokoh | menengah atas |
+| jenis_hubungan_tokoh_utama | tetangga |
+| tipe_antagonis | pengkhianat dari dalam |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | anak angkat |
+| hobi_keterampilan_khas_tokoh | berdagang kecil |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Indonesia umum/nasional |
+| motif_benda_khas | tusuk konde/keris pusaka |
+| skala_taruhan_cerita | kota/institusi besar |
+| musim_waktu_khas_cerita | tahun ajaran baru |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | cepat |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | benda bukti |
+| jenis_cliffhanger | bahaya fisik |
+| alat_plot_khas | saksi kunci |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 49-60 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | tinggi (1 per 2-3 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | simbol/benda tunggal |
+| unsur_mendidik | tanggung jawab pribadi |
+| unsur_ilmu_sisipan | keuangan dan usaha |
+| nilai_akhlak_diusung | amanah/tanggung jawab |
+| elemen_pendukung_khas | tidak ada elemen pendukung khas |

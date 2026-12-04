@@ -38,3 +38,61 @@ Yusra Yudha, pandai besi terakhir di desanya yang juga masih bersekolah, bekerja
 - **Fase tengah:** Yusra menelusuri dokumen padepokan dan situs Banten Lama bersama Neng Tuti dan Pak Haji Sulaeman, menghubungkan gudang padepokan dengan gudang lada era kesultanan. Keluarga CEO Mahesa menekan padepokan untuk menjual tanah, sementara Reza diam-diam membantu dengan arsip keluarganya sendiri. Kisah masinis tua yang selalu berhenti di stasiun kosong dekat desa ternyata menyimpan potongan rute lama pengangkutan hasil bumi ke pelabuhan.
 - **Klimaks (bab 18–20):** Pada malam festival terakhir, pintu gudang dibuka di hadapan warga, perangkat desa, dan keluarga Mahesa; Yusra membacakan akar konflik dari dokumen dan prasasti: tanah itu adalah amanat gudang bersama sejak zaman kesultanan, bukan milik pribadi siapa pun — dan orang yang selama ini ia cari adalah penjaga terakhir garis amanat itu.
 - **Akhir cerita:** Padepokan tetap berdiri sebagai pusat latihan dan cagar budaya desa, bengkel besi Yusra mendapat pesanan resmi untuk merawat pusaka-pusaka situs, dan pintu gudang itu akhirnya dibiarkan terbuka — menjadi ruang belajar sejarah bagi anak-anak sekolah di desanya.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **INFP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INFJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan | Pembuka dominan: aksi di tengah kejadian | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Miliarder & CEO |
+| genre_pendamping | Terlahir Kembali |
+| trope_inti | pewaris tertukar |
+| konflik_inti | membuktikan diri |
+| jenis_rahasia_tokoh | kemampuan indigo/supernatural |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | wahyu ganda (satu rahasia membuka rahasia lebih besar) |
+| mekanisme_waktu_fantasi_khusus | loop waktu terbatas |
+| pemicu_cerita | surat/panggilan misterius |
+| tipe_akhir_cerita | terbuka musim lanjut |
+| nada_emosi_dominan | riang remaja |
+| arketipe_tokoh_utama | guru/dokter muda idealis |
+| mbti_tokoh_utama | INFP |
+| mbti_lawan_pasangan_dinamika | INFJ |
+| profesi_tokoh_utama | pelajar/santri |
+| kelas_sosial_tokoh | menengah atas |
+| jenis_hubungan_tokoh_utama | tetangga |
+| tipe_antagonis | sistem/institusi/aturan |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa |
+| kondisi_keluarga_tokoh | wali/pengasuh keluarga |
+| hobi_keterampilan_khas_tokoh | otomotif/elektronik |
+| pola_nama_tokoh | nama Islami |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Betawi |
+| motif_benda_khas | cap/stempel |
+| skala_taruhan_cerita | komunitas/sekolah |
+| musim_waktu_khas_cerita | musim hujan |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya tapi terbatas pengetahuannya |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | aksi di tengah kejadian |
+| jenis_cliffhanger | kedatangan tokoh |
+| alat_plot_khas | ramalan/tanda berulang |
+| bentuk_kerangka_prolog_epilog | epilog lingkaran penuh |
+| jumlah_bab | 21-28 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | rendah (1 per 8-10 bab) |
+| target_usia_pembaca | dewasa umum |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | tokoh + benda status |
+| unsur_mendidik | hidup sehat |
+| unsur_ilmu_sisipan | sejarah Nusantara |
+| nilai_akhlak_diusung | rasa syukur |
+| elemen_pendukung_khas | tidak ada elemen pendukung khas |

@@ -35,3 +35,61 @@ Gilang Hakim, petugas pemadam kebakaran yang diam-diam takut pada api kecil — 
 - **Fase tengah:** Gilang dan Sari menyusun ulang arsip keluarga dan sentra tenun, menelusuri siapa wajah yang disobek dan kenapa. Pak Darto, saksi terakhir, mengajukan syarat mustahilnya: panggung terakhir. Setiap petunjuk foto membawa Gilang pada peristiwa kebakaran kecil di rumah tenun masa kecilnya — sumber ketakutannya pada api — dan pada kenyataan bahwa wasiat kakeknya disembunyikan untuk melindungi seseorang.
 - **Klimaks (bab 41–47):** Panggung terakhir benar-benar digelar dengan gotong royong warga sentra tenun. Di hadapan penonton, Pak Darto bercerita penuh: peta dari ingatan menunjuk tempat wasiat disimpan, wajah dalam foto terungkap, dan pelaku lama yang membuat keluarga ini pecah akhirnya bernama.
 - **Akhir cerita:** Wasiat dibacakan dan pembagian keluarga diselesaikan tanpa pengadilan, sengketa dagang ditutup dengan perjanjian tertulis yang adil, dan foto keluarga dipajang kembali — dengan wajah yang dulu disobek kini ditempel kembali. Gilang menyalakan lilin pertama di panggung itu dengan tangannya sendiri, tanpa gemetar.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ISFP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INFP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: hangat keseharian | Pembuka dominan: benda bukti | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Keluarga |
+| genre_pendamping | Fantasi |
+| trope_inti | perjodohan |
+| konflik_inti | perebutan warisan/takhta |
+| jenis_rahasia_tokoh | pewaris asli |
+| jenis_alur | alur sirkular/loop (akhir kembali ke titik awal) |
+| pola_tangga_wahyu | dibuka di awal (inverted — ketegangan dari konsekuensi) |
+| mekanisme_waktu_fantasi_khusus | perjanjian/kontrak gaib |
+| pemicu_cerita | penemuan benda/rahasia |
+| tipe_akhir_cerita | terbuka musim lanjut |
+| nada_emosi_dominan | hangat mengharukan |
+| arketipe_tokoh_utama | ibu yang bangkit |
+| mbti_tokoh_utama | ISFP |
+| mbti_lawan_pasangan_dinamika | INFP |
+| profesi_tokoh_utama | guru |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | pasangan perjodohan |
+| tipe_antagonis | rival sebaya |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | anak sulung |
+| hobi_keterampilan_khas_tokoh | berkebun/bertani |
+| pola_nama_tokoh | nama satu kata khas |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Indonesia umum/nasional |
+| motif_benda_khas | foto lama |
+| skala_taruhan_cerita | komunitas/sekolah |
+| musim_waktu_khas_cerita | tahun ajaran baru |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya tapi terbatas pengetahuannya |
+| gaya_bahasa_register | hangat keseharian |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | benda bukti |
+| jenis_cliffhanger | reveal setengah |
+| alat_plot_khas | rekaman/foto bukti |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 49-60 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | rendah (1 per 8-10 bab) |
+| target_usia_pembaca | semua umur/keluarga |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | siluet tokoh |
+| unsur_mendidik | hidup sehat |
+| unsur_ilmu_sisipan | hukum dasar |
+| nilai_akhlak_diusung | rasa syukur |
+| elemen_pendukung_khas | foto/arsip keluarga |

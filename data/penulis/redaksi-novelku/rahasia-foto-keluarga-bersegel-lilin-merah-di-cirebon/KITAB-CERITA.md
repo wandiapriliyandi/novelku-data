@@ -37,3 +37,61 @@ Zulfa Elisa, dosen muda bahasa Indonesia yang dulu pernah gagal mempertahankan a
 - **Fase tengah:** Zulfa menelusuri arsip keraton dan arsip kota bersama Mang Ujang dan Pak Karta, membandingkan redaksi dokumen dari masa ke masa. Ia harus menulis ulang beberapa dokumen penentu dengan bahasa yang benar agar klaim palsu pihak luar gugur. Bencana kecil di pendopo ternyata menutupi kerusakan besar: pengalihan hak arsip yang dilakukan diam-diam bertahun-tahun.
 - **Klimaks (bab 17–20):** Pada pembacaan dokumen pusaka di hadapan keluarga keraton dan pejabat kota, Zulfa menunjukkan bahwa satu koma dan satu kata tidak baku dalam dokumen palsu mengubah seluruh garis hak — dan membacakan dokumen asli yang membuktikan identitas penjaga yang tidak pernah tercatat.
 - **Akhir cerita:** Arsip keraton terselamatkan dan tercatat resmi, nama Mang Ujang masuk daftar pegawai kehormatan dengan hak yang selama ini hilang, dan Zulfa menandatangani surat terakhirnya untuk keraton — kali ini tanpa satu pun coretan pena merah.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ENFP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISFJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: dialog meledak | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Balas Dendam |
+| genre_pendamping | Terlahir Kembali |
+| trope_inti | balas dendam sesudah jatuh |
+| konflik_inti | bertahan hidup |
+| jenis_rahasia_tokoh | identitas asli disembunyikan |
+| jenis_alur | alur campuran (maju + kilas balik) |
+| pola_tangga_wahyu | semua wahyu di akhir |
+| mekanisme_waktu_fantasi_khusus | loop waktu terbatas |
+| pemicu_cerita | penghinaan di depan umum |
+| tipe_akhir_cerita | misteri terjawab relasi terbuka |
+| nada_emosi_dominan | pahit realistis |
+| arketipe_tokoh_utama | ahli jenius yang diremehkan |
+| mbti_tokoh_utama | ENFP |
+| mbti_lawan_pasangan_dinamika | ISFJ |
+| profesi_tokoh_utama | pelajar/santri |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | rekan kerja terpaksa |
+| tipe_antagonis | makhluk/kekuatan supernatural |
+| jumlah_tokoh_utama | 3 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | yatim/piatu |
+| hobi_keterampilan_khas_tokoh | membaca/menulis |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | istana/keraton |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Jawa |
+| motif_benda_khas | foto lama |
+| skala_taruhan_cerita | pribadi |
+| musim_waktu_khas_cerita | Ramadan/puasa |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya tapi terbatas pengetahuannya |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | bergelombang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | bahaya fisik |
+| alat_plot_khas | rekaman/foto bukti |
+| bentuk_kerangka_prolog_epilog | epilog lingkaran penuh |
+| jumlah_bab | 21-28 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa umum |
+| gaya_judul | frasa relasi |
+| gaya_visual_kover | potret tokoh tunggal |
+| unsur_mendidik | kejujuran |
+| unsur_ilmu_sisipan | bahasa dan sastra |
+| nilai_akhlak_diusung | kejujuran |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

@@ -35,3 +35,61 @@ Cinta Firmansyah, penyelam sungai yang mencari barang hilang milik orang-orang d
 - **Fase tengah:** Pak Haji Darmawan membuktikan tanda tangan dalam gulungan itu asli: tanda tangan drh. Sekarwangi, pendiri klinik, dan tanda tangan nenek Cinta. Isi janji itu mengejutkan — tanah klinik sebenarnya titipan, dan syaratnya adalah pernikahan antara keturunan kedua keluarga agar titipan itu sah diteruskan. Cinta dan Bima sepakat menjalani pernikahan kontrak yang dingin dan penuh aturan tertulis demi menyelamatkan klinik dan membersihkan nama kedua keluarga, sementara Raka menyelidiki versi sejarah resmi yang diajarkan di kampung.
 - **Klimaks (bab 25–28):** Di musyawarah kampung terbesar, bukti-bukti sungai — barang-barang lama yang Cinta angkat dari dasar Ciliwung — membuktikan sejarah resmi ditulis pihak yang kalah dan selama ini berbohong. Janji lama dibacakan utuh, dan Cinta serta Bima harus memutuskan apakah pernikahan kontrak mereka berakhir atau berubah menjadi pilihan sendiri.
 - **Akhir cerita:** Tanah klinik ditetapkan sebagai titipan bersama untuk warga, nama nenek Cinta dipulihkan di papan sejarah kampung, dan botol hijau itu akhirnya bisa difoto utuh untuk pertama kalinya — kosong, karena isinya sudah ditepati. Cinta kembali menyelam, kali ini mencari barang hilang dengan hati yang jauh lebih ringan.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ENFJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ENTP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan | Pembuka dominan: dialog meledak | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Pernikahan Kontrak |
+| genre_pendamping | Remaja |
+| trope_inti | mentor-murid |
+| konflik_inti | memilih cinta vs kewajiban |
+| jenis_rahasia_tokoh | hubungan masa lalu |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | satu teknologi tunggal |
+| pemicu_cerita | kecelakaan/penyakit |
+| tipe_akhir_cerita | misteri terjawab relasi terbuka |
+| nada_emosi_dominan | gelap sinis |
+| arketipe_tokoh_utama | CEO dingin berhati luka |
+| mbti_tokoh_utama | ENFJ |
+| mbti_lawan_pasangan_dinamika | ENTP |
+| profesi_tokoh_utama | jurnalis |
+| kelas_sosial_tokoh | kaya/elite |
+| jenis_hubungan_tokoh_utama | mentor-murid |
+| tipe_antagonis | makhluk/kekuatan supernatural |
+| jumlah_tokoh_utama | 3 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | anak bungsu |
+| hobi_keterampilan_khas_tokoh | memasak |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Sunda |
+| motif_benda_khas | foto lama |
+| skala_taruhan_cerita | kota/institusi besar |
+| musim_waktu_khas_cerita | musim panen |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | campuran |
+| keandalan_narator | dapat dipercaya tapi terbatas pengetahuannya |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | cepat |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | fakta membalik dugaan |
+| alat_plot_khas | rekaman/foto bukti |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 29-36 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | rendah (1 per 8-10 bab) |
+| target_usia_pembaca | dewasa umum |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | simbol/benda tunggal |
+| unsur_mendidik | toleransi dan empati |
+| unsur_ilmu_sisipan | matematika dan logika |
+| nilai_akhlak_diusung | sifat pemaaf |
+| elemen_pendukung_khas | foto/arsip keluarga |

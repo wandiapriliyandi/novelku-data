@@ -38,3 +38,61 @@ Edo Kartika, teknisi menara pandang di kawasan wisata hutan pinus Lembang yang i
 - **Fase tengah:** Edo dan Neng Rara mengambil sampel air hulu-hilir secara terbuka dan mencatat hasilnya di papan pos jaga agar semua warga bisa membaca. Damar datang sebagai teknisi baru; ketegangan mereka memuncak ketika Edo dipaksa mulai melatihnya memanjat menara. Perundingan dengan Pak Haji Udin berjalan buntu sampai Edo menunjukkan perhitungan sederhana: biaya IPAL komunal yang dibagi antara pabrik dan kawasan wisata jauh lebih kecil daripada kerugian wisata bila sungai mati. Di sela itu, potongan naskah wasiat dan nama asli pendiri mulai terhubung dengan asal-usul pabrik dan tanah hulu.
 - **Klimaks (bab 41–47):** Banjir kecil musim hujan membuktikan jalur limbah pabrik secara kasat mata di depan warga, aparat desa, dan dinas lingkungan. Pak Haji Udin mengakui kebiasaan buang malam hari dan menandatangani kesepakatan pembangunan IPAL komunal serta jadwal pengolahan yang diawasi warga. Pada hari yang sama, lomba panjat menara yang tertunda puluhan tahun dituntaskan: Edo — dengan fobianya — memanjat bersama Damar, dan di puncak mereka menemukan plakat kecil berisi nama asli pendiri kawasan: kakek mereka berdua, yang membuat Edo dan Damar menyadari hubungan darah mereka.
 - **Akhir:** Sungai berangsur jernih, ikan kembali terlihat, dan papan wisata diperbarui dengan nama asli pendiri serta nama kedua cucunya sebagai penjaga menara bersama. Kalender dinding di pos jaga diganti dengan kalender baru — yang pertama kali dibuka pada tanggal lomba yang akhirnya selesai — dan surat wasiat yang tak selesai itu dilengkapi satu kalimat penutup oleh Edo dan Damar: bahwa menjaga tempat ini adalah pekerjaan yang tidak pernah selesai, dan memang tidak perlu selesai.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **INFJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INTP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: dialog meledak | Pita dialog: D3 narasi menonjol 35-45%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Komedi |
+| genre_pendamping | Inspiratif |
+| trope_inti | pewaris tertukar |
+| konflik_inti | membalas pengkhianatan |
+| jenis_rahasia_tokoh | pewaris asli |
+| jenis_alur | alur episodik (kasus/satuan per bab) |
+| pola_tangga_wahyu | semua wahyu di akhir |
+| mekanisme_waktu_fantasi_khusus | realis tanpa aturan khusus |
+| pemicu_cerita | penemuan benda/rahasia |
+| tipe_akhir_cerita | twist akhir |
+| nada_emosi_dominan | lucu ringan |
+| arketipe_tokoh_utama | ahli jenius yang diremehkan |
+| mbti_tokoh_utama | INFJ |
+| mbti_lawan_pasangan_dinamika | INTP |
+| profesi_tokoh_utama | jurnalis |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | dua orang asing terikat satu rahasia |
+| tipe_antagonis | atasan atau elite lawan |
+| jumlah_tokoh_utama | 3 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa |
+| kondisi_keluarga_tokoh | yatim/piatu |
+| hobi_keterampilan_khas_tokoh | berdagang kecil |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Indonesia umum/nasional |
+| motif_benda_khas | telepon/walkie lama |
+| skala_taruhan_cerita | komunitas/sekolah |
+| musim_waktu_khas_cerita | musim kemarau |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | campuran |
+| keandalan_narator | dapat dipercaya tapi terbatas pengetahuannya |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D3 narasi menonjol 35-45% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | pengakuan terpotong |
+| alat_plot_khas | benda bukti/pusaka |
+| bentuk_kerangka_prolog_epilog | surat/dokumen sebagai pembuka |
+| jumlah_bab | 49-60 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa umum |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | ilustrasi tempat/latar |
+| unsur_mendidik | cinta lingkungan |
+| unsur_ilmu_sisipan | biologi/sains alam |
+| nilai_akhlak_diusung | rasa syukur |
+| elemen_pendukung_khas | tidak ada elemen pendukung khas |

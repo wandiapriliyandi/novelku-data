@@ -35,3 +35,61 @@ Dian Damayanti, penyiar radio bersuara merdu yang gagap di dunia nyata, menemuka
 - **Fase tengah:** Sengketa dua keluarga memanas; masing-masing membawa bukti dan saksi. Jam saku berdetak mundur di saat-saat yang tidak terduga, memberi Dian petunjuk siapa yang sedang tidak jujur, tetapi bukan bukti yang bisa dibawa ke mana-mana. Lewat siaran "Suara Sekar", Dian mempertemukan ingatan warga kota: penari-penari tua, nelayan pesisir, dan arsip stasiun radio. Balas dendam lama antara dua keluarga — yang ternyata berakar pada satu penghapusan nama — pelan-pelan terurai.
 - **Klimaks (bab 32–37):** Buku induk penari pertama akhirnya dibuka di hadapan kedua keluarga dan Mbah Wirya mengakui hubungan keluarga yang ia sembunyikan dua generasi: pewaris yang dihapus itu adalah kakek Dian sendiri. Jam saku berhenti berdetak mundur untuk pertama kalinya.
 - **Akhir cerita:** Sanggar ditetapkan sebagai milik bersama kedua keluarga dengan pengelolaan bergilir dan nama pewaris yang terhapus dipulihkan di buku induk. Dian menutup siaran terakhir musim itu dengan suara yang tidak lagi hanya merdu di udara — ia berbicara di hadapan kedua keluarga secara langsung, dan gagapnya tidak lagi terasa seperti kekurangan.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **INFP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISFP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: aksi di tengah kejadian | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Balas Dendam |
+| genre_pendamping | Fantasi |
+| trope_inti | perjodohan |
+| konflik_inti | membalas pengkhianatan |
+| jenis_rahasia_tokoh | hubungan masa lalu |
+| jenis_alur | alur campuran (maju + kilas balik) |
+| pola_tangga_wahyu | dibuka di awal (inverted — ketegangan dari konsekuensi) |
+| mekanisme_waktu_fantasi_khusus | satu kekuatan supernatural |
+| pemicu_cerita | kedatangan orang baru |
+| tipe_akhir_cerita | lingkaran penuh |
+| nada_emosi_dominan | heroik inspiratif |
+| arketipe_tokoh_utama | ahli jenius yang diremehkan |
+| mbti_tokoh_utama | INFP |
+| mbti_lawan_pasangan_dinamika | ISFP |
+| profesi_tokoh_utama | jurnalis |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | pasangan perjodohan |
+| tipe_antagonis | sistem/institusi/aturan |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | yatim/piatu |
+| hobi_keterampilan_khas_tokoh | melukis/kaligrafi |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Jawa |
+| motif_benda_khas | jam |
+| skala_taruhan_cerita | komunitas/sekolah |
+| musim_waktu_khas_cerita | tanpa penanda musim kuat |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | aksi di tengah kejadian |
+| jenis_cliffhanger | fakta membalik dugaan |
+| alat_plot_khas | peta/silsilah |
+| bentuk_kerangka_prolog_epilog | surat/dokumen sebagai pembuka |
+| jumlah_bab | 37-48 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa umum |
+| gaya_judul | nama tempat/konsep |
+| gaya_visual_kover | ilustrasi tempat/latar |
+| unsur_mendidik | kejujuran |
+| unsur_ilmu_sisipan | kelautan |
+| nilai_akhlak_diusung | kejujuran |
+| elemen_pendukung_khas | silsilah keluarga |

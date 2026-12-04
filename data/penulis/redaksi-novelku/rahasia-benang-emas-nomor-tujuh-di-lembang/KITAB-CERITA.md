@@ -32,3 +32,61 @@ Fitri Anindita adalah alumni yang dulu dikeluarkan dari SMA Nurul Falah karena d
 - **Fase tengah:** Fitri menelusuri daftar tujuh penjaga, arsip yayasan, dan hutan pinus tempat ikat pusaka dulu "hilang"; setiap tengah malam rekaman memutar potongan baru dari malam kejadian dua belas tahun lalu. Ia menemukan bahwa keenam penjaga sebelumnya masing-masing menyimpan satu potongan kebenaran, dan bahwa fitnah atas dirinya dirancang untuk melindungi nama sekolah.
 - **Klimaks (bab 12–14):** Pada malam peringatan sekolah, rekaman memutar bagian terakhir: suara sahabat Fitri sendiri yang mengaku memindahkan pusaka demi menyelamatkannya dari kebakaran asrama — pusaka tidak pernah dicuri, melainkan disembunyikan, dan Fitri dikeluarkan agar penyelidikan berhenti.
 - **Akhir cerita:** Nama Fitri dipulihkan secara resmi di depan sekolah, utas benang emas ketujuh dilepas dan dipasang kembali sebagai tanda penjaga yang memilih tinggal — kali ini bukan karena terpaksa, melainkan karena memaafkan.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ESTJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ESFJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: hangat keseharian | Pembuka dominan: dialog meledak | Pita dialog: D3 narasi menonjol 35-45%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Religi |
+| genre_pendamping | Sejarah |
+| trope_inti | identitas tersembunyi |
+| konflik_inti | menyelamatkan keluarga |
+| jenis_rahasia_tokoh | pewaris asli |
+| jenis_alur | alur campuran (maju + kilas balik) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | aturan adat desa yang mengikat |
+| pemicu_cerita | surat/panggilan misterius |
+| tipe_akhir_cerita | twist akhir |
+| nada_emosi_dominan | hangat mengharukan |
+| arketipe_tokoh_utama | guru/dokter muda idealis |
+| mbti_tokoh_utama | ESTJ |
+| mbti_lawan_pasangan_dinamika | ESFJ |
+| profesi_tokoh_utama | guru |
+| kelas_sosial_tokoh | menengah atas |
+| jenis_hubungan_tokoh_utama | saudara tiri/angkat |
+| tipe_antagonis | pengkhianat dari dalam |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | anak angkat |
+| hobi_keterampilan_khas_tokoh | otomotif/elektronik |
+| pola_nama_tokoh | nama daerah klasik |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Indonesia umum/nasional |
+| motif_benda_khas | peta |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | musim panen |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | hangat keseharian |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D3 narasi menonjol 35-45% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | pengakuan terpotong |
+| alat_plot_khas | peta/silsilah |
+| bentuk_kerangka_prolog_epilog | epilog lingkaran penuh |
+| jumlah_bab | 16-20 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | premis satu frasa |
+| gaya_visual_kover | potret tokoh tunggal |
+| unsur_mendidik | bakti dan tanggung jawab keluarga |
+| unsur_ilmu_sisipan | matematika dan logika |
+| nilai_akhlak_diusung | bakti |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

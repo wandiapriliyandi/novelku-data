@@ -34,3 +34,61 @@ Dian Puspita adalah penjaga toko buku yang tidak suka membaca — dan karena sat
 - **Fase tengah:** Dian dan Rudi menempuh perjalanan ke perbukitan timur Padang, menemui Bundo Yetti, dan mengumpulkan potongan lokasi penandatanganan perjanjian, sementara tenggat 40 hari berjalan dan pihak pengembang mulai membongkar bagian gedung yang "tidak terdaftar".
 - **Klimaks (bab 21–24):** Di rumah gadang di bukit itu, Dian menemukan perjanjian tertulis asli yang disembunyikan di arsip banjir keluarga perantau — perjanjian yang menyatakan gedung DPRD lama adalah wakaf untuk arsip dan perpustakaan kota selamanya — dan membawanya pulang tepat sebelum tenggat berakhir.
 - **Akhir cerita:** Gedung batal dibongkar dan ditetapkan sebagai arsip kota permanen, lonceng kecil dipajang dengan nama pemiliknya yang akhirnya diketahui, dan Dian — penjaga toko buku yang tidak suka membaca — membuka klub baca pertama di gedung itu, dimulai dari satu peta.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ESFJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ENTJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: aksi di tengah kejadian | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Keluarga |
+| genre_pendamping | Fantasi |
+| trope_inti | amnesia |
+| konflik_inti | menyelamatkan keluarga |
+| jenis_rahasia_tokoh | surat/wasiat tersembunyi |
+| jenis_alur | alur campuran (maju + kilas balik) |
+| pola_tangga_wahyu | dibuka di awal (inverted — ketegangan dari konsekuensi) |
+| mekanisme_waktu_fantasi_khusus | perjanjian/kontrak gaib |
+| pemicu_cerita | penemuan benda/rahasia |
+| tipe_akhir_cerita | bahagia pahit |
+| nada_emosi_dominan | gelap sinis |
+| arketipe_tokoh_utama | perantau |
+| mbti_tokoh_utama | ESFJ |
+| mbti_lawan_pasangan_dinamika | ENTJ |
+| profesi_tokoh_utama | pedagang/pemilik warung |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | dua orang asing terikat satu rahasia |
+| tipe_antagonis | pengkhianat dari dalam |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | anak tunggal |
+| hobi_keterampilan_khas_tokoh | catur/logika |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Minangkabau |
+| motif_benda_khas | jam |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | libur panjang |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | aksi di tengah kejadian |
+| jenis_cliffhanger | reveal setengah |
+| alat_plot_khas | saksi kunci |
+| bentuk_kerangka_prolog_epilog | surat/dokumen sebagai pembuka |
+| jumlah_bab | 21-28 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | semua umur/keluarga |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | kolase adegan |
+| unsur_mendidik | literasi keuangan |
+| unsur_ilmu_sisipan | geografi dan alam |
+| nilai_akhlak_diusung | amanah/tanggung jawab |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

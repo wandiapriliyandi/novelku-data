@@ -34,3 +34,61 @@ Edo Firmansyah adalah petani muda yang mewarisi utang dan kebun kopi keluarganya
 - **Fase tengah:** Edo dan Fajar mengikuti petunjuk berurutan ke perpustakaan lama, kebun sekolah, dan ruang arsip banjir, sambil melawan tenggat, utang keluarga yang ditagih, dan pihak pengembang yang menunggu sekolah tutup. Setiap petunjuk menuntut Edo memakai bahasa dan aksara daerah: ukiran, naskah lakon, sampai catatan kakeknya sendiri.
 - **Klimaks (bab 22–25):** Di perpustakaan pada hari Jumat terakhir sebelum tenggat, Edo membaca naskah lakon terakhir dan menemukan berkas pendirian — beserta kebenaran yang disembunyikan dua generasi: pendiri sekolah adalah kakak kandung kakeknya, dan tanah sekolah diwakafkan untuk keluarga nelayan yang anak-anaknya ingin bersekolah, termasuk keluarga Edo.
 - **Akhir cerita:** Sekolah batal ditutup, utang keluarga Edo diselesaikan lewat koperasi kebun sekolah yang ia kelola, dan kotak musik akhirnya memainkan nada terakhirnya — lalu diam, tugasnya selesai.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **INTP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ENFP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: hangat keseharian | Pembuka dominan: dialog meledak | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Religi |
+| genre_pendamping | Fantasi |
+| trope_inti | musuh jadi cinta |
+| konflik_inti | menyelamatkan keluarga |
+| jenis_rahasia_tokoh | hubungan masa lalu |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | semua wahyu di akhir |
+| mekanisme_waktu_fantasi_khusus | kutukan turun-temurun |
+| pemicu_cerita | kematian anggota keluarga |
+| tipe_akhir_cerita | lingkaran penuh |
+| nada_emosi_dominan | hangat mengharukan |
+| arketipe_tokoh_utama | ibu yang bangkit |
+| mbti_tokoh_utama | INTP |
+| mbti_lawan_pasangan_dinamika | ENFP |
+| profesi_tokoh_utama | petani |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | musuh jadi cinta |
+| tipe_antagonis | atasan atau elite lawan |
+| jumlah_tokoh_utama | 1 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | yatim/piatu |
+| hobi_keterampilan_khas_tokoh | otomotif/elektronik |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | sekolah elit |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Sunda |
+| motif_benda_khas | amplop cokelat |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | tanpa penanda musim kuat |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | hangat keseharian |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | kedatangan tokoh |
+| alat_plot_khas | ramalan/tanda berulang |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 29-36 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa umum |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | kolase adegan |
+| unsur_mendidik | akhlak dan ibadah terapan |
+| unsur_ilmu_sisipan | bahasa dan sastra |
+| nilai_akhlak_diusung | bakti |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

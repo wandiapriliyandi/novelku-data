@@ -35,3 +35,61 @@ Irfan Harini adalah bidan desa yang mencatat semuanya — setiap kelahiran, seti
 - **Fase tengah:** Irfan menjadi pendamping gizi tim silat Coach Bimo — melatih orang yang paling tidak ia sukai untuk menggantikannya mencatat dan mengawasi pola makan tim — sementara hitungan mundur jam saku terus berjalan dan catatan kelahiran lama Bidan Sari dibuka satu per satu.
 - **Klimaks (bab 17–20):** Pada malam final kejuaraan, jam berdentang terakhir: Irfan mendengar rekaman suara malam kelahiran Rani dan mengetahui alasan sebenarnya Bidan Sari menghilang — ia pergi menolong persalinan darurat lain malam itu dan memilih tidak kembali karena merasa gagal menyelamatkan ibu Rani tepat waktu, padahal Rani selamat berkat keputusannya.
 - **Akhir cerita:** Irfan menulis catatan terakhir yang jujur dan lengkap, jam saku berhenti dengan tenang, Rani naik podium dengan tubuh yang akhirnya sekuat tekadnya, dan buku catatan baru dibuka — kali ini diisi dua orang.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ISFP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ESFP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan | Pembuka dominan: aksi di tengah kejadian | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Miliarder & CEO |
+| genre_pendamping | Terlahir Kembali |
+| trope_inti | cinta segitiga |
+| konflik_inti | membalas pengkhianatan |
+| jenis_rahasia_tokoh | masa lalu kelam/kriminal |
+| jenis_alur | alur sirkular/loop (akhir kembali ke titik awal) |
+| pola_tangga_wahyu | semua wahyu di akhir |
+| mekanisme_waktu_fantasi_khusus | loop waktu terbatas |
+| pemicu_cerita | kecelakaan/penyakit |
+| tipe_akhir_cerita | twist akhir |
+| nada_emosi_dominan | melankolis |
+| arketipe_tokoh_utama | guru/dokter muda idealis |
+| mbti_tokoh_utama | ISFP |
+| mbti_lawan_pasangan_dinamika | ESFP |
+| profesi_tokoh_utama | dokter/perawat |
+| kelas_sosial_tokoh | menengah bawah |
+| jenis_hubungan_tokoh_utama | saudara tiri/angkat |
+| tipe_antagonis | norma masyarakat |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | yatim/piatu |
+| hobi_keterampilan_khas_tokoh | melukis/kaligrafi |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | pasar dan warung/UMKM |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Melayu |
+| motif_benda_khas | jam |
+| skala_taruhan_cerita | pribadi |
+| musim_waktu_khas_cerita | tahun ajaran baru |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | bergelombang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | aksi di tengah kejadian |
+| jenis_cliffhanger | keputusan terpotong |
+| alat_plot_khas | rekaman/foto bukti |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 21-28 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa umum |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | siluet tokoh |
+| unsur_mendidik | hidup sehat |
+| unsur_ilmu_sisipan | kuliner dan gizi |
+| nilai_akhlak_diusung | rasa syukur |
+| elemen_pendukung_khas | tidak ada elemen pendukung khas |

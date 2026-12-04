@@ -39,3 +39,61 @@ Dalam cerita, pengetahuan inilah yang dipakai Indra memahami "gangguan aneh" di 
 - **Fase tengah:** Indra dan Sari membandingkan daftar amplop dengan buku sejarah resmi dan menemukan puluhan nama keluarga yang "hilang" dari daftar penerima hak. Bu Painem membantu mencocokkan ingatan warga lewat kebiasaan makan dan alergi keluarga-keluarga itu. Bersamaan dengan itu, nelayan pulau mengeluh tangkapan anjlok dan ikan kecil menghilang; Indra menelusuri padang lamun dan petak mangrove yang dulu dijaga keluarga-keluarga dalam daftar asli dan membuktikan gangguannya bersifat ekologis — rantai makanan putus di tingkat ikan kecil karena tempat asuhannya terbengkalai sejak keluarga penjaganya kehilangan hak. Pak Lurah Badrun mulai menekan sekolah agar gudang arsip disegel, sementara amplop itu terus kembali ke meja Indra meski sudah ia kunci di peti besi. Indra akhirnya menemukan loker berisi seragam lama Pak Wiryo dan saku rahasia di dalamnya.
 - **Klimaks (bab 16–18):** Saat peringatan banjir besar, Indra membuka peti daftar nama asli di depan warga dengan kunci dari saku seragam. Terungkap kesalahan administrasi lama: petugas pendataan menukar dua daftar demi kepentingan segelintir orang, dan sejarah resmi ditulis untuk menutupinya. Pak Wiryo ternyata tidak menghilang — ia memilih tinggal di pulau seberang menjaga salinan bukti sampai ada yang berani membukanya.
 - **Akhir:** Daftar nama diperbaiki secara resmi, hak puluhan keluarga dipulihkan, dan buku muatan lokal sekolah direvisi dengan bab baru yang ditulis bersama warga. Indra diangkat menjadi penjaga arsip pulau, dan amplop terakhir Pak Wiryo — kali ini bertuliskan tahun berjalan — tiba sebagai ucapan terima kasih.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ENTJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ESFJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan + batin gaul remaja | Pembuka dominan: aksi di tengah kejadian | Pita dialog: D3 narasi menonjol 35-45%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Sekolah |
+| genre_pendamping | Fantasi |
+| trope_inti | perundung jadi pelindung |
+| konflik_inti | melindungi anak |
+| jenis_rahasia_tokoh | masa lalu kelam/kriminal |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | semua wahyu di akhir |
+| mekanisme_waktu_fantasi_khusus | kutukan turun-temurun |
+| pemicu_cerita | kedatangan orang baru |
+| tipe_akhir_cerita | terbuka musim lanjut |
+| nada_emosi_dominan | pahit realistis |
+| arketipe_tokoh_utama | ahli jenius yang diremehkan |
+| mbti_tokoh_utama | ENTJ |
+| mbti_lawan_pasangan_dinamika | ESFJ |
+| profesi_tokoh_utama | pedagang/pemilik warung |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | tetangga |
+| tipe_antagonis | sistem/institusi/aturan |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | yatim/piatu |
+| hobi_keterampilan_khas_tokoh | musik |
+| pola_nama_tokoh | nama daerah klasik |
+| setting_tempat | pelabuhan dan pesisir |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Indonesia umum/nasional |
+| motif_benda_khas | amplop cokelat |
+| skala_taruhan_cerita | komunitas/sekolah |
+| musim_waktu_khas_cerita | musim hujan |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan + batin gaul remaja |
+| tempo_cerita | cepat |
+| rasio_dialog_narasi | D3 narasi menonjol 35-45% |
+| jenis_pembuka_bab | aksi di tengah kejadian |
+| jenis_cliffhanger | keputusan terpotong |
+| alat_plot_khas | saksi kunci |
+| bentuk_kerangka_prolog_epilog | prolog masa lalu |
+| jumlah_bab | 21-28 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | remaja awal (13-15) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | dua tokoh berhadapan |
+| unsur_mendidik | keadilan |
+| unsur_ilmu_sisipan | biologi/sains alam |
+| nilai_akhlak_diusung | keadilan |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

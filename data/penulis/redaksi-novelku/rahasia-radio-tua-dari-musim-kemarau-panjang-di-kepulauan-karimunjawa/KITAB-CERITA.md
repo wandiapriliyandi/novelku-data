@@ -38,3 +38,61 @@ Wulan Indraswari, guru yang dulu dikeluarkan dari satu-satunya sekolah di pulau 
 - **Fase tengah:** Wulan mengajarkan aksara Jawa kepada murid-muridnya sambil menelusuri lapisan peta tahun demi tahun; setiap peta menyimpan satu potong petunjuk. Pak Haji Darmin menentang karena takut aturan lama diganggu, sementara Bagus dari dinas menekan agar sekolah ditutup. Mbah Karyo mulai bercerita dalam krama halus tentang lomba perahu yang tak pernah selesai dan pendiri sekolah yang "berganti nama di tengah laut". Wulan menyadari simbol larangan menyeberang sebenarnya menandai musim arus balik yang berbahaya — pengetahuan navigasi, bukan takhayul.
 - **Klimaks (bab 36–41):** Musim badai datang lebih awal; perahu yang membawa rombongan dinas — termasuk Bagus — terancam nekat menyeberang pada hari bersimbol larangan. Wulan membaca petunjuk terakhir yang utuh, membuktikan dengan catatan arus bahwa penyeberangan hari itu akan celaka, dan membujuk semua pihak menunda; badai benar-benar menghantam jalur itu sore harinya. Nama asli pendiri akhirnya terbaca lengkap di hadapan warga.
 - **Akhir:** Sekolah pulau tidak jadi ditutup; aturan lama ditulis ulang dalam dua bahasa dan dua aksara — Latin dan Jawa — agar tidak lagi menjadi takhayul buta melainkan pengetahuan yang dipahami. Wulan menggantung kunci kuningan itu di kelasnya, dan lomba perahu yang tak pernah selesai akhirnya diselenggarakan kembali, diselesaikan oleh murid-muridnya.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ISFP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INTP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: baku ringan | Pembuka dominan: aksi di tengah kejadian | Pita dialog: D3 narasi menonjol 35-45%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Balas Dendam |
+| genre_pendamping | Terlahir Kembali |
+| trope_inti | nikah kontrak/kilat |
+| konflik_inti | perebutan warisan/takhta |
+| jenis_rahasia_tokoh | pewaris asli |
+| jenis_alur | alur sirkular/loop (akhir kembali ke titik awal) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | loop waktu terbatas |
+| pemicu_cerita | kecelakaan/penyakit |
+| tipe_akhir_cerita | bahagia pahit |
+| nada_emosi_dominan | hangat mengharukan |
+| arketipe_tokoh_utama | guru/dokter muda idealis |
+| mbti_tokoh_utama | ISFP |
+| mbti_lawan_pasangan_dinamika | INTP |
+| profesi_tokoh_utama | guru |
+| kelas_sosial_tokoh | menengah atas |
+| jenis_hubungan_tokoh_utama | pasangan kontrak |
+| tipe_antagonis | norma masyarakat |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | anak sulung |
+| hobi_keterampilan_khas_tokoh | musik |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | pelabuhan dan pesisir |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Indonesia umum/nasional |
+| motif_benda_khas | kunci |
+| skala_taruhan_cerita | pribadi |
+| musim_waktu_khas_cerita | tanpa penanda musim kuat |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | bergelombang |
+| rasio_dialog_narasi | D3 narasi menonjol 35-45% |
+| jenis_pembuka_bab | aksi di tengah kejadian |
+| jenis_cliffhanger | fakta membalik dugaan |
+| alat_plot_khas | benda bukti/pusaka |
+| bentuk_kerangka_prolog_epilog | prolog masa lalu |
+| jumlah_bab | 37-48 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | frasa relasi |
+| gaya_visual_kover | siluet tokoh |
+| unsur_mendidik | akhlak dan ibadah terapan |
+| unsur_ilmu_sisipan | bahasa dan sastra |
+| nilai_akhlak_diusung | bakti |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

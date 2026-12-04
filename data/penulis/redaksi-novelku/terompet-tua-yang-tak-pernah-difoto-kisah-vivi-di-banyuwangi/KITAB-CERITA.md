@@ -37,3 +37,61 @@ Vivi Basuki, mantan atlet lari yang kariernya berhenti karena cedera lutut, kini
 - **Fase tengah:** Vivi menyusuri arsip galangan dan gudang lama, berhadapan dengan Raka yang mencurigai niatnya, sambil berlatih bersama kru dan menahan sakit lututnya. Ia menyadari orang yang ia cari selama ini ternyata berada paling dekat dengannya di galangan. Setiap petunjuk dari jurnal yang hilang separuh membawa Vivi lebih dekat, tetapi juga membangunkan hal yang selama ini dijaga keluarga pemilik galangan.
 - **Klimaks (bab 14–16):** Pada peluncuran kapal terbesar galangan, terompet tua berbunyi sendiri sebelum waktunya, buku tamu terbuka pada halaman terakhir, dan Vivi harus memilih antara membongkar identitas penulis nama itu di depan keluarga CEO atau menjaga rahasia orang yang pernah menyelamatkan karier — dan hidupnya.
 - **Akhir cerita:** Isi jurnal pendiri terbaca utuh, identitas penulis nama tahunan terungkap sebagai bentuk penebusan kesalahan lama, dan Vivi akhirnya bisa berlari lagi — bukan untuk medali, melainkan mendampingi kapal pertama yang ia latih krunya berlayar keluar dari galangan.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ESFJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ESTJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: dialog meledak | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Miliarder & CEO |
+| genre_pendamping | Horor |
+| trope_inti | perjodohan |
+| konflik_inti | membuktikan diri |
+| jenis_rahasia_tokoh | karya/identitas pena rahasia |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | wahyu ganda (satu rahasia membuka rahasia lebih besar) |
+| mekanisme_waktu_fantasi_khusus | realis tanpa aturan khusus |
+| pemicu_cerita | pengumuman perjodohan/warisan |
+| tipe_akhir_cerita | misteri terjawab relasi terbuka |
+| nada_emosi_dominan | pahit realistis |
+| arketipe_tokoh_utama | anak beasiswa gigih |
+| mbti_tokoh_utama | ESFJ |
+| mbti_lawan_pasangan_dinamika | ESTJ |
+| profesi_tokoh_utama | atlet |
+| kelas_sosial_tokoh | menengah bawah |
+| jenis_hubungan_tokoh_utama | pasangan perjodohan |
+| tipe_antagonis | makhluk/kekuatan supernatural |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | menantu |
+| hobi_keterampilan_khas_tokoh | memancing/kelautan |
+| pola_nama_tokoh | nama + marga/klan |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Jawa |
+| motif_benda_khas | kunci |
+| skala_taruhan_cerita | kota/institusi besar |
+| musim_waktu_khas_cerita | musim ujian/lomba |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | bergelombang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | bahaya fisik |
+| alat_plot_khas | benda bukti/pusaka |
+| bentuk_kerangka_prolog_epilog | prolog masa lalu |
+| jumlah_bab | 16-20 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | potret tokoh tunggal |
+| unsur_mendidik | toleransi dan empati |
+| unsur_ilmu_sisipan | geografi dan alam |
+| nilai_akhlak_diusung | sifat pemaaf |
+| elemen_pendukung_khas | resep/buku warisan |

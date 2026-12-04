@@ -34,3 +34,61 @@ Zahran Sekarini adalah perias jenazah terakhir dari keluarga Sekarini, keluarga 
 - **Fase tengah:** Zahran berjuang membuka arsip dan menemukan wasiat lisan Mak Uniang: saksi terakhir, Datuk Rajo, hanya akan bicara bila Zahran menikah dengan cucunya. Pernikahan kontrak adat pun diatur — satu tahun, tanpa paksaan perasaan, demi arsip dan demi kebenaran malam gerhana. Embun cermin memberi potongan-potongan pesan yang saling bertentangan, sementara keluarga Datuk menuduh keluarga Sekarini mencuri cerita orang.
 - **Klimaks (bab 19–21):** Datuk Rajo akhirnya bicara di malam gerhana berikutnya: pesan terakhir yang selama ini dicari ternyata bukan tentang orang mati, melainkan tentang orang yang "pergi" meninggalkan Bukittinggi puluhan tahun lalu — dan orang itu adalah ayah Zahran sendiri.
 - **Akhir cerita:** Zahran menyelesaikan pesan ayahnya, arsip kota dibuka untuk warga dengan aturan baru, dan pernikahan kontrak yang dimulai sebagai syarat berakhir dengan pilihan bebas kedua pihak untuk melanjutkan atau melepaskan — dengan hormat.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **INTJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ISTP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: dialog meledak | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Pernikahan Kontrak |
+| genre_pendamping | Keluarga |
+| trope_inti | amnesia |
+| konflik_inti | perebutan warisan/takhta |
+| jenis_rahasia_tokoh | surat/wasiat tersembunyi |
+| jenis_alur | alur campuran (maju + kilas balik) |
+| pola_tangga_wahyu | dibuka di awal (inverted — ketegangan dari konsekuensi) |
+| mekanisme_waktu_fantasi_khusus | realis tanpa aturan khusus |
+| pemicu_cerita | kematian anggota keluarga |
+| tipe_akhir_cerita | misteri terjawab relasi terbuka |
+| nada_emosi_dominan | romantis manis |
+| arketipe_tokoh_utama | pewaris menyamar |
+| mbti_tokoh_utama | INTJ |
+| mbti_lawan_pasangan_dinamika | ISTP |
+| profesi_tokoh_utama | seniman/penulis |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | rekan kerja terpaksa |
+| tipe_antagonis | masa lalu dan luka tokoh sendiri |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | yatim/piatu |
+| hobi_keterampilan_khas_tokoh | memancing/kelautan |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | pasar dan warung/UMKM |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Minangkabau |
+| motif_benda_khas | tusuk konde/keris pusaka |
+| skala_taruhan_cerita | kota/institusi besar |
+| musim_waktu_khas_cerita | musim kemarau |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | bahaya fisik |
+| alat_plot_khas | peta/silsilah |
+| bentuk_kerangka_prolog_epilog | tanpa prolog/epilog |
+| jumlah_bab | 21-28 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | rendah (1 per 8-10 bab) |
+| target_usia_pembaca | dewasa umum |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | potret tokoh tunggal |
+| unsur_mendidik | literasi keuangan |
+| unsur_ilmu_sisipan | geografi dan alam |
+| nilai_akhlak_diusung | amanah/tanggung jawab |
+| elemen_pendukung_khas | tidak ada elemen pendukung khas |

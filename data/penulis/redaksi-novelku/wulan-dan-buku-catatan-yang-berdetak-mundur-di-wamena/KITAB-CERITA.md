@@ -38,3 +38,61 @@ Wulan Erlangga, petugas arsip bandara perintis di Wamena yang menemukan ruang ya
 - **Fase tengah:** Wulan menyusun ulang seluruh utang keluarga dari catatan yang berantakan, menghentikan utang konsumtif baru, menegosiasikan jadwal pembayaran yang masuk akal dengan para pemberi pinjaman resmi, dan mengajari Raka mencatat pengeluaran serta menabung — pelajaran yang awalnya ditolak mentah-mentah. Di bandara, ruang arsip yang tidak ada di denah menyimpan dokumen lama tentang wasiat separuh dan hubungan dua keluarga yang disembunyikan, sementara Daniel dan keluarganya menawarkan pernikahan perjanjian sebagai jalan menyelesaikan sengketa lama kedua keluarga.
 - **Klimaks (bab 23–26):** Dengan catatan keuangan keluarga yang akhirnya rapi dan utang yang terlunasi sebagian besar dari dana darurat serta hasil negosiasi, syarat mustahil Bapak Yosep terpenuhi: kedua keluarga duduk bersama, wasiat dibacakan utuh, dan hubungan keluarga yang disembunyikan dua generasi terungkap — tepat ketika cermin kecil itu berhenti berembun untuk pertama kalinya.
 - **Akhir cerita:** Keluarga Erlangga memulai tahun dengan buku catatan baru dan tanpa utang konsumtif; Raka membuka tabungan pertamanya sendiri dari hasil kerja paruh waktu. Cermin kecil itu diserahkan kepada pemilik sahnya menurut wasiat, dan Wulan menulis baris pertama di buku catatan barunya: *hari ini, tidak ada yang disembunyikan.*
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ESTP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INTJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: dialog meledak | Pita dialog: D3 narasi menonjol 35-45%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Pernikahan Kontrak |
+| genre_pendamping | Misteri & Thriller |
+| trope_inti | identitas tersembunyi |
+| konflik_inti | perebutan warisan/takhta |
+| jenis_rahasia_tokoh | hubungan masa lalu |
+| jenis_alur | alur sirkular/loop (akhir kembali ke titik awal) |
+| pola_tangga_wahyu | dibuka di awal (inverted — ketegangan dari konsekuensi) |
+| mekanisme_waktu_fantasi_khusus | realis tanpa aturan khusus |
+| pemicu_cerita | pengumuman perjodohan/warisan |
+| tipe_akhir_cerita | bahagia pahit |
+| nada_emosi_dominan | lucu ringan |
+| arketipe_tokoh_utama | anak beasiswa gigih |
+| mbti_tokoh_utama | ESTP |
+| mbti_lawan_pasangan_dinamika | INTJ |
+| profesi_tokoh_utama | seniman/penulis |
+| kelas_sosial_tokoh | miskin |
+| jenis_hubungan_tokoh_utama | dua orang asing terikat satu rahasia |
+| tipe_antagonis | penyakit/kondisi medis |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | menantu |
+| hobi_keterampilan_khas_tokoh | catur/logika |
+| pola_nama_tokoh | nama campuran antar generasi |
+| setting_tempat | perjalanan antar kota |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Papua |
+| motif_benda_khas | buku resep/catatan |
+| skala_taruhan_cerita | komunitas/sekolah |
+| musim_waktu_khas_cerita | musim panen |
+| teknologi_komunikasi_zaman_cerita | HP awal (SMS/telepon) |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | bergelombang |
+| rasio_dialog_narasi | D3 narasi menonjol 35-45% |
+| jenis_pembuka_bab | dialog meledak |
+| jenis_cliffhanger | pengakuan terpotong |
+| alat_plot_khas | benda bukti/pusaka |
+| bentuk_kerangka_prolog_epilog | epilog lingkaran penuh |
+| jumlah_bab | 29-36 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa umum |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | tipografi dominan |
+| unsur_mendidik | bakti dan tanggung jawab keluarga |
+| unsur_ilmu_sisipan | keuangan dan usaha |
+| nilai_akhlak_diusung | bakti |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |

@@ -35,3 +35,61 @@ Aisyah Adiwangsa, detektif swasta yang hanya mau dibayar dengan makanan, datang 
 - **Fase tengah:** Aisyah menyetujui pernikahan kontrak dengan Wayan demi akses arsip keluarga, sambil menyelidiki buku tamu, payung hitam yang tidak pernah dibuka, dan rute perjalanan penumpang terakhir. Setiap petunjuk tentang lagu terlarang itu membawanya lebih dekat pada wajah yang disobek — dan pada utang budi masa kecilnya sendiri.
 - **Klimaks (bab 24–27):** Pada perayaan besar di vihara, lagu terlarang itu hampir dinyanyikan oleh seseorang yang tidak tahu larangannya; Aisyah harus memilih antara menghentikannya atau membiarkannya membuka rahasia di depan semua orang, sementara identitas wajah dalam foto akhirnya terungkap.
 - **Akhir cerita:** Utang budi Aisyah lunas dengan cara yang tidak ia duga, pernikahan kontrak berakhir dengan keputusan yang diambil berdua secara dewasa, dan foto keluarga itu akhirnya dipasang kembali — utuh, setelah potongan wajahnya ditemukan di tempat yang selama ini dijaga oleh payung yang tidak pernah dibuka.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ESFP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ENTP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: baku ringan | Pembuka dominan: benda bukti | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Pernikahan Kontrak |
+| genre_pendamping | Terlahir Kembali |
+| trope_inti | perjodohan |
+| konflik_inti | menyelamatkan keluarga |
+| jenis_rahasia_tokoh | kemampuan indigo/supernatural |
+| jenis_alur | alur campuran (maju + kilas balik) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | loop waktu terbatas |
+| pemicu_cerita | kematian anggota keluarga |
+| tipe_akhir_cerita | twist akhir |
+| nada_emosi_dominan | tegang mencekam |
+| arketipe_tokoh_utama | detektif amatir |
+| mbti_tokoh_utama | ESFP |
+| mbti_lawan_pasangan_dinamika | ENTP |
+| profesi_tokoh_utama | polisi/detektif |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | pasangan perjodohan |
+| tipe_antagonis | keluarga tiri/ibu tiri |
+| jumlah_tokoh_utama | 2 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa |
+| kondisi_keluarga_tokoh | yatim/piatu |
+| hobi_keterampilan_khas_tokoh | berkebun/bertani |
+| pola_nama_tokoh | nama Islami |
+| setting_tempat | kota kecil |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | campuran/diaspora |
+| motif_benda_khas | foto lama |
+| skala_taruhan_cerita | keluarga |
+| musim_waktu_khas_cerita | libur panjang |
+| teknologi_komunikasi_zaman_cerita | smartphone awal, media sosial terbatas |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | baku ringan |
+| tempo_cerita | bergelombang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | benda bukti |
+| jenis_cliffhanger | fakta membalik dugaan |
+| alat_plot_khas | rekaman/foto bukti |
+| bentuk_kerangka_prolog_epilog | prolog masa lalu |
+| jumlah_bab | 29-36 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | dua tokoh berhadapan |
+| unsur_mendidik | hidup sehat |
+| unsur_ilmu_sisipan | matematika dan logika |
+| nilai_akhlak_diusung | rasa syukur |
+| elemen_pendukung_khas | foto/arsip keluarga |

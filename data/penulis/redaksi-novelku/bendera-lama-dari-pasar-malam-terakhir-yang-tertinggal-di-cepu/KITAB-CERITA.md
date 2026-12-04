@@ -39,3 +39,61 @@ Prasetyo Indra, penenun muda dari Cepu yang kainnya selalu berubah motif sendiri
 - **Fase tengah:** Prasetyo menelusuri sejarah stasiun dan kampung bersama Laras dan Mbah Karyo, menghubungkan tanggal kalender dengan motif tenunnya yang berubah-ubah dan dengan resep-resep tanpa nama di apotek Pak Haji. Ia mulai menemukan tanda-tanda bahwa awal karier Eyang Wiryo sebagai penenun besar tidak sebersih yang diceritakan. Setiap bab membawa satu motif baru dan satu potongan ingatan kampung.
 - **Klimaks (bab 30–34):** Menjelang gerhana berikutnya, Prasetyo harus memutar kalender itu kembali di hadapan warga dan mentornya, membacakan janji lama yang belum lunas, dan menenun motif terakhir yang selama ini berubah sendiri — motif yang ternyata adalah gambar dari malam gerhana itu sendiri.
 - **Akhir cerita:** Janji lama dilunasi dengan cara yang memulihkan nama semua pihak, Eyang Wiryo mengakui awal kariernya dan menyerahkan alat tenun pertamanya, dan kalender di ruang arsip stasiun akhirnya bergerak lagi — satu hari, lalu normal selamanya.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **INTJ** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **ESFP** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: pertama tunggal | Register: hangat keseharian | Pembuka dominan: benda bukti | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Religi |
+| genre_pendamping | Sejarah |
+| trope_inti | bayi/anak rahasia |
+| konflik_inti | mengejar mimpi/pendidikan |
+| jenis_rahasia_tokoh | hubungan masa lalu |
+| jenis_alur | alur maju (linear) |
+| pola_tangga_wahyu | semua wahyu di akhir |
+| mekanisme_waktu_fantasi_khusus | satu teknologi tunggal |
+| pemicu_cerita | penemuan benda/rahasia |
+| tipe_akhir_cerita | terbuka musim lanjut |
+| nada_emosi_dominan | hangat mengharukan |
+| arketipe_tokoh_utama | detektif amatir |
+| mbti_tokoh_utama | INTJ |
+| mbti_lawan_pasangan_dinamika | ESFP |
+| profesi_tokoh_utama | seniman/penulis |
+| kelas_sosial_tokoh | menengah |
+| jenis_hubungan_tokoh_utama | rekan kerja terpaksa |
+| tipe_antagonis | keluarga tiri/ibu tiri |
+| jumlah_tokoh_utama | ansambel kecil 4-5 |
+| jenis_kelamin_usia_tokoh_utama | laki-laki dewasa muda |
+| kondisi_keluarga_tokoh | anak tengah |
+| hobi_keterampilan_khas_tokoh | memancing/kelautan |
+| pola_nama_tokoh | nama satu kata khas |
+| setting_tempat | perjalanan antar kota |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Jawa |
+| motif_benda_khas | sertifikat tanah |
+| skala_taruhan_cerita | kota/institusi besar |
+| musim_waktu_khas_cerita | musim kemarau |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | pertama tunggal |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | menyembunyikan satu hal dari pembaca |
+| gaya_bahasa_register | hangat keseharian |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | benda bukti |
+| jenis_cliffhanger | bahaya fisik |
+| alat_plot_khas | identitas samaran |
+| bentuk_kerangka_prolog_epilog | prolog masa lalu |
+| jumlah_bab | 37-48 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | frasa relasi |
+| gaya_visual_kover | tipografi dominan |
+| unsur_mendidik | hidup sehat |
+| unsur_ilmu_sisipan | psikologi |
+| nilai_akhlak_diusung | rasa syukur |
+| elemen_pendukung_khas | foto/arsip keluarga |

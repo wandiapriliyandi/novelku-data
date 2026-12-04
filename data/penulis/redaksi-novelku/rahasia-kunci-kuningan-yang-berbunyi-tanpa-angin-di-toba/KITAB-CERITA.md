@@ -35,3 +35,61 @@ Utami Hastuti, pengacara baru yang baru saja kalah pada sidang pertamanya, pulan
 - **Fase tengah:** Utami mengajari warga membaca hak mereka sendiri lewat dokumen: meminta laporan pengurus, menghitung simpanan dan SHU yang seharusnya diterima anggota, dan menyiapkan rapat anggota pertama dalam belasan tahun. Untuk melihat pembukuan asli yang disembunyikan, ia menyamar sebagai petugas pemeriksa pada acara besar desa. Marta si penjual bunga, yang tahu semua perayaan dan duka kota itu, menjadi sumber petunjuk tentang kejadian lama: siapa memesan bunga untuk acara apa, dua puluh tahun lalu, pada malam amplop itu ditukar.
 - **Klimaks (bab 44–50):** Pada rapat anggota yang akhirnya terlaksana dan acara besar desa, amplop asli dibuka di hadapan warga: pelaku kejadian lama terungkap, pengurus koperasi dimintai pertanggungjawaban dengan angka-angka di atas meja, dan Utami — yang dulu kalah karena melewatkan satu halaman berkas — kali ini memenangkan persoalan justru karena membaca semua halaman.
 - **Akhir cerita:** Koperasi desa dibenahi dari dalam oleh anggotanya sendiri: pengurus baru dipilih, SHU tahun berjalan dibagikan secara terbuka, dan nama baik keluarga yang dulu dituduh dalam kejadian lama dipulihkan. Utami berangkat lagi merantau dengan amplop cokelat kosong di tasnya — disimpannya bukan sebagai bukti lagi, melainkan sebagai pengingat bahwa dalam hukum, dan dalam hidup, yang menyelamatkan orang adalah keberanian memeriksa sampai halaman terakhir.
+
+## Variabel 50 — kunci rancangan (disahkan 5 Des 2026)
+- MBTI tokoh utama: **ISTP** — perilaku, cara bicara, keputusan, dan reaksi tertekan tokoh WAJIB konsisten dengan tipe ini di bab lanjutan.
+- MBTI lawan/pasangan: **INTJ** — dinamika pasangan mengikuti tabel VARIABEL-30.md §6.3.
+- POV: ketiga terbatas | Register: hangat keseharian | Pembuka dominan: aksi di tengah kejadian | Pita dialog: D2 seimbang 45-60%
+
+| Variabel | Nilai |
+|---|---|
+| genre_utama | Religi |
+| genre_pendamping | Sejarah |
+| trope_inti | bayi/anak rahasia |
+| konflik_inti | bertahan hidup |
+| jenis_rahasia_tokoh | masa lalu kelam/kriminal |
+| jenis_alur | alur campuran (maju + kilas balik) |
+| pola_tangga_wahyu | bertahap berkala (tangga 3/9/30 ala miniseri) |
+| mekanisme_waktu_fantasi_khusus | aturan adat desa yang mengikat |
+| pemicu_cerita | kedatangan orang baru |
+| tipe_akhir_cerita | terbuka musim lanjut |
+| nada_emosi_dominan | heroik inspiratif |
+| arketipe_tokoh_utama | anak beasiswa gigih |
+| mbti_tokoh_utama | ISTP |
+| mbti_lawan_pasangan_dinamika | INTJ |
+| profesi_tokoh_utama | pengacara |
+| kelas_sosial_tokoh | menengah bawah |
+| jenis_hubungan_tokoh_utama | saudara tiri/angkat |
+| tipe_antagonis | makhluk/kekuatan supernatural |
+| jumlah_tokoh_utama | 1 |
+| jenis_kelamin_usia_tokoh_utama | perempuan dewasa muda |
+| kondisi_keluarga_tokoh | anak sulung |
+| hobi_keterampilan_khas_tokoh | membaca/menulis |
+| pola_nama_tokoh | nama modern Indonesia |
+| setting_tempat | pelabuhan dan pesisir |
+| setting_zaman | masa kini |
+| latar_budaya_daerah | Batak |
+| motif_benda_khas | amplop cokelat |
+| skala_taruhan_cerita | komunitas/sekolah |
+| musim_waktu_khas_cerita | musim ujian/lomba |
+| teknologi_komunikasi_zaman_cerita | media sosial penuh dan pesan instan |
+| sudut_pandang_pov | ketiga terbatas |
+| sudut_waktu_narasi | diceritakan saat kejadian |
+| keandalan_narator | dapat dipercaya penuh |
+| gaya_bahasa_register | hangat keseharian |
+| tempo_cerita | sedang |
+| rasio_dialog_narasi | D2 seimbang 45-60% |
+| jenis_pembuka_bab | aksi di tengah kejadian |
+| jenis_cliffhanger | pengakuan terpotong |
+| alat_plot_khas | kode/sandi |
+| bentuk_kerangka_prolog_epilog | prolog masa lalu |
+| jumlah_bab | 49-60 |
+| panjang_bab | standar NovelKu (500-800 kata) |
+| pola_twist | sedang (1 per 4-5 bab) |
+| target_usia_pembaca | dewasa muda (20-30) |
+| gaya_judul | judul benda khas |
+| gaya_visual_kover | ilustrasi tempat/latar |
+| unsur_mendidik | keadilan |
+| unsur_ilmu_sisipan | keuangan dan usaha |
+| nilai_akhlak_diusung | keadilan |
+| elemen_pendukung_khas | dokumen/surat di dalam cerita |
