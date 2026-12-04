@@ -160,6 +160,23 @@
           "slug": "anak-yang-tertukar-di-rumah-sakit",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Komedi",
+            "Keluarga",
+            "Inspiratif"
+          ],
+          "judul": "Warung Kopi Ayah",
+          "jumlah_bab": 22,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Sekar Ayu Lestari, analis pemasaran digital yang baru di-PHK dari Jakarta, pulang ke Desa Karangsewu di lereng Dieng dan mendapati Warung Kopi Lereng milik ayahnya sedang diukur oleh tim KopiKala, jaringan kopi nasional yang akan membelinya untuk dijadikan area parkir. Pak Darmo, ayahnya yang keras kepala, ternyata sudah menerima panjar dan menyembunyikan banyak hal: utang biji Rp18 juta, sertifikat tanah yang entah di mana, dan penyakit jantung yang ia rahasiakan. Dalam tenggat tiga puluh hari, Sekar membenahi buku kas, menyambung rantai biji petani desa, dan menemukan resep Kopi Wening peninggalan ibunya beserta surat amanat bahwa warung itu titipan untuk warga — bukan sekadar bisnis. Novel ringan pola miniseri: 22 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "warung-kopi-ayah",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"
