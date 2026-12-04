@@ -245,6 +245,23 @@
           "slug": "pengacara-magang-dan-berkas-terlarang",
           "status": "tamat",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Sekolah",
+            "Inspiratif",
+            "Remaja"
+          ],
+          "judul": "Tim Lomba yang Diremehkan",
+          "jumlah_bab": 16,
+          "penulis": "Redaksi NovelKu",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Lima siswa buangan SMA Tanjung Bunga di Makassar — anak nelayan, penulis pemalu, perakit otodidak, pencatat teliti, dan perancang pendiam — ditertawakan saat membentuk tim lomba karya ilmiah dari barang bekas. Dengan alat penyuling air laut tenaga surya bernama SULING PESISIR, mereka menantang tim resmi sekolah dan sekolah favorit demi membuktikan anak pinggiran bisa sampai ke panggung nasional. Namun di tengah lomba, satu rahasia terpaksa terbuka: sang perancang, Fajar, menyembunyikan kelainan katup jantung dan harus memilih antara panggung final dan ruang operasi. Novel ringan pola miniseri: 16 bab, setiap bab berakhir gantungan, tamat.",
+          "slug": "tim-lomba-yang-diremehkan",
+          "status": "tamat",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"
