@@ -14,15 +14,15 @@ Sebelum turun ke balai, ia mampir di loket pengaduan kecamatan. Pagi itu seorang
 
 Danang menarik napas. Reaksi pertamanya, reaksi pegawai yang kelelahan, hampir saja mengusir ibu itu. "Kalau kuitansinya hilang, memang susah, Bu…" Kalimat itu sudah di ujung lidahnya, dan ia melihat bahu ibu itu langsung runtuh, siap pulang dan pasrah ditagih dua kali.
 
-Percobaan pertama itu gagal sebelum dimulai. Dan Danang malu pada dirinya sendiri, karena ia tahu persis kalimat itu salah.
+Danang menelan kalimat itu kembali. Ia tahu persis kalimat itu salah.
 
 "Tunggu, Bu. Jangan pulang dulu." Ia bangkit, membuka lemari arsip di belakang loket, dan menarik buku register salinan kuitansi banjar, buku tebal yang dianggap semua orang cuma tumpukan kertas tak berguna. "Pembayaran Ibu pasti meninggalkan jejak. Arsip salinan selalu disimpan berlapis. Kita cari sama-sama."
 
 Sepuluh menit kemudian, jarinya berhenti di satu baris: nama ibu itu, tanggal, jumlah, nomor kuitansi, lengkap. Danang menyalinnya ke kertas berkop kecamatan dan menandatanganinya.
 
-"Bu, dengarkan saya. Ibu sebagai konsumen berhak atas informasi yang benar dan perlakuan yang jujur; itu dijamin Undang-Undang Perlindungan Konsumen. Kuitansi asli Ibu boleh hilang, tetapi hak Ibu tidak ikut hilang, buktinya ada di arsip ini. Yang menagih tanpa memeriksa catatanlah yang keliru. Dan kalau musyawarah di banjar gagal, sengketa seperti ini bisa Ibu bawa ke BPSK."
+"Bu, dengarkan saya. Konsumen berhak atas informasi yang benar dan perlakuan yang jujur; itu dijamin Undang-Undang Perlindungan Konsumen. Kuitansi asli Ibu boleh hilang, tetapi hak Ibu tidak ikut hilang. Buktinya ada di arsip ini. Yang menagih tanpa memeriksa catatanlah yang keliru. Kalau musyawarah di banjar gagal, sengketa seperti ini bisa Ibu bawa ke BPSK."
 
-Ibu itu pulang dengan langkah lebih tegak, memegang salinan catatan itu seperti memegang surat berharga. Danang memandangi punggungnya dan berpikir getir: tiga puluh tahun lalu, ayahnya kalah bukan karena bersalah, ayahnya kalah karena satu-satunya bukti transaksi yang bisa menyelamatkannya ikut hilang bersama map 1994. Tidak seperti ibu ini, tak ada yang mau membuka buku register untuk ayahnya.
+Ibu itu pulang dengan langkah lebih tegak, memegang salinan catatan itu seperti memegang surat berharga. Danang memandangi punggungnya dan berpikir getir: tiga puluh tahun lalu, ayahnya kalah bukan karena bersalah, ayahnya kalah karena bukti yang bisa menyelamatkannya ikut hilang bersama map 1994. Tidak seperti ibu ini, tak ada yang mau membuka buku register untuk ayahnya.
 
 Maka kunci arsip di tangannya terasa lebih berat dari seharusnya.
 
@@ -44,7 +44,7 @@ Jero Mangku Alit, pemangku tua penjaga balai, muncul di ambang pintu tanpa suara
 
 "Jero yang mengetik ini?" tuduh Danang.
 
-Pemangku tua itu tertawa kecil. "Saya ini buta huruf Latin, Nak. Tanya saja payung itu kalau tidak percaya."
+Pemangku tua itu tertawa kecil. "Saya ini buta huruf Latin, Nak. Lagipula mesin itu tidak pernah mengetik yang baru. Yang hilang selalu pulang sebagai ketikan. Tanya saja payung itu kalau tidak percaya."
 
 "Payung apa?"
 
@@ -54,6 +54,6 @@ Di beranda balai, bersandar pada tiang kayu yang dicat merah, ada sebuah payung 
 
 Padahal semalam Denpasar tidak hujan. Dan pagi ini, matahari bersinar seterang-terangnya.
 
-"Setiap habis malam Jumat, payung itu ada di sana," kata Jero Mangku dari belakangnya. "Sudah tiga puluh tahun. Tidak ada yang mengaku pemiliknya. Tidak ada yang berani memindahkannya. Kata orang tua dulu: payung itu milik penumpang terakhir bus malam, orang yang urusannya dengan balai ini belum selesai."
+"Setiap habis malam Jumat, payung itu ada di sana," kata Jero Mangku dari belakangnya. "Sudah tiga puluh tahun. Tidak ada yang mengaku pemiliknya. Tidak ada yang berani memindahkannya. Kata orang tua dulu, siapa memindahkan payung itu, ketikan malam Jumat berikutnya akan menyebut namanya. Payung itu milik penumpang terakhir bus malam, orang yang urusannya dengan balai ini belum selesai."
 
 Dan seolah menjawab, dari ujung jalan terdengar klakson bus tua dua kali. Pelan. Jauh. Padahal trayek bus tidak ada yang lewat jalan itu sejak dua puluh tahun lalu.
