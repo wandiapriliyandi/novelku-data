@@ -22,7 +22,11 @@ Bu Lastri menangis tanpa suara, bahunya naik turun. "Dia menulis itu malam sebel
 
 Kotak kayu itu tidak terkunci. Di dalamnya, terbungkus kain tenun yang motifnya sudah pudar, tergeletak girik asli. Maya membacakan nomor registernya keras-keras. Bu Lastri membuka buku register yang ia bawa dan mengangguk, air matanya jatuh ke halaman. Nomornya sama. Di bawah girik, tersimpan perintah penyegelan yang asli, lembar pertama, ditandatangani atasan Bramantyo dari kota. Maya mengangkatnya ke dekat lampu dan menghitung barisnya dua kali. Sembilan baris. Tidak ada baris kesepuluh.
 
-Semua temuan dimasukkan ke amplop besar di hadapan para saksi. Amplop itu disegel dengan lilin dan ditandatangani melintasi segelnya oleh Maya, oleh Danang, oleh Bu Lastri, dan Mbah Wiryo membubuhkan cap jempolnya dari kursi di ambang pintu, tangannya dituntun Danang dengan hormat. Rantai penyimpanan itu, kata Maya sambil menulis, tidak boleh putus satu malam pun sampai sidang besok pagi.
+Semua temuan dimasukkan ke amplop besar di hadapan para saksi. Sebelum lilin diteteskan, Maya berdiri menghadap pendapa yang menahan napas.
+
+"Saya catat percakapan ini." Kalimat itu meluncur cukup keras untuk mencapai barisan paling belakang. "Semua yang ditemukan malam ini, dan semua yang diucapkan di sini, masuk berita acara. Tidak ada satu pun yang tinggal sebagai omongan."
+
+Amplop itu disegel dengan lilin dan ditandatangani melintasi segelnya oleh Maya, oleh Danang, oleh Bu Lastri, dan Mbah Wiryo membubuhkan cap jempolnya dari kursi di ambang pintu, tangannya dituntun Danang dengan hormat. Rantai penyimpanan itu, kata Maya sambil menulis, tidak boleh putus satu malam pun sampai sidang besok pagi.
 
 Mereka melangkah keluar. Hujan telah menipis menjadi gerimis. Warga berdesakan memberi jalan, dan di ujung pendapa, di ambang pintu luar, berdiri seorang lelaki berjas basah kuyup memegang topi di tangannya. Bramantyo Sadewa. Ia memandang amplop bersegel di tangan Maya lama sekali, seperti memandang sesuatu yang selama tiga puluh tahun ia hindari untuk dilihat.
 

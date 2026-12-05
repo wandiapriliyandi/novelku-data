@@ -149,3 +149,43 @@ Bu Lastri menghadapi versi kecil dari masalah Maya. Selama tiga puluh tahun ia h
 ### 8. Kalimat ikonik dan tema
 - **Kalimat ikonik** (dirancang muncul di klimaks, bab 13, diucapkan Maya saat membuka kamar belakang): "Saya tidak membuka kamar ini untuk membuktikan saya benar. Saya membukanya supaya orang yang sudah mati berhenti dituduh."
 - **Tema 1 kalimat:** Integritas adalah keberanian mencatat kebenaran meski kebenaran itu melukai orang yang paling kita hormati, dan tema ini diuji di klimaks ketika Maya memilih berita acara di atas Bramantyo.
+
+## Standar v2 (dilengkapi 5 Des 2026)
+
+### 1. Logline memuat harga
+Maya Wibowo, jaksa muda yang dituduh lalai atas tanda tangan asing di berkas perkara pertamanya, harus membuktikan berkas sengketa tanah desa bersih dan membuka kamar arsip yang disegel tiga puluh tahun, dengan harga yang tidak bisa ia hindari: bukti yang membersihkan namanya menunjuk Bramantyo Sadewa, mentor yang membesarkan kariernya, sehingga membersihkan namanya berarti mencatat nama orang itu.
+
+### 2. Luka ganda Maya
+- **Luka terlihat:** namanya sedang dilepas orang halaman demi halaman. Ia dituduh lalai karena tanda tangan asing di berkas perkara pertamanya, diserang surat keberatan konflik kepentingan, dan dipanggil pulang untuk menjelaskan diri (bab 3–5). Luka ini terbukti bukan miliknya di bab 14: tanda tangan asing itu adalah koreksi Bramantyo yang tidak pernah diakui.
+- **Kebiasaan salah yang diulang:** menunda konfrontasi berkedok ketelitian. Ia mencatat semua hal kecuali satu nama (bab 1); kepada Bramantyo ia menjawab "nanti saya laporkan tertulis, setelah pasti" (bab 5); pensilnya berhenti di baris "ditandatangani oleh" pada berita acara temuan (bab 7); dan ia sempat lega ketika sakitnya Mbah Wiryo bisa menunda pembukaan kamar (bab 9).
+- **Pilihan klimaks mengakui dan menyembuhkan kebiasaan itu:** ia menulis nama Bramantyo di berita acara (bab 7), berhenti menunggu dan mengirim surat keterangan resmi (bab 10), mencatat percakapan yang diminta berlangsung tanpa berita acara (bab 11), lalu memasukkan keterangan Bramantyo ke berita acara kata demi kata, tanpa melunakkan dan tanpa mempertajam (bab 13–14). Di sidang ia menyerahkan fakta dan dokumen, tidak meminta hukuman dan tidak meminta perlindungan (bab 16). Kebiasaan menunda digantikan pencatatan seketika.
+
+### 3. Satu aturan dunia
+**"Di balai desa ini yang sah hanyalah yang tercatat: penanggung jawab arsip harus sudah menikah dan namanya tercatat resmi, dan setiap temuan wajib masuk berita acara."**
+Akibat bila dilanggar: tindakan di luar catatan tidak mempunyai kekuatan apa pun. Temuan dapat dibekukan, pembukaan kamar dinyatakan tidak sah, dan rahasia desa kembali tersegel. Baris kesepuluh kertas karbon adalah pelanggaran aturan ini dalam cerita: kalimat yang diselipkan belakangan, di luar catatan resmi, dan ia mengubah penjaga yang menitipkan tanah menjadi pencuri selama tiga puluh tahun.
+- **Awal:** aturan dinyatakan Danang dan Mbah Wiryo (bab 1); Maya memenuhinya lewat kontrak yang tercatat resmi (bab 3), dan sejak hari pertama ia mencatat penolakan gratifikasi di tempat kejadian (bab 1).
+- **Tengah:** aturan diserang dari dua arah, tawaran menutup berkas tanpa catatan dari pihak Suroso (bab 9) dan permintaan Bramantyo agar percakapan berlangsung "tanpa berita acara" (bab 11); kedudukan Maya menurut aturan ini diuji di rapat desa dan dinyatakan sah (bab 10).
+- **Klimaks:** hanya Maya, penanggung jawab tercatat yang sah, yang boleh membuka kamar itu, dan semua temuan dicatat serta disegel di tempat (bab 12–13); di sidang, rangkaian catatan yang mendahului tuduhanlah yang menggugurkan keberatan konflik kepentingan (bab 15).
+
+### 4. Jenis lawan
+**Diri sendiri (utama), didukung keadaan-sistem.** Lawan yang harus dikalahkan Maya adalah kebiasaan menundanya sendiri. Tekanan sistem datang dari pihak Suroso (gratifikasi, surat keberatan, keberatan darurat) dan dari birokrasi yang memanfaatkan aturan adat. Bramantyo bukan lawan orang: ia cermin Maya, orang yang menjalankan kebiasaan salah yang sama selama tiga puluh tahun.
+
+### 5. Komposisi tanam-panen v2 (1 aturan + 1 benda + 1 kalimat + 2 bebas)
+1. **Aturan dunia:** syarat penanggung jawab arsip menikah dan tercatat (ditanam bab 1) dipanen ketika hanya Maya yang sah membuka kamar (bab 12–13) dan ketika catatan resminya menggugurkan keberatan di sidang (bab 15).
+2. **Benda, jam saku di saku seragam dengan tanggal sidang terukir di tutupnya** (ditanam bab 1) dipanen bertahap: tanggalnya persis sama dengan pengumuman resmi (bab 4), bunyinya mendahului tengah malam saat ada berkas yang tidak sabar dipindahkan (bab 11), paling keras pada malam pembukaan (bab 12), dan diam untuk pertama kalinya di bab terakhir (bab 16).
+3. **Kalimat, "Urutan waktu adalah teman terbaik orang yang jujur"** (ditanam sebagai kalimat Maya, bab 2) dipanen ketika ternyata kalimat itu juga kalimat Karta (bab 8), diucapkan Maya di pendapa pada malam pembukaan (bab 12), dan dibuktikan di sidang lewat urutan tanggal yang mendahului semua tuduhan (bab 15).
+4. **Bebas 1, jahitan nama MAYA berbenang merah muda di dada seragam** (ditanam bab 1) dipanen lewat baris register "kamar ini hanya akan dibuka oleh orang yang namanya tertera di seragam" (bab 3), amplop di dalam kamar yang dialamatkan "Untuk yang namanya tertera di seragam" (bab 12), dan Maya sendiri yang membukanya (bab 13).
+5. **Bebas 2, baris kesepuluh kertas karbon** (ditanam bab 6 sebagai bagian perintah yang tampak utuh) dipanen lewat peringatan Mbah Wiryo (bab 9), pembuktian bahwa baris itu diketik belakangan di mesin desa (bab 10), perintah asli yang ternyata hanya sembilan baris (bab 13), keterangan Bu Lastri soal mesin tik yang dipinjam (bab 14), dan pemaparan dua versi perintah di sidang (bab 15).
+
+Item tanam-panen v1 lainnya (posisi figur foto, ucapan Bu Lastri soal lemari tiga, syarat keenam singkong goreng) tetap berlaku sebagai tanam-panen tambahan di luar komposisi wajib v2.
+Catatan trope (v2): Pernikahan Kontrak dicatat sebagai trope inti cerita ini, bukan genre; daftar genre baku aplikasi tidak berubah.
+
+### 6. Kalimat ikonik v2
+**"Saya catat percakapan ini."** Empat kata, lahir dari aturan dunia: yang sah hanyalah yang tercatat.
+- Kemunculan awal (bunyi biasa, prosedural): kepada Suroso saat menolak amplop (bab 1), diulang kepada keponakan Suroso saat menolak tawaran menutup berkas (bab 9).
+- Kemunculan dengan makna berubah: kepada Bramantyo, "Saya catat percakapan ini, Pak Bramantyo. Termasuk penolakan Bapak." (bab 11), dan digemakan Bramantyo sendiri di akhir, "Kamu berani mencatat, Maya." (bab 16).
+- Uji cabut: di luar novel, kalimat ini tetap bermakna sebagai pernyataan sikap bahwa kebenaran harus masuk catatan resmi, bukan dibiarkan sebagai omongan yang bisa ditarik kembali.
+Kalimat panjang v1 di bab 13 ("Saya tidak membuka kamar ini untuk membuktikan saya benar. Saya membukanya supaya orang yang sudah mati berhenti dituduh.") tetap dipertahankan sebagai kalimat kunci adegan klimaks, tetapi status kalimat ikonik v2 dipegang kalimat di atas.
+
+### 7. Uji trailer bab 1
+Peristiwa bab 1 yang menjadi miniatur seluruh novel: tepat pukul 00.00, seragam penjaga yang baru diserahkan kepada Maya berbunyi dari jam saku yang terjahit di sakunya, di tutup jam itu terukir tanggal sidang yang belum diumumkan siapa pun, dan dada seragam itu menggendong nama MAYA yang dijahit baru di atas nama lama yang dilepas paksa. Diceritakan kepada siapa pun, peristiwa ini membuat pendengar menebak seluruh novelnya: ada arsip yang disembunyikan, ada hitung mundur menuju sidang, ada orang dalam yang mengetahui jadwal perkara lebih dulu, dan kamar terlarang itu sudah menunggu orang yang namanya tertulis di seragam.
