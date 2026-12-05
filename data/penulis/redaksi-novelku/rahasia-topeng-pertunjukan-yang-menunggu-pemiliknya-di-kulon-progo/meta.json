@@ -4,6 +4,81 @@
       "file": "bab-01.md",
       "judul": "Seragam yang Berbunyi Tengah Malam",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Foto yang Berpindah",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Kontrak Tiga Bulan",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Karta Wijaya",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Penjelasan Tertulis",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Klise di Dalam Bundel",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Nama yang Akhirnya Ditulis",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Tangan yang Ingat Gelap",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Hari Tanpa Ketukan",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Baris yang Datang Belakangan",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Tanpa Berita Acara",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Malam Semua Orang Datang",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Untuk yang Namanya Tertera di Seragam",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Nama yang Ditulis Sendiri",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Sidang Pukul Sembilan",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Seragam yang Diam",
+      "nomor": 16
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +89,13 @@
     "Fiksi Ilmiah"
   ],
   "judul": "Kamar yang Tak Pernah Disewakan",
-  "jumlah_bab": 1,
+  "jumlah_bab": 16,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Maya Wibowo, jaksa muda yang dituduh lalai dalam berkas perkara pertamanya, datang ke balai desa di Kulon Progo untuk memeriksa sengketa tanah. Seorang anak kecil menyerahkan kepadanya seragam lama dengan nama yang dijahit ulang — seragam yang berbunyi lirih setiap tengah malam. Aturan adat mengharuskan penanggung jawab arsip balai desa berstatus menikah, sehingga Maya terpaksa mempertimbangkan pernikahan kontrak dengan sekretaris desa demi membuka kamar yang selama ini tidak pernah disewakan. Sementara itu, orang-orang di foto lama dinding balai desa berubah posisi setiap hari, seolah memberi petunjuk tentang kesalahan berkas yang sebenarnya bukan dilakukan Maya. Novel ringan pola miniseri: target 16 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Maya Wibowo, jaksa muda yang dituduh lalai dalam berkas perkara pertamanya, datang ke balai desa di Kulon Progo untuk memeriksa sengketa tanah. Seorang anak kecil menyerahkan kepadanya seragam lama dengan nama yang dijahit ulang, seragam yang berbunyi lirih setiap tengah malam. Aturan adat mengharuskan penanggung jawab arsip balai desa berstatus menikah, sehingga Maya terpaksa mempertimbangkan pernikahan kontrak dengan sekretaris desa demi membuka kamar yang selama ini tidak pernah disewakan. Sementara itu, orang-orang di foto lama dinding balai desa berubah posisi setiap hari, seolah memberi petunjuk tentang kesalahan berkas yang sebenarnya bukan dilakukan Maya. Novel ringan pola miniseri: 16 bab, tamat.",
   "slug": "rahasia-topeng-pertunjukan-yang-menunggu-pemiliknya-di-kulon-progo",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }

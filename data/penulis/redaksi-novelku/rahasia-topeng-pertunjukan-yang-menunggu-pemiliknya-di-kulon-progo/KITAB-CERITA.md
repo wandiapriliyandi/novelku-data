@@ -95,3 +95,57 @@ Maya Wibowo, jaksa muda yang sedang meragukan berkas perkara pertamanya, ditugas
 | unsur_ilmu_sisipan | hukum dasar |
 | nilai_akhlak_diusung | keberanian berbuat benar |
 | elemen_pendukung_khas | dokumen/surat di dalam cerita |
+
+## Standar Best Seller + Film (dilengkapi 5 Des 2026)
+
+### 1. Logline emosi
+Seorang jaksa muda yang dituduh lalai harus membuka satu-satunya kamar yang tidak pernah dibuka di sebuah desa asing, dan setiap bukti yang membersihkan namanya justru menunjuk orang yang paling ia hormati sebagai pelakunya.
+
+Uji ceritakan ulang 30 detik: Maya datang memeriksa sengketa tanah, diserang tuduhan konflik kepentingan, lalu menemukan kesalahan yang dituduhkan kepadanya ternyata dilakukan mentornya sendiri tiga puluh tahun lalu; untuk membersihkan namanya, ia harus membuka kamar terlarang itu dan mengkhianati orang yang membentuknya. Pertanyaan yang tertinggal di pendengar: berani tidak ia melakukannya?
+
+### 2. Busur tokoh utama: Maya Wibowo
+- **Mau (want):** membuktikan berkas sengketa tanah desa bersih dan membersihkan namanya dari tuduhan kelalaian sebelum sidang.
+- **Butuh (need):** mengakui bahwa kesetiaan kepada mentor tidak sama dengan integritas; kebenaran harus dicatat meski melukai orang yang paling ia hormati.
+- **Cacat/luka:** ia memikul rasa malu atas tanda tangan asing di berkas perkara pertamanya, dan jauh di dalam dirinya ia sudah lama curiga pelakunya adalah Bramantyo, tetapi ia menolak memikirkan kemungkinan itu sampai tuntas.
+- **Kebiasaan salah yang diulang:** menunda konfrontasi dengan berkedok ketelitian. Ia mendokumentasikan semua hal kecuali satu nama; kalimat andalannya adalah "setelah pasti" dan "nanti saya laporkan tertulis", padahal penundaan itu adalah caranya melindungi Bramantyo.
+- **Pilihan klimaks:** di hadapan perangkat desa, pada malam sebelum sidang, Maya membuka kamar belakang dan memasukkan bukti yang memberatkan Bramantyo ke dalam berita acara, memilih catatan resmi di atas orang yang membesarkan kariernya, sekaligus membersihkan nama Karta Wijaya.
+- **Keadaan akhir:** namanya bersih dan nama Karta dipulihkan; ia berhenti berlindung di balik prosedur, dan memutuskan soal kontrak pernikahannya dengan mata terbuka, bukan lagi karena kewajiban administratif.
+
+### 3. Peta taruhan per sepertiga
+- **Bab 1–5, nama baik dan karier:** tuduhan kelalaian, gratifikasi yang wajib dilaporkan, kontrak yang mengikat namanya di desa, lalu serangan balik berupa surat keberatan konflik kepentingan dan panggilan pulang ke kota. Yang dipertaruhkan adalah karier dan reputasi Maya.
+- **Bab 6–11, kebenaran menjadi urusan pribadi:** bukti mulai menunjuk Bramantyo; setiap langkah maju berarti menghancurkan mentor dan guru hidupnya, sementara pihak Suroso menekan dari luar dan desa menekan dari dalam. Taruhan naik dari karier menjadi kesetiaan dan jati diri: jaksa macam apa ia bila melindungi pelaku.
+- **Bab 12–16, kehormatan orang mati dan orang hidup:** malam sebelum sidang, pembukaan kamar di depan perangkat desa, nasib Bramantyo, pemulihan nama Karta Wijaya yang meninggal dengan aib, dan keputusan akhir soal pernikahan kontrak. Yang dipertaruhkan adalah dua nama sekaligus, milik orang yang sudah mati dan milik Maya sendiri.
+
+### 4. Tiga adegan besar visual
+- **Awal (bab 1):** Paviliun gelap tepat pukul 00.00; seragam di atas kursi berbunyi tik tik dari jam saku di saku dalamnya. Maya membuka lipatan seragam dengan ujung pensil dan menemukan tanggal sidang yang belum diumumkan terukir di tutup jam. Dari balai desa yang gelap, tongkat Mbah Wiryo mengetuk lantai tiga kali. Yang berubah: tugas administratif berubah menjadi misteri yang mengawasi Maya balik.
+- **Tengah (bab 5–6):** Pagi sebelum Maya berangkat ke kota, foto rombongan di dinding telah berubah total: semua figur menghadap pintu kamar belakang dan tempat figur penjaga nomor tujuh kosong. Di bawah pohon ketapang, Tania berbisik, "Dia sudah keluar dari foto." Yang berubah: foto yang semula petunjuk pasif menjadi hitung mundur; kamar itu pasti dibuka, tinggal siapa yang membukanya.
+- **Klimaks (bab 12–14):** Malam sebelum sidang, di pendapa balai desa, di hadapan perangkat desa dan Mbah Wiryo, seragam berbunyi paling keras. Maya membuka kamar belakang yang disegel tiga puluh tahun, menemukan girik asli dan bukti perintah penyegelan, lalu membacakan temuannya ke dalam berita acara meski bukti itu menunjuk Bramantyo. Yang berubah: rahasia desa menjadi catatan resmi, dan Maya memilih kebenaran di atas mentornya.
+
+### 5. Subplot cermin: Bu Lastri
+Bu Lastri menghadapi versi kecil dari masalah Maya. Selama tiga puluh tahun ia hafal letak dan isi semua berkas, termasuk yang berkaitan dengan kamar belakang, tetapi memilih berpura-pura lupa demi melindungi nama desa dan nama Karta Wijaya. Di bab 4 ia akhirnya berhenti berpura-pura dan menceritakan aib Karta kepada Maya, dan keberaniannya yang datang terlambat itu mengomentari pilihan Maya: diam yang terlalu lama tidak lagi melindungi siapa pun, hanya memperpanjang tuduhan. Bila juru arsip yang paling takut saja berani membuka ingatannya, Maya tidak punya alasan menunda membuka berkasnya.
+
+### 6. Daftar tanam dan panen
+1. **Jahitan nama MAYA berbenang merah muda di dada seragam** (ditanam bab 1) dipanen di register arsip: kamar hanya akan dibuka oleh orang yang namanya tertera di seragam (bab 3), dan Maya sendirilah yang membukanya di klimaks (bab 13).
+2. **Tanggal sidang terukir di tutup jam saku** (ditanam bab 1) dipanen ketika tanggal sidang resmi diumumkan dan ternyata persis sama (bab 4), membuktikan ada orang dalam yang mengetahui jadwal perkara lebih dulu; panen penuhnya saat temuan kamar belakang masuk berita acara (bab 13–14).
+3. **Ucapan Bu Lastri, "Lemari tiga jangan dibuka, isinya tikus dan masa lalu"** (ditanam bab 2) dipanen ketika masa lalu desa terbukti tersimpan sebagai benda: klise film dan kertas karbon perintah penyegelan (bab 6), yang kemudian menjadi bukti resmi di klimaks.
+4. **Posisi figur foto yang bergeser dari hari ke hari** (ditanam bab 1–2) dipanen ketika Maya membacanya sebagai buku catatan kedua Karta Wijaya (bab 6), dan posisi terakhir foto menunjuk kamar belakang pada malam klimaks (bab 12).
+5. **Baris tambahan bertinta berbeda dan tanpa tanggal di buku register** (ditanam bab 3) dipanen lewat terungkapnya peran fotografer Wirya Atmaja, sahabat Karta, yang melapis film foto dua kali (bab 6): ada tangan kedua yang sejak awal menyiapkan jalan agar kamar itu suatu hari dibuka oleh penanggung jawab arsip yang sah.
+6. **Bunyi tik jam seragam setiap tengah malam** (ditanam bab 1) dipanen paling keras pada malam klimaks (bab 12), dan **kembali di bab terakhir dengan makna berubah: seragam diam untuk pertama kalinya (bab 16)**, karena tidak ada lagi berkas yang disembunyikan dan tidak ada lagi nama yang dituduh keliru.
+7. **Syarat keenam Danang yang dicoret, jatah singkong goreng bagi suami** (ditanam bab 3) dipanen di bab terakhir: Maya sendiri yang menghidangkan singkong goreng ketika mereka memutuskan kelanjutan kontrak, tanda hubungan yang semula administratif telah berubah menjadi pilihan.
+
+### 7. Suara tokoh
+**Maya Wibowo**
+- Sapaan khas: memanggil semua orang dengan gelar dan nama, "Pak Suroso", "Pak Danang", tidak pernah nama panggilan saja.
+- Kalimat khas: "Saya catat percakapan ini." dan "Urutan waktu adalah teman terbaik orang yang jujur."
+- Panjang kalimat: sedang dan deklaratif, seperti bunyi pasal; makin tertekan, kalimatnya makin pendek dan makin resmi.
+- Yang tidak pernah ia katakan langsung: "Saya takut" dan "Saya sedang melindungi Pak Bramantyo." Keduanya ia ganti dengan prosedur: "setelah pasti" dan "nanti saya laporkan tertulis".
+
+**Danang Saputra**
+- Sapaan khas: "Bu Jaksa" untuk Maya, yang berubah menjadi "Bu" saja bila suasana menghangat.
+- Kalimat khas: candaan administratif, misalnya menuntut jatah singkong goreng sebagai syarat keenam kontrak.
+- Panjang kalimat: pendek dan ringan, memotong ketegangan; justru bila ia serius, candaannya hilang dan kalimatnya menjadi sangat biasa.
+- Yang tidak pernah ia katakan langsung: bahwa ia malu desanya menyimpan aib ini dan bahwa ia ingin Maya bertahan lebih lama; keduanya ia sampaikan lewat tindakan: menjemput di pertigaan, membawakan payung, mengantar tanpa diminta.
+
+### 8. Kalimat ikonik dan tema
+- **Kalimat ikonik** (dirancang muncul di klimaks, bab 13, diucapkan Maya saat membuka kamar belakang): "Saya tidak membuka kamar ini untuk membuktikan saya benar. Saya membukanya supaya orang yang sudah mati berhenti dituduh."
+- **Tema 1 kalimat:** Integritas adalah keberanian mencatat kebenaran meski kebenaran itu melukai orang yang paling kita hormati, dan tema ini diuji di klimaks ketika Maya memilih berita acara di atas Bramantyo.
