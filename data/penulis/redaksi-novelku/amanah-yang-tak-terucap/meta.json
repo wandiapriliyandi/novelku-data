@@ -4,6 +4,151 @@
       "file": "bab-01.md",
       "judul": "Benang Terbaik",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Sudah Ada yang Menanggung",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Lewat Celah Sekat",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Huruf yang Tegak",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Kunci Lemari",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Orang yang Menunggu",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Buku Tamu",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Makam Guru",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Pesanan Tanpa Nama",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Kalau Bukan Kamu",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Surat Keberangkatan",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Satu Halaman yang Longgar",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Surat Pertama dari Kairo",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Kalimat yang Tidak Sampai",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Air Naik Semalaman",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Lebih Dekat dari Biasanya",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Pengumuman di Majelis",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Bagian Luar Saja",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Satu Goresan Terakhir",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Jalan Panjang",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Tujuh Hari",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Ruang Perpustakaan",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Surat di Dalam Papan",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Kertas Sisa",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Lewat Sekat Kayu",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Ikrar",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Hari-Hari Hening",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Satu Kitab Lagi",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Sekali Ini Saja",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Tangan Kecil",
+      "nomor": 30
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +159,13 @@
     "Religi"
   ],
   "judul": "Jilid Terakhir",
-  "jumlah_bab": 1,
+  "jumlah_bab": 30,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Bagas, penjilid dan perestorasi kitab di sebuah kota pesantren, menyimpan perasaannya kepada Sekar, putri kyai pemilik pesantren, di balik satu kalimat yang selalu ia ucapkan: saya hanya penjilidnya. Perjodohan antar keluarga pesantren, hutang budi keluarganya, dan janjinya pada mendiang guru yang mengamanahinya berdiri berlapis di antara mereka. Bertahun-tahun kemudian ia pulang sebagai perestorasi tersohor dan menemukan surat lama Sekar tersembunyi di dalam jilid kitab pusaka yang ia pulihkan, tepat sebelum Sekar mengucapkan ikrar pengabdian seumur hidup di depan saksi. Novel ringan pola miniseri: 30 bab, berlanjut.",
+  "sinopsis": "Bagas, penjilid dan perestorasi kitab di sebuah kota pesantren, menyimpan perasaannya kepada Sekar, putri kyai pemilik pesantren, di balik satu kalimat yang selalu ia ucapkan: saya hanya penjilidnya. Perjodohan antar keluarga pesantren, hutang budi keluarganya, dan janjinya pada mendiang guru yang mengamanahinya berdiri berlapis di antara mereka. Bertahun-tahun kemudian ia pulang sebagai perestorasi tersohor dan menemukan surat lama Sekar tersembunyi di dalam jilid kitab pusaka yang ia pulihkan, tepat sebelum Sekar mengucapkan ikrar pengabdian seumur hidup di depan saksi. Novel ringan pola miniseri: 30 bab, tamat.",
   "slug": "amanah-yang-tak-terucap",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
