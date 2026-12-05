@@ -96,3 +96,73 @@ Edo Kartika, teknisi menara pandang di kawasan wisata hutan pinus Lembang yang i
 | unsur_ilmu_sisipan | biologi/sains alam |
 | nilai_akhlak_diusung | rasa syukur |
 | elemen_pendukung_khas | tidak ada elemen pendukung khas |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline berharga
+
+Edo Kartika, teknisi menara pandang yang diam-diam takut ketinggian, berjuang membuktikan limbah pabrik membunuh sungai kampungnya dan mengembalikan nama asli kakeknya sebagai pendiri kawasan wisata, tetapi harga yang harus ia bayar adalah memanjat menara itu bersama Damar, orang yang paling ia benci, sambil membuka fobianya dan rahasia wasiat keluarganya di depan seluruh kampung. Uji ceritakan ulang 30 detik: pendengar harus bertanya "lalu bagaimana caranya dia berani naik?" sebelum kalimat ini selesai diceritakan.
+
+### 2. Busur tokoh dan luka ganda
+
+- **Mau:** turun dari pekerjaan menara tanpa kehilangan muka, dan sungai kampungnya kembali hidup.
+- **Butuh:** berhenti menyembunyikan ketakutannya dan berhenti mengerjakan semuanya sendirian.
+- **Luka terlihat:** Edo yatim sejak kecil dan dibesarkan kakeknya, pendiri kawasan wisata; sesudah sang kakek wafat, nama asli kakeknya dihapus dari papan wisata dan diganti nama lain, dan Edo tidak pernah melawan penghapusan itu secara terbuka.
+- **Kebiasaan salah yang diulang:** menyembunyikan dan menanggung sendiri. Setiap kali masalah datang, Edo memeriksa dari tanah, menolak bantuan, menyimpan wasiat sendirian di laci, dan memutuskan sendiri; ia menjauh dari orang, bukan mendekat.
+- **Pilihan klimaks:** di bab 44 Edo memanjat menara bersama Damar dan mengaku di depan warga bahwa selama ini ia takut ketinggian. Pilihan itu menyembuhkan kebiasaan salahnya, mengakui dan meminta ditemani, bukan sekadar menyelesaikan lukanya.
+- **Keadaan akhir:** Edo tetap teknisi menara, tetapi menjaganya berdua; namanya tercantum bersama Damar di papan baru sebagai cucu pendiri.
+
+### 3. Peta taruhan per sepertiga
+
+- **Sepertiga awal (bab 1-18), taruhan malu dan pekerjaan:** ikan mati, warga mulai meragukan Edo, Damar datang sebagai calon pengganti, dan Edo terancam kehilangan posisinya sekaligus harga dirinya.
+- **Sepertiga tengah (bab 19-37), taruhan kehilangan:** pencemaran memburuk, wisata terancam sepi, perundingan dengan pabrik buntu, pelatihan memanjat memaksa Edo mendekati tangga yang ia takuti, dan rahasia wasiat hampir terbongkar.
+- **Sepertiga akhir (bab 38-55), taruhan kehormatan dan keluarga:** banjir kecil membuktikan jalur limbah di depan aparat, nama asli pendiri dipertaruhkan secara terbuka, lomba lama dituntaskan, dan hubungan darah Edo dan Damar terungkap.
+
+### 4. Dunia khas
+
+Pos jaga dan menara pandang di hutan pinus Lembang dengan aturan dan benda sendiri: kentongan Bu Neneng yang mengumpulkan kampung, papan catatan hasil uji air yang dibaca semua warga, kalender dinding yang berhenti di tanggal tujuh belas, teropong Edo untuk memeriksa baut dari tanah, dan sungai di bawah hutan yang menjadi napas kampung wisata. Semua pembuktian dilakukan dengan cara warga: pengamatan warna dan bau, uji oksigen terlarut sederhana, dan perbandingan sampel hulu dan hilir.
+
+### 5. Tiga adegan besar visual dan poster
+
+- **Awal (bab 1):** di pos jaga yang sesak, Edo menguji dua botol air dari atas dan bawah pabrik di depan seluruh warga; angka oksigen botol hilir yang rendah mengubah rapat darurat dari ajang gosip menjadi ajang bukti.
+- **Tengah (bab 27):** Damar terjebak angin kencang di menara karena memanjat tanpa prosedur; Edo memanjat setengah jalan dengan tangan gemetar, membeku di tengah tangga, lalu memandu Damar turun hanya dengan suaranya. Damar melihat tangan Edo gemetar dan memilih diam.
+- **Klimaks (bab 44):** lomba panjat menara yang tertunda puluhan tahun dituntaskan; Edo dan Damar naik berdampingan di tengah sisa hujan, mencapai puncak bersama, dan menemukan plakat kecil berisi nama asli pendiri.
+- **Poster (satu kalimat):** Dua teknisi memanjat tangga menara pinus berdampingan di tengah hujan, yang satu berwajah pucat mencengkeram tangga dan yang lain menoleh menunggunya, sementara sungai kecoklatan mengalir di bawah kampung mereka.
+
+### 6. Suara tokoh
+
+- **Edo:** kalimat pendek, kering, sarkastis; menyapa dengan formal, "Pak" dan "Bu"; tidak pernah mengatakan "saya takut", kalimat gantinya adalah "saya periksa dari bawah saja, lebih teliti".
+- **Damar:** ceplas-ceplos, kalimat melompat-lompat, selalu bertanya "kenapa" seperti menguji teori; tidak pernah meminta maaf dengan kata, ia memperbaikinya dengan tindakan.
+- **Bu Neneng:** memanggil warga dengan nama dan sapaan "Nak"; kalimat perintah pendek; satu ketukan kentongan sama dengan satu pengumuman.
+- **Pak Haji Udin:** kalimat panjang berputar dan selalu kembali ke kalimat andalannya, "dari dulu juga begini"; tidak pernah mengakui salah secara langsung, ia mengakuinya lewat kesediaan menandatangani.
+- **Neng Rara:** bahasa guru, menjelaskan dengan perumpamaan dapur dan rumah tangga; alat uji air selalu di tangannya seperti orang membawa ponsel.
+
+### 7. Subplot cermin
+
+Damar menghadapi versi kecil dari masalah Edo: ia datang ke Lembang sambil menyembunyikan alasan sebenarnya, yaitu foto lomba lama dan nama kakeknya, dan ia memanjat sendirian untuk membuktikan diri, sama seperti Edo yang bekerja sendirian untuk menutupi takutnya. Di tengah cerita (bab 31) Damar lebih dulu mengaku: ia menunjukkan foto itu dan mengakui alasannya datang, dan pengakuan kecil yang tidak menghancurkan hidupnya itu menjadi cermin bahwa pengakuan Edo di klimaks juga bisa dijalani.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan, 1 benda, 1 kalimat, 2 bebas)
+
+1. **Aturan dunia:** kalimat wasiat bahwa menara hanya boleh dijaga oleh dua orang yang memanjatnya bersama. Ditanam bab 1, dilanggar bab 1 dan bab 13, diuji bab 27, dipanen bab 44.
+2. **Benda:** kalender dinding yang berhenti di tanggal tujuh belas. Ditanam bab 1, diperhatikan kembali bab 19 ketika Edo menyadari tanggal itu sama dengan tanggal wasiat mulai ditulis, dipanen bab 54 ketika kalender diganti pada tanggal lomba yang akhirnya selesai.
+3. **Kalimat:** kalimat ikonik "Menara dijaga berdua, bukan sendiri." Ditanam bab 1 sebagai aturan kerja, dikutip sinis oleh Damar di bab 27, dipanen bab 45 dengan makna yang berubah.
+4. **Bebas:** foto lomba lama milik ibu Damar. Disebut bab 1, ditunjukkan bab 31, dipanen bab 46 ketika wajah pendiri di foto dicocokkan dengan plakat di puncak menara.
+5. **Bebas:** dua botol sampel hulu dan hilir serta papan catatan pos jaga. Ditanam bab 1, papan diisi berkala mulai bab 5, dipanen bab 42 ketika pola angka di papan menjadi bukti jalur limbah saat banjir kecil.
+
+### 9. Aturan dunia
+
+Satu kalimat: menara ini hanya boleh dijaga oleh dua orang yang memanjatnya bersama, dan siapa pun yang memanjatnya sendirian tidak akan pernah benar-benar sampai menjaganya. Akibat bila dilanggar: yang memanjat sendiri tidak menemukan apa pun di puncak, pekerjaannya tidak pernah tuntas, dan urusan lama menara tetap menggantung, seperti kalender yang tidak berjalan. Dipakai dan dilanggar di tiga titik: awal (bab 1, Damar memanjat sendiri sampai puncak dan tidak menemukan apa apa; Edo menolak naik dengan alasan memeriksa dari bawah), tengah (bab 27, Edo naik setengah jalan sendirian dalam kepanikan dan membeku, menara menolak dijaga setengah-setengah), klimaks (bab 44, Edo dan Damar memanjat bersama dan untuk pertama kalinya puncak menara memberi jawaban, plakat nama asli pendiri).
+
+### 10. Lawan
+
+Jenis lawan: keadaan atau sistem, dengan wajah manusia, ditambah diri sendiri. Lawan utama adalah kebiasaan lama yang dinormalkan bertahun-tahun, yaitu cara buang limbah malam hari dan kalimat "dari dulu juga begini", yang diwakili Pak Haji Udin sebagai wajah sistem, bukan penjahat pribadi. Lawan kedua adalah Edo sendiri: fobia ketinggiannya dan kebiasaan menyembunyikan. Tidak ada penjahat tunggal; yang dilawan adalah kebiasaan dan ketakutan.
+
+### 11. Kalimat ikonik
+
+"Menara dijaga berdua, bukan sendiri." Lima kata, lahir dari aturan dunia di dalam wasiat. Kemunculan pertama di bab 1: diucapkan Edo dengan datar sebagai aturan kerja pos jaga ketika Damar mengaku sudah memanjat sendirian, bunyinya biasa saja, seperti prosedur. Kemunculan kedua di bab 45: diucapkan kembali sesudah lomba tuntas, kali ini sebagai pengakuan bahwa Edo tidak pernah sanggup menjaga apa pun sendirian, termasuk rahasia keluarganya. Uji cabut: di luar novel, kalimat ini tetap bermakna sebagai kutipan tentang pekerjaan dan kebersamaan; mencabutnya dari cerita akan menghapus bunyi aturan dunia sekaligus tema novel.
+
+**Tema satu kalimat:** menjaga tempat dan kebenaran adalah pekerjaan yang tidak bisa dilakukan sendirian, dan tema ini diuji di klimaks ketika Edo hanya bisa menang dengan mengaku dan memanjat berdua.
+
+### Uji trailer bab 1
+
+Kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novel: seorang teknisi yang tidak pernah naik menara membuktikan dengan dua botol air bahwa ikan di sungai mati lemas karena limbah malam hari, di depan seluruh warga, lalu calon penggantinya masuk, mengenali kalender lomba lama yang berhenti di tanggal yang sama, dan menyebut kakek yang sama dengan pemilik wasiat terputus di laci teknisi itu. Bab 1 adalah miniatur novelnya: ilmu dipakai untuk bertindak, rahasia keluarga terbuka sedikit, dan dua orang yang saling membenci ditakdirkan memanjat bersama.

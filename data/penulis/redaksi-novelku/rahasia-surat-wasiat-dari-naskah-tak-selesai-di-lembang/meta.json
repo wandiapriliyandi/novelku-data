@@ -4,6 +4,276 @@
       "file": "bab-01.md",
       "judul": "Kalender yang Berhenti di Tanggal yang Sama",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Subuh di Tepi Sungai",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Ukiran di Tiang Ketiga",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Yang Bisa Dilihat Mata",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Papan yang Dibaca Semua Orang",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Dari Dulu Juga Begini",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Buku Log Lama",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Kolam Mang Ujang",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Piket di Tepi Sungai",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Harga Sebuah Alat",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Tangga di Belakang Pos",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Tiang Ketiga",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Puncak yang Kosong",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Bukan Hanya Pabrik",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Nama yang Dicoret",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Tanggal Tujuh Belas",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Penilaian di Tanggal Tujuh Belas",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Beban Ketiga",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Tanggal di Kepala Wasiat",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Air Surut",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Daftar Pasangan",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Nama di Sertifikat Tanah",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Aturan Lomba",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Arsiran Pensil",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Satu Kalimat yang Hilang",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Tali yang Bernyanyi",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Setengah Tangga",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Tali Puncak",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Saksi yang Hidup",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Tanda Tangan Pak Haji",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Foto di Saku Damar",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Siaga di Balai Desa",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Ayah di Sebelah Kakek",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Sertifikasi dan Sebuah Nama",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Pernyataan Bermeterai",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Malam Sebelum Tanggal Tujuh Belas",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Jalur yang Terlihat",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Pagi Tanggal Tujuh Belas",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Dibatalkan di Atas Kertas",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Tanda Tangan Berikutnya",
+      "nomor": 40
+    },
+    {
+      "file": "bab-41.md",
+      "judul": "Giliran Terakhir",
+      "nomor": 41
+    },
+    {
+      "file": "bab-42.md",
+      "judul": "Turun Bersama",
+      "nomor": 42
+    },
+    {
+      "file": "bab-43.md",
+      "judul": "Kesepakatan Terbuka",
+      "nomor": 43
+    },
+    {
+      "file": "bab-44.md",
+      "judul": "Nama di Bawah Platform",
+      "nomor": 44
+    },
+    {
+      "file": "bab-45.md",
+      "judul": "Bukan Sendiri",
+      "nomor": 45
+    },
+    {
+      "file": "bab-46.md",
+      "judul": "Wajah di Foto Itu",
+      "nomor": 46
+    },
+    {
+      "file": "bab-47.md",
+      "judul": "Nama yang Ditulis Berdua",
+      "nomor": 47
+    },
+    {
+      "file": "bab-48.md",
+      "judul": "Empat Sekrup di Puncak",
+      "nomor": 48
+    },
+    {
+      "file": "bab-49.md",
+      "judul": "Subuh Pertama di Jembatan Bambu",
+      "nomor": 49
+    },
+    {
+      "file": "bab-50.md",
+      "judul": "Hujan Menguji Angka",
+      "nomor": 50
+    },
+    {
+      "file": "bab-51.md",
+      "judul": "Malam Tanggal Enam Belas",
+      "nomor": 51
+    },
+    {
+      "file": "bab-52.md",
+      "judul": "Kata Sesudah Yang",
+      "nomor": 52
+    },
+    {
+      "file": "bab-53.md",
+      "judul": "Surat yang Tidak Diambil",
+      "nomor": 53
+    },
+    {
+      "file": "bab-54.md",
+      "judul": "Tanggal Tujuh Belas Lagi",
+      "nomor": 54
+    },
+    {
+      "file": "bab-55.md",
+      "judul": "Subuh yang Bernapas",
+      "nomor": 55
     }
   ],
   "cover": "sampul.jpg",
@@ -13,13 +283,13 @@
     "Inspiratif"
   ],
   "judul": "Teknisi yang Takut Ketinggian",
-  "jumlah_bab": 1,
+  "jumlah_bab": 55,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Edo Kartika, teknisi menara pandang di kawasan wisata hutan pinus Lembang yang diam-diam takut ketinggian, harus melatih Damar — teknisi baru yang paling tidak ia sukai dan ternyata saudara seayahnya yang terpisah — untuk menggantikan posisinya. Ketika ikan-ikan di sungai kampung mati mengambang, pengetahuannya tentang limbah dan oksigen terlarut memimpin warga membuktikan pencemaran dari pabrik di hulu dan merundingkan solusinya lewat IPAL komunal. Semua itu terhubung dengan kalender dinding tua yang berhenti pada tanggal lomba panjat menara yang tak pernah selesai, dan surat wasiat pendiri kawasan yang naskahnya tidak pernah tuntas. Novel ringan pola miniseri: target 55 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Edo Kartika, teknisi menara pandang di kawasan wisata hutan pinus Lembang yang diam-diam takut ketinggian, harus melatih Damar ,  teknisi baru yang paling tidak ia sukai dan ternyata saudara seayahnya yang terpisah ,  untuk menggantikan posisinya. Ketika ikan-ikan di sungai kampung mati mengambang, pengetahuannya tentang limbah dan oksigen terlarut memimpin warga membuktikan pencemaran dari pabrik di hulu dan merundingkan solusinya lewat IPAL komunal. Semua itu terhubung dengan kalender dinding tua yang berhenti pada tanggal lomba panjat menara yang tak pernah selesai, dan surat wasiat pendiri kawasan yang naskahnya tidak pernah tuntas. Novel ringan pola miniseri: 55 bab, tamat.",
   "slug": "rahasia-surat-wasiat-dari-naskah-tak-selesai-di-lembang",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
