@@ -4,6 +4,101 @@
       "file": "bab-01.md",
       "judul": "Jangan Sentuh Topeng Itu",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Nama Itu Jangan Diulang",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Paket Tanpa Nama",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Formulir Verifikasi",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Cat Baru di Atas Retak",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Nama yang Diganti",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Baris yang Kosong",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Dua Kampung Lebih Awal",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Sebut Namanya",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Di Balik Cat Baru",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Sesuai Prosedur",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Kunci yang Belum Dibuka",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Empat Puluh Musim Hujan",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Pintu Depan",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Angka yang Berbicara",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Sebut Namanya",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Pintu Air Lama",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Rumah Paling Ujung",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Turun di Depan Rumah",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Terima Kasih",
+      "nomor": 20
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +109,13 @@
     "Fiksi Ilmiah"
   ],
   "judul": "Topeng yang Menangis Saat Hujan",
-  "jumlah_bab": 1,
+  "jumlah_bab": 20,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Fitri Sastrawan, siswi penerima beasiswa di Ambon yang menyembunyikan alamat rumahnya dari semua teman sekolah, bekerja sukarela di stasiun radio amatir tua milik komunitas kampungnya. Di segmen posyandu stasiun, ia meluruskan kabar bohong tentang imunisasi dengan angka catatan kampungnya sendiri. Namun rasa penasarannya membuatnya membaca keras-keras nama yang dilarang di label topeng pertunjukan peninggalan kapal terakhir — nama pendiri stasiun yang hilang puluhan tahun lalu. Sejak itu, setiap hujan turun, topeng di ruang siar menangis dan radio tua menangkap siaran dari masa lalu: peringatan dari penjaga stasiun yang tidak pernah tercatat sebagai pegawai, tentang retakan tanggul kampung yang ditutup-tutupi laporan resmi. Novel ringan pola miniseri: target 20 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Fitri Sastrawan, siswi penerima beasiswa di Ambon yang menyembunyikan alamat rumahnya dari semua teman sekolah, bekerja sukarela di stasiun radio amatir tua milik komunitas kampungnya. Di segmen posyandu stasiun, ia meluruskan kabar bohong tentang imunisasi dengan angka catatan kampungnya sendiri. Namun rasa penasarannya membuatnya membaca keras-keras nama yang dilarang di label topeng pertunjukan peninggalan kapal terakhir ,  nama pendiri stasiun yang hilang puluhan tahun lalu. Sejak itu, setiap hujan turun, topeng di ruang siar menangis dan radio tua menangkap siaran dari masa lalu: peringatan dari penjaga stasiun yang tidak pernah tercatat sebagai pegawai, tentang retakan tanggul kampung yang ditutup-tutupi laporan resmi. Novel ringan pola miniseri: 20 bab, tamat.",
   "slug": "topeng-pertunjukan-dari-kapal-terakhir-yang-tertinggal-di-ambon",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
