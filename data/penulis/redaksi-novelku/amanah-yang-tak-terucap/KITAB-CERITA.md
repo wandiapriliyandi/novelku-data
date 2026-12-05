@@ -1,6 +1,6 @@
-# Kitab Cerita: Amanah yang Tak Terucap
+# Kitab Cerita: Jilid Terakhir
 
-- Judul: Amanah yang Tak Terucap
+- Judul: Jilid Terakhir
 - Slug: amanah-yang-tak-terucap
 - Penulis: nSjxwt (redaksi-novelku)
 - Genre: Romansa; Drama; Religi
