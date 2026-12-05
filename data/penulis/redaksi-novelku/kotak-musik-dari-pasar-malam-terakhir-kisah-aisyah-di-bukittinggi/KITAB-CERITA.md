@@ -97,3 +97,58 @@ Dalam cerita, pengetahuan inilah yang dipakai Aisyah menyelesaikan konflik nelay
 | unsur_ilmu_sisipan | kelautan |
 | nilai_akhlak_diusung | kejujuran |
 | elemen_pendukung_khas | foto/arsip keluarga |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline berharga
+Aisyah Fauzan, penyelam sungai yang dibayar mencari barang hilang orang, harus menemukan buku catatan bersampul kain yang hilang sejak malam pasar malam terakhir untuk mengakhiri sengketa los utama Pasar Induk dan melunasi utang renovasi rumah ibunya; harga yang harus ia bayar adalah menyerahkan kotak musik temuannya yang selama ini ia sembunyikan dan mengakui di depan kedua keluarga bahwa penyelam yang mereka sewa ternyata pernah menyimpan barang hilang orang selama bertahun-tahun.
+
+### 2. Busur tokoh dan luka ganda
+- Mau: membuktikan keahliannya bisa menyelesaikan masalah sebesar apa pun dan melunasi utang renovasi rumah ibunya dari upah menemukan buku catatan itu.
+- Butuh: mengakui bahwa seorang penemu tidak punya hak menyimpan temuan, seaman apa pun alasannya.
+- Luka terlihat: utang renovasi rumah ibunya yang belum lunas, yang membuatnya menerima pekerjaan menyelam apa pun dan menanggung malu setiap kali penagih datang.
+- Kebiasaan salah yang diulang: menyimpan temuan yang pemiliknya belum jelas dengan alasan "untuk sementara", dimulai dari kotak musik kecil dari dasar sungai dua tahun lalu; kebiasaan menunda kejujuran ini terulang saat ia menunda memberi tahu siapa pun soal tulisan pensil di balik foto.
+- Pilihan klimaks: di musyawarah kaum, Aisyah meletakkan kotak musik di atas meja dan mengakui penyimpanannya di depan kedua keluarga, tepat ketika pengakuan itu bisa menghancurkan kepercayaan mereka kepadanya.
+
+### 3. Peta taruhan per sepertiga
+- Sepertiga awal (bab 1 sampai 9): nama dan pekerjaan. Aisyah mempertaruhkan reputasinya sebagai penyelam yang tidak pernah gagal; ikan bilih mati massal di Danau Maninjau mengancam penghidupan nelayan pemasok pasar; tawaran Baskara masih berupa angka di atas kertas.
+- Sepertiga tengah (bab 10 sampai 19): mata pencaharian. Petunjuk mulai menunjuk orang dalam pasar sendiri; kedua keluarga menekan Aisyah untuk berpihak; kesepakatan nelayan soal zona dan musim tangkap masih rapuh; bila buku tidak ditemukan, musyawarah gagal dan sengketa terancam dibawa keluar adat.
+- Sepertiga akhir (bab 20 sampai 28): kehormatan dan rumah bersama. Buku ditemukan, tetapi isinya mengikat kedua keluarga; Aisyah harus memilih antara nama baiknya dan kejujuran soal kotak musik; los utama, pasar rakyat, dan kepercayaan warga menjadi taruhannya.
+
+### 4. Dunia khas
+Pasar Induk Bukittinggi yang hidup dengan hukumnya sendiri: buku induk utang dan wasiat los, kain pusaka berbenang emas yang selalu kembali ke tempatnya, pantun sebagai alat tawar yang sah, pamali menyebut nama orang yang hilang, dan penjaga los yang berlaku seperti penjaga mercusuar. Di belakangnya membentang Danau Maninjau, rumah ikan bilih endemik yang menjadi dapur dan penghidupan nelayan pemasok pasar.
+
+### 5. Tiga adegan besar dan poster
+- Awal (bab 1): di balai arsip, foto lama jatuh tepat saat nama terlarang diucapkan; dua keluarga yang bermusuhan berdiri berdampingan di dalam foto, dan pemuda di tengah mereka memegang buku yang selama ini dinyatakan tidak pernah ada.
+- Tengah (bab 13): Aisyah menyelam ke dasar Danau Maninjau di antara bangkai ikan segala ukuran dan menemukan sisa wadah racun pihak luar, sementara di permukaan dua kelompok nelayan menunggu berhadap-hadapan di atas perahu.
+- Klimaks (bab 21 sampai 24): musyawarah kaum di los utama; buku catatan bersampul kain dibuka di hadapan kedua keluarga, benang emas kain pusaka terbentang menunjuk tempat buku itu disembunyikan, dan Aisyah meletakkan kotak musik kecil di atas meja musyawarah.
+- Poster: seorang penyelam muda berdiri di los utama pasar memegang buku catatan bersampul kain yang terhubung seutas benang emas ke kain pusaka, sementara dua keluarga besar menatapnya dari dua sisi dan sebuah kotak musik kecil terbuka di kakinya.
+
+### 6. Suara tokoh
+- Aisyah: ceplas-ceplos, kalimat pendek, menjelaskan segala hal seperti prosedur menyelam dengan hitungan langkah; ia tidak pernah berkata "saya takut", ia menggantinya dengan lelucon.
+- Pak Salim: hemat kata, memakai bahasa penjaga mercusuar, "semua kapal harus pulang dulu"; ia tidak pernah menyebut nama Sutan Mangkuto, ia menyebutnya "orang yang menjaga salinan".
+- Hj. Ratna: mengingat angka dan tanggal utang siapa pun sejak tahun 1980-an, menyapa dengan "Nak"; ia tidak pernah memuji tanpa menyebut harga.
+- Datuak Bandaro: selalu berbicara dengan peribahasa Minang, bahkan saat marah; ia tidak pernah berkata kasar secara langsung.
+- Baskara: menghitung semua hal dalam angka dan persen, kalimatnya korporat dan rapi; ia tidak pernah mengakui tidak tahu, ia selalu berkata "perlu kami verifikasi", dan terbata setiap kali dibalas pantun.
+
+### 7. Subplot cermin
+Pak Salim menghadapi versi besar dari masalah Aisyah: ia menyimpan kebenaran tentang malam pasar malam terakhir selama puluhan tahun dengan alasan menjaga pasar tetap utuh, sama seperti Aisyah menyimpan kotak musik dengan alasan menunggu pemilik yang tepat. Bila Salim akhirnya membuka mulut di musyawarah, Aisyah melihat akibat menyimpan terlalu lama: kebenaran yang ditunda berubah menjadi tuduhan, dan orang yang paling setia justru menjadi yang paling dicurigai.
+
+### 8. Komposisi tanam-panen (1 aturan + 1 benda + 1 kalimat + 2 bebas)
+- Aturan dunia (tanam bab 1, dipakai bab 10, panen bab 21): benang emas kain pusaka selalu kembali ke tempatnya; kain yang dipindahkan tanpa izin ditemukan di los asalnya keesokan pagi. Di tengah cerita aturan ini diuji ketika ada kain yang sengaja dipindahkan untuk menyesatkan pencarian, dan di klimaks benang emaslah yang menunjuk tempat buku catatan disembunyikan.
+- Benda (tanam bab 1, panen bab 27 sampai 28): kotak musik kecil dari dasar sungai yang disimpan Aisyah; di akhir ia menyerahkannya kepada pemilik sahnya dan lagu pasar malam terakhir berbunyi lagi untuk pertama kalinya.
+- Kalimat (tanam bab 1, panen bab 23): kalimat ikonik "Yang hilang selalu pulang" (lihat unsur 11).
+- Bebas 1 (tanam bab 1, panen bab 13): insang pucat ikan bilih terkecil dan endapan kimia di dasar botol air danau; panennya adalah bukti penangkapan dengan racun oleh pihak luar di dasar Danau Maninjau, yang melahirkan kesepakatan zona dan musim tangkap kedua kelompok nelayan.
+- Bebas 2 (tanam bab 1, panen bab 24): tulisan pensil di balik foto, bahwa buku itu disembunyikan oleh orang yang tidak pernah pulang sebelum semua pedagang pulang; panennya adalah pengakuan Pak Salim dan terungkapnya bahwa nama terlarang adalah perantara perjanjian lama yang pergi menjaga salinan perjanjian, bukan korban penculikan.
+
+### 9. Aturan dunia
+Satu kalimat: kain pusaka yang dipindahkan tanpa izin pemilik sah akan kembali ke los asalnya keesokan pagi, karena benang emas di lipatannya selalu kembali ke tempatnya. Akibat bila dilanggar: pemindahan itu tidak pernah bisa disembunyikan, kain yang kembali adalah bukti bahwa ada tangan yang memindahkannya, dan pemindahnya terbuka sebagai orang yang tidak berhak. Dipakai dan dilanggar di awal (bab 1, aturan disebut Pak Salim dan terlihat pada foto), di tengah (bab 10, kain dipindahkan dan kembali, menandai ada pihak yang bermain), dan di klimaks (bab 21, benang emas menuntun Aisyah ke tempat persembunyian buku catatan).
+
+### 10. Jenis lawan
+Lawan utama: diri sendiri, yaitu kebiasaan Aisyah menyimpan temuan dan menunda kejujuran. Lawan pendukung: sistem, yaitu adat pasar yang membungkam satu nama dan satu kebenaran selama puluhan tahun, serta tekanan Baskara dan korporasinya yang hendak membeli pasar.
+
+### 11. Kalimat ikonik dan uji cabut
+Kalimat ikonik: "Yang hilang selalu pulang." (4 kata, lahir dari aturan dunia tentang benang emas yang selalu kembali ke tempatnya). Kemunculan pertama di bab 1 sebagai ucapan ringan Aisyah kepada Pak Salim, semboyan pekerjaannya sebagai penemu barang hilang. Kemunculan kedua di klimaks (bab 23) dengan makna berubah: di depan musyawarah kaum ia mengucapkannya sambil menyerahkan kotak musik, mengakui bahwa yang hilang termasuk kebenaran dan barang simpanannya sendiri, dan semuanya harus pulang, termasuk nama baiknya. Uji cabut: dicabut dari novel, kalimat ini tetap bermakna sebagai kutipan tentang segala yang hilang pada akhirnya menemukan jalan kembali kepada pemiliknya.
+
+### Uji trailer bab 1
+Kejadian bab 1 yang menjual seluruh novel: sebuah foto lama jatuh tepat saat Aisyah menyebut nama yang dilarang disebut di pasar, dan foto itu memperlihatkan dua keluarga yang bermusuhan berdiri berdampingan memegang buku yang selama ini dinyatakan tidak pernah ada, sementara tulisan pensil di baliknya menuduh penjaga yang paling dipercaya sebagai penyembunyinya. Siapa pun yang mendengar kejadian ini akan menebak seluruh novelnya: buku yang disembunyikan, nama yang dibungkam, penjaga yang dicurigai, dan dua keluarga yang harus memilih antara warisan dan pasar mereka.

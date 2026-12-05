@@ -4,6 +4,141 @@
       "file": "bab-01.md",
       "judul": "Nama yang Tidak Boleh Disebut",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Teluk yang Bisu",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Benang di Dasar Sungai",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Dua Tawaran, Satu Pasar",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Penjaga yang Tidak Pernah Pulang",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Saksi dari Teluk Seberang",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Perahu Tanpa Penumpang",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Dua Kertas di Meja Aisyah",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Peti di Bawah Panggung",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Kain yang Pulang Sendiri",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Lampu yang Tidak Menyala",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Tempat Lampu Pertama Menyala",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Empat Jeriken",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Anak Pasar",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Pulau Lampu Pertama",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Yang Mengambilnya Bukan Pencuri",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Salinan yang Dibaca Dua Keluarga",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Jeriken Terakhir",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Penjaga Pulang",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Malam Kain Dipindahkan",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Tempat Benang Emas Pulang",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Yang Paling Lama Diam",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Halaman Terakhir",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Angka yang Ditarik Kembali",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Dua Kunci",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Undangan untuk Orang yang Hilang",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Malam Pasar Malam",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Lagu yang Pulang",
+      "nomor": 28
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +149,13 @@
     "Drama"
   ],
   "judul": "Penyelam Barang Hilang",
-  "jumlah_bab": 1,
+  "jumlah_bab": 28,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Aisyah Fauzan, penyelam sungai yang biasa dibayar untuk mencari barang hilang warga Bukittinggi, disewa dua keluarga pedagang yang berseteru untuk menemukan buku catatan bersampul kain yang hilang sejak malam pasar malam terakhir — buku induk yang membuktikan siapa pemilik sah los utama Pasar Induk. Di tengah sengketa itu datang Baskara Adinata, CEO muda grup ritel yang ingin membeli seluruh los untuk dijadikan pusat belanjaan modern. Dibantu Pak Salim, mantan penjaga mercusuar terakhir di pulaunya, Aisyah mengikuti petunjuk benang emas pada kain pusaka yang selalu kembali ke tempatnya, menuju isi buku catatan yang bisa mengubah segalanya. Novel ringan pola miniseri: target 28 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Aisyah Fauzan, penyelam sungai yang biasa dibayar untuk mencari barang hilang warga Bukittinggi, disewa dua keluarga pedagang yang berseteru untuk menemukan buku catatan bersampul kain yang hilang sejak malam pasar malam terakhir ,  buku induk yang membuktikan siapa pemilik sah los utama Pasar Induk. Di tengah sengketa itu datang Baskara Adinata, CEO muda grup ritel yang ingin membeli seluruh los untuk dijadikan pusat belanjaan modern. Dibantu Pak Salim, mantan penjaga mercusuar terakhir di pulaunya, Aisyah mengikuti petunjuk benang emas pada kain pusaka yang selalu kembali ke tempatnya, menuju isi buku catatan yang bisa mengubah segalanya. Novel ringan pola miniseri: 28 bab, tamat.",
   "slug": "kotak-musik-dari-pasar-malam-terakhir-kisah-aisyah-di-bukittinggi",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
