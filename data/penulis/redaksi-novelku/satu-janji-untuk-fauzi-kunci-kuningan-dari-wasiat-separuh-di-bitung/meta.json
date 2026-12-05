@@ -4,6 +4,186 @@
       "file": "bab-01.md",
       "judul": "Hari Pertama, Aturan Tertua",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Kunci yang Diminta Kembali",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Catatan di Halaman Terakhir",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Orang Tua di Dermaga",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Foto yang Dipotong",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Kursi yang Kosong",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Debu yang Berpindah",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Saksi yang Diam",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Buku yang Tertukar",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Foto di Balik Punggung",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Satu Halaman yang Dibawa Pulang",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Peti di Bawah Tangga",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Nama yang Diucapkan Keras",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Kakek yang Dituduh",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Jahitan yang Bersaksi",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Halaman yang Disita",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Suara yang Akhirnya Keras",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Kunci Kedua Punya Nama",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Kursi yang Tetap Kosong",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Berangkat ke Manado",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Nama-Nama di Depan Gerbang",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Berkas yang Bolong",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Surat yang Terlambat Sehari",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Telepon yang Dikosongkan",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Namaku Ada di Sana?",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Koper yang Berangkat Pagi",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Pukul Lima di Gerbang Yayasan",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Buku di Atas Podium",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Halaman yang Kembali",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Ia Berdiri, Tidak Duduk",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Nama yang Dikembalikan",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Sidang Pukul Delapan",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Harga Sebuah Kunci",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Menjahit Halaman yang Hilang",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Tulisan di Pintu",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Surat dari Orang yang Menjaga",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Pintu yang Tetap Terbuka",
+      "nomor": 37
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +194,13 @@
     "Sejarah"
   ],
   "judul": "Fauzi dan Buku-Buku yang Kembali",
-  "jumlah_bab": 1,
+  "jumlah_bab": 37,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Fauzi Jayakusuma, pustakawan keliling, memulai tugasnya di Sekolah Pelayaran Bitung dengan menghentikan fitnah viral terhadap seorang taruna — cukup dengan memeriksa sumber dan tanggal foto sebelum membagikannya. Di hari yang sama ia melanggar aturan tertua sekolah: membuka perpustakaan lama yang terkunci dengan kunci kuningan tanpa gantungan warisan kakeknya, dan menemukan buku induk yang membuktikan sejarah resmi sekolah selama ini salah. Novel ringan pola miniseri: target 37 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Fauzi Jayakusuma, pustakawan keliling, memulai tugasnya di Sekolah Pelayaran Bitung dengan menghentikan fitnah viral terhadap seorang taruna, cukup dengan memeriksa sumber dan tanggal foto sebelum membagikannya. Di hari yang sama ia melanggar aturan tertua sekolah: membuka perpustakaan lama yang terkunci dengan kunci kuningan tanpa gantungan warisan kakeknya, dan menemukan buku induk yang membuktikan sejarah resmi sekolah selama ini salah. Novel ringan pola miniseri: 37 bab, tamat.",
   "slug": "satu-janji-untuk-fauzi-kunci-kuningan-dari-wasiat-separuh-di-bitung",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
