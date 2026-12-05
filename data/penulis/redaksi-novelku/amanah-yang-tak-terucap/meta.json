@@ -1,0 +1,26 @@
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Benang Terbaik",
+      "nomor": 1
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Romansa",
+    "Drama",
+    "Religi"
+  ],
+  "judul": "Amanah yang Tak Terucap",
+  "jumlah_bab": 1,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Bagas, penjilid dan perestorasi kitab di sebuah kota pesantren, menyimpan perasaannya kepada Sekar, putri kyai pemilik pesantren, di balik satu kalimat yang selalu ia ucapkan: saya hanya penjilidnya. Perjodohan antar keluarga pesantren, hutang budi keluarganya, dan janjinya pada mendiang guru yang mengamanahinya berdiri berlapis di antara mereka. Bertahun-tahun kemudian ia pulang sebagai perestorasi tersohor dan menemukan surat lama Sekar tersembunyi di dalam jilid kitab pusaka yang ia pulihkan, tepat sebelum Sekar mengucapkan ikrar pengabdian seumur hidup di depan saksi. Novel ringan pola miniseri: 30 bab, berlanjut.",
+  "slug": "amanah-yang-tak-terucap",
+  "status": "berlanjut",
+  "unggulan": false
+}
