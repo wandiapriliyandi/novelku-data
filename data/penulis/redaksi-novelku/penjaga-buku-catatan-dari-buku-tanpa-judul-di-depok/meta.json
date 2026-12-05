@@ -4,6 +4,101 @@
       "file": "bab-01.md",
       "judul": "Kotak Bersegel Nomor Tujuh",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Dua Puluh Anak Tangga",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Yang Kamu Cari di Posisi",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Sembilan dari Sepuluh",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Tidak Ada di Jadwal",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Tiga Belas Langkah",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Rumah di Jalan Kenanga",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Tawaran Manis",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Yang Tidak Tertulis",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Permainan Pak Harsa",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Kotak Berlabel Raja",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Hampir Kubuka Sendiri",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Tanda Tangan yang Bukan Milikku",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Boks Terakhir Bernama Raja",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Jalan Pintas Terakhir",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Malam Segel Pecah",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Satu Langkah yang Tidak Kujadwalkan",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Surat yang Membatalkan Surat",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Latihan Pertama di Rumah Sendiri",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Istirahat. Sudah Dijadwalkan.",
+      "nomor": 20
     }
   ],
   "cover": "sampul.jpg",
@@ -13,13 +108,13 @@
     "Fantasi"
   ],
   "judul": "Kotak Bersegel Nomor Tujuh",
-  "jumlah_bab": 1,
+  "jumlah_bab": 20,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Ilham Lestari, guru pengganti yang terlalu jujur, ditunjuk menjadi penjaga terakhir Klub Catur Kota di Depok yang gedungnya akan dikosongkan dalam dua puluh hari — dan menjadi orang terakhir yang memegang kotak kayu bersegel lilin bernomor tujuh warisan pendiri klub. Dengan perencanaan mundur hari demi hari, teknik Pomodoro, dan pengulangan berjarak, ia melatih murid-muridnya mengejar final turnamen kota sambil memburu bukti siapa pemilik sebenarnya tanah klub itu. Novel ringan pola miniseri: target 20 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Ilham Lestari, guru pengganti yang terlalu jujur, ditunjuk menjadi penjaga terakhir Klub Catur Kota di Depok yang gedungnya akan dikosongkan dalam dua puluh hari ,  dan menjadi orang terakhir yang memegang kotak kayu bersegel lilin bernomor tujuh warisan pendiri klub. Dengan perencanaan mundur hari demi hari, teknik Pomodoro, dan pengulangan berjarak, ia melatih murid-muridnya mengejar final turnamen kota sambil memburu bukti siapa pemilik sebenarnya tanah klub itu. Novel ringan pola miniseri: 20 bab, tamat.",
   "slug": "penjaga-buku-catatan-dari-buku-tanpa-judul-di-depok",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
