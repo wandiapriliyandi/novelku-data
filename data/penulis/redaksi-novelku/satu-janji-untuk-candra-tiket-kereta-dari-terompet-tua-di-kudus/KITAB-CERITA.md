@@ -93,3 +93,53 @@ Candra Indrawati, perias pengantin yang terbiasa mendengar cerita terakhir setia
 | unsur_ilmu_sisipan | keuangan dan usaha |
 | nilai_akhlak_diusung | amanah/tanggung jawab |
 | elemen_pendukung_khas | tidak ada elemen pendukung khas |
+
+## Standar Best Seller + Film v2 (dilengkapi 5 Des 2026)
+
+### 1. Logline (memuat harga)
+Candra Indrawati, perias pengantin alumnus penerima beasiswa, memburu identitas donatur anonim untuk memenangkan gugatan tanah dan menyelamatkan SMK Kecantikan Melati, dengan harga yang harus ia bayar: membuka aib Bu Ratri, mentor yang mengajarinya segalanya, di depan umum.
+
+### 2. Busur tokoh utama
+- **Mau (want):** memenangkan gugatan tanah di Pengadilan Negeri Kudus dan menyelamatkan sekolah yang dulu menyelamatkannya dari putus sekolah.
+- **Butuh (need):** berani menanggung akibat kebenaran sampai selesai, bukan hanya berani memulainya.
+- **Luka terlihat:** masa remajanya yang nyaris putus sekolah dan pernah terjerat pinjaman aplikasi ilegal untuk membeli ponsel; setahun ia bekerja sambilan melunasinya sambil menyimpan malu itu sendirian.
+- **Kebiasaan salah yang diulang:** memulai dengan berani, lalu menanggung dan merahasiakan semuanya sendiri. Ia menyimpan surat langsung dari donatur anonim bertahun-tahun tanpa bercerita kepada siapa pun, dan kebiasaan diam yang sama ia pakai setiap kali kebenaran menyangkut orang yang ia hormati.
+- **Pilihan klimaks:** di sidang terakhir ia tetap memakai bukti yang membalikkan perkara meski bukti itu menyeret nama Bu Ratri ke pengakuan publik; ia mengakui kebiasaan diamnya sendiri dan memilih berhenti melindungi siapa pun dengan kebohongan, termasuk mentornya.
+- **Keadaan akhir:** sekolah terselamatkan, dan Candra menjadi "donatur tak bernama" bagi satu murid setiap tahun, dimulai dari Sinta; ia tidak lagi menanggung janji sendirian, melainkan menuliskannya terbuka di buku janji.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1–18):** malu dan satu murid. Spanduk sengketa di pagar, sidang pertama menekan, Sinta terjerat pinjol ilegal dan nyaris berhenti sekolah. Yang dipertaruhkan: nama baik sekolah dan masa depan satu anak.
+- **Sepertiga tengah (bab 19–40):** kepercayaan dan kehormatan mentor. Bukti kecurangan Bu Ratri di lomba puluhan tahun lalu muncul lapis demi lapis; hubungan guru dan murid retak; sidang demi sidang makin menekan posisi sekolah. Yang dipertaruhkan: nama baik Bu Ratri dan kesetiaan Candra.
+- **Sepertiga akhir (bab 41–55):** sekolah dan dua generasi. Lokasi bangunan penanda yang hilang dari peta ditemukan, identitas donatur anonim terbuka, Bu Ratri mengakui kecurangannya di depan umum, putusan dibacakan. Yang dipertaruhkan: hidup atau matinya sekolah dan nama baik yang dijaga empat puluh tahun.
+
+### 4. Tiga adegan besar visual
+- **Awal (bab 1):** pagi di ruang guru; spanduk "TANAH INI DALAM SENGKETA" terpaku di pagar; Candra membuka lemari kaca dan mengangkat piala perunggu setinggi lutut yang empat puluh tahun tak tersentuh; dari kaki piala yang berlubang meluncur gulungan kertas berikat benang merah dan tiket kereta tua. Sesudah adegan ini, rahasia sekolah resmi terbuka dan tidak bisa ditutup lagi.
+- **Tengah (sekitar bab 28–32):** di gudang sekolah yang berdebu, Mbah Wiryo membuka catatan tahun-tahun donatur; terompet tua band sekolah pertama tergeletak di samping tiket kereta Kudus–Semarang; Candra menyusun tahun demi tahun kiriman tanpa nama dan menemukan pola pengantar pertama: perempuan dari Semarang. Sesudah adegan ini, jejak donatur berubah dari legenda menjadi orang yang bisa dicari.
+- **Klimaks (bab 41–47):** ekspedisi kecil menemukan sisa bangunan penanda yang hilang dari peta, lalu sidang terakhir di Pengadilan Negeri Kudus: bukti lokasi dibentangkan, dan Bu Ratri berdiri di hadapan sidang mengakui kecurangan lomba masa mudanya. Sesudah adegan ini, perkara berbalik dan harga kebenaran dibayar lunas oleh orang yang paling berhak membayarnya.
+- **Gambar poster:** seorang perempuan mengangkat piala perunggu tanpa nama di depan pagar sekolah yang terpaku spanduk sengketa, sementara selembar tiket kereta tua meluncur jatuh dari kaki piala.
+
+### 5. Subplot cermin
+Sinta Maharani, murid kelas akhir penerima beasiswa, adalah Candra versi kecil: sama-sama terjerat pinjaman aplikasi ilegal, sama-sama ingin menyelesaikan malu dengan jalan pintas (Sinta berencana berhenti sekolah; Candra muda dulu menanggungnya sendirian dalam diam). Hasil Sinta, bertahan di sekolah, menyimpan bukti, dan berani melapor, mengomentari pilihan Candra: masalah tidak selesai dengan diam dan jalan pintas, melainkan dengan angka yang dibuka dan kebenaran yang dihadapi.
+
+### 6. Daftar tanam dan panen (komposisi v2)
+1. **Aturan dunia (tanam):** janji yang diucapkan di depan piala pendiri mengikat pengucapnya. Ditanam di bab 1 lewat pesan Bu Melati dan janji Candra menyelamatkan sekolah; dipanen di klimaks ketika janji itu menuntut harga penuh, dan kembali di bab terakhir ketika Candra mengucapkan janji baru di depan piala yang sama.
+2. **Benda (tanam):** tiket kereta tua jurusan Kudus–Semarang dari kaki piala. Ditanam di bab 1; dipanen sepanjang penelusuran jejak donatur dan pada ekspedisi menemukan bangunan penanda yang hilang dari peta.
+3. **Kalimat (tanam):** kalimat ikonik "Yang berani memulai tidak boleh berhenti." Diucapkan Mbah Wiryo di bab 1 sebagai pesan Bu Melati; dipanen di klimaks dengan makna berubah ketika berhenti justru menjadi pilihan paling aman bagi Candra.
+4. **Bebas 1:** gulungan surat berikat benang merah bertanda tangan "M." dari kaki piala. Ditanam di bab 1; dipanen ketika identitas donatur anonim akhirnya terbuka di bab 41–47.
+5. **Bebas 2:** terompet tua milik band sekolah pertama yang dibawa pengantar donatur pertama dari Semarang. Ditanam lewat cerita Mbah Wiryo di bab 1; dipanen di fase tengah sebagai bukti penghubung antara pengantar pertama, Bu Melati, dan donatur anonim.
+
+### 7. Aturan dunia (satu kalimat)
+Janji yang diucapkan di depan piala pendiri mengikat pengucapnya seumur hidup, dan siapa pun yang mematahkannya kehilangan hak untuk menolong sekolah ini. Dipakai di awal: Candra terikat janjinya menyelamatkan sekolah dan pesan Bu Melati menjadi pegangannya. Dipakai dan dilanggar di tengah: kebenaran lomba tahun itu disembunyikan bertahun-tahun, dan sekolah membayarnya dengan rahasia yang membusuk. Dipakai di klimaks: Candra menepati janjinya sampai tuntas dan Bu Ratri akhirnya membayar janji lamanya dengan pengakuan di depan umum.
+
+### 8. Jenis lawan
+**Keadaan-sistem:** gugatan tanah oleh perusahaan besar dengan sertifikat lama yang batasnya bergantung pada bangunan penanda yang hilang dari peta, ditambah rahasia yang dijaga dua generasi. Bagas Aditama adalah pasangan sekaligus jembatan ke pihak lawan, bukan lawan itu sendiri; luka lama Bu Ratri adalah bahan bakar sistem rahasia itu, bukan antagonis orang.
+
+### 9. Suara tokoh
+- **Candra Indrawati (ENTJ):** kalimat pendek, tegas, berbentuk keputusan; kebiasaan khasnya menghitung dengan angka sebelum bertindak dan membuka nasihat dengan "Dengar,"; register baku ringan, hangat hanya kepada murid. Yang tidak pernah ia katakan langsung: rasa takutnya dan rasa berutangnya kepada Bu Ratri; keduanya ia ubah menjadi perintah, rencana, dan daftar langkah.
+- **Bagas Aditama (INFP, pasangan/lawan bicara utama):** kalimat panjang dan hati-hati, sering berhenti di tengah untuk memilih kata; di ruang sidang registernya formal dan dingin dengan bahasa hukum, di luar sidang ia kikuk dan menyebut nama lengkap "Candra Indrawati" setiap kali serius. Yang tidak pernah ia katakan langsung: bahwa ia membela sekolah melawan perusahaan ayahnya sendiri dan bahwa ia mengagumi keberanian Candra; semuanya ia sembunyikan di balik pasal, berkas, dan prosedur.
+
+### 10. Kalimat ikonik
+**"Yang berani memulai tidak boleh berhenti."** (6 kata). Lahir dari aturan piala pendiri: piala itu untuk yang paling berani memulai, dan janji di depannya mengikat. Kemunculan pertama di bab 1 diucapkan Mbah Wiryo sebagai pesan Bu Melati, bunyinya biasa, sekadar syarat menyentuh piala. Di klimaks kalimat yang sama berubah makna: berhenti adalah pilihan paling aman untuk melindungi nama Bu Ratri, dan Candra mengucapkannya untuk menolak berhenti. Uji cabut: tanpa kalimat ini, piala hanya benda dan pilihan klimaks Candra kehilangan jangkar ucapannya; sebagai kutipan lepas, kalimatnya tetap berdiri sebagai nasihat tentang keberanian yang tuntas.
+
+### 11. Uji trailer bab 1
+Kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novel: seorang alumnus memberanikan diri menyentuh piala terlarang yang empat puluh tahun tak tersentuh, dan dari kaki piala itu jatuh tiket kereta tua serta surat tanpa nama yang menuduh mentornya sendiri menyimpan rahasia lomba masa lalu. Dari satu kejadian itu pendengar sudah bisa menebak sisanya: ada donatur tersembunyi, ada kemenangan curang yang harus dibayar, dan sekolah hanya bisa diselamatkan oleh kebenaran yang mahal.
