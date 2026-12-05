@@ -1,36 +1,38 @@
 # Bab 1: Kunci Kuningan dari Hujan Pertama
 
-Hujan pertama musim itu membawa kunci kuningan tanpa gantungan itu ke depan pintu sekolahku, tergeletak di undakan, setengah tertimbun pasir basah, berkilat pucat di bawah langit pulau yang masih menetes.
+Hujan pertama musim itu membawa kunci kuningan tanpa gantungan itu ke depan pintu sekolahku, tergeletak di undakan batu, setengah tertimbun pasir basah, berkilat pucat di bawah langit pulau yang masih menetes.
 
-Aku memungutnya dengan ujung jari. Berat. Dingin. Tidak ada gantungan, tidak ada tali, hanya satu lubang kecil di kepalanya dan ukiran halus di batangnya yang mula-mula kukira goresan karat.
+Aku memungutnya dengan ujung jari. Berat. Dingin. Di kepalanya hanya ada satu lubang kecil, dan di batangnya ada ukiran halus yang mula-mula kukira goresan karat.
 
 Bukan karat. Itu aksara.
 
-Aku Wulan Indraswari. Tujuh belas tahun lalu aku dikeluarkan dari sekolah ini, satu-satunya sekolah di pulau kecil kami di Kepulauan Karimunjawa, pulau tanpa sinyal, tanpa jalan aspal, yang perahunya hanya berangkat bila laut mengizinkan. Kesalahanku waktu itu: aku bertanya terlalu keras mengapa kami dilarang menyeberang pada hari-hari tertentu, dan menuduh aturan pendiri sekolah hanyalah takhayul. Sekarang aku kembali ke pulau ini sebagai guru, mengajar di kelas yang sama tempat dulu aku diusir keluar, dan hujan pertama menyambutku dengan sebuah kunci.
+Kubaca perlahan, mengeja seperti anak kelas satu, mengikuti pasangan dan sandhangan yang rapi itu: *kanggo kang wani maca*. Untuk yang berani membaca.
 
-Ukiran di batang kunci itu kubaca perlahan, mengeja seperti anak kelas satu: *ha-na-ca-ra-ka*… bukan. Bukan urutan hafalan. Aksara-aksara itu membentuk kata, dengan pasangan dan sandhangan yang rapi, ditulis oleh tangan yang sangat terlatih:
+Namaku Wulan Indraswari. Tujuh belas tahun lalu aku dikeluarkan dari sekolah ini, satu-satunya sekolah di pulau kecil kami di Kepulauan Karimunjawa, pulau tanpa sinyal dan tanpa jalan aspal, yang perahunya hanya berangkat bila laut mengizinkan. Kesalahanku waktu itu sederhana: aku bertanya terlalu keras mengapa kami dilarang menyeberang pada hari-hari tertentu, lalu menuduh aturan pendiri sekolah hanyalah takhayul, padahal petunjuknya sendiri belum pernah kubaca sampai selesai. Sekarang aku kembali sebagai guru, mengajar di kelas yang sama tempat dulu aku diusir keluar, dan hujan pertama menyambutku dengan kunci yang hilang sebelum aku lahir.
 
-*"Kanggo kang wani maca"*, untuk yang berani membaca.
+Di pulau ini tidak ada lagi yang bisa membaca aksara Jawa. Guru-guru dari daratan tidak menguasainya, dan anak-anak berhenti diajari sejak muatan lokal ditiadakan bertahun-tahun lalu. Tinggal aku, murid buangan yang dulu diajari kakeknya mengeja hanacaraka di serambi rumah panggung, yang masih bisa.
 
-Tanganku gemetar. Di pulau ini, guru-guru dari daratan tidak ada yang bisa membaca aksara Jawa. Anak-anak pun tidak lagi diajari sejak muatan lokal ditiadakan bertahun-tahun lalu. Hanya aku, murid buangan yang dulu diajari kakeknya mengeja hanacaraka di serambi rumah panggung, yang masih bisa.
+"Bu Wulan menemukan apa?" Sinta, muridku yang terpandai, sudah berdiri di ambang pintu dengan payung daun pisang di atas kepala.
 
-"Bu Wulan nemu apa?" Sinta, muridku yang terpandai, sudah berdiri di ambang pintu kelas dengan payung daun pisang di kepala.
+"Kunci lemari peta, Nak." Aku menatap lemari kayu tua di sudut ruang guru, tempat peta-peta pulau yang digambar ulang setiap tahun disimpan berlapis sejak sekolah ini berdiri. "Kuncinya hilang sejak lomba perahu antar-pulau yang tidak pernah selesai, puluhan tahun lalu. Sekarang dia pulang sendiri."
 
-"Kunci lemari peta, Nak." Aku menatap lemari kayu tua di sudut ruang guru, lemari yang menyimpan peta-peta pulau yang digambar ulang setiap tahun sejak sekolah ini berdiri, yang kuncinya hilang sejak lomba perahu antar-pulau yang tidak pernah selesai, puluhan tahun sebelum aku lahir. "Kunci yang hilang sebelum Ibu lahir. Dan sekarang dia pulang sendiri."
+Pak Haji Darmin, kepala sekolah kami, muncul dari ruang sebelah. Wajahnya langsung pias melihat apa yang kugenggam. "Wulan, lemari itu tidak dibuka sembarangan."
 
-Pak Haji Darmin, kepala sekolah kami, muncul dari ruang sebelah dengan wajah yang langsung pias begitu melihat apa yang kugenggam. "Wulan. Lemari itu tidak dibuka sembarangan. Aturan pendiri…"
+"Justru karena tidak sembarangan, kuncinya pulang sendiri, Pak."
 
-"Aturan pendiri juga yang menulis ini, Pak." Kutunjukkan batang kunci itu. "Beliau meninggalkan petunjuk untuk yang berani membaca. Kalau kita tidak pernah membacanya, kita ini mematuhi aturan atau mematuhi ketakutan?"
+"Pesan pendiri yang dipegang sekolah ini sejak dulu cuma satu." Ia menunjuk batang kunci itu dengan dagunya. "Baca dulu, baru berlayar. Beliau menulis petunjuknya supaya dibaca, bukan disobek oleh rasa penasaran."
 
-Hening panjang. Di luar, hujan mereda dan laut terdengar lagi, jauh dan berat.
+Kalimat itu sudah kudengar sejak kecil, diucapkan setiap kali peta tahunan digambar ulang, datar saja seperti bunyi lonceng masuk. Tapi pagi ini, dengan kunci asli pendiri di tanganku, kalimat itu terdengar seperti ditujukan kepadaku seorang.
 
-Kunci itu masuk ke lubang lemari peta dengan bunyi klik yang terlalu halus untuk benda berusia puluhan tahun. Di dalamnya, peta-peta tergulung rapi menurut tahun. Kuambil gulungan tertua, kertasnya cokelat, tepi-tepinya rapuh, dan kubentangkan di meja. Peta pulau kami, digambar tangan, dengan simbol-simbol kecil di jalur penyeberangan: inilah tanda hari-hari larangan yang dulu kupertanyakan.
+"Kalau begitu, izinkan saya membaca, Pak. Bukan membuka untuk membantah. Membaca sampai selesai."
+
+Ia diam lama. Di luar, hujan mereda, dan laut terdengar lagi, jauh dan berat.
+
+Kunci itu masuk ke lubang lemari dengan bunyi klik yang terlalu halus untuk benda berusia puluhan tahun. Di dalamnya gulungan peta tersusun rapi menurut tahun. Kuambil gulungan tertua, kertasnya cokelat dan tepi-tepinya rapuh, lalu kubentangkan di meja. Peta pulau kami, digambar tangan, dengan simbol-simbol kecil di sepanjang jalur penyeberangan: tanda hari-hari larangan yang dulu kupertanyakan dengan suara terlalu keras.
 
 Lalu kubalik peta itu.
 
-Di baliknya, memenuhi separuh kertas, tertulis petunjuk panjang dalam aksara Jawa yang indah. Kubaca baris pertamanya dengan suara bergetar, menerjemahkannya untuk Pak Haji Darmin dan Sinta yang menahan napas:
-
-*"Aran asliku…"*, Nama asliku…
+Di baliknya, memenuhi separuh kertas, tertulis petunjuk panjang dalam aksara Jawa yang indah. Kubaca baris pertamanya dengan suara bergetar, menerjemahkannya pelan untuk Pak Haji Darmin dan Sinta yang menahan napas: *"Aran asliku..."* Nama asliku...
 
 Nama yang tertulis sesudahnya membuat Pak Haji Darmin mundur selangkah dan berpegangan pada tepi meja. Itu nama yang selama puluhan tahun dilarang disebut di pulau ini. Nama pendiri sekolah kami.
 
