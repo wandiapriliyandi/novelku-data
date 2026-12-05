@@ -4,6 +4,91 @@
       "file": "bab-01.md",
       "judul": "Penelepon Setiap Tanggal Satu",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Telepon Pukul Sembilan",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Jalan yang Sama-Sama Enak",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Lagu Bang Udin",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Daftar Alasan Nadia",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Pintu yang Dikunci dari Luar",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Nama yang Hilang dari Label",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Harga yang Tidak Pernah Kusebut",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Malam Pengarsipan",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Tamu yang Datang Terakhir",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Jejak Pensil di Halaman Terakhir",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Nama di Balik Kartu Nama",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Lukisan Dapur Sebelum Kebakaran",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Tanggal Dua Puluh Tujuh",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Yang Belum Tuntas Akan Menagih",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Suara di Seberang",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Foto Tanpa Nama",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Kalender Baru",
+      "nomor": 18
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +99,13 @@
     "Inspiratif"
   ],
   "judul": "Aditya dan Kolektor Anonim",
-  "jumlah_bab": 1,
+  "jumlah_bab": 18,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Aditya Mahar, seniman jalanan yang menjadi relawan Rumah Singgah Cahaya di Jakarta Pusat, menerima telepon pukul tiga pagi dari suara yang menyebut nama pendiri rumah singgah yang sudah lama tiada. Petunjuknya mengarah ke kalender dinding tersembunyi di balik papan nama dan resep tulisan tangan yang hilang separuh halamannya — kunci membongkar pelaku kejadian lama yang selama ini ditutup-tutupi, tepat ketika keluarganya menuntut Aditya pulang untuk selamanya. Novel ringan pola miniseri: target 18 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Aditya Mahar, seniman jalanan yang menjadi relawan Rumah Singgah Cahaya di Jakarta Pusat, menerima telepon pukul tiga pagi dari suara yang menyebut nama pendiri rumah singgah yang sudah lama tiada. Petunjuknya mengarah ke kalender dinding tersembunyi di balik papan nama dan resep tulisan tangan yang hilang separuh halamannya, kunci membongkar pelaku kejadian lama yang selama ini ditutup-tutupi, tepat ketika keluarganya menuntut Aditya pulang untuk selamanya. Novel ringan pola miniseri: 18 bab, tamat.",
   "slug": "rahasia-kalender-dinding-di-balik-papan-nama-di-jakarta-pusat",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }

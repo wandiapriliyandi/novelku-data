@@ -98,3 +98,48 @@ Aditya Mahar, seniman jalanan yang lukisannya diam-diam dicari seorang kolektor 
 | unsur_ilmu_sisipan | geografi dan alam |
 | nilai_akhlak_diusung | keadilan |
 | elemen_pendukung_khas | resep/buku warisan |
+
+## Standar Best Seller + Film v2 (dilengkapi 5 Des 2026)
+
+**1. Logline (dengan harga):** Aditya Mahar, seniman jalanan penjaga Rumah Singgah Cahaya, harus membongkar pelaku kebakaran dapur puluhan tahun lalu dan menyelamatkan karya komunitas rumah itu dari klaim perusahaan Om Bram sebelum bulan berganti, dengan harga membuka rahasia yang selama ini ia kubur sendirian dan menolak jalan pulang aman yang ditawarkan keluarganya.
+
+**2. Busur tokoh utama (Aditya Mahar, ISTJ):**
+- Mau (want): membuktikan kepada keluarganya bahwa hidupnya di rumah singgah bukan pelarian, dan melindungi karya komunitas Rumah Singgah Cahaya.
+- Butuh (need): berhenti memikul semuanya sendirian dan diam-diam; berani membuka kebenaran dan bebannya di depan orang lain.
+- Luka terlihat: lukisan pertamanya dipakai sebuah kafe tanpa izin, tanpa nama, tanpa bayaran; karyanya diperlakukan seolah tidak berharga dan ia tidak berdaya melawan.
+- Kebiasaan salah yang diulang (luka kedua): menyelesaikan semua masalah rumah singgah secara rahasia dan sendirian, termasuk menutup kekurangan biaya rumah dari uang kolektor anonim tanpa memberi tahu siapa pun, karena ia percaya meminta tolong berarti menjadi beban.
+- Pilihan klimaks yang mengakui dan menyembuhkan kebiasaan itu: pada tanggal lingkaran merah terakhir (bab 14-15), Aditya membuka arsip, rahasia pendanaan, dan bukti kebakaran secara terbuka di depan warga dan keluarganya, serta meminta para pencipta karya berdiri sebagai saksi bersama, bukan ia tanggung sendiri.
+- Keadaan akhir: Aditya tidak lagi menjadi penjaga rahasia tunggal; karya komunitas terarsip atas nama para penciptanya, dan keluarganya datang melihat sendiri rumah itu dan memahami pilihannya.
+
+**3. Peta taruhan per sepertiga:**
+- Sepertiga awal (bab 1-6): taruhan pribadi dan karya. Mural komunitas hendak dipakai tanpa izin; Aditya menggagalkannya dengan arsip bertanggal, tetapi perusahaan kembali dengan cara yang lebih halus. Kasus tanggal 27 terbuka dan tekanan keluarga mulai datang.
+- Sepertiga tengah (bab 7-12): taruhan melebar ke seluruh komunitas. Karya para penghuni satu per satu diincar, tawaran pembelian tanah datang dengan tenggat, dan rahasia pendanaan Aditya nyaris terbongkar. Kalah di sini berarti penghuni kehilangan karya mereka satu per satu dan rumah kehilangan pijakan.
+- Sepertiga akhir (bab 13-18): taruhan nama dan rumah. Pelaku kejadian lama dan klaim perusahaan menyatu; yang dipertaruhkan bukan lagi satu mural, melainkan nama baik pendiri, keberadaan rumah singgah, dan pilihan Aditya antara membongkar semua secara terbuka atau pulang dengan aman.
+
+**4. Tiga adegan besar visual:**
+- Awal (bab 1): Fajar di depan pagar rumah singgah. Tiga orang perusahaan mengukur mural raksasa hasil lukisan dua belas orang dengan meteran laser, dan Aditya menghadang mereka hanya dengan map arsip berisi foto bertanggal. Yang berubah: mural itu tidak lagi dianggap karya bebas pakai, dan perusahaan tahu rumah ini punya bukti.
+- Tengah (bab 9-10): Malam pengarsipan di dapur rumah singgah. Bu Sartini memasak dari buku resep yang separuh halamannya hilang sementara para penghuni mengantre memotret dan menandatangani arsip karya mereka masing-masing; di ambang pintu, Pak Darma yang dua puluh tahun mengaku tidak mendengar apa pun berdiri mendengarkan dengan mata terbuka. Yang berubah: komunitas berhenti menjadi korban yang diam dan mulai menjadi pemilik bukti.
+- Klimaks (bab 14-15): Tanggal 27, halaman rumah singgah dipenuhi warga, penghuni, dan keluarga Aditya. Kalender tua dari balik papan nama dibuka di depan semua orang dan arsip foto bertanggal dibentangkan berurutan sampai bukti terakhir menunjuk pelaku kejadian lama dan menggagalkan klaim perusahaan. Yang berubah: kebenaran tidak lagi disimpan satu orang; Aditya memilih membongkar semuanya secara terbuka.
+- Gambar poster: Aditya berdiri membelakangi mural raksasa dua belas pelukis pada saat fajar, map arsip di tangan kirinya, sementara papan nama rumah singgah terlepas di sampingnya memperlihatkan kalender tua berlingkaran merah pada dinding lembap di baliknya.
+
+**5. Subplot cermin:** Bu Sartini. Ia menghadapi versi kecil dari masalah Aditya: selama puluhan tahun ia menyimpan buku resep yang separuh halamannya hilang dan diam tentang malam kebakaran dapur demi melindungi rumah, persis seperti Aditya yang diam demi rumah. Ketika Bu Sartini akhirnya berani memasak resep yang hilang itu dan membuka ingatannya, hasilnya mengomentari pilihan Aditya: diam yang bermaksud melindungi ternyata yang membuat kasus itu menagih selama puluhan tahun.
+
+**6. Daftar tanam dan panen (komposisi v2):**
+1. (Aturan dunia) Aturan kasus tanggal satu harus tuntas sebelum bulan berganti; ditanam di bab 1 lewat telepon dan kalender, dipanen di klimaks bab 14-15 saat tenggat tanggal 27 memaksa pilihan terbuka, dan kembali di bab terakhir ketika telepon berdering mengucapkan terima kasih, tanda aturan terpenuhi.
+2. (Benda) Kalender dinding berlingkaran merah di balik papan nama; ditanam di bab 1, setiap lingkaran membuka kasus bulanan, lingkaran terakhir dipanen di klimaks, dan di bab terakhir kalender itu diganti kalender baru.
+3. (Kalimat) Kalimat ikonik "Yang belum tuntas akan menagih"; ditanam diucapkan Bu Sartini di bab 1 sebagai ucapan lama rumah, dipanen di klimaks dengan makna berubah ketika Aditya mengucapkannya tentang rahasia dan diamnya sendiri.
+4. (Bebas) Buku resep pendiri yang separuh halamannya hilang; ditanam di bab 1, dipanen ketika resep yang dimasak ulang mengenali siapa yang memasak pada malam kebakaran dan untuk siapa.
+5. (Bebas) Kebiasaan Aditya memotret dan mengarsipkan karya dengan tanggal; ditanam di bab 1 pada mural dan kalender, dipanen di klimaks ketika arsip bertanggal menjadi bukti penentu yang menggagalkan klaim perusahaan.
+6. (Bebas) Ucapan Pak Darma "tidak dengar apa-apa"; ditanam di bab 1, dipanen ketika ia akhirnya mengaku mendengar dan mengingat potongan terpenting malam kebakaran.
+
+**7. Aturan dunia (satu kalimat):** Setiap kasus yang terbuka pada tanggal satu harus dituntaskan sebelum bulan berganti, sebab yang belum tuntas akan menagih dengan cara yang lebih keras. Dipakai dan dilanggar: awal (bab 1, telepon tanggal 1 dan lingkaran tanggal 27 memberi tenggat nyata), tengah (kasus yang nyaris lewat bulan membuat telepon berdering di luar jadwal dan tekanan menagih lebih keras), klimaks (bab 14-15, tenggat lingkaran terakhir memaksa Aditya memilih membuka semua atau kehilangan rumah).
+
+**8. Jenis lawan:** Orang: Om Bram, pemilik perusahaan properti dan desain (INTJ), yang bekerja lewat sistem perusahaannya berupa klaim pemakaian karya, tawaran pembelian tanah, dan tekanan tenggat. Lawan batin Aditya adalah dirinya sendiri: kebiasaan memikul dan menyembunyikan semuanya sendirian.
+
+**9. Suara tokoh:**
+- Aditya Mahar: kalimat pendek, faktual, tenang; khas menyebut bukti dan waktu ("Ada fotonya. Ada tanggalnya."); register sastra terukur tetapi lugas; ia tidak pernah mengatakan langsung bahwa ia takut menjadi beban, dan tidak pernah meminta tolong dengan kata-kata.
+- Om Bram: kalimat panjang, sopan, berlapis, selalu tersenyum; khas memakai kata "kita" dan membungkus tekanan sebagai tawaran ("Kita cari jalan yang sama-sama enak."); ia tidak pernah mengatakan langsung ancamannya, dan tidak pernah mengakui bahwa ia mengincar masa lalu rumah itu.
+
+**10. Kalimat ikonik:** "Yang belum tuntas akan menagih." (5 kata), lahir dari aturan dunia rumah singgah. Kemunculan pertama: diucapkan Bu Sartini di bab 1 sebagai ucapan lama penghuni, bunyi biasa tentang kasus di kalender. Kemunculan klimaks: diucapkan Aditya di bab 14-15 dengan makna berubah, tentang diam dan rahasianya sendiri yang selama ini menagih dirinya. Uji cabut: di luar novel, kalimat ini tetap bermakna sebagai kutipan tentang urusan yang ditunda dan disembunyikan.
+
+**11. Uji trailer bab 1:** Kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novel: telepon tua berdering pukul 03.00 pada tanggal 1, suara di seberang menyebut nama pendiri yang sudah lama meninggal dan satu tanggal pada kalender tersembunyi di balik papan nama. Dari satu kejadian itu terbaca seluruh janji cerita: rumah dengan kasus masa lalu yang terbuka setiap awal bulan, tenggat sebelum bulan berganti, dan satu kasus terakhir yang harus dituntaskan.
