@@ -4,6 +4,156 @@
       "file": "bab-01.md",
       "judul": "Nama yang Sama Setiap Tahun",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Tawaran Koperasi dan Kabel Tua",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Pintu yang Dibukakan Anak Itu",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Di Balik Papan Jam",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Syarat Sebuah Dentang",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Nama di Atas Akta",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Halaman yang Dirobek",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Laci Mesin Bubut",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Pertanyaan Pertama",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Satu Jam Lagi",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Dihapus Kedua Kalinya",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Satu Nama Kurang",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Kabar yang Berjalan Lebih Dulu",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Toko yang Tidak Buka",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Jahitan yang Dicabut",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Surat yang Menyerah",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Catatan di Gulungan Kecil",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Rumah yang Jamnya Masih Berdetak",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Jam yang Tidak Boleh Berhenti",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Kotak dari Warung di Tepi Kali",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Palu yang Terlalu Cepat",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Bercerita di Depan Hakim",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Baut Baru untuk Jam Tua",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Pena di Atas Akta",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Anak yang Mengetuk",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Menyeberang Kali",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Isi Kotak Jati",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Tangan yang Memotong",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Benang Emas",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Dibuka Bertiga",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Nama di Buku Tamu",
+      "nomor": 31
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +164,13 @@
     "Drama"
   ],
   "judul": "Semua Bisa Diperbaiki, Kecuali Ayah",
-  "jumlah_bab": 1,
+  "jumlah_bab": 31,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Tiara Oktaviani, montir yang bisa memperbaiki apa pun kecuali hubungannya dengan ayahnya, pulang ke toko jam keluarga di kampung batik Pekalongan yang terancam dijual. Ia memberanikan diri membuka buku tamu tua yang tidak berani disentuh siapa pun dan menemukan nama yang sama tertulis setiap tahun pada tanggal yang sama — nama seorang anak yang ternyata dihapus dari silsilah keluarga, dan tahun ini namanya tertulis lebih dulu sebelum tanggalnya tiba. Novel ringan pola miniseri: target 31 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Tiara Oktaviani, montir yang bisa memperbaiki apa pun kecuali hubungannya dengan ayahnya, pulang ke toko jam keluarga di kampung batik Pekalongan yang terancam dijual. Ia memberanikan diri membuka buku tamu tua yang tidak berani disentuh siapa pun dan menemukan nama yang sama tertulis setiap tahun pada tanggal yang sama, nama seorang anak yang ternyata dihapus dari silsilah keluarga, dan tahun ini namanya tertulis lebih dulu sebelum tanggalnya tiba. Novel ringan pola miniseri: 31 bab, tamat.",
   "slug": "cermin-kecil-di-balik-papan-nama-kisah-tiara-di-pekalongan",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }

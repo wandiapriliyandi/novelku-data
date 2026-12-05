@@ -2,7 +2,7 @@
 
 Tidak ada yang berani menyentuh buku tamu dengan nama yang sama setiap tahun milik penunggu lama toko itu kecuali Tiara, dan pagi itu ia melakukannya, tetapi sebelum sampai ke buku itu, ia harus lebih dulu menyelamatkan ayahnya dari jam dinding seberat dua puluh kilo.
 
-"Pak, berhenti." Tiara Oktaviani meletakkan tasnya di lantai Toko Jam Sinar Abadi, kampung batik Pekalongan, bahkan sebelum mengucapkan salam. "Lepaskan gerinda itu. Kacamata Bapak mana?"
+"Pak, berhenti." Tiara Oktaviani meletakkan tasnya di lantai Toko Jam Sinar Abadi, kampung batik Pekalongan, bahkan sebelum mengucapkan salam. Bau oli bercampur bau malam batik dari ruang belakang menyambutnya, di bawah detak ratusan jam yang tidak pernah serempak. "Lepaskan gerinda itu. Kacamata Bapak mana?"
 
 Pak Harjo, enam puluh tahun, pemilik toko, menatap putrinya dari balik meja kerja. "Baru datang sudah mengatur. Empat puluh tahun Bapak menggerinda begini. Tidak apa-apa."
 
@@ -26,7 +26,7 @@ Bu Menik muncul dari ruang batik dengan celemek masih terikat. "Ya Allah... Harj
 
 Pak Harjo menatap kursi yang hancur, lalu menatap putrinya. "Kamu... bagaimana kamu tahu?"
 
-"Saya tidak tahu, Pak. Saya cuma memeriksa. Baut longgar itu kelihatan kalau orang mau melihat." Tiara turun dari bangku, tangannya sedikit gemetar, dan ia membenci gemetar itu. "Di bengkel saya, Pak, kami menyebutnya inspeksi sebelum kerja. Lima menit memeriksa bisa menggantikan seumur hidup menyesal."
+"Saya tidak tahu, Pak. Saya cuma memeriksa. Baut longgar itu kelihatan kalau orang mau melihat." Tiara turun dari bangku, tangannya sedikit gemetar, dan ia membenci gemetar itu. "Di bengkel saya, Pak, kami menyebutnya inspeksi sebelum kerja. Lima menit memeriksa bisa menggantikan seumur hidup menyesal." Ia menatap jam raksasa yang pecah berderai di lantai itu dan mengucapkan aturan yang selalu ia ucapkan pada mesin yang menyerah di meja kerjanya: "Semua bisa diperbaiki, asal mau dibuka. Jam ini pun bisa."
 
 Di sela keheningan itu Bu Menik berbisik setengah menertawakan, setengah cemas, "Sudah, Nduk Tiara ini dari dulu: pulang-pulang yang diperiksa baut, bukan dagangan. Montir kota katanya begitu, salah sedikit, reputasinya yang jadi omongan sekampung."
 
@@ -38,7 +38,7 @@ Halaman demi halaman ia membalik: daftar tamu tahun 1970-an, lalu tahun-tahun be
 
 "Pak. Siapa Wiryo Atmojo?"
 
-Untuk pertama kalinya pagi itu, mengalahkan bahkan jam yang jatuh, wajah ayahnya terlihat takut. "Letakkan buku itu."
+Jari Tiara yang sedang membalik halaman berhenti di tengah gerak. Untuk pertama kalinya pagi itu, mengalahkan bahkan jam yang jatuh, wajah ayahnya terlihat takut. "Letakkan buku itu."
 
 "Besok tanggal empat belas, Pak." Tiara membuka halaman terakhir, halaman tahun ini, yang seharusnya kosong. Halaman itu tidak kosong. Dengan tinta hitam yang masih basah ketika disentuh ujung jarinya, tertulis tanggal besok dan nama itu lagi:
 

@@ -97,3 +97,47 @@ Tiara Oktaviani, montir yang bisa memperbaiki apa pun kecuali hubungannya dengan
 | unsur_ilmu_sisipan | teknologi dan digital |
 | nilai_akhlak_diusung | bakti |
 | elemen_pendukung_khas | resep/buku warisan |
+
+## Standar Best Seller + Film v2 (dilengkapi 5 Des 2026)
+
+**1. Logline berharga:** Tiara Oktaviani, montir yang bisa memperbaiki mesin apa pun, pulang ke kampung batik Pekalongan untuk menuntaskan penjualan Toko Jam Sinar Abadi, tetapi untuk menyelamatkan toko itu dan mengembalikan nama kakak ayahnya yang dihapus dari silsilah, ia harus mengorbankan kebanggaan yang paling ia pegang: caranya memperbaiki semua orang sendirian, tanpa bertanya dan tanpa izin.
+
+**2. Busur tokoh utama:**
+- Mau (want): urusan penjualan toko selesai cepat, lalu ia kembali ke bengkel kota dan ke hidupnya yang rapi.
+- Butuh (need): berhenti memikul dan memperbaiki semuanya sendiri; berani bertanya kepada ayahnya dan mendengar jawabannya sampai selesai.
+- Luka terlihat: hubungannya dengan Pak Harjo membeku sejak ia kecil, dan satu-satunya pemberian ayah yang ia simpan, jam saku rusak dari umur sepuluh tahun, tidak pernah ia perbaiki padahal ia mampu.
+- Kebiasaan salah yang diulang: setiap perasaan sulit ia alihkan menjadi perbaikan benda. Ia membetulkan, membenahi, dan menolong dengan tangan, tanpa pernah menanyakan apa yang sebenarnya dirasakan orang di depannya, termasuk ayahnya.
+- Pilihan klimaks yang mengakui dan menyembuhkan kebiasaan itu (bab 23–26): saat pena hampir menyentuh akta penjualan, Tiara menahan tangannya sendiri. Ia tidak merebut dokumen, tidak mengeluarkan bukti, tidak memperbaiki keadaan seperti biasanya. Ia mengajukan satu pertanyaan kepada ayahnya di hadapan semua orang, lalu menunggu ayahnya sendiri yang memilih dan mengakui kebenaran soal Wiryo.
+- Keadaan akhir: Tiara tinggal sebagai penjaga toko berikutnya, namanya tertulis di buku tamu tahun ini; hubungannya dengan ayahnya berdetak lagi, tidak langsung tepat, seperti jam tua yang baru diservis.
+
+**3. Peta taruhan per sepertiga:**
+- Sepertiga awal (bab 1–10): malu dan gengsi. Tawaran koperasi, tagihan listrik belum terbayar, omongan sekampung batik; yang dipertaruhkan nama baik toko dan harga diri Pak Harjo.
+- Sepertiga tengah (bab 11–22): kehilangan. Kebenaran soal nama yang dihapus mengancam silsilah dan hak keluarga atas toko; generasi tua ingin menutup, generasi muda ingin membuka, dan Tiara bisa kehilangan ayahnya untuk kedua kalinya bila ia membuka kebenaran itu dengan cara memaksa.
+- Sepertiga akhir (bab 23–31): keluarga utuh atau pecah selamanya. Akta penjualan ditandatangani pada tanggal kemunculan nama tahunan; bila gagal, toko hilang, nama Wiryo hilang untuk kedua kalinya, dan Tiara pulang ke kota tanpa ayah.
+
+**4. Tiga adegan besar visual:**
+- Awal (bab 1): jam dinding bandul buatan 1968 seberat dua puluh kilo meluncur jatuh dan menghancurkan kursi kerja Pak Harjo, beberapa menit sesudah Tiara memaksanya bergeser. Ratusan jam berdetak tidak serempak dalam keheningan, dan di meja penerima tamu Tiara membuka buku tamu terlarang itu untuk pertama kalinya.
+- Tengah (±bab 15): di ruang batik Bu Menik, Tiara dan Galih membuka kain silsilah keluarga yang disimpan turun-temurun. Di lipatan kain itu terlihat bekas tusukan jarum yang diputus dan jahitan yang disembunyikan: tempat satu nama pernah dijahit lalu dicabut. Bu Menik membatik lebih cepat dari biasanya dan tidak mengangkat wajahnya.
+- Klimaks (bab 23–26): pada 14 Maret, di toko yang penuh orang dan pena yang sudah berada di atas akta penjualan, penulis buku tamu datang dan terlihat untuk pertama kalinya membawa kain silsilah asli. Kain itu dibuka di meja kerja tempat jam raksasa pernah jatuh, dan Pak Harjo harus memilih di hadapan semua orang.
+- Gambar poster: Tiara berlutut di lantai toko memegang jam saku kecil yang berdetak, di hadapannya buku tamu terbuka dengan tinta yang masih basah, di belakangnya jam dinding raksasa miring di dinding dan kain batik silsilah terbentang separuh.
+
+**5. Subplot cermin:** Galih Prasetya menghadapi versi kecil dari masalah Tiara: ia ingin menyelamatkan kampung dengan membeli toko itu tanpa pernah bertanya apakah pemiliknya ingin diselamatkan dengan cara tersebut. Ia menolong seperti Tiara memperbaiki: cepat, terukur, tanpa bertanya. Kegagalannya di tengah cerita, ketika niat baiknya justru melukai Pak Harjo, menjadi cermin yang memperlihatkan kebiasaan Tiara kepadanya; dan ketika Galih akhirnya menahan diri dan bertanya lebih dulu, jalannya mengomentari pilihan Tiara di klimaks.
+
+**6. Daftar tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas):**
+- Aturan dunia (tanam bab 1, panen bab 25 dan 31): buku tamu hanya terbuka bagi keturunan yang bermaksud memperbaiki; Tiara menyentuhnya di bab 1 dan buku itu memberinya peringatan, dan di bab terakhir nama Tiara sendiri tertulis di dalamnya sebagai penjaga berikutnya.
+- Benda (tanam bab 1, panen bab 31): jam saku rusak pemberian ayah waktu Tiara berumur sepuluh tahun, mati dua puluh tahun dan berdetak satu kali di bab 1; di bab terakhir jam itu diperbaiki berdua oleh Tiara dan ayahnya, bukan oleh Tiara sendirian.
+- Kalimat (tanam bab 1, panen bab 25): kalimat ikonik di butir 10, diucapkan biasa soal jam di bab 1 dan kembali dengan makna berubah di klimaks.
+- Bebas 1 (tanam bab 1, panen bab 24 dan 31): baut longgar jam dinding 1968; jam itu dipasang kembali di akhir cerita oleh Pak Harjo sendiri, kali ini dengan baut baru dan kacamata pelindung terpasang.
+- Bebas 2 (tanam bab 1, panen bab 26 dan 31): kotak APD berdebu yang Tiara kirim dari kota dua tahun lalu dan tidak pernah dibuka ayahnya; di akhir cerita kotak itu berdiri terbuka di pintu masuk toko, bagian dari papan prosedur aman bengkel dan ruang belajar kampung.
+
+**7. Aturan dunia (satu kalimat):** Di Toko Jam Sinar Abadi, segala yang rusak hanya pulih bila dibuka oleh keturunan yang bermaksud memperbaiki, bukan menjual atau menyembunyikan; yang dibuka dengan maksud lain akan hilang, seperti nama yang dihapus dari silsilah. Dipakai dan dilanggar di awal: Tiara membuka buku tamu dengan maksud yang belum murni, menuntaskan penjualan, dan buku itu membalas dengan peringatan, nama Wiryo tertulis untuk besok dengan tinta yang masih basah. Di tengah: Tiara membuka kebenaran silsilah dengan maksud memaksa ayahnya mengaku, dan hasilnya ayahnya membeku lebih dalam dan toko nyaris hilang lebih cepat. Di klimaks: Tiara membuka buku dan kain silsilah di hadapan semua orang bukan untuk membuktikan siapa yang salah, melainkan menyerahkan pilihan kepada ayahnya; penulis buku tamu datang dan nama yang hilang kembali.
+
+**8. Jenis lawan:** lawan utama adalah diri sendiri, kebiasaan Tiara memikul dan memperbaiki tanpa bertanya, yang berhadapan dengannya lewat sosok Pak Harjo dan harga diri lamanya. Galih bukan lawan; ia subplot cermin.
+
+**9. Suara tokoh:**
+- Tiara Oktaviani (ENTP): kalimat pendek berbentuk perintah teknis dan nama benda ("Lepaskan gerinda itu", "Sekarang, Pak"), istilah bengkel dipakai sebagai metafora perasaan, register baku ringan yang cepat dan tajam; perdebatan adalah cara ia menyayangi. Yang tidak pernah ia katakan langsung: bahwa ia takut kehilangan ayahnya dan ingin ayahnya yang lebih dulu meminta maaf.
+- Galih Prasetya (INTP): kalimat panjang berbelit penuh hitungan koperasi dan ukuran kain, selalu tersenyum dan mengeluarkan meteran kain dari saku saat gugup atau menghindari jawaban, register baku ringan yang terlalu rapi. Yang tidak pernah ia katakan langsung: bahwa ia ingin membeli toko itu sebagian karena ingin Tiara punya alasan untuk tinggal di kampung.
+
+**10. Kalimat ikonik:** "Semua bisa diperbaiki, asal mau dibuka." Enam kata, lahir dari aturan dunia toko: yang rusak hanya pulih bila dibuka dengan maksud memperbaiki. Kemunculan pertama di bab 1 berbunyi biasa, diucapkan Tiara soal jam yang jatuh sebagai aturan bengkelnya. Di tengah cerita ia mengucapkannya soal kain silsilah dan mulai ragu akan maksudnya sendiri. Di klimaks (bab 25) kalimat itu kembali dengan makna berubah: yang harus dibuka bukan jam dan bukan buku, melainkan ayahnya dan dirinya sendiri. Uji cabut: tanpa kalimat ini, pilihan klimaks Tiara kehilangan penanda verbalnya, dan judul novel ini, "Semua Bisa Diperbaiki, Kecuali Ayah", kehilangan jawaban ceritanya.
+
+**11. Uji trailer bab 1:** kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novel adalah jam dinding seberat dua puluh kilo yang jatuh menghancurkan kursi kerja ayah beberapa menit sesudah Tiara menyelamatkannya dengan prosedur keselamatan kerja, disusul keberaniannya membuka buku tamu terlarang dan menemukan nama yang sama tertulis untuk besok dengan tinta yang belum kering. Dari dua kejadian itu saja terbaca janji seluruh cerita: montir yang menyelamatkan ayahnya dengan ilmu keselamatan kerja, buku tamu yang seolah meramalkan, satu nama terlarang, dan seorang ayah yang untuk pertama kalinya terlihat takut.
