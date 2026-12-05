@@ -4,6 +4,106 @@
       "file": "bab-01.md",
       "judul": "Amplop yang Menolak Dimusnahkan",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Pagi Pemusnahan",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Kunjungan Pak Lurah",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Buku Catatan Kantin",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Dua Daftar di Satu Meja",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Sembilan Hari Lagi",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Peluit Terakhir Belum Ditiup",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Rumah Ikan Kecil",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Yang Tidak Tercatat, Tidak Ada",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Dikunci di Peti Besi",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Loker Nomor Sembilan",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Suara di Balik Pintu",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Loker yang Kosong",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Petak Utara",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Ditulis dengan Tangan Sendiri",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Di Depan Makam Kakek",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Jangan Buang Sebelum Dibaca",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Peluit Terakhir",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Di Samping Nama Kakek",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Ikan Kecil Kembali",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Tahun Berjalan",
+      "nomor": 21
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +114,13 @@
     "Komedi"
   ],
   "judul": "Satu Kesalahan Administrasi",
-  "jumlah_bab": 1,
+  "jumlah_bab": 21,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Indra Daniswara, arsiparis muda SMP Satu Atap Karimunjawa yang hafal semua nomor berkas, menemukan amplop cokelat bertuliskan tahun depan peninggalan Pak Wiryo, wasit legendaris yang menghilang saat banjir besar belasan tahun lalu. Di dalamnya tersimpan potongan daftar nama asli penerima hak tanah dan beasiswa pulau — berbeda jauh dari sejarah resmi yang diajarkan turun-temurun di sekolah. Bersama Bu Painem, koki kantin yang hafal alergi semua anak pulau, Indra menelusuri kesalahan administrasi lama yang membuat puluhan keluarga kehilangan haknya, sementara amplop itu terus kembali ke mejanya seolah menolak dilupakan. Novel ringan pola miniseri: target 21 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Indra Daniswara, arsiparis muda SMP Satu Atap Karimunjawa yang hafal semua nomor berkas, menemukan amplop cokelat bertuliskan tahun depan peninggalan Pak Wiryo, wasit legendaris yang menghilang saat banjir besar belasan tahun lalu. Di dalamnya tersimpan potongan daftar nama asli penerima hak tanah dan beasiswa pulau ,  berbeda jauh dari sejarah resmi yang diajarkan turun-temurun di sekolah. Bersama Bu Painem, koki kantin yang hafal alergi semua anak pulau, Indra menelusuri kesalahan administrasi lama yang membuat puluhan keluarga kehilangan haknya, sementara amplop itu terus kembali ke mejanya seolah menolak dilupakan. Novel ringan pola miniseri: 21 bab, tamat.",
   "slug": "indra-dan-seragam-lama-dari-banjir-besar-di-kepulauan-karimunjawa",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
