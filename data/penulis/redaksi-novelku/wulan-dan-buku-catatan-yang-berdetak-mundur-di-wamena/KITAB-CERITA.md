@@ -96,3 +96,60 @@ Wulan Erlangga, petugas arsip bandara perintis di Wamena yang menemukan ruang ya
 | unsur_ilmu_sisipan | keuangan dan usaha |
 | nilai_akhlak_diusung | bakti |
 | elemen_pendukung_khas | dokumen/surat di dalam cerita |
+
+## Standar Best Seller + Film v2 (dilengkapi 5 Des 2026)
+
+### 1. Logline (dengan harga)
+Wulan Erlangga, petugas arsip bandara perintis di Wamena yang keuangannya rapi sampai ke receh terakhir, pulang untuk membereskan utang keluarganya yang berantakan dan membuka separuh wasiat yang selama ini terkunci, dengan harga: ia harus menyerahkan cermin warisan yang ia jaga tiga tahun dan memaksa ibunya sendiri mengakui utang yang selama ini disembunyikan dari semua orang.
+
+### 2. Busur tokoh utama (Wulan Erlangga, ESTP)
+- **Mau (want):** keluarganya bebas dari utang konsumtif, tanah kebun tidak diambil penagih, dan Raka tidak terjerat pinjaman online.
+- **Butuh (need):** berhenti menyelesaikan semua persoalan keluarga sendirian lewat angka, dan berani menghadapi kebenaran yang tidak bisa dihitung: isi wasiat separuh dan rahasia yang disembunyikan ibunya.
+- **Luka terlihat:** keluarganya terjerat utang konsumtif dan penagih mengancam mengambil tanah kebun, sementara catatan utang itu sendiri berantakan dan sebagian atas nama Ibu dipakai orang lain.
+- **Luka kebiasaan salah yang diulang:** Wulan menghitung untuk menghindari bicara. Setiap persoalan ia ubah menjadi daftar dan angka, ia menanggung semuanya sendiri dari jauh, dan selama tiga tahun ia menunda menyerahkan cermin serta menunda pulang menghadapi wasiat separuh itu, seolah kerapian catatan bisa menggantikan keberanian bertanya langsung.
+- **Pilihan klimaks yang mengakui/menyembuhkan kebiasaan itu (bab 23–26):** Wulan berhenti menghitung sendirian. Ia mendudukkan kedua keluarga dalam satu ruangan, meminta Ibu bicara dengan mulutnya sendiri di hadapan saksi, dan menyerahkan cermin kepada pemilik sahnya menurut wasiat, menerima akibat yang tidak bisa ia kendalikan dengan angka.
+- **Keadaan akhir:** Wulan tetap mencatat, tetapi buku catatan barunya dibuka dengan kalimat yang bukan angka: hari ini, tidak ada yang disembunyikan. Ia tidak lagi memikul rahasia keluarga sendirian.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1–10):** utang Ibu jatuh tempo, penagih mengancam tanah kebun, Raka nyaris mengirim KTP ke pinjaman online ilegal. Taruhan: harta keluarga dan masa depan Raka.
+- **Sepertiga tengah (bab 11–22):** catatan utang ternyata lebih berantakan dari dugaan: ada utang atas nama Ibu yang dipakai tetangga, sengketa tanah dan wasiat mengikat dua keluarga, dan keluarga Daniel menawarkan pernikahan perjanjian sebagai jalan keluar. Taruhan naik: nama baik Ibu, kepemilikan tanah dan warisan, serta harga diri Wulan yang dipaksa memilih jalan pintas.
+- **Sepertiga akhir (bab 23–31):** syarat mustahil Bapak Yosep menentukan segalanya: bila kedua keluarga tidak duduk bersama dengan utang-piutang yang jelas, wasiat tidak akan pernah utuh dan rahasia dua generasi tetap terkubur. Taruhan puncak: keutuhan keluarga itu sendiri, dan keberanian Wulan melepas cermin yang ia jaga tiga tahun.
+
+### 4. Tiga adegan besar visual
+- **Awal (bab 1):** Di ruang arsip bandara perintis yang akan dibongkar sore itu juga, Wulan mengelap cermin warisan untuk terakhir kalinya dan embun di dalam kacanya hilang sama sekali untuk pertama kali dalam tiga tahun, memperlihatkan ukiran di bingkai belakang cermin. Sesudah adegan ini, Wulan tidak bisa lagi berpura-pura bahwa rahasia keluarga bukan urusannya.
+- **Tengah (sekitar bab 15–17):** Wulan masuk ke ruang arsip yang tidak ada di denah bandara dan menemukan dokumen lama tentang wasiat separuh serta hubungan dua keluarga yang disembunyikan, sementara di rumah, seluruh catatan utang keluarga dibentangkan di atas meja dan Ibu akhirnya dipaksa membaca angkanya sendiri. Sesudah adegan ini, persoalan berubah dari soal uang menjadi soal siapa menyembunyikan apa dari siapa.
+- **Klimaks (bab 23–26):** Dua keluarga duduk bersama dalam satu ruangan, Bapak Yosep bersaksi sambil memeriksa daftar muatan seperti kebiasaannya, wasiat dibacakan utuh sampai selesai, dan di tengah ruangan itu cermin kecil berhenti berembun untuk pertama kalinya secara tetap. Sesudah adegan ini, tidak ada lagi yang bisa disembunyikan oleh siapa pun.
+- **Gambar poster novel:** Seorang perempuan muda memegang cermin bundar kecil yang kacanya bening di hadapan dua keluarga yang duduk melingkar dalam satu ruangan, dengan buku catatan bersampul batik terbuka di pangkuannya.
+
+### 5. Subplot cermin
+Raka, adik Wulan, menghadapi versi kecil dari masalah kakaknya: ia menyembunyikan keinginan dan malunya di balik tawaran pinjaman online untuk ponsel baru, sama seperti Wulan menyembunyikan ketakutannya di balik catatan yang rapi. Raka lebih dulu belajar jujur: ia mencatat pengeluarannya, menolak pinjaman itu dengan mulutnya sendiri, dan akhirnya membuka tabungan pertamanya. Keberhasilan kecil Raka mengomentari perjalanan Wulan: yang paling muda justru paling dulu berani bicara, dan itu memalukan sekaligus mendorong kakaknya.
+
+### 6. Tanam dan panen (komposisi v2)
+1. **Aturan dunia (tanam bab 1, panen klimaks bab 23–26):** embun cermin yang muncul setiap ada kebenaran disembunyikan; dipanen ketika cermin berhenti berembun untuk pertama kalinya secara tetap saat wasiat dibacakan utuh dan tidak ada lagi yang disembunyikan.
+2. **Benda (tanam bab 1, panen bab terakhir):** buku catatan kecil bersampul batik milik Wulan, tempat ia mencatat semua uang keluarga; dipanen di bab terakhir sebagai buku catatan baru yang baris pertamanya bukan angka, melainkan kalimat: hari ini, tidak ada yang disembunyikan.
+3. **Kalimat (tanam bab 1, panen klimaks):** kalimat ikonik "Embun tidak bisa dilap dari luar." diucapkan Wulan dengan nada biasa di bab 1; dipanen di klimaks dengan makna berubah, ketika ia mengerti kebenaran keluarga tidak bisa dibersihkan dari jauh dan harus dihadapi dari dalam ruangan yang sama.
+4. **Bebas 1 (tanam bab 1, panen tengah sampai klimaks):** ukiran di bingkai belakang cermin: separuh wasiat ada pada cermin, separuhnya lagi ada pada orang yang paling takut membicarakan utang; dipanen ketika terungkap bahwa orang itu adalah Ibu Lastri sendiri, yang ketakutannya membicarakan utang membuat separuh kebenaran terkunci dua generasi.
+5. **Bebas 2 (tanam bab 1, panen tengah):** ruang arsip yang tidak ada di denah bandara, disinggung sejak gudang arsip akan dibongkar di bab 1; dipanen di tengah cerita sebagai tempat dokumen lama wasiat separuh dan hubungan dua keluarga disimpan selama ini.
+
+### 7. Aturan dunia (satu kalimat)
+Cermin kecil warisan keluarga Erlangga selalu berembun dari bagian dalam kacanya setiap kali seseorang di dekatnya menyembunyikan kebenaran soal uang atau soal keluarga, dan embun itu tidak bisa dilap dari luar.
+- **Awal (bab 1):** cermin berembun setiap pagi di laci arsip Wulan, lalu hilang sesaat dan memperlihatkan ukiran di bingkai belakangnya; aturan ini yang memaksa cerita bergerak.
+- **Tengah:** embun kembali dan bertahan setiap kali catatan utang keluarga dibuka tetapi masih ada yang ditutup-tutupi, menjadi penanda diam-diam bahwa pengakuan Ibu belum lengkap.
+- **Klimaks (bab 23–26):** di hadapan dua keluarga dan saksi tertua, ketika wasiat dibacakan utuh dan tidak ada lagi kebenaran yang disembunyikan, cermin berhenti berembun untuk pertama kalinya secara tetap; melanggar aturan sebaliknya juga berlaku: selama masih ada yang disembunyikan, cermin tidak akan pernah bening.
+
+### 8. Jenis lawan
+**Keadaan-sistem:** jerat utang konsumtif, pinjaman online ilegal, dan kebiasaan dua generasi keluarga menyembunyikan kebenaran soal uang. Penagih dan pemberi pinjaman adalah wajah sesaatnya, tetapi lawan sebenarnya adalah sistem utang dan budaya diam yang membuat catatan keluarga berantakan dan wasiat hanya terbaca separuh.
+
+### 9. Suara tokoh
+- **Wulan Erlangga (ESTP):** sapaan dan pola khasnya adalah bertanya dengan angka: "Berapa? Kepada siapa? Kapan jatuh tempo?" Kalimatnya pendek, cepat, konkret, berbentuk daftar dan perintah yang bisa dilakukan sekarang juga. Yang tidak pernah ia katakan langsung: bahwa ia takut dan bahwa ia lelah memikul semuanya sendiri; keduanya ia ganti dengan kalimat "kita hitung dulu".
+- **Daniel Wenda (INTJ), lawan/pasangan utama:** bicara seperlunya, kalimat singkat dan datar, satu kalimat untuk satu keputusan, dan hampir selalu menyebut waktu dan tempat dengan tepat ("Jam tujuh. Di gudang."). Yang tidak pernah ia katakan langsung: perasaannya dan alasan sebenarnya ia selalu datang; kehadirannya yang tepat waktu adalah satu-satunya pengakuannya.
+
+### 10. Kalimat ikonik
+**"Embun tidak bisa dilap dari luar."** (6 kata)
+- Lahir dari aturan dunia: embun cermin datang dari dalam dan hanya hilang bila kebenaran dibuka dari dalam.
+- Kemunculan pertama (bab 1): diucapkan Wulan dengan nada biasa, seperti mengutip kata neneknya, saat seorang petugas muatan menertawakan cerminnya yang berembun.
+- Kemunculan klimaks (bab 23–26): diucapkan kembali dengan makna berubah, ketika Wulan menyadari kebenaran keluarganya tidak bisa ia bersihkan dari jauh dengan catatan, melainkan harus dihadapi dari dalam ruangan yang sama.
+- Uji cabut: di luar novel, kalimat ini tetap bermakna sebagai kutipan: masalah yang sumbernya di dalam tidak bisa diselesaikan dengan mengelap permukaannya saja.
+
+### 11. Uji trailer bab 1
+Kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novel: pengumuman pembongkaran gudang arsip membuat Wulan menjadi orang terakhir yang memegang cermin warisan, dan untuk pertama kalinya dalam tiga tahun embun cermin itu hilang, memperlihatkan ukiran bahwa separuh wasiat ada pada cermin itu dan separuhnya lagi ada pada orang yang paling takut membicarakan utang, tepat pada hari penagih datang menagih utang ibunya. Dari satu kejadian itu pendengar sudah bisa menebak seluruh cerita: perburuan separuh wasiat, pengakuan orang yang paling takut membicarakan utang, dan pertarungan menyelamatkan keluarga dari jerat utang.

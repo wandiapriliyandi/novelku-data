@@ -1,34 +1,38 @@
 # Bab 1: Orang Terakhir yang Memegang Cermin
 
+"Cerminnya berembun lagi, Wulan?"
+
 Pengumuman mendadak pagi itu, bahwa gudang arsip lama bandara akan dibongkar sore ini juga, membuat Wulan Erlangga menjadi orang terakhir yang memegang cermin kecil yang selalu berembun dari dalam, peninggalan wasiat keluarga yang baru pernah dibacakan separuh.
 
-Cermin itu sebenarnya tidak boleh ada di Wamena. Tempatnya di rumah Ibu, di kampung halaman, di dalam lemari wasiat keluarga. Tetapi tiga tahun lalu, sebelum merantau, Wulan membawanya, dengan izin Ibu, untuk "dijaga", dan sejak itu cermin bundar sebesar telapak tangan itu tinggal di laci meja arsipnya, di antara map-map daftar muatan pesawat perintis.
+Yang bertanya itu seorang petugas muatan yang lewat membawa map. Wulan mengangkat cermin bundar sebesar telapak tangan itu dari laci meja arsipnya dan mengelap kacanya dengan ujung jilbab. Embun itu diam saja, seperti napas orang yang terjebak di balik kaca.
 
-Dan seperti biasa, pagi itu kacanya berembun. Dari dalam. Wulan mengelapnya dengan ujung jilbab; embun itu tetap di sana, seperti napas seseorang yang terjebak di balik kaca. Menurut cerita keluarga, cermin itu berembun setiap kali ada yang menyembunyikan kebenaran. Pagi ini, Wulan memilih untuk tidak memikirkan siapa orangnya.
+"Embun tidak bisa dilap dari luar," kata Wulan. "Kata Nenekku dulu begitu."
 
-Ia kembali ke pekerjaannya, dan ke kebiasaannya. Di laci yang sama, di bawah cermin, ada buku catatan kecil bersampul batik: buku keuangan Wulan. Setiap pagi sebelum bekerja, ia menulis. *Gaji masuk. Tabungan dipindah lebih dulu: sekian. Dana darurat: sekian. Belanja minggu ini: sekian.* Teman-teman sekantornya menertawakan kebiasaan itu. "Gaji petugas arsip saja dicatat seperti bendahara negara," kata mereka. Wulan hanya tersenyum. Ia tahu persis, sampai ke receh terakhir, uangnya ada di mana dan untuk apa. Tidak banyak orang bisa bilang begitu.
+Petugas itu tertawa dan pergi. Wulan tidak ikut tertawa. Menurut cerita keluarga, cermin itu berembun setiap kali ada orang di dekatnya menyembunyikan kebenaran, soal uang atau soal keluarga. Pagi ini, di ruang arsip yang berbau kertas dan minyak tanah, sementara pesawat perintis memanaskan mesin di luar, Wulan memilih tidak memikirkan siapa orangnya.
 
-Pukul sepuluh, ponselnya bergetar. Ibu. Suara di seberang bergetar lebih dulu sebelum kata-katanya keluar.
+Cermin itu sebenarnya tidak boleh ada di Wamena. Tempatnya di rumah Ibu, di kampung halaman, di dalam lemari wasiat keluarga. Tiga tahun lalu, sebelum merantau, Wulan membawanya dengan izin Ibu, katanya untuk dijaga. Sejak itu cermin itu tinggal di laci meja arsipnya, di antara map-map daftar muatan yang tidak boleh meleset satu kilogram pun.
 
-"Wulan... orang-orang itu datang lagi ke rumah. Katanya utang Ibu sudah jatuh tempo. Mereka bilang kalau minggu ini tidak dibayar, mereka ambil tanah kebun."
+Di laci yang sama, di bawah cermin, ada buku catatan kecil bersampul batik. Buku keuangan Wulan. Setiap pagi sebelum bekerja ia menulis: gaji masuk, tabungan dipindah lebih dulu, dana darurat ditambah, belanja minggu ini dibatasi. Sampai ke receh terakhir ia tahu uangnya ada di mana dan untuk apa. Teman-teman sekantornya menertawakan kebiasaan itu. "Gaji petugas arsip saja dicatat seperti bendahara negara." Wulan hanya tersenyum. Tidak banyak orang bisa bilang begitu tentang uangnya sendiri.
 
-Wulan menutup buku catatannya perlahan. "Utang yang mana, Bu? Berapa? Kepada siapa?"
+Pukul sepuluh, ponselnya bergetar. Ibu.
 
-Hening. Lalu, sangat pelan: "Ibu... tidak ingat persis. Ada yang dari koperasi, ada yang dari orang yang biasa datang itu. Ada juga yang... atas nama Ibu, tapi yang memakai uangnya tetangga kita, waktu dia minta tolong dulu."
+"Wulan... orang-orang itu datang lagi ke rumah. Katanya utang Ibu sudah jatuh tempo. Kalau minggu ini tidak dibayar, mereka ambil tanah kebun."
 
-Di saat yang sama, pesan masuk dari Raka, adiknya yang berumur tujuh belas tahun: *Kak, aku dapat tawaran pinjaman di aplikasi, limitnya besar. Buat ganti ponsel, yang lama layarnya retak. Teman-temanku semua pakai. Kirim KTP saja, katanya.*
+Tangan Wulan berhenti di atas buku catatannya. "Utang yang mana, Bu? Berapa jumlahnya? Kepada siapa?"
 
-Wulan menatap dua pesan itu bergantian. Lalu ia membuka halaman baru di buku catatannya dan menulis dengan huruf yang tegas, seperti ia menulis daftar muatan pesawat yang tidak boleh meleset satu kilogram pun:
+Hening lama. Lalu, sangat pelan: "Ibu tidak ingat persis. Ada yang dari koperasi. Ada yang dari orang yang biasa datang itu. Ada juga yang atas nama Ibu, tapi yang memakai uangnya tetangga kita, waktu dia minta tolong dulu."
 
-*Hari ini: pulang. Urus utang keluarga satu per satu. Tidak ada utang baru. Raka: JANGAN kirim KTP itu.*
+Belum sempat Wulan menjawab, pesan masuk dari Raka, adiknya yang berumur tujuh belas tahun: *Kak, aku dapat tawaran pinjaman di aplikasi, limitnya besar. Buat ganti ponsel, yang lama layarnya retak. Teman-temanku semua pakai. Kirim KTP saja, katanya.*
 
-Ia menelepon Raka lebih dulu. "Dengar Kakak. Pinjaman yang meminta KTP dan menawarkan limit besar tanpa jelas bunga dan dendanya itu bukan rezeki, itu perangkap. Uang untuk ponsel baru adalah keinginan, bukan kebutuhan, ponselmu yang retak itu masih bisa menelepon Kakak, buktinya. Kalau kamu mengambil utang untuk keinginan, kamu membayar keinginan itu berkali-kali lipat. Kakak pulang minggu ini. Kita hitung semuanya bersama, pakai angka, di atas meja. Mengerti?"
+Wulan menatap dua pesan itu bergantian. Lalu ia membuka halaman baru di buku catatan batiknya dan menulis dengan huruf tegas: *Hari ini: pulang. Urus utang keluarga satu per satu. Tidak ada utang baru. Raka: JANGAN kirim KTP itu.*
+
+Ia menelepon Raka lebih dulu. "Dengar Kakak. Pinjaman yang minta KTP dan menawarkan limit besar tanpa bunga dan denda yang jelas itu bukan rezeki. Itu perangkap. Ponsel baru itu keinginan, bukan kebutuhan. Ponselmu yang retak masih bisa menelepon Kakak, buktinya ini. Utang untuk keinginan dibayar berkali-kali lipat. Kakak pulang minggu ini. Kita hitung semuanya bersama, pakai angka, di atas meja. Mengerti?"
 
 Di seberang, Raka diam lama. "...Mengerti, Kak."
 
-Sore itu, sebelum gudang arsip dibongkar, Wulan membereskan lacinya. Ia mengambil cermin kecil itu untuk terakhir kali, setidaknya begitu rencananya, dan tertegun.
+Sore itu, sebelum gudang arsip dibongkar, Wulan membereskan lacinya. Matanya sempat tertumbuk pada denah gudang yang tertempel di dinding: empat ruang tergambar rapi di sana. Ruang tempat mejanya berdiri selama tiga tahun tidak termasuk di dalamnya. Ia tidak sempat memikirkannya. Ia mengambil cermin kecil itu untuk terakhir kalinya, setidaknya begitu rencananya, dan tertegun.
 
-Embun di dalam kaca itu sudah hilang sama sekali. Bersih. Bening. Untuk pertama kalinya dalam tiga tahun.
+Embun di dalam kaca itu hilang sama sekali. Bersih. Bening. Untuk pertama kalinya dalam tiga tahun.
 
 Dan di permukaan kaca yang bening itu, memantul bukan wajah Wulan, melainkan tulisan tangan kecil yang terukir di bingkai belakang cermin, yang selama ini tertutup embun dan tidak pernah terbaca:
 
