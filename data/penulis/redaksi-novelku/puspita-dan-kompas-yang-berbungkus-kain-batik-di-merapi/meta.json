@@ -4,6 +4,126 @@
       "file": "bab-01.md",
       "judul": "Surat Tanpa Nama di Posko",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Surat yang Tidak Bisa Diantar",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Tinta Empat Puluh Tahun",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Pertanyaan yang Pulang Lagi",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Gudang Arsip Pos Lama",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Mulut Deni",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Orang Asing yang Kembali",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Botol-Botol Kosong",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Di Depan Pintu",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Nama yang Tidak Tercatat",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Dua Daftar",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Botol di Atas Dipan",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Di Tanah Penanda",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Yang Tidak Jadi Kutanyakan",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Hitungan Bu Lastri",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Kursi yang Kosong",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Botol Ketujuh",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Status Awas",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Daftar Cadangan",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Surat Bisa Menunggu",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Tiga Ketukan",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Nama yang Terjawab",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Bukan untuk Dibawa Pergi",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Dibacakan pada Peringatan",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Alamat Terakhir",
+      "nomor": 25
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +134,13 @@
     "Inspiratif"
   ],
   "judul": "Semua Alamat di Kepala",
-  "jumlah_bab": 1,
+  "jumlah_bab": 25,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Puspita Aditama, tukang pos keliling lereng Merapi yang hafal semua alamat dari ingatan, menemukan surat tanpa nama yang dialamatkan kepada neneknya — perempuan yang hilang pada malam erupsi besar empat puluh tahun lalu. Pada hari yang sama, seorang asing datang ke posko menanyakan botol berisi gulungan kertas milik Mbah Wiryo, saksi tua yang menolak bicara tentang kapal yang namanya tidak pernah tercatat berlabuh. Novel ringan pola miniseri: target 25 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Puspita Aditama, tukang pos keliling lereng Merapi yang hafal semua alamat dari ingatan, menemukan surat tanpa nama yang dialamatkan kepada neneknya ,  perempuan yang hilang pada malam erupsi besar empat puluh tahun lalu. Pada hari yang sama, seorang asing datang ke posko menanyakan botol berisi gulungan kertas milik Mbah Wiryo, saksi tua yang menolak bicara tentang kapal yang namanya tidak pernah tercatat berlabuh. Novel ringan pola miniseri: 25 bab, tamat.",
   "slug": "puspita-dan-kompas-yang-berbungkus-kain-batik-di-merapi",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
