@@ -4,6 +4,81 @@
       "file": "bab-01.md",
       "judul": "Nama yang Dilarang Disebut",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Tinta yang Masih Basah",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Tahap Pertama Wasiat",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Kunci yang Diganti",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Cara Bertanya yang Benar",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Ukuran yang Tidak Pernah Lupa",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Baris Terakhir di Kertas Itu",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Keranjang yang Akhirnya Diserahkan",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Nama yang Terucap di Ruang Arsip",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Pengakuan di Luar Gedung",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Suara yang Tidak Lagi Dijahit",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Tukar yang Ditolak",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Sebut Namanya, Ia Mendengar",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Api di Gudang Arsip",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Amplop untuk Penjahitku",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Seragam Tanpa Rahasia",
+      "nomor": 16
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +89,13 @@
     "Horor"
   ],
   "judul": "Penjahit yang Menyimpan Ukuran Pelanggan Lama",
-  "jumlah_bab": 1,
+  "jumlah_bab": 16,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Surya Teguh, penjahit tua di Pecinan Semarang yang hafal ukuran semua pelanggan lamanya, terseret ke dalam pusaran wasiat pendiri Apotek Sumber Waras yang dibacakan bertahap oleh notaris. Sebuah foto lama yang jatuh dari arsip, seragam pendiri yang dikunci tiga lapis, dan jurnal yang hilang separuh membawanya berhadapan dengan Pak Darmawan — orang kepercayaan keluarga Wijaya yang ternyata menyimpan agenda sendiri. Novel ringan pola miniseri: target 16 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Surya Teguh, penjahit tua di Pecinan Semarang yang hafal ukuran semua pelanggan lamanya, terseret ke dalam pusaran wasiat pendiri Apotek Sumber Waras yang dibacakan bertahap oleh notaris. Sebuah foto lama yang jatuh dari arsip, seragam pendiri yang dikunci tiga lapis, dan jurnal yang hilang separuh membawanya berhadapan dengan Pak Darmawan, orang kepercayaan keluarga Wijaya yang ternyata menyimpan agenda sendiri. Novel ringan pola miniseri: 16 bab, tamat.",
   "slug": "seragam-lama-yang-dikunci-tiga-lapis-kisah-surya-di-pecinan-semarang",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }

@@ -95,3 +95,53 @@ Surya Teguh, penjahit tua di Pecinan Semarang yang hafal ukuran semua pelanggan 
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | amanah/tanggung jawab |
 | elemen_pendukung_khas | dokumen/surat di dalam cerita |
+
+## Standar Best Seller + Film v2 (dilengkapi 5 Des 2026)
+
+### 1. Logline berharga
+Surya Teguh, penjahit tua yang hafal ukuran semua pelanggan lamanya, harus membuka seragam pendiri yang dulu ia jahit sendiri dan mengakui rahasia yang ia diamkan sepuluh tahun, dengan harga kehilangan kiosnya, kedamaian masa tuanya, dan keselamatan dirinya, agar wasiat Apotek Sumber Waras yang sebenarnya terbaca dan apotek itu tidak jatuh ke tangan yang salah.
+
+### 2. Busur tokoh utama dan luka ganda
+- **Mau:** menjalani masa tua dengan damai dan memastikan kios jahitnya tidak digusur proyek renovasi.
+- **Butuh:** berani bersuara; berhenti menyimpan kebenaran orang lain seperti ia menyimpan ukuran pelanggan, rapi dan tidak pernah dibuka.
+- **Luka terlihat:** sepuluh tahun lalu ia diperintah diam oleh Pak Darmawan ("Yang lama-lama jangan diutak-atik") dan menurut; sejak itu ia hidup dengan rasa bersalah itu, dan kini kiosnya terancam gusur oleh pihak yang sama, bukti ia tidak pernah melawan.
+- **Kebiasaan salah yang diulang:** setiap kebenaran mendekat, Surya menjahitnya rapat. Ia diam, mencatat, dan tidak pernah menyebut. Ia tahu nama asli pendiri dan bahwa separuh jurnal dijahit di dalam seragam, tetapi memilih diam bertahun-tahun dan menyebut diamnya kehati-hatian.
+- **Pilihan klimaks (bab 12-14):** di depan notaris, Surya membuka lapisan ketiga seragam dan mengakui di depan semua orang bahwa ialah yang menjahit separuh jurnal itu ke dalamnya dan bahwa ia diam selama ini. Ia mengakui kebiasaan diamnya sebagai kesalahannya sendiri, bukan lagi sebagai kesetiaan.
+- **Keadaan akhir:** Surya menjahit seragam baru untuk apotek rakyat yang lahir kembali, kali ini tanpa satu pun rahasia di lapisannya, dan tersenyum pada foto pendiri yang tergantung lurus.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1-5): pribadi.** Seragam muncul di kios yang terkunci dan nama Surya tertulis dengan tinta basah di dasar peti kosong. Yang terancam: ketenangan hidup dan kiosnya.
+- **Sepertiga tengah (bab 6-11): nama baik dan kepercayaan.** Pak Darmawan menyebar isu Surya pikun, memindahkan arsip, mengganti kunci gudang. Larasati yang semula curiga perlahan menjadi sekutu, dan surat-surat Nek Siu Lan membuka hubungan lama pendiri. Yang terancam: reputasi Surya dan satu-satunya sekutunya.
+- **Sepertiga akhir (bab 12-16): kebenaran dan warisan.** Jurnal terbaca, pewaris sebenarnya terungkap bukan keluarga Wijaya, gudang arsip terbakar, Pak Darmawan kabur membawa peti kosong. Yang terancam: wasiat itu sendiri dan keselamatan Surya.
+
+### 4. Tiga adegan besar visual dan poster
+- **Awal (bab 1):** di apotek yang ramai pagi hari, seorang anak demam tiga hari terkulai lemas; sirup mahal gagal dan dimuntahkan, lalu Nek Siu Lan membaca tanda bahaya dari cubitan kulit yang lambat kembali dan memerintahkan rujukan saat itu juga. Ambulans pergi, dan di lantai gudang arsip foto pendiri tergeletak retak di samping peti yang terbuka dan kosong.
+- **Tengah:** pada satu tahap pembacaan wasiat, keranjang surat-surat tak terkirim milik Nek Siu Lan akhirnya dibuka dan dibacakan di ruang arsip; setiap surat yang dibaca mengubah cara semua orang memandang pendiri, dan jarum jam dinding berhenti tepat saat satu nama hampir terucap.
+- **Klimaks (bab 12-14):** di depan notaris dan keluarga Wijaya, Surya membuka lapisan ketiga seragam dengan gunting jahitnya sendiri, benang merah putus satu per satu, dan separuh jurnal yang hilang terangkat dari dalamnya. Malam yang sama gudang arsip terbakar dan Pak Darmawan menghilang bersama peti kosong.
+- **Poster:** seorang penjahit tua mengangkat seragam dokter putih kekuningan dengan jahitan benang merah di kerahnya, berdiri di bawah foto besar pendiri yang kacanya retak, di gudang arsip yang gelap.
+
+### 5. Subplot cermin
+Nek Siu Lan menghadapi versi kecil dari masalah Surya: puluhan tahun ia menyimpan keranjang surat-surat tak terkirim alih-alih menyerahkannya, diam dengan alasan menjaga perasaan orang. Ketika ia akhirnya menyerahkan keranjang itu dan membiarkan surat-suratnya dibaca, Surya melihat akibat dari diam yang terlalu lama, dan cermin itu yang memberanikannya membuka seragam.
+
+### 6. Tanam-panen komposisi v2
+- **Aturan dunia:** larangan menyebut nama asli pendiri di dalam gedung apotek, ditanam di bab 1 lewat bisikan Nek Siu Lan; dipakai dan dilanggar di tengah, dan dilanggar dengan sengaja di klimaks.
+- **Benda:** jahitan benang merah di kerah seragam, ditanam di bab 1 sebagai jahitan tangan Surya sendiri; dipanen saat lapisan ketiga dibuka di klimaks, dan kembali di bab terakhir pada seragam baru yang ia jahit tanpa rahasia.
+- **Kalimat:** "Sebut namanya, ia mendengar." ditanam di bab 1 sebagai peringatan biasa; dipanen di klimaks dengan makna berubah.
+- **Bebas 1:** selembar kertas bertuliskan nama Surya dengan tinta yang masih basah di dasar peti kosong (bab 1); dipanen saat terungkap siapa yang membuka peti dan memanggil Surya kembali ke rahasia lama itu.
+- **Bebas 2:** foto pendiri yang jatuh dengan kaca retak membelah wajahnya (bab 1); dipanen di bab terakhir ketika foto itu tergantung lurus dan Surya tersenyum kepadanya.
+
+### 7. Aturan dunia satu kalimat
+Di dalam gedung Apotek Sumber Waras, nama asli pendiri tidak boleh disebut; siapa menyebutnya akan didengar oleh foto pendiri di ruang arsip, dan gedung itu menjawab dengan kejadian ganjil. Akibat bila dilanggar: foto jatuh, jarum jam berhenti, bau kamper muncul tanpa sumber. **Awal:** di bab 1 nama itu hampir terucap di dekat tangga arsip dan foto pendiri jatuh retak. **Tengah:** nama itu terucap di gudang arsip pada satu tahap pembacaan wasiat dan jarum jam dinding berhenti. **Klimaks:** Surya sendiri yang dengan sengaja menyebut nama asli pendiri di depan notaris sebelum membuka lapisan ketiga, menerima akibatnya, dan kejadian ganjil terakhir terjadi sebelum kebenaran terbaca.
+
+### 8. Jenis lawan
+**Orang:** Pak Darmawan, manajer kepercayaan keluarga selama 30 tahun yang menjalankan agenda sendiri soal tanah dan bangunan apotek. Tekanan korporasi para pewaris Wijaya Farma adalah latar keadaan, bukan lawan utama.
+
+### 9. Suara tokoh
+- **Surya Teguh (ESFJ):** bicara lewat ukuran dan jahitan ("Ukuran Bapak tidak berubah sejak dulu"), kalimat pendek dan hangat, menyapa "Nak" dan "Pak", register baku ringan yang sopan. Yang tidak pernah ia katakan langsung: bahwa ia takut, dan bahwa ia tahu rahasia pendiri. Ia menggantinya dengan membicarakan ukuran, lipatan, dan benang.
+- **Larasati Wijaya (ISTP):** kalimat sangat pendek, berisi angka dan tenggat ("Ambulans berapa menit?"), register formal dan efisien, tanpa basa-basi. Yang tidak pernah ia katakan langsung: bahwa ia takut pada ruang arsip dan mulai meragukan keluarganya sendiri. Ia menggantinya dengan membicarakan jadwal, dokumen, dan prosedur.
+
+### 10. Kalimat ikonik
+**"Sebut namanya, ia mendengar."** (4 kata), lahir dari aturan dunia soal nama pendiri. Muncul pertama di bab 1 sebagai peringatan biasa yang diucapkan Nek Siu Lan; muncul lagi di klimaks diucapkan Surya sendiri tepat sebelum ia menyebut nama asli pendiri, dan maknanya berubah dari larangan menjadi keberanian memanggil kebenaran pulang. Uji cabut: di luar novel, kalimat ini tetap bermakna utuh sebagai peringatan bahwa nama yang disebut akan memanggil pemiliknya.
+
+### 11. Uji trailer bab 1
+Kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novelnya: seragam dari peti berkunci tiga lapis muncul terlipat di meja jahit Surya di dalam kios yang terkunci, sementara petinya di gudang arsip ditemukan terbuka dan kosong, menyisakan selembar kertas bertuliskan nama Surya dengan tinta yang masih basah. Siapa pun yang mendengarnya akan menebak seluruh cerita ini: penjahit yang dulu menjahit rahasia ke dalam seragam itu kini dipanggil untuk membukanya.
