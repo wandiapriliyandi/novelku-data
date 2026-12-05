@@ -96,3 +96,62 @@ Bagas Hastuti, apoteker yang meracik obat sambil bernyanyi dan tinggal bersama k
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | rasa syukur |
 | elemen_pendukung_khas | dokumen/surat di dalam cerita |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline berharga
+Bagas Hastuti, apoteker yang meracik obat sambil bernyanyi, mengejar nama penjaga pertama perpustakaan keliling yang dihapus dari daftar resmi, dan harga yang harus ia bayar adalah menyanyikan lagu yang disembunyikan keluarganya selama dua generasi di depan seluruh kampung, membuka malu lama keluarganya tepat di hadapan orang-orang yang selama ini ia tolong. Uji ceritakan ulang 30 detik: orang yang mendengarnya akan bertanya, beranikah ia menyanyi, dan nama siapa sebenarnya yang dihapus itu.
+
+### 2. Busur tokoh dan luka ganda
+- **Mau:** mengetahui nama penjaga pertama perpustakaan keliling, sosok yang disebut keluarganya hanya sebagai yang tidak tercatat.
+- **Butuh:** berani menuntut kebenaran tentang keluarganya sendiri, bukan hanya sigap menolong orang lain.
+- **Luka terlihat:** di papan daftar penjaga bus ada satu baris kosong tempat nama kakek buyutnya seharusnya tertulis, dan setiap pertanyaan Bagas tentang baris itu selalu dijawab "belum waktunya", sehingga ia tumbuh sebagai penolong semua orang yang pertanyaannya sendiri tidak pernah ditolong jawabannya.
+- **Kebiasaan salah yang diulang:** setiap kali pertanyaan tentang nama itu mendekat, Bagas mengalihkan diri dengan menolong orang lain, membereskan sesuatu, atau bersenandung; ia menyelamatkan semua orang kecuali rasa penasarannya sendiri.
+- **Pilihan klimaks:** di bab 24, pada malam peringatan perpustakaan keliling, Bagas berhenti menghindar dan menyanyikan lagu penjaga pertama sampai selesai tanpa salah nada di depan warga dan keluarganya, mengakui di hadapan semua orang bahwa penjaga yang dihapus itu adalah darah dagingnya sendiri.
+- **Keadaan akhir:** nama kakek buyut dipulihkan dan tercatat kembali, dan Bagas menjadi penjaga tercatat pertama dalam dua generasi, orang yang akhirnya menolong namanya sendiri.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1 sampai 10):** taruhan pribadi. Rasa penasaran Bagas melawan keheningan keluarga; yang dipertaruhkan adalah ketenangan rumah tiga generasi dan kesabaran Nenek Salma. Mesin ketik mengetik satu baris setiap malam berhujan, dan syarat saksi mulai terungkap.
+- **Sepertiga tengah (bab 11 sampai 22):** taruhan komunitas. Arsip bus diaudit, izin dan dana perpustakaan keliling dipertanyakan, dan kampung mulai membicarakan nama yang dihapus; yang dipertaruhkan adalah hidup matinya perpustakaan keliling dan nama baik keluarga Hastuti bila tuduhan lama itu ternyata benar.
+- **Sepertiga akhir (bab 23 sampai 31):** taruhan kehormatan. Pada malam peringatan, satu nada yang salah berarti saksi diam selamanya dan nama itu hilang untuk kedua kalinya; yang dipertaruhkan adalah kehormatan keluarga di depan seluruh kampung dan hak Bagas atas sejarahnya sendiri.
+
+### 4. Dunia khas
+Bus perpustakaan keliling Enrekang yang menjadi tempat netral kampung, rumah besar tiga generasi dengan meja makan panjang tempat semua rahasia akhirnya bocor, apotek kecil keluarga yang berbau obat dan kertas resep, serta musim hujan yang membuat atap seng bus berbunyi seperti ketikan. Mesin ketik tua hanya mengetik sendiri pada malam berhujan, selalu satu nama atau satu baris dari masa lalu perpustakaan.
+
+### 5. Tiga adegan besar dan poster
+- **Awal (bab 1):** dalam satu sore berhujan Bagas membagi dirinya untuk dua korban sekaligus, menekan pelipis Pak Dullah lewat tangan Fajar sambil memiringkan ibu yang pingsan ke posisi pemulihan, sementara mesin ketik tanpa pengirim menunggu di sudut bus.
+- **Tengah (bab 16):** pada malam berhujan, mesin ketik mengetik baris yang menuduh keluarga Hastuti sendiri, dan untuk pertama kalinya meja makan panjang keluarga itu pecah oleh pertengkaran yang tidak bisa ditenangkan siapa pun.
+- **Klimaks (bab 24 sampai 25):** pada malam peringatan perpustakaan keliling, Bagas menyanyikan lagu penjaga pertama sampai selesai tanpa salah nada di hadapan warga dan keluarganya, lalu Pak Dullah berdiri dan bicara untuk pertama kalinya tentang masa lalu itu.
+- **Poster:** seorang lelaki muda bernyanyi sendirian di depan bus perpustakaan yang terang benderang di tengah hujan malam, di hadapan warga kampung yang terdiam, sementara mesin ketik tua di sampingnya mengetik dengan sendirinya.
+
+### 6. Suara tokoh
+- **Bagas (ESTJ):** kalimat pendek, jelas, dan berbentuk perintah saat keadaan darurat; hangat dan suka bercanda di luar darurat; bila pertanyaan menyakitkan mendekat, ia bersenandung atau mengalihkan tangannya pada pekerjaan. Yang tidak pernah ia katakan langsung: bahwa ia malu dan marah karena sejarah keluarganya disembunyikan darinya.
+- **Nenek Salma:** kalimat singkat, hemat kata, dengan nada penutup percakapan; memanggil semua cucu dengan sapaan "Nak". Yang tidak pernah ia katakan langsung: nama kakek buyut Bagas dan alasan nama itu dihapus.
+- **Pak Dullah:** bicara lambat, terputus-putus, dan selalu dalam bentuk syarat atau kalimat lama; ia tidak pernah menceritakan masa lalu secara langsung, hanya membuka pintunya sedikit demi sedikit.
+- **Rina:** bicara cepat, ceplas-ceplos, telepon selalu di tangan dan merekam; memanggil Bagas dengan sapaan "Kak". Yang tidak pernah ia katakan langsung: bahwa ia takut nama keluarganya rusak.
+- **Fajar:** panikan, banyak bertanya, dan mengatakan persis apa yang ia rasakan; kelucuan lahir dari kepolosannya, bukan dari kebodohan.
+
+### 7. Subplot cermin
+Rina diam-diam merekam Nenek Salma yang tanpa sadar menyenandungkan lagu penjaga pertama di dapur. Rina menghadapi versi kecil dari masalah Bagas: menyimpan kebenaran demi melindungi keluarga, atau membukanya dan melukai orang yang paling ia sayangi. Di bab 19 Rina memilih menyerahkan rekaman itu hanya kepada Bagas, bukan memutarnya di depan keluarga; pilihannya mengajarkan bahwa kebenaran harus dibuka oleh orang yang berhak, dengan cara yang benar. Ini menjadi cermin bagi pilihan Bagas di klimaks: bukan bocoran yang membebaskan nama itu, melainkan nyanyian keturunannya sendiri.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan, 1 benda, 1 kalimat, 2 bebas)
+1. **Aturan dunia:** syarat saksi (lihat butir 9). Ditanam di bab 1 lewat bisikan Pak Dullah dan ditegaskan di bab 2; dipakai di tengah pada bab 16 ketika Bagas berlatih dan lagu itu berhenti pada nada yang selalu salah; dipanen di bab 24 ketika ia menyanyikannya sampai selesai tanpa salah nada.
+2. **Benda:** pelat nama mesin ketik dengan ukiran yang dihapus. Ditanam di bab 1; di bab 12 Bagas menelusuri sisa goresannya di bawah cahaya dan menemukan dua huruf yang masih terbaca; dipanen di bab 30 ketika Bagas mengukir kembali nama lengkap kakek buyutnya dengan tangannya sendiri.
+3. **Kalimat:** kalimat ikonik "Tak tercatat bukan berarti tak menjaga." Ditanam diucapkan Pak Dullah di bab 1; dipanen di bab 25 diucapkan Bagas dengan makna yang berubah (lihat butir 11).
+4. **Bebas 1:** rekaman telepon Rina atas senandung Nenek Salma. Ditanam di bab 8; dipanen di bab 19 ketika rekaman itu menunjukkan nada yang selama ini salah dinyanyikan Bagas.
+5. **Bebas 2:** bisikan Pak Dullah di bab 1, "Nyanyianmu sama seperti..." Ditanam di bab 1; dipanen di bab 14 ketika Bagas sadar lagu yang ia nyanyikan setiap hari saat meracik obat adalah lagu penjaga pertama yang dimaksud syarat saksi.
+
+### 9. Aturan dunia satu kalimat
+Satu-satunya saksi yang masih hidup hanya akan bicara bila keturunan penjaga pertama menyanyikan lagu penjaga itu sampai selesai tanpa salah satu nada pun, dan satu nada yang salah berarti saksi berhak diam untuk selamanya serta pertanyaan itu tidak boleh diajukan lagi. Dipakai dan diuji di awal (bab 1 sampai 2, Pak Dullah menolak bicara dan syarat itu terucap), di tengah (bab 16, Bagas mencobanya dan gagal pada nada terakhir, sehingga semua jalan pintas tertutup), dan di klimaks (bab 24, Bagas menyanyikannya sampai selesai dan saksi akhirnya bicara).
+
+### 10. Lawan
+Lawan utama adalah sistem: adat diam keluarga besar Hastuti dan catatan resmi yang pernah menghapus satu nama, ditambah diri Bagas sendiri yang selalu menghindar dengan menolong orang lain. Tidak ada penjahat tunggal; Pak Dullah adalah penjaga pintu, bukan lawan, dan waktu adalah tekanan yang membuat saksi terakhir tidak bisa menunggu lebih lama lagi.
+
+### 11. Kalimat ikonik dan uji cabut
+Kalimat ikonik: "Tak tercatat bukan berarti tak menjaga." Enam kata, lahir dari aturan dunia tentang nama yang dihapus dan penjaga yang hanya diakui lewat lagunya. Kemunculan pertama di bab 1, diucapkan Pak Dullah sebagai gumaman biasa tentang penjaga lama bus. Kemunculan kedua di bab 25, sesudah Pak Dullah bicara, diucapkan Bagas di depan warga dengan makna yang berubah: kalimat itu kini berarti kakek buyutnya sungguh penjaga pertama perpustakaan keliling dan ia sendiri menerima tugas itu. Uji cabut: dicabut dari novelnya, kalimat ini tetap berdiri sebagai kutipan tentang semua orang yang bekerja tanpa pernah dicatat namanya.
+
+### 12. Uji trailer bab 1
+Kejadian bab 1 yang menjadi trailer: dalam satu sore berhujan, seorang apoteker menyelamatkan dua nyawa sekaligus dengan ilmu pertolongan pertama di tangga bus perpustakaan, sebuah mesin ketik berukir nama yang dihapus tiba tanpa pengirim, saksi tertua membisikkan kalimat tentang penjaga yang tak tercatat lalu kalimatnya terpotong, dan malamnya mesin ketik itu mengetik sendiri menyebut nama nenek sang apoteker. Siapa pun yang mendengar ringkasan ini akan menebak seluruh novelnya: misteri nama yang dihapus, saksi yang bungkam bersyarat, dan lagu lama keluarga sebagai satu-satunya kunci.
+
+### 13. Tema
+Tema satu kalimat: nama seseorang boleh dihapus dari kertas, tetapi pengabdiannya tidak bisa dihapus dari orang-orang yang pernah ia jaga. Tema diuji di klimaks lewat pilihan Bagas menyanyi di depan kampung, bukan diceramahkan.
