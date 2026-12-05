@@ -1,33 +1,37 @@
 # Bab 1: Buku yang Diserahkan Seorang Anak
 
-Seorang anak kecil menyerahkan buku catatan bersampul kain batik itu kepadaku sambil berbisik bahwa waktunya hampir habis, dan hal pertama yang kulakukan, karena aku Bagas Effendi dan aku tidak bisa menahan diri, adalah memeriksa apakah buku itu punya nomor registrasi.
+Seorang anak kecil menyerahkan buku catatan bersampul kain batik itu kepadaku sambil berbisik bahwa waktunya hampir habis, dan hal pertama yang kulakukan, karena aku tidak bisa menahan diri, adalah memeriksa nomor registrasinya.
 
-Tidak ada. Dan itu membuatku lebih gelisah daripada bisikan anak itu sendiri.
+Tidak ada nomor. Buku sebesar itu, setua itu, dan tidak terdaftar di mana pun. Itu membuatku lebih gelisah daripada bisikan anak itu sendiri.
 
-Namaku Bagas Effendi, akuntan. Aku perfeksionis dalam segala hal yang bisa dihitung, dan aku punya satu kelemahan yang selalu ditertawakan orang: aku menghindari angka tiga belas. Bukan takhayul, kataku selalu. Hanya... kehati-hatian. Sore ini aku sedang memeriksa pembukuan lama di Gedung Arsip Daerah Semarang ketika anak itu muncul di lorong rak, mungkin sembilan tahun, memakai kaus kebesaran, dan memegang buku tebal bersampul kain batik yang tampak lebih tua dari gedung ini.
+Gedung Arsip Daerah Semarang berbau kertas tua, kapur barus, dan debu yang tidak pernah benar-benar pergi. Rak-rak besi berderet sampai ke langit-langit, setiap berkas diikat tali dan ditempeli stempel tanggal, dan di gedung ini semua hal penting selalu berakhir dengan tanda tangan seseorang.
+
+Namaku Bagas Effendi, akuntan. Aku memeriksa pembukuan lama di gedung ini, dan aku perfeksionis dalam segala hal yang bisa dihitung sampai empat desimal. Aku juga punya satu kelemahan yang selalu menjadi bahan tertawaan: aku menghindari angka tiga belas. Bukan takhayul, kataku selalu. Kehati-hatian saja.
+
+Anak itu muncul di lorong rak menjelang gedung tutup, dari arah rak tiga belas, satu-satunya rak yang selalu kulewati tanpa menoleh. Mungkin sembilan tahun, kaus kebesaran, dan buku tebal itu tampak lebih tua dari gedung ini.
 
 "Buat Bapak," katanya. "Kata Nenek, waktunya hampir habis. Yang ini jangan sampai ikut dibakar."
 
-Lalu ia berlari, dan satpam di pintu depan bersumpah tidak melihat anak mana pun keluar.
+Lalu ia berlari. Satpam di pintu depan bersumpah tidak melihat anak mana pun keluar.
 
-Buku itu adalah catatan bantuan banjir besar, puluhan tahun lalu. Halaman demi halaman berisi daftar nama penerima bantuan, jumlah yang diterima, dan, ini yang membuatku duduk tegak, tanda tangan setiap penerima di kolom terakhir. Catatan yang rapi. Catatan yang bisa diperiksa. Catatan yang tidak bisa dibantah oleh ingatan siapa pun, karena semua orang yang menandatanganinya mengakui dengan tangan mereka sendiri apa yang mereka terima.
+Aku membawa buku itu ke meja Bu Wening, kepala arsiparis, yang sedang membereskan tumpukan berkas musnah untuk minggu depan. Ia mengangkat kacamatanya, memandang sampul kain batik itu lama sekali, lalu memandang tumpukan di mejanya.
 
-Sebagai akuntan, aku percaya satu hal: ingatan bisa berubah, cerita bisa dipoles, tetapi dokumen tertulis yang ditandatangani akan tetap sama seratus tahun kemudian. Itulah sebabnya aku membuka halaman terakhir dengan hati-hati.
+"Yang tertulis dan ditandatangani tidak mati, Gas," katanya. "Yang tidak tertulis, nasibnya seperti tumpukan ini. Dibakar sesuai jadwal, lalu semua orang bebas mengaku ingat apa saja."
 
-Halaman terakhir berbeda. Ada daftar nama, nama-nama yang tidak muncul di halaman mana pun sebelumnya, tanpa jumlah bantuan, dan tanpa satu pun tanda tangan. Kecuali satu paraf kecil di sudut bawah halaman. Paraf yang bentuknya tertanam di ingatanku, karena paraf itu ada di ijazahku, di surat pengangkatanku, di semua dokumen resmi yang pernah kutandatangani dengan bangga sebagai akuntan muda: bukan parafku. Paraf mentor lamaku. Orang yang mengajarkanku bahwa angka tidak pernah berbohong.
+"Sudah ada perusahaan yang bersurat dua kali," katanya lagi. "Mau membeli semua kertas lama sebelum dimusnahkan. Katanya untuk daur ulang." Ia mengatakannya seperti membaca pengumuman, tetapi ia menatapku seperti memberi peringatan.
 
-Pintu ruang baca terbuka. Prasetyo masuk.
+Buku itu catatan bantuan banjir besar puluhan tahun lalu. Halaman demi halaman berisi daftar nama penerima, jumlah yang diterima, dan tanda tangan setiap penerima di kolom terakhir. Rapi. Bisa diperiksa. Tidak bisa dibantah oleh ingatan siapa pun, karena setiap orang mengakuinya dengan tangannya sendiri.
 
-Pras. Saingan lamaku. Orang yang sepuluh tahun lalu mengalahkanku dalam seleksi konsultan dengan laporan yang, aku selalu yakin tapi tidak pernah bisa membuktikan, memakai angka-angkaku. Ia tersenyum dengan senyum jalan pintasnya.
+Halaman terakhirnya berbeda. Ada daftar nama yang tidak muncul di halaman mana pun sebelumnya, tanpa jumlah bantuan, dan tanpa satu pun tanda tangan. Sembilan belas nama. Aku menghitungnya dua kali, lalu sekali lagi, karena tanganku gemetar dan aku tidak percaya pada hitungan yang gemetar. Kecuali satu paraf kecil di sudut bawah halaman itu. Paraf yang tertanam di ingatanku, karena paraf itu ada di ijazahku dan di surat pengangkatanku: paraf mentor lamaku, orang yang mengajarkanku bahwa angka tidak pernah berbohong.
 
-"Gas. Lama tidak jumpa." Ia melirik tumpukan berkas musnah di meja sebelah. "Saya dengar gedung ini mau memusnahkan arsip lama minggu depan. Perusahaan saya bersedia membeli kertas-kertas tak berguna itu sebelum dibakar. Harga bagus. Daripada jadi abu, kan? Ada satu buku catatan banjir yang kami cari…"
+Pintu ruang baca terbuka. Prasetyo masuk. Pras. Saingan lamaku, yang sepuluh tahun lalu mengalahkanku dalam seleksi konsultan dengan laporan yang selalu kuyakini memakai angka-angkaku, tanpa pernah bisa kubuktikan.
 
-Ia berhenti. Karena ia melihat buku bersampul kain batik di tanganku.
+"Gas. Lama tidak jumpa." Ia melirik tumpukan berkas musnah di meja Bu Wening. "Perusahaan saya bersedia membeli kertas-kertas lama tak berguna itu sebelum dibakar. Harga bagus. Daripada jadi abu, kan? Ada satu buku catatan banjir yang kami cari."
 
-Pada saat yang sama, radio tua di meja Bu Wening, radio yang biasanya hanya menangkap siaran berita sore, berbunyi kresek, lalu mengeluarkan suara penyiar yang sangat jernih:
+Ia berhenti. Ia melihat buku bersampul kain batik di tanganku.
 
-"...diperingatkan kepada warga, besok akan terjadi kegaduhan di Gedung Arsip Daerah terkait penemuan sebuah buku catatan lama..."
+Saat itu radio tua di meja Bu Wening, radio yang biasanya hanya menangkap berita sore, berbunyi kresek, lalu mengeluarkan suara penyiar yang sangat jernih: "...diperingatkan kepada warga, besok akan terjadi kegaduhan di Gedung Arsip Daerah terkait penemuan sebuah buku catatan lama..."
 
 Besok.
 
-Aku menatap Pras. Pras menatap buku di tanganku. Dan di luar jendela, langit Semarang mulai meredup menuju gerhana yang kata kalender akan datang minggu ini, gerhana yang, menurut cerita orang-orang tua di kampungku dulu, adalah satu-satunya saat pasar malam lama di tanah kosong sebelah gedung ini terlihat buka kembali.
+Aku menatap Pras. Pras menatap buku di tanganku. Di luar jendela, langit Semarang meredup menuju gerhana yang kata kalender datang minggu ini. Kata orang-orang tua di kampungku dulu, hanya pada malam gerhana pasar malam lama di tanah kosong sebelah gedung ini terlihat buka kembali.

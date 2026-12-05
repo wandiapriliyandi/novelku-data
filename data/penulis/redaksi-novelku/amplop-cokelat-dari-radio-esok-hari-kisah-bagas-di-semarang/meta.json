@@ -4,6 +4,101 @@
       "file": "bab-01.md",
       "judul": "Buku yang Diserahkan Seorang Anak",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Kegaduhan yang Sudah Diumumkan",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Kaset Bertanggal Minggu Depan",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Perempuan di Belakang Tanah Kosong",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Tawaran untuk Berhenti Bertanya",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Berita Tentang Percepatan",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Nomor yang Melompat",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Daftar yang Diketik Ulang",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Keberatan yang Tidak Ada",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Peta di Lantai Ruang Baca",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Paraf di Label Kaset",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Tanda Tangan Bu Wening",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Harga Sebuah Tanda Tangan",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Suara dari Malam Gerhana",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Isi Amplop Cokelat",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Malam Pasar Malam",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Tanggal Tiga Belas",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Nomor Agenda untuk Sepuluh Tahun",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Surat yang Dibuka Kembali",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Nama di Ruang Baca",
+      "nomor": 20
     }
   ],
   "cover": "sampul.jpg",
@@ -13,13 +108,13 @@
     "Fiksi Ilmiah"
   ],
   "judul": "Tawaran yang Terlalu Bagus",
-  "jumlah_bab": 1,
+  "jumlah_bab": 20,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Bagas Effendi, akuntan perfeksionis yang takut pada angka 13, menerima buku catatan bersampul kain batik dari seorang anak misterius di Gedung Arsip Daerah Semarang — catatan bantuan banjir besar puluhan tahun lalu yang halaman terakhirnya memuat daftar nama tanpa tanda tangan. Di saat yang sama, saingan lamanya kembali dengan tawaran membeli berkas lama sebelum dimusnahkan, dan radio tua gedung itu mulai menyiarkan berita dari esok hari menjelang gerhana. Dengan keyakinan bahwa dokumen tertulis dan tanda tangan adalah bukti yang tidak bisa dibantah, Bagas memburu nama penulis catatan itu sebelum tenggat pemusnahan arsip berakhir. Novel ringan pola miniseri: target 20 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Bagas Effendi, akuntan perfeksionis yang takut pada angka 13, menerima buku catatan bersampul kain batik dari seorang anak misterius di Gedung Arsip Daerah Semarang ,  catatan bantuan banjir besar puluhan tahun lalu yang halaman terakhirnya memuat daftar nama tanpa tanda tangan. Di saat yang sama, saingan lamanya kembali dengan tawaran membeli berkas lama sebelum dimusnahkan, dan radio tua gedung itu mulai menyiarkan berita dari esok hari menjelang gerhana. Dengan keyakinan bahwa dokumen tertulis dan tanda tangan adalah bukti yang tidak bisa dibantah, Bagas memburu nama penulis catatan itu sebelum tenggat pemusnahan arsip berakhir. Novel ringan pola miniseri: 20 bab, tamat.",
   "slug": "amplop-cokelat-dari-radio-esok-hari-kisah-bagas-di-semarang",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
