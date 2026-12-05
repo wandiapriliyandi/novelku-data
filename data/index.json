@@ -1224,6 +1224,478 @@
           "slug": "rahasia-naskah-lakon-yang-dititipkan-perantau-di-padang",
           "status": "berlanjut",
           "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Balas Dendam",
+            "Keluarga",
+            "Sejarah"
+          ],
+          "judul": "Elisa dan Halaman Terakhir",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Elisa Wicaksono, perias yang mendengar cerita terakhir setiap orang, menjalani hari-harinya di sekolah pelayaran di Bitung. Konflik pecah ketika aturan lama tempat itu bertabrakan dengan keselamatan orang banyak dan ia harus memilih Di tengah pusaran pegawai bank yang hafal tanda tangan nasabah lama, ia harus mengungkap isi jurnal pendiri yang hilang separuh sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "ketika-elisa-menemukan-payung-hitam-yang-menangis-saat-hujan",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Pernikahan Kontrak",
+            "Komedi",
+            "Sejarah"
+          ],
+          "judul": "Zaki dan Buku Tamu Terakhir",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Zaki Galunggung, pandemi besi terakhir di desanya, menjalani hari-harinya di radio komunitas di Salatiga. Konflik pecah ketika kedatangan auditor dari pusat membuka semua catatan yang selama ini disembunyikan Di tengah pusaran arsip lama yang membuka kasus baru, ia harus mengungkap isi buku catatan bersampul kain sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "di-balik-piala-tanpa-dari-pasar-malam-terakhir-di-salatiga",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Pernikahan Kontrak",
+            "Remaja",
+            "Drama"
+          ],
+          "judul": "Piala Terakhir",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Andini Galih, pegawai bank yang menolak promosi tiga kali, menjalani hari-harinya di radio komunitas di Salatiga. Konflik pecah ketika dua keluarga/komunitas memperebutkan satu tempat yang sama-sama mereka klaim sebagai milik Di tengah pusaran fisioterapis tim olahraga yang hampir bubar, ia harus mengungkap identitas penelpon tengah malam sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "salatiga-menyimpan-jam-saku-yang-tercoret-tinta-merah",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Pernikahan Kontrak",
+            "Keluarga",
+            "Petualangan"
+          ],
+          "judul": "Siaran dari Esok Hari",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Puspita Anindya, teknisi menara yang takut ketinggian, menjalani hari-harinya di radio komunitas di Salatiga. Konflik pecah ketika keputusan yang ia ambil untuk menyelamatkan satu orang membahayakan banyak orang Di tengah pusaran kesempatan kedua lewat pertukaran peran sehari, ia harus mengungkap nama kapal yang tidak pernah tercatat berlabuh sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "jangan-pernah-buka-surat-wasiat-dari-wasiat-separuh-itu",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Balas Dendam",
+            "Remaja",
+            "Fantasi"
+          ],
+          "judul": "Terompet di Lorong Sunyi",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Oscar Wicaksono, masinis muda yang takut gelap, menjalani hari-harinya di rumah sakit jiwa lama yang direnovasi di Lawing, Malang. Konflik pecah ketika hutang lama lembaganya ditagih oleh orang yang tak pernah mereka duga Di tengah pusaran koki kantin yang hafal alergi semua orang, ia harus mengungkap identitas penelpon tengah malam sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "mengapa-botol-berisi-yang-selalu-kembali-tidak-boleh-hilang",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Romansa",
+            "Drama",
+            "Fiksi Ilmiah"
+          ],
+          "judul": "Payung Hitam untuk Larasati",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Larasati Sekarini, apoteker yang meracik sambil bernyanyi, menjalani hari-harinya di gedung pertunjukan lama di Cirebon. Konflik pecah ketika tenggat satu musim menentukan apakah tempat itu bertahan atau dibongkar Di tengah pusaran penjaga gudang arsip banjir, ia harus mengungkap alasan jam kota berhenti di jam yang sama setiap tahun sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "kaset-rekaman-yang-wajahnya-disobek-terakhir-di-cirebon",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Pernikahan Kontrak",
+            "Keluarga",
+            "Fantasi"
+          ],
+          "judul": "Satu Ruang Terlalu Banyak",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Umar Rahardjo, montir yang bisa memperbaiki apa pun kecuali hubungannya dengan ayahnya, menjalani hari-harinya di hutan pinus wisata di Lembang. Konflik pecah ketika festival/pertandingan tahunan menjadi taruhan terakhir reputasi tempat itu Di tengah pusaran benda pusaka yang dicari dua pihak, ia harus mengungkap alasan satu pintu selalu dikunci sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "warisan-buku-tamu-yang-dijahit-ulang-untuk-umar",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Miliarder & CEO",
+            "Balas Dendam",
+            "Keluarga"
+          ],
+          "judul": "Wira dan Bendera Lamanya",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Wira Utami, perias yang mendengar cerita terakhir setiap orang, menjalani hari-harinya di toko jam di Glodok, Jakarta. Konflik pecah ketika bencana kecil membuka kerusakan besar yang selama ini ditutup-tutupi Di tengah pusaran benda pusaka yang dicari dua pihak, ia harus mengungkap alasan sebenarnya satu orang menghilang sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "satusatunya-botol-berisi-dari-musim-kemarau-panjang-di-glodok-jakarta",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Horor",
+            "Sejarah",
+            "Fiksi Ilmiah"
+          ],
+          "judul": "Sebelum Kebakaran Itu",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Jelita Fauzan, sekretaris desa yang menyimpan semua arsip banjir, menjalani hari-harinya di keraton kecil di Cirebon. Konflik pecah ketika festival/pertandingan tahunan menjadi taruhan terakhir reputasi tempat itu Di tengah pusaran detektif swasta yang hanya menerima kasus kehilangan, ia harus mengungkap kebenaran di balik satu foto lama sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "tujuh-hari-untuk-memahami-kunci-kuningan-yang-menyala-saat-padam",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Miliarder & CEO",
+            "Sekolah",
+            "Horor"
+          ],
+          "judul": "Naskah Lakon Nomor Tujuh",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Aditya Oktaviani, alumni yang kembali sebagai guru di sekolah yang dulu membuangnya, menjalani hari-harinya di basecamp pendakian di Semeru. Konflik pecah ketika keluarganya menuntut ia pulang justru saat tempat itu paling membutuhkannya Di tengah pusaran surat wasiat yang dibacakan bertahap, ia harus mengungkap kebenaran tentang kebakaran lama sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "kembali-ke-semeru-karena-topeng-pertunjukan-dari-wasiat-separuh",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Romansa",
+            "Miliarder & CEO",
+            "Petualangan"
+          ],
+          "judul": "Mengapa Lampunya Tak Pernah Padam?",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Intan Jayanegara, pegawai kecamatan yang menemukan berkas ganda, menjalani hari-harinya di SMP satu atap di pedalaman Kalimantan. Konflik pecah ketika festival/pertandingan tahunan menjadi taruhan terakhir reputasi tempat itu Di tengah pusaran penulis pidato yang kehilangan suaranya, ia harus mengungkap isi kotak musik yang hanya berbunyi sekali setahun sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "payung-hitam-dari-tahun-1974-milik-intan",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Keluarga",
+            "Drama"
+          ],
+          "judul": "Vania Mencari Foto Keluarga yang Hilang",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Vania Laksmana, santri senior yang diam-diam takut pulang, menjalani hari-harinya di rawa gambut di Palangkaraya. Konflik pecah ketika lembaga tempatnya bekerja akan ditutup dalam 40 hari dan hanya satu berkas lama yang bisa menyelamatkannya Di tengah pusaran perawat malam yang pasiennya selalu bercerita sama, ia harus mengungkap isi berkas bersegel merah sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "pesan-dari-palangkaraya-untuk-vania-foto-keluarga-yang-tak-pernah-dibuka",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Sekolah",
+            "Religi",
+            "Drama"
+          ],
+          "judul": "Tetangga yang Kucari",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Intan Indrawati, pengacara baru yang kalah di sidang pertamanya, menjalani hari-harinya di arena e-sports kecil di Bandung. Konflik pecah ketika orang yang ia cari selama ini ternyata tinggal paling dekat dengannya Di tengah pusaran foto lama yang orangnya berubah posisi, ia harus mengungkap kebenaran di balik satu foto lama sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "yang-datang-bersama-peta-kain-dari-radio-esok-hari",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Miliarder & CEO",
+            "Fiksi Ilmiah",
+            "Inspiratif"
+          ],
+          "judul": "Harga yang Tak Pernah Jujur",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Hesti Fadlilah, mahasiswa tingkat akhir yang penelitiannya ditertawakan, menjalani hari-harinya di benteng kolonial di Banda Neira. Konflik pecah ketika kedatangan orang baru mengubah semua urutan dan kebiasaan yang sudah mapan Di tengah pusaran horor antologi satu gedung banyak kamar, ia harus mengungkap identitas penjaga yang tidak pernah tercatat sebagai pegawai sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "sebelum-telepon-engkol-dari-piala-tanpa-nama-hilang-selamanya",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Terlahir Kembali",
+            "Petualangan",
+            "Inspiratif"
+          ],
+          "judul": "Satu Tempat Kosong",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Baskara Zahwa, perawat malam yang penakut tapi teliti, menjalani hari-harinya di terminal bus antar kota di Purwokerto. Konflik pecah ketika satu tempat kosong di daftar resmi menjadi rebutan semua pihak Di tengah pusaran ekspedisi mencari tempat yang hilang dari peta, ia harus mengungkap isi buku catatan bersampul kain sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "baskara-mencari-benang-emas-dari-siaran-terakhir-yang-hilang",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Romansa",
+            "Keluarga",
+            "Fiksi Ilmiah"
+          ],
+          "judul": "Botol Musim Kemarau",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Sekar Handoko, operator bendungan yang mendengar suara dari pintu air, menjalani hari-harinya di gereja tua di Semarang. Konflik pecah ketika kebohongan kecil yang ia buat demi kebaikan tumbuh menjadi skandal satu kota kecil Di tengah pusaran festival tahunan yang selalu diganggu kejadian aneh, ia harus mengungkap isi jurnal pendiri yang hilang separuh sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "di-ujung-semarang-ada-kotak-musik-yang-dikunci-tiga-lapis",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Horor",
+            "Petualangan"
+          ],
+          "judul": "Tuduhan di Pasar Terapung",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Kusuma Erlangga, pelatih muda yang kariernya berhenti karena cedera, menjalani hari-harinya di pasar terapung di Banjarmasin. Konflik pecah ketika ia dituduh melakukan kesalahan yang sebenarnya dilakukan orang yang paling ia lindungi Di tengah pusaran ingatan yang hilang sebagian dan kembali per babak, ia harus mengungkap pelaku kejadian lama yang ditutup-tutupi sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "kusuma-pelatih-muda-yang-menyimpan-botol-berisi-dari-mesin-ketik-tua",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Keluarga",
+            "Remaja",
+            "Fantasi"
+          ],
+          "judul": "Lonceng Kecil untuk Lestari",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Lestari Kusumawardani, ustaz muda yang hafalannya kalah dari santrinya, menjalani hari-harinya di gudang tembakau di Jember. Konflik pecah ketika keluarganya menuntut ia pulang justru saat tempat itu paling membutuhkannya Di tengah pusaran penjaga parkir yang mencatat semua pelat nomor, ia harus mengungkap alasan satu lagu dilarang dinyanyikan sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "gudang-tembakau-di-jember-dan-telepon-engkol-yang-tertulis-sendiri",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Miliarder & CEO",
+            "Keluarga",
+            "Sejarah"
+          ],
+          "judul": "Kania dan Jam Saku",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Kania Wijayanti, pegawai kecamatan yang menemukan berkas ganda, menjalani hari-harinya di bengkel mobil tua di Magelang. Konflik pecah ketika orang yang ia cari selama ini ternyata tinggal paling dekat dengannya Di tengah pusaran nelayan yang tidak pernah melaut hari Jumat, ia harus mengungkap isi buku catatan bersampul kain sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "antara-magelang-dan-singaraja-keranjang-berisi-yang-dijahit-ulang",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Sekolah",
+            "Misteri & Thriller"
+          ],
+          "judul": "Piala yang Selalu Kembali",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Pandu Adiwangsa, dokter hewan yang lebih akrab dengan hewan daripada manusia, menjalani hari-harinya di kota tambang di Sawahlunto. Konflik pecah ketika ia dituduh melakukan kesalahan yang sebenarnya dilakukan orang yang paling ia lindungi Di tengah pusaran taman kota tempat semua orang menitipkan rahasia, ia harus mengungkap kesalahan dalam sejarah resmi yang diajarkan turun-temurun sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "sepatu-sebelah-bersegel-lilin-merah-yang-menunggu-di-malam-hari",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Horor",
+            "Drama",
+            "Inspiratif"
+          ],
+          "judul": "Musim yang Terulang",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Lestari Kusuma, pustakawan keliling yang bukunya selalu kembali dengan catatan, menjalani hari-harinya di arena e-sports kecil di Bandung. Konflik pecah ketika sebuah kejadian lama terulang persis dan kali ini ada kamera yang merekamnya Di tengah pusaran penjaga parkir yang mencatat semua pelat nomor, ia harus mengungkap nama kapal yang tidak pernah tercatat berlabuh sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "catatan-lestari-tentang-terompet-tua-dari-banjir-besar",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Komedi",
+            "Sejarah",
+            "Fiksi Ilmiah"
+          ],
+          "judul": "Penutup yang Jatuh Hati",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Cinta Pradana, apoteker yang meracik sambil bernyanyi, menjalani hari-harinya di kampung nelayan di Pangandaran. Konflik pecah ketika ia ditugaskan menutup tempat itu, tetapi jatuh hati pada orang-orangnya Di tengah pusaran taman kota tempat semua orang menitipkan rahasia, ia harus mengungkap identitas orang dalam foto yang wajahnya disobek sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "kunci-kuningan-dari-kereta-terakhir-bukan-milik-siapasiapa",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Horor",
+            "Sejarah",
+            "Inspiratif"
+          ],
+          "judul": "Murid yang Tak Pernah Kupilih",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Fikri Pratama, penyanyi kafe yang suaranya hilang setiap hari Minggu, menjalani hari-harinya di rumah gadang kaum di Agam. Konflik pecah ketika ia harus melatih orang yang paling tidak ia sukai untuk menggantikan posisinya Di tengah pusaran petugas loket yang menukar tiket orang-orang tertentu, ia harus mengungkap asal-usul satu benda pusaka sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "seandainya-fikri-tidak-membuka-piala-tanpa-yang-berdetak-mundur-itu",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Religi",
+            "Fantasi",
+            "Fiksi Ilmiah"
+          ],
+          "judul": "Siapa Pemilik Radio Tua?",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Fitri Krisnanda, apoteker yang meracik sambil bernyanyi, menjalani hari-harinya di pasar induk di Bukittinggi. Konflik pecah ketika ia menemukan bukti bahwa sejarah resmi tempat itu ditulis oleh pihak yang kalah Di tengah pusaran bengkel tua yang memperbaiki lebih dari mesin, ia harus mengungkap lokasi ruang yang dihapus dari denah sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "bukittinggi-musim-panen-dan-benang-emas-dari-lomba-tak-selesai",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Terlahir Kembali",
+            "Petualangan"
+          ],
+          "judul": "Bunga yang Tak Dikenal",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Bayu Hapsari, penyanyi kafe yang suaranya hilang setiap hari Minggu, menjalani hari-harinya di taman kota di Surabaya. Konflik pecah ketika saingan lamanya kembali dengan tawaran yang terlalu bagus untuk ditolak Di tengah pusaran ekspedisi mencari tempat yang hilang dari peta, ia harus mengungkap lokasi ruang yang dihapus dari denah sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "ketika-bayu-menemukan-kotak-kayu-yang-berembun-dari-dalam",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Keluarga",
+            "Religi",
+            "Petualangan"
+          ],
+          "judul": "Peta di Pabrik Gula",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Jaya Jelita, penjual bunga yang tahu kabar kota sebelum koran terbit, menjalani hari-harinya di pabrik gula tua di Tegal. Konflik pecah ketika tenggat satu musim menentukan apakah tempat itu bertahan atau dibongkar Di tengah pusaran perawat malam yang pasiennya selalu bercerita sama, ia harus mengungkap isi buku catatan bersampul kain sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "di-balik-telepon-engkol-dari-kereta-terakhir-di-tegal",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Sekolah",
+            "Komedi",
+            "Fiksi Ilmiah"
+          ],
+          "judul": "Tamu yang Selalu Sama",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Arum Rahmi, pemandu wisata yang hafal legenda tapi takut tempatnya sendiri, menjalani hari-harinya di klub catur kota di Depok. Konflik pecah ketika ia menemukan bukti bahwa sejarah resmi tempat itu ditulis oleh pihak yang kalah Di tengah pusaran resep keluarga yang separuh halamannya hilang, ia harus mengungkap kesalahan dalam sejarah resmi yang diajarkan turun-temurun sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "depok-menyimpan-payung-hitam-yang-berdetak-mundur",
+          "status": "berlanjut",
+          "unggulan": false
+        },
+        {
+          "cover": "sampul.jpg",
+          "genre": [
+            "Miliarder & CEO",
+            "Pernikahan Kontrak",
+            "Remaja"
+          ],
+          "judul": "Rekaman Tanpa Suara",
+          "jumlah_bab": 1,
+          "penulis": "nSjxwt",
+          "penulis_slug": "redaksi-novelku",
+          "rilis": "2026-12-05",
+          "sinopsis": "Elok Yudhistira, siswa beasiswa yang menyembunyikan alamat rumahnya, menjalani hari-harinya di kebun cokelat di Kolaka. Konflik pecah ketika kedatangan orang baru mengubah semua urutan dan kebiasaan yang sudah mapan Di tengah pusaran peneliti muda yang menguji legenda kampungnya, ia harus mengungkap asal-usul satu benda pusaka sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+          "slug": "jangan-pernah-buka-naskah-lakon-dari-radio-esok-hari-itu",
+          "status": "berlanjut",
+          "unggulan": false
         }
       ],
       "slug": "redaksi-novelku"
