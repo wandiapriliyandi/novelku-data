@@ -4,6 +4,111 @@
       "file": "bab-01.md",
       "judul": "Rekaman Nomor Tujuh",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Buku Tamu Uni Sari",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Orang Kedua yang Bertanya",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Tamu Waktu Magrib",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Tanda Tangan yang Salah",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Terkunci dari Luar",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Tertuduh",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Inventaris Bersaksi",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Suara Kedua di Pita Keenam",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Pertanyaan Balik",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Kunci Kuningan",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Kunci Kedua",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Halaman yang Sobek",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Pita yang Utuh",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Matahari Terbit",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Sidang Dibuka",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Suara dalam Gelap",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Pengakuan Penjaga",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Nama di Kolom Saksi",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Jawaban yang Dibawa Pulang",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Mengunci Sekali Saja",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Mata yang Terbuka",
+      "nomor": 22
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +119,13 @@
     "Petualangan"
   ],
   "judul": "Siaran Nomor Tujuh",
-  "jumlah_bab": 1,
+  "jumlah_bab": 22,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Maya Prabowo, masinis muda yang diam-diam takut gelap, pulang ke rumah gadang kaumnya di Agam sambil membawa surat tawaran promosi ke kota. Pagi pertama, ia menemukan kaset rekaman siaran bernomor tujuh — siaran yang tidak pernah mengudara — di bilik arsip yang seharusnya terkunci. Di dalam rekaman itu ada suara ayahnya yang telah tiada, menyebut perjanjian tertulis yang disembunyikan di arsip banjir dan membersihkan namanya dari tuduhan menjual tanah pusaka. Di antara musyawarah kaum, jaksa pensiunan yang dulu menuntut ayahnya, dan tenggat promosi yang terus berjalan, Maya harus memilih jalan pulangnya sendiri. Novel ringan pola miniseri: target 22 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Maya Prabowo, masinis muda yang diam-diam takut gelap, pulang ke rumah gadang kaumnya di Agam sambil membawa surat tawaran promosi ke kota. Pagi pertama, ia menemukan kaset rekaman siaran bernomor tujuh, siaran yang tidak pernah mengudara, di bilik arsip yang seharusnya terkunci. Di dalam rekaman itu ada suara ayahnya yang telah tiada, menyebut perjanjian tertulis yang disembunyikan di arsip banjir dan membersihkan namanya dari tuduhan menjual tanah pusaka. Di antara musyawarah kaum, jaksa pensiunan yang dulu menuntut ayahnya, dan tenggat promosi yang terus berjalan, Maya harus memilih jalan pulangnya sendiri. Novel ringan pola miniseri: 22 bab, tamat.",
   "slug": "penjaga-keranjang-berisi-yang-tercoret-tinta-merah-di-agam",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }

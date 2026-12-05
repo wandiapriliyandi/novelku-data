@@ -4,7 +4,7 @@ Pagi itu Maya menemukan kaset rekaman siaran bernomor tujuh di bilik arsip rumah
 
 Kaset itu tergeletak di tengah lantai bilik, di atas peti kedap air peninggalan banjir besar. Bukan di dalam peti. Di atasnya. Seperti ada yang sengaja meletakkannya untuk ditemukan. Labelnya ditulis tangan dengan spidol yang sudah pudar: **SIARAN 7, JANGAN DIPUTAR DI RADIO.**
 
-Maya Prabowo tidak langsung menyentuhnya. Ia berdiri di ambang pintu dengan napas tertahan. Bilik itu tidak berjendela. Gelapnya pekat, jenis gelap yang sejak kecil membuat jantungnya berdegup tidak karuan, ironis untuk seorang masinis yang setiap minggu menarik kereta malam menembus terowongan. Tidak ada yang tahu ketakutan itu. Tidak boleh ada yang tahu.
+Maya Prabowo tidak langsung menyentuhnya. Ia berdiri di ambang pintu dengan napas tertahan. Bilik itu tidak berjendela. Gelapnya pekat, jenis gelap yang sejak kecil membuat jantungnya berdegup tidak karuan. Setiap minggu ia menarik kereta malam menembus terowongan, dan tidak satu orang pun di depo tahu tangannya selalu berkeringat di dalam kabin. Tidak boleh ada yang tahu.
 
 "Uni?" panggilnya ke arah dapur. "Uni Sari?"
 
@@ -41,5 +41,9 @@ Di saat yang sama, dari luar bilik, terdengar suara kunci diputar di pintu.
 Maya mematikan senter. Bilik kembali gelap total, gelap yang membuat lututnya lemas. Pintu bilik berderit terbuka perlahan, dan siluet seseorang berdiri di sana, memegang sesuatu yang berkilau di cahaya pagi dari serambi.
 
 "Maya?" suara Mak Datuak, datar dan terlalu tenang. "Sedang apa kau di dalam bilik yang terkunci, pagi-pagi begini?"
+
+Maya membuka mulut, tetapi tidak ada jawaban yang keluar.
+
+Mak Datuak memandang pintu bilik yang terbuka itu sejenak, lalu kembali memandang Maya. "Yang terkunci bukan selalu yang salah," katanya.
 
 Di belakang punggung Maya, di dalam saku jaketnya, kaset nomor tujuh terasa seperti bara.

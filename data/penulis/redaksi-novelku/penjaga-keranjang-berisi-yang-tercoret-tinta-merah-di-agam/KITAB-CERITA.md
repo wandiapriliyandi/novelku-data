@@ -95,3 +95,66 @@ Maya Prabowo, masinis muda yang diam-diam takut gelap, pulang ke rumah gadang ka
 | unsur_ilmu_sisipan | hukum dasar |
 | nilai_akhlak_diusung | keberanian berbuat benar |
 | elemen_pendukung_khas | tidak ada elemen pendukung khas |
+
+## Standar Best Seller + Film v2 (dilengkapi 5 Des 2026)
+
+### 1. Logline (memuat harga)
+Seorang masinis muda yang diam-diam takut gelap pulang ke rumah gadang untuk membersihkan nama ayahnya yang dituduh menjual tanah pusaka, tetapi membuktikan kebenaran itu berarti menolak promosi seumur hidup yang ia impikan dan membuka bilik tergelap kaumnya di hadapan orang-orang yang paling ia takuti penilaiannya.
+
+### 2. Busur tokoh utama: Maya Prabowo (ESTJ)
+- **Mau (want):** promosi menjadi masinis kepala di depo besar di kota, sekaligus bukti bahwa ayahnya tidak bersalah.
+- **Butuh (need):** berhenti lari. Berhenti menjadikan kereta, kota, dan jadwal sebagai tempat sembunyi dari malu keluarga dan dari gelap itu sendiri.
+- **Luka ganda:**
+  - *Luka terlihat:* nama ayahnya tercemar di hadapan kaum sebagai orang yang menjual tanah pusaka; Maya pulang sebagai anak dari orang yang dianggap pengkhianat, dan semua orang di rumah gadang tahu itu.
+  - *Kebiasaan salah yang diulang:* menutup mata dan pergi. Sejak kecil, setiap kali gelap atau konflik menutup di sekelilingnya, Maya memejamkan mata dan melarikan diri: di kabin ia memejamkan mata saat kereta menembus terowongan, dan di rumah ia berencana kabur ke kota lewat promosi sebelum urusan kaum selesai. Kebiasaan ini selalu ia bungkus sebagai alasan prosedural: tenggat, jadwal, tugas.
+- **Pilihan klimaks (bab 16–19):** pada malam musyawarah besar, saat listrik padam dan rumah gadang jatuh ke gelap total yang paling ia takuti, Maya tidak pergi dan tidak memejamkan mata. Ia mengakui di hadapan kaum bahwa ia takut gelap dan selama ini berniat lari ke kota, lalu dengan mata terbuka ia memutar rekaman terakhir dan membuka peti arsip banjir. Mengakui kebiasaan salahnya di depan kaum adalah harga yang menyembuhkan lukanya: nama ayah dibersihkan oleh orang yang berhenti bersembunyi.
+- **Keadaan akhir:** Maya tetap berangkat ke kota, tetapi bukan untuk lari; ia membawa pulang ilmu bagi depo kecil tempat ia memulai, dan untuk pertama kalinya mengemudikan kereta malam menembus terowongan tanpa menutup mata.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1–7) — malu dan nama:** taruhan bersifat pribadi. Suara ayah di kaset nomor tujuh, tawaran suap dari pihak perkebunan, dan tenggat dua minggu surat promosi. Yang bisa hilang: nama baik ayah tetap kotor, dan Maya kehilangan satu-satunya kesempatan membuktikan apa pun bila ia pergi terlalu cepat.
+- **Sepertiga tengah (bab 8–15) — rumah dan tanah:** taruhan naik ke harta kaum. Tanah rumah gadang akan dilepas ke pihak luar, rekaman-rekaman lain hilang satu per satu, dan bantuan Pak Jaksa Anwar datang dengan alasan yang belum jelas. Yang bisa hilang: rumah gadang itu sendiri, dan Maya bisa kehilangan keduanya sekaligus, promosi maupun rumah, bila ia salah langkah.
+- **Sepertiga akhir (bab 16–22) — kehormatan dan kebenaran di depan umum:** taruhan menjadi kehormatan seluruh kaum. Perjanjian tertulis harus dibacakan di musyawarah besar atau fitnah lama menjadi vonis selamanya. Yang bisa hilang: hak kaum atas tanah pusaka untuk seterusnya, dan Maya sendiri bisa dicap sama seperti ayahnya bila ia gagal di hadapan kaum.
+
+### 4. Tiga adegan besar visual + gambar poster
+- **Awal (bab 1):** Bilik arsip rumah gadang yang tidak berjendela, pagi hari. Maya sendirian menyalakan senter ponsel, memasukkan kaset ke pemutar tua, dan mendengar suara ayahnya yang telah meninggal membaca tanggal perjanjian; di tengah kalimat suara itu terpotong, dan kunci berputar di pintu dari luar. Yang bertabrakan: Maya dan Mak Datuak di ambang pintu. Sesudahnya: Maya menyembunyikan kaset dan memutuskan menyelidiki, bukan melapor.
+- **Tengah (sekitar bab 11–12):** Ruang arsip stasiun radio lokal pada malam hari, rak-rak kotak kaset berlabel tahun milik Rudi. Maya dan Rudi mencocokkan buku log siaran dengan kaset yang tersisa dalam cahaya seadanya; satu kaset yang seharusnya ada ternyata hilang dan halaman log pada tahun banjir robek. Yang bertabrakan: Maya dan Rudi melawan seseorang yang diam-diam menghapus jejak dari dalam. Sesudahnya: Maya sadar penghapus jejak bukan orang luar, dan Uni Sari akhirnya mengaku soal halaman yang hilang dari buku tamunya.
+- **Klimaks (bab 16–19):** Balairung rumah gadang pada malam musyawarah besar kaum. Listrik padam di tengah sidang; dalam gelap total Maya berdiri, memutar rekaman terakhir hingga terdengar oleh seluruh kaum, lalu membuka peti kedap air arsip banjir dan membacakan perjanjian tertulis beserta nama orang yang menyembunyikannya. Yang bertabrakan: Maya melawan ketakutannya sendiri dan pihak yang diuntungkan fitnah lama, di hadapan seluruh kaum. Sesudahnya: nama ayahnya dibersihkan di tempat yang sama ia dulu divonis.
+- **Gambar poster:** Seorang masinis muda berdiri di tengah balairung rumah gadang yang gelap gulita, satu tangan di atas peti kayu terbuka berisi berkas-berkas tua, cahaya kecil pemutar kaset menyinari wajahnya, sementara barisan mamak dan kaum duduk mengelilinginya sebagai siluet yang menyaksikan.
+
+### 5. Subplot cermin: Uni Sari dan buku tamu yang hilang halamannya
+Uni Sari mencatat semua tamu rumah gadang di buku tulis lusuh, tetapi satu halaman dari malam sebelum banjir telah ia robek bertahun-tahun lalu untuk melindungi orang yang ia sayangi. Ia menghadapi versi kecil dari masalah Maya: Maya menyembunyikan ketakutan dan rencana larinya, Uni Sari menyembunyikan satu halaman kebenaran, keduanya dengan alasan melindungi. Saat Uni Sari akhirnya mengakui perbuatannya dan menyerahkan sisa sobekan halaman itu, pengakuannya memberi Maya petunjuk kunci sekaligus cermin: menyembunyikan kebenaran demi melindungi ternyata justru memperpanjang fitnah. Pilihan Uni Sari mendahului dan memungkinkan pilihan Maya di klimaks.
+
+### 6. Daftar tanam dan panen (komposisi v2)
+1. **Aturan dunia (tanam):** aturan bilik arsip dan kunci dua kali, ditanam di bab 1 lewat kebiasaan Mak Datuak dan tegurannya di ambang pintu. Panen: di tengah cerita Maya terpaksa masuk lagi tanpa izin dan menjadi tertuduh saat rekaman mulai hilang; di klimaks aturan itu dipenuhi secara sah karena peti dibuka di hadapan musyawarah kaum.
+2. **Benda (tanam):** kaset Siaran Nomor Tujuh berlabel "JANGAN DIPUTAR DI RADIO", ditanam di bab 1 tergeletak di atas peti arsip banjir. Panen: kaset-kaset lain hilang satu per satu di tengah cerita, dan rekaman terakhir dari rangkaian itu diputar di klimaks bab 16–19.
+3. **Kalimat (tanam):** kalimat ikonik "Yang terkunci bukan selalu yang salah", diucapkan Mak Datuak di bab 1. Panen: Maya mengucapkannya kembali di klimaks dengan makna yang berubah (lihat butir 10).
+4. **Bebas 1 (tanam):** surat tawaran promosi di tas Maya, tenggat jawaban dua minggu, ditanam di bab 1. Panen: surat itu kembali di bab terakhir; Maya menjawabnya dengan hati yang berbeda, berangkat ke kota bukan untuk lari melainkan membawa pulang ilmu.
+5. **Bebas 2 (tanam):** tulisan tangan ayah di balik label kaset, huruf "k" yang selalu dibuat seperti angka 4, ditanam di bab 1. Panen: ciri huruf itu menjadi kunci mengenali mana tulisan ayah yang asli pada perjanjian tertulis dan mana yang dipalsukan.
+6. **Bebas tambahan (tanam):** buku tulis lusuh Uni Sari yang mencatat semua tamu, ditanam di awal cerita. Panen: halaman yang hilang dari malam sebelum banjir menjadi petunjuk siapa yang datang ke rumah gadang malam itu (terhubung ke subplot cermin, butir 5).
+
+### 7. Aturan dunia (satu kalimat)
+**Bilik arsip rumah gadang hanya boleh dibuka oleh penjaga rumah gadang di hadapan musyawarah kaum, dan siapa pun yang membukanya di luar itu dianggap mengkhianati pusaka.**
+- **Akibat bila dilanggar:** pelanggar dicap pengkhianat pusaka oleh kaum, cap yang sama yang dulu menimpa ayah Maya.
+- **Awal (bab 1):** Maya masuk dan memutar kaset di bilik yang seharusnya terkunci tanpa musyawarah; ia tertangkap Mak Datuak di ambang pintu dan tidak bisa menjawab.
+- **Tengah:** rekaman-rekaman mulai hilang dan Maya, yang pernah masuk tanpa izin, menjadi orang yang paling mudah dituduh; ia terpaksa masuk sekali lagi dan menanggung risikonya.
+- **Klimaks (bab 16–19):** Maya membuka peti arsip banjir di hadapan musyawarah besar kaum, sehingga syarat aturan terpenuhi di depan semua orang; aturan yang sama yang dulu dipakai memvonis ayahnya kini menjadi jalan membersihkan namanya.
+
+### 8. Jenis lawan
+**Keadaan-sistem.** Lawan utama Maya bukan satu orang, melainkan mesin lama yang bekerja sampai sekarang: pihak perkebunan yang mengincar tanah pusaka, fitnah lama yang membingkai ayahnya sebagai penjual tanah, dan aturan serta diamnya kaum yang membiarkan fitnah itu hidup. Wajah-wajahnya berganti: Dedi yang menyodorkan amplop di tangga rumah gadang, tawaran bantuan Pak Jaksa Anwar yang alasannya belum jelas, dan orang yang menyembunyikan perjanjian itu bertahun-tahun. Maya juga melawan dirinya sendiri, kebiasaan menutup mata dan pergi, tetapi lawan yang harus dikalahkan cerita adalah sistem yang diuntungkan oleh diam.
+
+### 9. Suara tokoh
+- **Maya Prabowo (ESTJ):** kalimat pendek sampai sedang, tegas, deklaratif, register baku ringan. Frasa khasnya prosedural: ia menyebut aturan, kode etik, dan urutan langkah ("Profesi saya memegang kode etik", "sesuai aturan", "satu per satu"), dan menyapa orang dengan sebutan resmi: Pak, Bu, Uni, Mak. Yang tidak pernah ia katakan langsung: bahwa ia takut gelap dan bahwa ia ingin lari. Ketakutannya selalu ia terjemahkan menjadi bahasa jadwal dan tenggat: "tenggat saya dua minggu", "saya harus kembali ke depo".
+- **Mak Datuak (INTJ, lawan/pasangan):** kalimat sangat pendek, datar, terukur, sering berupa pertanyaan balik daripada pernyataan ("Sedang apa kau di dalam bilik yang terkunci, pagi-pagi begini?"). Ia berbicara satu kalimat dalam satu waktu, diselingi diam, dengan nada petuah Minangkabau yang hemat kata. Yang tidak pernah ia katakan langsung: apa yang ia ketahui tentang malam sebelum banjir dan mengapa ia mengunci pintu bilik dua kali, bahkan saat ia sendiri di dalam. Pengetahuannya ia sampaikan lewat tindakan dan kalimat bersayap, bukan pengakuan.
+
+### 10. Kalimat ikonik
+**"Yang terkunci bukan selalu yang salah."** (6 kata)
+- **Lahir dari aturan dunia:** bilik arsip yang hanya boleh dibuka penjaga di hadapan musyawarah, dan cap pengkhianat bagi yang membukanya di luar itu. Yang terkunci di novel ini berlapis: bilik, peti, perjanjian, dan nama ayah Maya.
+- **Kemunculan pertama (bunyi biasa):** bab 1, diucapkan Mak Datuak di ambang pintu bilik arsip, terdengar sebagai petuah datar tentang pintu yang terbuka.
+- **Kemunculan klimaks (makna berubah):** bab 16–19, Maya mengucapkan kalimat yang sama di hadapan musyawarah kaum sebelum membuka peti arsip banjir; kini kalimat itu berarti ayahnya yang "terkunci" oleh fitnah selama ini bukan orang yang bersalah, dan Maya sendiri berhenti mengunci ketakutannya.
+- **Uji cabut:** di luar novel, kalimat ini tetap utuh sebagai kutipan tentang orang yang divonis sebelum didengar dan kebenaran yang disimpan rapat bukan karena ia salah.
+
+### 11. Uji trailer bab 1
+Kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novel: seorang masinis yang takut gelap menemukan kaset berisi suara ayahnya yang sudah meninggal di dalam ruangan terkunci yang hanya boleh dibuka penjaga rumah gadang, memutarnya, lalu tertangkap basah oleh penjaga itu sendiri yang berkata, "Yang terkunci bukan selalu yang salah." Dari satu kejadian ini seluruh janji novel terbaca: suara orang mati yang menuntut kebenaran, ruangan terlarang dan aturannya, fitnah lama atas tanah pusaka, dan seorang penjaga yang tahu lebih banyak daripada yang ia katakan.
+
+### Tema (diuji di klimaks)
+Kebenaran tidak dibersihkan dengan lari atau diam, melainkan dengan berani membukanya di hadapan orang-orang yang berhak menilainya. Di klimaks tema ini tidak diucapkan sebagai petuah, melainkan dibuktikan oleh pilihan Maya: ia membuka peti dan mengakui ketakutannya di depan kaum, bukan di belakang mereka.
