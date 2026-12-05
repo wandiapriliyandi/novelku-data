@@ -95,3 +95,59 @@ Raka Zahwa, mantan pelatih renang yang kini menjadi penjaga pintu air di Enrekan
 | unsur_ilmu_sisipan | geografi dan alam |
 | nilai_akhlak_diusung | rasa syukur |
 | elemen_pendukung_khas | foto/arsip keluarga |
+
+## Standar Best Seller + Film v2 (dilengkapi 5 Des 2026)
+
+### 1. Logline (memuat harga)
+Raka Zahwa, penjaga pintu air yang sebelas tahun tidak pernah libur, harus menemukan lokasi mata air leluhur yang sebenarnya sebelum dua keluarga yang bersengketa dan PT Tirta Nusantara menghancurkan kampungnya, dengan harga menyebut nama terlarang yang ia hindari seumur hidup dan menyelami air dalam gelap yang paling ia takuti.
+
+### 2. Busur tokoh utama dan luka ganda
+- **Mau (want):** hidup tenang di pos jaga, mengatur pintu air dengan benar, tidak lagi berurusan dengan masa lalu dan sengketa kampung.
+- **Butuh (need):** menghadapi ketakutannya pada air dalam dan duka atas ayahnya, lalu kembali menjadi bagian dari kampung, bukan sekadar penjaganya.
+- **Luka terlihat:** trauma kecelakaan di kolam dalam saat masih menjadi pelatih renang; sejak itu ia tidak pernah berenang, tidak pernah masuk air dalam, dan tidak pernah mengambil libur satu hari pun.
+- **Kebiasaan salah yang diulang (luka kedua):** setiap perasaan ia ubah menjadi prosedur. Takut ia jawab dengan jadwal piket, rindu pada ayah ia jawab dengan buku operasi, pertanyaan warga ia jawab dengan angka papan duga. Ia menjaga semua hal kecuali hidupnya sendiri.
+- **Pilihan klimaks yang menyembuhkan kebiasaan itu:** di klimaks (bab 38–42) Raka mengakui ketakutannya dengan kata-kata, bukan angka, lalu menyebut nama Dg. Mallinrung dengan sengaja di hadapan warga dan menyelam ke saluran lama. Ia berhenti bersembunyi di balik prosedur.
+- **Keadaan akhir:** untuk pertama kalinya ia mengambil libur satu hari dan berenang kembali di kolam dangkal bersama anak-anak kampung; pos jaga mulai dijaga bergiliran, bukan oleh satu orang yang tidak pernah pergi.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1–17):** taruhan pribadi dan jabatan. Kompas tiba, nama terlarang terucap, dua keluarga kembali bertikai. Yang terancam: ketenangan Raka, posisinya sebagai penjaga, dan rahasia peta ayahnya.
+- **Sepertiga tengah (bab 18–34):** taruhan komunitas. Musyawarah adat pertama gagal, PT Tirta Nusantara menawarkan membeli tanah kedua keluarga, musim hujan menekan bendungan. Yang terancam: tanah dan mata air kampung, serta keselamatan hilir bila pintu air salah diatur.
+- **Sepertiga akhir (bab 35–50):** taruhan kehormatan dan nyawa. Perusahaan menempuh jalur cepat pengesahan pembelian sebelum musyawarah kedua; Raka harus menyelam ke saluran tua yang ia takuti. Yang terancam: nyawanya sendiri, mata air yang sebenarnya, dan masa depan kampung.
+
+### 4. Tiga adegan besar visual
+- **Awal (bab 1):** Di dalam bus perpustakaan yang pengap oleh bau buku lama, sebuah foto tahun 1968 jatuh tepat saat Raka menyebut nama terlarang; lonceng pos jaga di seberang lapangan berembun membentuk pola telunjuk menunjuk ke bawah, dan perantau menyerahkan kompas kuningan yang jarumnya menunjuk tegak ke lantai.
+- **Tengah (sekitar bab 25–30):** Hujan hulu membuat muka air mendekati garis merah; Raka turun memeriksa saluran bawah dengan lampu diikat di kepala, air setinggi pinggang berarus dingin, sementara kompas di sakunya bergetar makin keras setiap ia mendekati pintu lama yang tidak pernah ia buka sejak ayahnya meninggal.
+- **Klimaks (bab 38–42):** Raka menyelam ke saluran tua yang gelap membawa kompas yang bergetar hebat, dan menemukan rongga mata air yang sebenarnya tepat di bawah tanah netral milik masjid kampung, pada saat yang sama di atas tanah perusahaan berusaha mengesahkan pembelian lewat jalur cepat sebelum musyawarah adat kedua digelar di bawah pohon asam.
+- **Gambar poster:** Seorang penjaga pintu air berseragam berdiri di mercu bendungan kecil saat senja, memegang kompas kuningan yang jarumnya menunjuk tegak ke bawah ke air hitam, dengan lonceng kecil berembun putih menggantung di bahunya.
+
+### 5. Subplot cermin
+Nenek Pua adalah cermin Raka: ia pun penjaga yang tidak pernah pergi, menjaga lonceng dan arsip bus perpustakaan dengan cara yang sama seperti Raka menjaga pintu air, dan ia pun menolak menyebut nama yang sama karena kehilangan orang yang sama pada peristiwa lama itu. Ketika Nenek Pua akhirnya berani membunyikan lonceng dengan sengaja dan menyerahkan arsip yang selama ini ia tahan, Raka melihat dirinya sendiri dari luar: menjaga ternyata bisa menjadi cara paling lama untuk tidak berani hidup.
+
+### 6. Daftar tanam dan panen (komposisi v2)
+1. **Aturan dunia:** lonceng berembun setiap kali nama Dg. Mallinrung disebut (ditanam bab 1). Dipanen di tengah saat lonceng berembun di tengah musyawarah, dan di klimaks saat Raka menyebut nama itu dengan sengaja.
+2. **Benda:** kompas kuningan yang jarumnya menunjuk ke bawah (ditanam bab 1). Dipanen di klimaks saat getarannya menuntun Raka ke rongga mata air, dan kembali di bab terakhir: jarumnya akhirnya diam dan menunjuk utara ketika kompas diletakkan di tanah wakaf mata air.
+3. **Kalimat:** kalimat ikonik "Yang disebut, mata air mendengar" (ditanam bab 1 dari mulut Nenek Pua). Dipanen di klimaks dengan makna berubah, diucapkan Raka sebelum ia menyebut nama terlarang dan menyelam.
+4. **Bebas 1:** foto tahun 1968 dengan wajah pria pemegang kompas yang dicoret tinta hitam (ditanam bab 1). Dipanen bertahap: foto utuh versi Sitti Massere dan arsip bus menunjukkan siapa pria itu dan mengapa wajahnya harus dihapus.
+5. **Bebas 2:** buku operasi pos jaga peninggalan ayah Raka, yang halaman terakhirnya hilang (ditanam awal). Dipanen di tengah dan akhir: halaman itu ternyata disimpan di arsip bus perpustakaan dan memuat catatan lokasi mata air yang sebenarnya.
+
+### 7. Aturan dunia (satu kalimat)
+Nama leluhur yang dilarang tidak boleh disebut sembarangan: setiap kali nama Dg. Mallinrung disebut, lonceng pos jaga berembun dari dalam sebagai tanda mata air mendengar, dan penyebutnya ditarik selangkah lebih dekat pada rahasia lokasi mata air yang sebenarnya.
+- **Dipakai/dilanggar di awal:** bab 1, Raka tanpa sengaja menyebut nama itu di bus perpustakaan; lonceng berembun membentuk telunjuk menunjuk ke bawah dan kompas tiba di tangannya.
+- **Dipakai/dilanggar di tengah:** nama itu terucap di tengah musyawarah adat pertama; lonceng berembun di hadapan kedua keluarga, musyawarah bubar, dan rahasia peta ayah Raka nyaris terbongkar.
+- **Dipakai/dilanggar di klimaks:** Raka menyebut nama itu dengan sengaja dan sadar di hadapan warga sebelum menyelam; akibatnya tidak lagi bisa dihindari: kebenaran lokasi mata air terbuka dan harus diputuskan bersama di musyawarah kedua.
+
+### 8. Jenis lawan
+Lawan utama adalah **sistem/keadaan**: PT Tirta Nusantara sebagai elite perusahaan yang memanfaatkan sengketa waris dua keluarga, ditopang aturan adat dan peta resmi yang salah. Lawan batin Raka adalah **diri sendiri**: ketakutannya pada air dalam dan kebiasaan mengubah semua rasa menjadi prosedur.
+
+### 9. Suara tokoh
+- **Raka Zahwa (ISTJ):** kalimat pendek, deklaratif, penuh angka dan prosedur ("Naik empat puluh senti. Buka dua puluh dulu."). Menyapa Nenek Pua dengan "Nek", orang lain dengan nama dan jabatan. Ia tidak pernah mengatakan langsung "saya takut" atau "saya rindu ayah"; ketakutan ia ucapkan sebagai jadwal, angka, dan alasan teknis.
+- **Fajar Ramadhan (INTP, lawan/pasangan):** kalimat berbentuk pertanyaan dan dugaan, ceria, suka berputar lewat lelucon dan rasa ingin tahu ("Pertanyaan bagus. Kalau jarumnya berbohong, siapa yang mengajarinya?"). Register santai ringan yang tiba-tiba jatuh serius. Ia tidak pernah mengatakan langsung siapa yang menyuruhnya pulang dan bahwa ia takut mengecewakan kakeknya; semua ia sembunyikan di balik "kata kakek saya".
+
+### 10. Kalimat ikonik
+**"Yang disebut, mata air mendengar."** (5 kata, lahir dari aturan dunia tentang nama terlarang dan lonceng yang berembun.)
+- Kemunculan pertama (bab 1): diucapkan Nenek Pua datar dan biasa, sebagai penjelasan kampung tentang embun di kaca lonceng.
+- Kemunculan klimaks: diucapkan Raka dengan makna berubah, bukan lagi takhayul kampung, melainkan pengakuan bahwa menyebut berarti berani menanggung akibatnya; sesudah itu ia menyebut nama Dg. Mallinrung dan menyelam.
+- Uji cabut: di luar novel, kalimat ini tetap berdiri sebagai kutipan tentang kata yang selalu punya pendengar dan akibat.
+
+### 11. Uji trailer bab 1
+Kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novel: seorang penjaga pintu air menyebut nama terlarang di bus perpustakaan, lonceng pos jaga seketika berembun membentuk telunjuk menunjuk ke bawah, dan pada menit yang sama seorang perantau menyerahkan kompas kuningan yang jarumnya menunjuk tegak ke tanah di bawah kaki sang penjaga. Dari satu kejadian itu seluruh janji cerita terbaca: nama yang tidak boleh disebut, mata air yang tersembunyi di bawah, dan penjaga yang suatu hari harus turun sendiri ke kedalaman yang ia takuti.
