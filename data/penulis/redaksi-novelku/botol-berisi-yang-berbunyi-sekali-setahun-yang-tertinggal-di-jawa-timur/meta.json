@@ -4,6 +4,236 @@
       "file": "bab-01.md",
       "judul": "Buku yang Menyala dalam Gelap",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Satu Halaman Hilang",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Tulisan yang Sama",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Surat dari Desa Sebelah",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Bukan Soal Suara Terbanyak",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Dia Tidak Kabur",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Nama yang Tidak Tertulis",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Suara Terbanyak di Karang Taruna",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Peluit yang Disimpan Empat Puluh Tahun",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Kepala Desa Anak Muda untuk Anak Muda",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Ayahku Menyebut Satu Nama",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Nama di Dalam Map Plastik",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Rapat yang Tidak Memakai Palu",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Tempat Wasit Berdiri",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Buku Kas yang Hilang",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Lubang yang Tidak Kututup Sendiri",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Cangkul di Tengah Malam",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Jangan Buka Malam Ini",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Jadwal yang Bukan Milikku",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Keputusan yang Tidak Pernah Didengar",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Janji di Depan Semua Orang",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Kotak Kaca di Tengah Balai",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Giliran Jaga",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Undian di Bawah Hujan",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Desa yang Terbelah Dua",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Surat untuk Dewi",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Api di Ujung Pasar",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Paraf di Sudut Daftar",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Orang yang Ikut Mengubur",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Halaman yang Harus Pulang",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Sore Sebelum Purnama",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Kursi Saksi yang Kosong",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Saksi yang Datang Sendiri",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Lubang yang Kosong",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Di Mana Pendarnya Paling Terang",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Peluit Empat Puluh Tahun",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Yang Pertama Berteriak",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Didengar Dulu",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Suara yang Kembali Sendirian",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Festival dalam Gelap",
+      "nomor": 40
+    },
+    {
+      "file": "bab-41.md",
+      "judul": "Cahaya yang Dibawa Bersama",
+      "nomor": 41
+    },
+    {
+      "file": "bab-42.md",
+      "judul": "Titipan Terakhir",
+      "nomor": 42
+    },
+    {
+      "file": "bab-43.md",
+      "judul": "Nama yang Tidak Tertulis",
+      "nomor": 43
+    },
+    {
+      "file": "bab-44.md",
+      "judul": "Papan Nama di Balai Desa",
+      "nomor": 44
+    },
+    {
+      "file": "bab-45.md",
+      "judul": "Cerita Ibu",
+      "nomor": 45
+    },
+    {
+      "file": "bab-46.md",
+      "judul": "Mengecat Ulang Cahaya",
+      "nomor": 46
+    },
+    {
+      "file": "bab-47.md",
+      "judul": "Halaman Terakhir",
+      "nomor": 47
     }
   ],
   "cover": "sampul.jpg",
@@ -13,13 +243,13 @@
     "Sejarah"
   ],
   "judul": "Kepala Desa Paling Muda",
-  "jumlah_bab": 1,
+  "jumlah_bab": 47,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Seno Elang, kepala desa termuda yang terpilih karena semua calon lain mundur, menghadapi festival tahunan desanya yang terancam batal: paguyuban pedagang lama dan karang taruna bertikai soal lapak dan jadwal. Saat listrik padam, hanya buku catatan bersampul kain batik milik wasit festival yang menghilang yang tetap berpendar menyala — dan dengan aturan musyawarah dari buku itulah Seno menyatukan kedua pihak, sebelum menemukan petunjuk menuju kaset rekaman festival terakhir. Novel ringan pola miniseri: target 47 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Seno Elang, kepala desa termuda yang terpilih karena semua calon lain mundur, menghadapi festival tahunan desanya yang terancam batal: paguyuban pedagang lama dan karang taruna bertikai soal lapak dan jadwal. Saat listrik padam, hanya buku catatan bersampul kain batik milik wasit festival yang menghilang yang tetap berpendar menyala ,  dan dengan aturan musyawarah dari buku itulah Seno menyatukan kedua pihak, sebelum menemukan petunjuk menuju kaset rekaman festival terakhir. Novel ringan pola miniseri: 47 bab, tamat.",
   "slug": "botol-berisi-yang-berbunyi-sekali-setahun-yang-tertinggal-di-jawa-timur",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }

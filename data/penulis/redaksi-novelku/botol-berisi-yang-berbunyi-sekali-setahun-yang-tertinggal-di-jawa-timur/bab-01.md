@@ -2,36 +2,38 @@
 
 Ketika listrik padam malam itu, hanya buku catatan bersampul kain batik milik wasit yang menghilang yang tetap menyala, dan semua orang di balai desa melihatnya.
 
-Buku itu berpendar hijau lembut di tanganku, huruf-huruf di sampulnya terbaca jelas dalam gelap: *Catatan Festival, Jangan Dibuka Saat Ribut.* Aku Seno Elang, kepala desa termuda di desa kami di Jawa Timur, terpilih bukan karena hebat, tetapi karena tiga calon lain mundur semua, dan malam ini adalah malam persiapan pasar malam keliling dan festival tahunan desa. Malam yang seharusnya menentukan apakah festival warisan puluhan tahun ini jadi dibuka atau tidak.
+Buku itu berpendar hijau lembut di tanganku. Huruf di sampulnya terbaca jelas dalam gelap: *Catatan Festival. Jangan Dibuka Saat Ribut.*
 
-Dan di balai yang gelap ini, dua rombongan manusia sedang saling berhadapan seperti dua tim yang menunggu peluit tawuran.
+Kenalin, aku Seno Elang, 26 tahun, kepala desa termuda di desa kami di Jawa Timur. Aku terpilih bukan karena hebat. Tiga calon lain mundur semua, dan warga memilih yang tersisa. Malam ini malam persiapan pasar malam keliling dan festival tahunan desa, dan dua rombongan manusia di balai ini sedang berhadapan seperti dua tim menunggu peluit tawuran.
 
-Di sisi kiri, Pak Dullah dan paguyuban pedagang lama: "Lapak utama itu hak kami! Keluarga kami berdagang di festival ini sejak sebelum kamu lahir, Nak Seno!"
+Di kiri, Pak Dullah dan paguyuban pedagang lama. "Lapak utama itu hak kami! Keluarga kami berdagang di festival ini sejak sebelum kamu lahir, Nak Seno!"
 
-Di sisi kanan, Raka dan karang taruna, tidak mau kalah: "Justru karena itu festival ini sekarat! Lapak yang sama, orang yang sama, tiga puluh tahun! Anak muda cuma kebagian sisa di dekat tempat sampah!"
+Di kanan, Raka dan karang taruna. "Justru karena itu festival ini sekarat! Lapak yang sama, orang yang sama, tiga puluh tahun! Anak muda cuma kebagian sisa dekat tempat sampah!"
 
-Seseorang mendorong meja. Seseorang membalas mendorong. Bu Painem, penjaga buku catatan ini, berbisik di telingaku, "Sampul buku itu dicat berpendar oleh wasit terakhir, Nak. Supaya tetap bisa dibaca saat gelap. Dan dulu, buku ini selalu dibuka persis pada saat seperti ini."
+Seseorang mendorong meja. Seseorang membalas mendorong. Jantungku berdegup lebih keras daripada suara meja itu.
 
-Aku berdiri di antara dua rombongan itu dengan buku berpendar di tangan. Aku tidak punya wibawa. Aku tidak punya suara yang besar. Yang kupunya hanya satu cara, cara yang diajarkan desa ini sejak sebelum aku lahir, yang entah kenapa malam ini semua orang lupa.
+Bu Painem, penjaga buku ini, berbisik di telingaku. "Sampulnya dicat berpendar oleh wasit terakhir, Nak. Supaya tetap terbaca saat gelap. Dulu, buku ini selalu dibuka persis pada saat seperti ini."
 
-Dan sebelum cara itu kupakai, aku mempertaruhkan satu-satunya yang kumiliki: jabatanku sendiri.
+Aku berdiri di antara dua rombongan dengan buku berpendar di tangan. Aku tidak punya wibawa. Suaraku tidak besar. Tapi aku ingat satu aturan yang diajarkan desa ini sejak sebelum aku lahir, aturan yang malam ini dilupakan semua orang.
 
-"Dengar dulu!" Aku mengangkat buku itu tinggi-tinggi sampai pendaran hijaunya menerangi wajah-wajah di sekelilingku. "Malam ini kita bermusyawarah. Kalau sampai lampu menyala lagi kita belum mufakat, saya yang mundur dari jabatan kepala desa, dan festival tahun ini batal, hak membukanya pindah ke desa sebelah, sesuai wasiat. Nama saya yang jadi taruhannya. Puas?"
+"Didengar dulu, baru diputuskan bersama," kataku. Kedengarannya seperti kalimat tata tertib rapat biasa. Tapi malam ini kalimat itu satu-satunya peganganku.
 
-Sunyi. Pak Dullah menatapku seperti baru pertama kali melihatku. Raka menurunkan tangannya yang tadi mengepal. Tidak ada lagi yang mendorong meja, karena sekarang yang dipertaruhkan bukan lapak, melainkan apakah desa ini masih punya kepala desa besok pagi.
+"Dengar dulu!" Aku mengangkat buku itu tinggi-tinggi sampai cahaya hijaunya menerangi wajah-wajah di sekelilingku. "Malam ini kita bermusyawarah. Kalau sampai lampu menyala lagi kita belum mufakat, saya yang mundur dari jabatan kepala desa. Festival tahun ini batal, dan hak membukanya pindah ke desa sebelah, sesuai wasiat. Nama saya taruhannya. Puas?"
 
-"Duduk," kataku. "Semua. Malam ini kita tidak pulang sebelum selesai, tapi bukan selesai bertengkar. Selesai bermusyawarah."
+Sunyi. Pak Dullah menatapku seperti baru pertama kali melihatku. Raka menurunkan tangannya yang mengepal. Tidak ada lagi yang mendorong meja. Sekarang yang dipertaruhkan bukan lapak, melainkan apakah desa ini masih punya kepala desa besok pagi.
+
+"Duduk. Semua. Kita tidak pulang sebelum selesai. Bukan selesai bertengkar, tapi selesai bermusyawarah."
 
 "Musyawarah lagi?" gerutu Pak Dullah. "Sudah tiga kali musyawarah, tidak ada hasil!"
 
-"Karena tiga kali kemarin bukan musyawarah, Pak. Itu lomba bicara. Yang paling keras menang, yang kalah pulang menyimpan dendam." Aku membuka buku berpendar itu ke halaman pertama, catatan festival pertama, ditulis tangan wasit yang menghilang itu: *Aturan meja bundar: semua bicara, semua didengar, tidak ada yang pulang sebelum semua paham.* "Malam ini kita pakai aturan buku ini. Satu-satu bicara. Saya catat. Tidak ada yang memotong."
+"Karena tiga kali kemarin bukan musyawarah, Pak. Itu lomba bicara. Yang paling keras menang, yang kalah pulang menyimpan dendam." Aku membuka buku berpendar itu ke halaman pertama. Tulisan tangan wasit yang menghilang terbaca jelas: *Aturan meja bundar: semua bicara, semua didengar, tidak ada yang pulang sebelum semua paham.* "Malam ini kita pakai aturan buku ini. Satu-satu bicara. Saya catat. Tidak ada yang memotong."
 
-Dua jam berikutnya adalah dua jam paling sunyi dan paling jujur yang pernah kualami sebagai kepala desa. Pak Dullah bicara tentang ayahnya yang dulu membangun lapak utama dengan tangan sendiri. Raka bicara tentang belasan pemuda yang merantau karena merasa tidak punya tempat di festival desanya sendiri. Seorang ibu pedagang kecil menangis karena ia tidak pernah berani bicara di forum mana pun, dan malam ini, untuk pertama kalinya, ia didengarkan sampai selesai.
+Dua jam berikutnya adalah dua jam paling sunyi dan paling jujur selama aku jadi kepala desa. Pak Dullah bercerita tentang ayahnya yang membangun lapak utama dengan tangan sendiri. Raka bercerita tentang belasan pemuda yang merantau karena merasa tidak punya tempat di festival desanya sendiri. Seorang ibu pedagang kecil menangis karena seumur hidup ia tidak pernah berani bicara di forum mana pun, dan malam ini, untuk pertama kalinya, ia didengarkan sampai selesai.
 
-Hasilnya tidak sempurna, tetapi nyata: lapak utama akan diundi terbuka setiap tahun, jadwal malam dibagi dua sesi, sesi pedagang lama dan sesi pedagang muda, dan seluruh keuntungan parkir festival masuk kas bersama untuk perbaikan balai. Tidak ada yang menang sendirian. Itulah tandanya keputusan itu benar.
+Hasilnya tidak sempurna, tapi nyata. Lapak utama diundi terbuka setiap tahun. Jadwal malam dibagi dua sesi, sesi pedagang lama dan sesi pedagang muda. Keuntungan parkir festival masuk kas bersama untuk perbaikan balai. Tidak ada yang menang sendirian. Justru itu tandanya keputusan ini benar.
 
-Ketika listrik menyala kembali pukul sebelas malam, kedua rombongan itu sedang tertawa memindahkan meja bersama-sama.
+Ketika listrik menyala lagi pukul sebelas, dua rombongan itu sedang tertawa memindahkan meja bersama-sama.
 
-Hanya aku yang tidak tertawa. Karena saat menutup buku catatan itu, aku melihat halaman terakhirnya, halaman yang selama ini kukira kosong, ternyata berisi satu baris tulisan berpendar yang hanya terbaca dalam gelap:
+Hanya aku yang tidak tertawa. Saat menutup buku catatan itu, aku melihat halaman terakhirnya. Halaman yang selama ini kukira kosong ternyata berisi satu baris tulisan berpendar, hanya terbaca dalam gelap:
 
-*"Kaset festival terakhir kusimpan di tempat wasit berdiri. Siapa pun kepala desanya, ia harus memutarnya di hadapan semua orang, dan tahun ini, kau harus memerankan aku."*
+*"Kaset festival terakhir kusimpan di tempat wasit berdiri. Siapa pun kepala desanya, ia harus memutarnya di hadapan semua orang. Dan tahun ini, kau harus memerankan aku."*

@@ -96,3 +96,63 @@ Seno Elang, kepala desa termuda di desanya di Jawa Timur — terpilih hanya kare
 | unsur_ilmu_sisipan | pertanian |
 | nilai_akhlak_diusung | kesetiaan |
 | elemen_pendukung_khas | resep/buku warisan |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline berharga
+Seno Elang, kepala desa termuda yang terpilih hanya karena semua calon lain mundur, harus menyatukan paguyuban pedagang lama dan karang taruna yang bertikai agar festival warisan desanya tidak berpindah ke desa tetangga, dengan harga mempertaruhkan jabatannya sendiri dan memerankan wasit legendaris yang menghilang, yang ternyata kakeknya sendiri yang pergi menanggung kesalahan orang lain.
+
+### 2. Busur tokoh dan luka ganda
+- Mau: membuktikan dirinya layak memimpin dan menjaga festival warisan desa tetap hidup.
+- Butuh: berhenti menanggung semua beban sendirian dan berani membiarkan warga ikut memikul keputusan.
+- Luka terlihat: stigma kepala desa kebetulan. Ia terpilih karena calon lain mundur, dan keluarganya memikul malu karena kakeknya, wasit legendaris itu, dikenang warga sebagai orang yang kabur pada malam festival terakhir.
+- Kebiasaan salah yang diulang: setiap konflik muncul, Seno menenangkan keadaan dengan mengorbankan dirinya sendiri. Ia menaruh jabatannya sebagai taruhan, menanggung malu sendirian, dan menyembunyikan beban dari warga, termasuk keinginannya mendengarkan kaset itu sendirian lebih dulu demi melindungi nama keluarganya.
+- Pilihan klimaks: pada malam festival, Seno menolak jalan pintas menanggung sendiri. Ia membuka musyawarah di panggung di hadapan semua warga dan memutar kaset itu secara terbuka sesuai aturan, membiarkan kebenaran tentang kakeknya didengar dan diputuskan bersama, bukan disembunyikan olehnya.
+- Keadaan akhir: Seno tetap kepala desa, tetapi memimpin dengan cara baru. Semua hal besar diputuskan bersama, dan keputusan pertama yang ia tulis di buku catatan adalah aturan itu sendiri.
+
+### 3. Peta taruhan per sepertiga
+- Sepertiga awal (bab 1-16): malu dan legitimasi. Festival terancam batal sebelum dibuka, Seno dianggap memihak anak muda, dan hak membuka festival bisa berpindah ke desa tetangga.
+- Sepertiga tengah (bab 17-33): kehilangan kepercayaan. Kesepakatan musyawarah diputarbalikkan, arsip keputusan diperdebatkan, sebagian warga menolak perombakan, hubungan Seno dengan kedua kubu retak, dan petunjuk kaset makin dekat sementara kebenaran di dalamnya makin berbahaya bagi nama keluarganya.
+- Sepertiga akhir (bab 34-47): kehormatan dan warisan. Pada malam festival, di depan ribuan pengunjung, Seno mempertaruhkan jabatan, nama baik kakeknya, dan masa depan festival sekaligus. Yang kalah bukan hanya festival tahun ini, melainkan kepercayaan desa pada musyawarah itu sendiri.
+
+### 4. Dunia khas
+Desa di Jawa Timur dengan pasar malam keliling dan festival tahunan yang selalu dibuka pada malam hari. Dunia ini hidup dari balai desa, meja bundar musyawarah, lapak utama yang diperebutkan turun-temurun, buku catatan bersampul kain batik yang berpendar dalam gelap, dan wasiat kepala desa pertama yang mengikat semua kepala desa sesudahnya.
+
+### 5. Tiga adegan besar visual
+- Awal (bab 1): listrik padam di balai desa pada malam persiapan festival. Hanya buku catatan berpendar yang menyala. Dua kubu nyaris bentrok fisik, dan Seno berdiri di tengah sambil mengangkat buku itu dan mempertaruhkan jabatannya. Sesudah adegan ini, musyawarah darurat menghasilkan kesepakatan pertama.
+- Tengah (bab 24): pengundian lapak terbuka di lapangan desa dihadiri seluruh warga. Isu kecurangan meledak, listrik padam di tengah hujan, dan Seno membaca halaman buku yang berpendar di bawah tenda untuk membuktikan hasil undian sudah tercatat sejak awal. Sesudah adegan ini, petunjuk lokasi kaset ditemukan, tetapi kepercayaan warga terbelah dua.
+- Klimaks (bab 37-39): malam festival, listrik padam total di tengah acara di depan ribuan pengunjung. Seno, dalam kostum wasit legendaris, memimpin musyawarah terbuka singkat di panggung, lalu memutar kaset festival terakhir di hadapan semua orang. Sesudah adegan ini, kebenaran tentang wasit yang menghilang terbuka dan dua kubu yang bertikai puluhan tahun berdamai.
+- Poster: seorang pemuda berkostum wasit berdiri di panggung pasar malam yang gelap gulita, mengangkat buku catatan bersampul batik yang berpendar hijau, di hadapan ribuan warga yang terdiam menatapnya.
+
+### 6. Suara tokoh
+- Seno Elang (ESFP): narasi orang pertama, baku ringan dengan batin gaul remaja. Kalimatnya pendek, hangat, sering memakai kata "kita". Ia tidak pernah berkata "saya yang memutuskan", dan tidak pernah mengakui rasa takutnya secara langsung; ketakutannya selalu disembunyikan di balik gurauan atau tindakan.
+- Pak Dullah (ISTJ): kalimat panjang, tertib, selalu merujuk pada ayahnya dan pada festival pertama. Sapaannya "Nak Seno". Ia tidak pernah mengakui bahwa yang ia takuti adalah dilupakan.
+- Raka Pradana: kalimat pendek, lugas, kadang nyelekit, khas anak muda. Ia tidak pernah mengakui bahwa ia takut para pemuda desanya merantau dan tidak kembali.
+- Bu Painem: bicara pelan, berirama seperti petuah, memanggil semua orang "Nak". Ia tidak pernah menjelaskan langsung mengapa sampul buku itu berpendar; ia selalu menjawab lewat cerita.
+- Dewi Lestari: kalimat rapi dan persis, selalu menyebut tanggal, halaman, dan siapa mencatat apa. Ia tidak pernah berpendapat sebelum arsipnya lengkap.
+
+### 7. Subplot cermin
+Raka Pradana menghadapi versi kecil dari masalah Seno di dalam karang taruna sendiri. Ia ingin merombak jadwal pemuda dengan cara memaksakan suara terbanyak dan menekan anggota yang lebih muda, persis cara lama yang ia tuduhkan kepada pedagang lama. Ketika caranya membuat dua anggota mudanya nyaris keluar dari karang taruna, Raka terpaksa menjalankan musyawarah yang benar di kelompoknya sendiri dan merasakan betapa beratnya mendengarkan semua orang. Keberhasilan kecil Raka mengomentari jalan Seno: cara yang ia benci dari generasi lama ternyata hidup juga di dirinya, dan cara Seno terbukti bekerja bahkan untuk lawannya.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+1. Aturan dunia (ditanam bab 1, dipakai bab 1, diuji bab 20, dipanen bab 37): aturan meja bundar yang tertulis di halaman pertama buku catatan, semua bicara, semua didengar, tidak ada yang pulang sebelum semua paham.
+2. Benda (ditanam bab 1, dipanen bab 35 dan 47): buku catatan bersampul kain batik yang berpendar dalam gelap. Pendarnya mengantar pada tempat kaset tersimpan, dan di bab terakhir buku itu diserahkan kepada Dewi untuk diarsipkan setelah Seno menulis keputusan pertamanya di halaman terakhir.
+3. Kalimat (ditanam bab 1, dipanen bab 38): kalimat ikonik "Didengar dulu, baru diputuskan bersama." Di bab 1 kalimat ini terdengar seperti tata tertib rapat biasa; di klimaks kalimat yang sama menjadi janji desa kepada dirinya sendiri.
+4. Bebas 1 (ditanam bab 9, dipanen bab 36): kostum dan peluit wasit legendaris yang disimpan Bu Painem. Seno berlatih memakainya dengan canggung, dan pada malam festival kostum itu pas di badannya tepat ketika ia harus tampil sebagai wasit.
+5. Bebas 2 (ditanam bab 3, dipanen bab 39): nama penulis catatan di halaman pertama buku, yang tulisannya sama dengan tulisan di sampul. Petunjuk bertahap di bab 9 dan bab 30 mengarah pada wahyu bahwa penulisnya adalah kakek Seno sendiri.
+
+### 9. Aturan dunia satu kalimat
+Di desa ini, keputusan besar hanya sah bila semua pihak didengar dulu dan diputuskan bersama; keputusan yang dipaksakan sepihak batal demi adat dan tidak diakui warga.
+- Akibat bila dilanggar: keputusan dianggap tidak pernah ada, warga berhak menolak melaksanakannya, dan pemimpin yang memaksa kehilangan kepercayaan warga.
+- Dipakai di awal (bab 1): Seno menolak memutuskan soal lapak sendirian dan membuka musyawarah darurat dengan aturan meja bundar.
+- Diuji di tengah (bab 20): lelah oleh pertikaian yang berulang, Seno hampir menandatangani keputusan sepihak soal jadwal; Dewi menunjukkan arsip bahwa keputusan seperti itu pernah diambil dulu dan menjadi salah satu akar konflik festival terakhir.
+- Dipanen di klimaks (bab 37): di panggung, di depan ribuan pengunjung, Seno menolak memutuskan sendiri nasib festival dan membuka musyawarah terbuka, lalu memutar kaset sesuai aturan buku itu, hanya di hadapan semua orang.
+
+### 10. Jenis lawan
+Lawan utama adalah keadaan dan sistem: wasiat bersyarat kepala desa pertama, warisan konflik dua kubu yang dipelihara puluhan tahun, dan stigma masa lalu yang belum pernah dibuka. Lawan itu bekerja lewat Pak Dullah dan Raka sebagai wajahnya, dan lawan batinnya adalah diri Seno sendiri, yaitu kebiasaannya menanggung semua beban sendirian.
+
+### 11. Kalimat ikonik
+"Didengar dulu, baru diputuskan bersama." Lima kata, lahir dari aturan dunia desa ini. Kemunculan pertama di bab 1 sebagai kalimat tata tertib biasa yang diucapkan Seno untuk membuka musyawarah. Kemunculan kedua di klimaks bab 38, diucapkan Seno di panggung sebelum kaset diputar, dengan makna yang berubah: bukan lagi aturan rapat, melainkan cara desa ini memutuskan untuk tetap menjadi satu. Uji cabut: kalimat ini tetap bermakna sebagai kutipan di luar novel, sebagai prinsip mengambil keputusan dalam keluarga, kelas, dan organisasi mana pun.
+
+### 12. Uji trailer bab 1
+Kejadian bab 1 yang menjual seluruh novel: pada malam persiapan festival, listrik padam, dan satu-satunya yang menyala di balai desa adalah buku catatan wasit yang menghilang puluhan tahun lalu, berpendar di tangan kepala desa termuda yang mempertaruhkan jabatannya agar dua kubu yang nyaris bentrok mau duduk bermusyawarah. Siapa pun yang mendengar kejadian ini akan menebak seluruh novelnya: pemuda itu harus memerankan wasit yang menghilang, membuka musyawarah demi musyawarah, dan mengungkap mengapa wasit itu pergi, sebelum festival dan desanya lepas ke tangan desa tetangga.
