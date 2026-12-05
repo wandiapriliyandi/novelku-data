@@ -4,11 +4,11 @@ Semua orang sedang berkumpul di halaman Klinik Hewan Sekarwangi, warga kampung, 
 
 Aku yang mengangkatnya. Namaku Cinta Firmansyah, penyelam sungai. Pekerjaanku sederhana: orang kehilangan cincin kawin, kunci motor, ponsel, atau gigi palsu di sungai, mereka memanggilku. Aku menyelam, aku mencari, aku mengembalikan. Hari itu adalah acara bersih-bersih sungai tahunan, dan tugasku mengangkat sampah dari cekungan dalam di belakang klinik. Aku tidak menyangka akan mengangkat masalah.
 
-Sejak pagi aku sudah jadi orang paling cerewet di halaman klinik. Dua minggu lalu, sembilan anak kampung diare hampir bersamaan setelah bermain dan jajan di tepi sungai. Aku yang mengantar dua di antaranya ke puskesmas, dan di sanalah petuah lama Ibu terasa seperti baru diucapkan: Ibu dulu kader kesehatan kampung, dan kalimatnya selalu sama, *"Kuman itu naik ke makanan lewat tangan, Cinta. Putus di tangan, jangan tunggu putus di rumah sakit."* Waktu kecil aku menganggapnya cerewet. Dua minggu lalu aku membuktikannya: kuman berpindah dari tangan yang kotor ke makanan, lalu ke perut, rantainya bisa diputus di satu titik termurah, yaitu cuci tangan pakai sabun. Maka hari itu, sebelum acara dimulai, aku memasang jeriken air bersih, sabun, dan ember di bawah pohon mangga klinik, dan tidak ada satu anak pun boleh menyentuh makanan sebelum lewat "pos" itu.
+Sejak pagi aku sudah jadi orang paling cerewet di halaman klinik. Dua minggu lalu, sembilan anak kampung diare hampir bersamaan setelah bermain dan jajan di tepi sungai. Aku yang mengantar dua di antaranya ke puskesmas, dan di sanalah petuah lama Ibu terasa seperti baru diucapkan: Ibu dulu kader kesehatan kampung, dan kalimatnya selalu sama, *"Kuman itu naik ke makanan lewat tangan, Cinta. Putus di tangan, jangan tunggu putus di rumah sakit."* Waktu kecil aku menganggapnya cerewet. Dua minggu lalu aku membuktikannya sendiri: rantai kuman dari tangan kotor ke makanan putus di titik termurah, cuci tangan pakai sabun. Maka hari itu, sebelum acara dimulai, aku memasang jeriken air bersih, sabun, dan ember di bawah pohon mangga klinik, dan tidak ada satu anak pun boleh menyentuh makanan sebelum lewat "pos" itu.
 
 "Cuci tangan dulu, baru makan," kataku untuk kesekian kalinya, menyeret dua bocah yang tangannya masih berlumpur sungai menuju jeriken. "Sela jari, punggung tangan, sampai berbusa. Sungai itu tempat kita mencari barang hilang, bukan tempat mencuci tangan untuk makan."
 
-drh. Bima tertawa dari teras klinik. "Kamu lebih galak dari satpam, Cinta."
+drh. Bima tertawa dari teras klinik. "Maaf, Cinta, tapi kamu lebih galak dari satpam klinik ini."
 
 "Galak yang membuat minggu ini tidak ada anak yang masuk puskesmas lagi, Dok," balasku. Dan memang benar: sejak pos cuci tangan itu berdiri, laporan diare berhenti. Rantai kecil itu putus di tangan yang bersih.
 
@@ -32,7 +32,7 @@ Sebelum ada yang sempat menjawab, Pak Haji Darmawan, pensiunan pegawai bank yang
 
 "Bawa ke sini, Nak," katanya. "Tanpa membuka. Aku hanya mau melihat dari luar kaca."
 
-Aku menyerahkan botol itu. Tangannya yang keriput memutar botol perlahan di bawah sinar matahari, mengikuti gulungan kertas di dalamnya yang ikut berputar sebagian. Matanya menyipit. Lalu tangannya berhenti. Teh di gelasnya sampai tumpah dan ia tidak peduli.
+Aku menyerahkan botol itu. Dari saku bajunya Pak Haji mengeluarkan kacamata baca dan memasangnya perlahan, seperti pegawai bank yang hendak memeriksa berkas penting. Tangannya yang keriput memutar botol perlahan di bawah sinar matahari, mengikuti gulungan kertas di dalamnya yang ikut berputar sebagian. Lalu tangannya berhenti. Teh di gelasnya sampai tumpah dan ia tidak peduli.
 
 "Ini tanda tangan siapa, Pak Haji?" tanya Raka.
 
@@ -42,7 +42,7 @@ Pak Haji Darmawan tidak langsung menjawab. Ia menatapku, lama sekali, dengan car
 
 "Iya, Pak Haji. Nenek saya. Sudah meninggal dua puluh tahun lalu."
 
-"Dan dokter muda ini cucu drh. Sekarwangi, pendiri klinik." Pak Haji mengangkat botol itu tinggi-tinggi agar semua orang melihat gulungan di dalamnya. "Tanda tangan yang kulihat dari balik kaca ini ada dua. Yang satu tanda tangan drh. Sekarwangi. Yang satu lagi..." Ia berhenti. Seluruh halaman menahan napas.
+"Dan dokter muda ini cucu drh. Sekarwangi, pendiri klinik." Pak Haji mengangkat botol itu tinggi-tinggi agar semua orang melihat gulungan di dalamnya. "Di bank dulu, kami punya pegangan untuk janji tertulis seperti ini. Utang janji tidak ikut mati." Ia membiarkan kalimat itu menggantung sebentar di halaman yang senyap. "Tanda tangan yang kulihat dari balik kaca ini ada dua. Yang satu tanda tangan drh. Sekarwangi. Yang satu lagi..." Ia berhenti. Seluruh halaman menahan napas.
 
 "Yang satu lagi tanda tangan nenekmu, Nak Cinta. Dan setahuku, dua orang itu pernah membuat satu janji tertulis yang tidak pernah ditepati sampai mereka berdua meninggal. Janji yang menyebut... pernikahan."
 

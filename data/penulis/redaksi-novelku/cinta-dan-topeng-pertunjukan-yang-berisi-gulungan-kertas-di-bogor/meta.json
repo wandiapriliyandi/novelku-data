@@ -4,6 +4,166 @@
       "file": "bab-01.md",
       "judul": "Botol yang Tidak Bisa Difoto",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Jangan Dibuang, Jangan Dibuka",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Tanda Tangan yang Tidak Berbohong",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Halaman yang Dibacakan Keras-Keras",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Apa yang Dikatakan kepada Kucing",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Nama yang Dikerok",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Kursi Kosong di Balai",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Pelat di Dasar Sungai",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Nama Ketiga",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Buku Catatan yang Sobek",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Halaman di Bawah Pintu",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Meja Panjang di Balai RW",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Gulungan Dibuka di Antara Kandang",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Kontrak di Meja Periksa",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Anjing Pak Udin Menggigit",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Rekaman yang Tidak Diunggah",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Halaman di Jahitan Sampul",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Sepuluh Hari",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Malam Sebelum Akad",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Akad di Antara Kandang",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Baris Terakhir",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Membela Siapa",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Botol yang Sudah Lunas",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Tanda Tangan yang Terlalu Sempurna",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Musyawarah Tanpa Pembaca",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Yang Meminta Ditulis Kalah",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Jawaban yang Tidak Lewat Kucing",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Saya Memilih",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Hari Pertama Tanpa Tanggal Berakhir",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Nama yang Dicoret Lagi",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Tangan-Tangan yang Mengecat",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Tali dari Tepi Sungai",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Foto yang Utuh",
+      "nomor": 33
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +174,13 @@
     "Petualangan"
   ],
   "judul": "Sejarah Versi yang Kalah",
-  "jumlah_bab": 1,
+  "jumlah_bab": 33,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Cinta Firmansyah, penyelam Sungai Ciliwung di Bogor, mengangkat botol kaca berisi gulungan kertas yang tidak pernah bisa difoto utuh pada acara bersih sungai di halaman klinik hewan tertua di kampungnya. Gulungan itu ternyata janji lama antara pendiri klinik dan nenek Cinta yang sudah tiada — janji yang menyebut pernikahan keturunan mereka dan membuktikan sejarah resmi kampung ditulis oleh pihak yang kalah. Novel ringan pola miniseri: target 33 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Cinta Firmansyah, penyelam Sungai Ciliwung di Bogor, mengangkat botol kaca berisi gulungan kertas yang tidak pernah bisa difoto utuh pada acara bersih sungai di halaman klinik hewan tertua di kampungnya. Gulungan itu ternyata janji lama antara pendiri klinik dan nenek Cinta yang sudah tiada, janji yang menyebut pernikahan keturunan mereka dan membuktikan sejarah resmi kampung ditulis oleh pihak yang kalah. Novel ringan pola miniseri: 33 bab, tamat.",
   "slug": "cinta-dan-topeng-pertunjukan-yang-berisi-gulungan-kertas-di-bogor",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
