@@ -1,29 +1,39 @@
 # Bab 1: Amplop untuk Tahun Depan
 
-Utami baru saja akan pulang, koper sudah di beranda, tiket bus ke Medan sudah di tangan, dan kekalahan sidang pertamanya sudah ia kemas rapi-raji di bagian paling bawah hati, ketika amplop cokelat bertuliskan "tahun depan" yang ditukar diam-diam dua puluh tahun lalu itu mengubah semua rencananya hari itu.
+Koper Utami sudah di beranda, tiket bus ke Medan terselip di saku luarnya, ketika Marta Panjaitan datang membawa seikat sedap malam dan sebuah amplop cokelat. Bau bunga itu mengikuti langkah Marta menaiki tangga kayu, manis dan berat, bau yang di Balige selalu datang bersama kabar: ada yang menikah, ada yang berduka, atau ada yang menyembunyikan sesuatu.
 
-Amplop itu diserahkan oleh Marta Panjaitan, penjual bunga pasar Balige, yang datang membawa seikat bunga sedap malam dan ekspresi orang yang tahu terlalu banyak. Di kota kecil ini, Marta tahu semua perayaan dan semua duka hanya dari pesanan bunga orang-orang. Ia meletakkan amplop itu di meja beranda rumah Opung, nenek Utami.
+"Untukmu." Marta meletakkan amplop itu di meja beranda rumah Opung. "Titipan ibu saya. Dua puluh tahun lalu seseorang memesan bunga untuk sebuah acara di desa ini, lalu menitipkan ini, dengan pesan: berikan kepada cucu perempuan Opung Situmorang, kalau suatu hari dia pulang sebagai pengacara."
 
-"Ini titipan lama, Utami. Dua puluh tahun lalu, seseorang memesan bunga untuk sebuah acara di desa ini dan menitipkan amplop ini pada ibu saya, dengan pesan: berikan kepada cucu perempuan Opung Situmorang kalau suatu hari dia pulang sebagai pengacara." Marta menatapnya lurus. "Ibu saya menyimpan amplop ini karena amplop yang waktu itu diserahkan kepada keluargamu... bukan amplop ini. Amplop keluargamu ditukar orang malam itu juga."
+Utami membaca tulisan tangan di amplop itu, tinta yang sudah kecokelatan: *UNTUK TAHUN DEPAN*.
 
-Utami menatap tulisan di amplop itu: *UNTUK TAHUN DEPAN*, ditulis tangan, dengan tinta yang sudah kecokelatan. Tangannya, tangan yang minggu lalu gemetar di ruang sidang saat hakim membacakan putusan yang mengalahkannya, kini gemetar untuk alasan yang berbeda.
+"Amplop yang diterima keluargamu malam itu," suara Marta menurun, "bukan ini. Ditukar orang, malam itu juga."
 
-Ia tahu persis kenapa ia kalah di sidang pertamanya. Bukan karena ia tidak pandai bicara, ia kalah karena satu kesalahan yang tidak berani ia akui di depan siapa pun: ia menganggap dokumen koperasi dalam perkara itu "urusan administrasi" dan tidak membacanya sampai halaman terakhir. Di halaman terakhir itulah, sesudah putusan jatuh, ia menemukan catatan yang seharusnya membalikkan segalanya. Terlambat. Kliennya kalah, dan Utami pulang ke Toba membawa salinan berkas itu seperti membawa surat utang.
+Tangan Utami gemetar memegang amplop itu. Minggu lalu tangan yang sama gemetar di ruang sidang, tetapi bukan karena takut bicara. Pada sidang pertamanya ia bicara lancar, terlalu lancar. Dokumen koperasi dalam perkara itu ia sebut urusan administrasi, ia baca separuh, dan halaman terakhirnya baru ia buka sesudah hakim mengetuk palu. Di halaman terakhir itu ada catatan yang bisa membalikkan segalanya. Kliennya kalah. Salinan berkas itu kini terlipat di dasar kopernya, lebih berat dari semua bajunya.
 
-"Jangan dibuka dulu," kata Opung dari pintu, bersandar pada tongkatnya. Neneknya itu anggota tertua Koperasi Simpan Pinjam Danau Indah, koperasi desa mereka. "Amplop itu urusan lama. Ada urusan yang lebih dekat dulu, Tami. Besok orang koperasi datang menagih iuran lagi."
+"Jangan dibuka dulu." Opung berdiri di pintu, bertumpu pada tongkat kayunya. "Ada urusan yang lebih dekat. Besok orang koperasi datang menagih lagi."
 
-"Opung sudah menabung di koperasi itu berapa lama?"
+"Koperasi Simpan Pinjam Danau Indah?" Utami meletakkan amplop itu pelan-pelan, seperti meletakkan sesuatu yang bisa pecah. "Opung menabung sejak kapan?"
 
-"Sejak kamu belum lahir. Simpanan pokok sekali, simpanan wajib tiap bulan. Tidak pernah telat." Opung mendengus. "Tapi rapat anggota? Tidak pernah ada. Laporan? Tidak pernah diberi. SHU, sisa hasil usaha yang katanya hak anggota? Opung hanya dengar namanya."
+"Sejak kamu belum lahir. Simpanan pokok sekali, simpanan wajib tiap bulan. Tidak pernah telat." Opung menyebut tanggal iuran terakhirnya satu per satu, hafal di luar kepala seperti menyebut nama cucu. "Rapat anggota? Tidak pernah ada. Laporan? Tidak pernah diberi. SHU? Opung hanya dengar namanya."
 
-Utami memandang amplop di tangannya, lalu memandang neneknya, dan untuk pertama kalinya sejak kekalahannya, ia merasakan sesuatu yang lebih kuat daripada malu: ia merasakan kesalahan yang bisa diperbaiki.
+"Berita acaranya?"
 
-"Kalau begitu kita mulai dari yang bisa diperiksa, Opung. Bukan dari amplop ini." Ia berdiri. "Koperasi itu milik anggotanya, Opung salah satu pemiliknya, bukan nasabah yang boleh disuruh diam. Kekuasaan tertinggi koperasi ada di rapat anggota, bukan di ketua. Simpanan pokok dan simpanan wajib Opung puluhan tahun itu harus ada catatannya, dan SHU harus dibagikan menurut jasa anggota setelah disahkan rapat. Kalau selama ini tidak pernah ada rapat, tidak pernah ada laporan, dan tidak pernah ada SHU, itu bukan koperasi yang sehat, dan anggota berhak menagih semuanya, dengan berkas."
+Opung tertawa pendek. "Kertas apa itu, Tami. Yang datang ke rumah ini cuma orang menagih."
 
-Sore itu juga, Utami melakukan hal yang tidak ia lakukan pada perkara pertamanya: ia membaca dokumen sampai halaman terakhir. Ia membuka buku anggota milik Opung, memeriksa buku simpanan para tetangga yang datang satu per satu membawa buku kecil mereka, dan menulis semuanya di kertas besar di dinding rumah Opung: nama, simpanan pokok, simpanan wajib, tahun demi tahun.
+Utami memandang amplop di meja, lalu buku anggota kecil yang dikeluarkan Opung dari laci, sampulnya mengelupas, halaman-halamannya penuh cap dan paraf. Ia membuka halaman pertama. Halaman kedua. Ia tidak berhenti di tengah.
 
-Dan di baris paling bawah hitungannya, Utami menemukan sesuatu yang membuat amplop cokelat di meja itu mendadak terasa jauh lebih berat: total simpanan warga yang tidak pernah dilaporkan itu persis sama besarnya dengan angka yang disebut-sebut dalam kejadian lama dua puluh tahun lalu, kejadian yang membuat satu keluarga di desa ini dituduh menggelapkan uang, dan melarikan diri, dan tidak pernah kembali.
+"Yang tak tercatat, tak pernah sah, Opung," katanya. "Tidak ada rapat, tidak ada keputusan yang sah. Simpanan Opung puluhan tahun ini menggantung. Koperasi itu milik anggotanya, Opung pemiliknya, bukan orang yang boleh disuruh diam dan membayar."
 
-"Opung," kata Utami pelan, "siapa yang dulu dituduh dalam kejadian itu?"
+"Kamu mau melawan Johan?" Opung tidak menyebut kata takut. Ia menyebut nama ketua koperasi itu sambil merapikan ujung ulosnya berulang-ulang, seperti sedang merapikan sesuatu yang lain.
 
-Opung menatap amplop cokelat itu lama sekali sebelum menjawab. "Orang yang menulis alamat di amplop itu, Tami. Orang yang tulisannya sedang kamu pegang."
+"Kita mulai dari yang bisa diperiksa." Utami mengambil tiket bus dari saku koper dan menyelipkannya ke dalam buku anggota Opung sebagai pembatas. "Bukan dari amplop ini. Dari buku ini."
+
+Sore itu Utami melakukan yang tidak ia lakukan pada perkara pertamanya: membaca sampai halaman terakhir. Tetangga datang satu per satu membawa buku kecil mereka, sebagian dibungkus plastik, sebagian diikat karet gelang. Di dinding rumah Opung, Utami menempel kertas besar dan menulis dengan spidol: nama, simpanan pokok, simpanan wajib, tahun demi tahun. Tinta spidol menembus kertas tipis itu. Marta, yang belum pulang, membacakan tanggal-tanggal pesanan bunga lama dari ingatannya sambil menyusun sedap malam di ember, dan berhenti setiap kali sebuah tanggal bertemu dengan sebuah nama di kertas besar itu.
+
+Menjelang magrib Utami menjumlahkan kolom terakhir. Ia menghitung sekali lagi, lebih pelan. Total simpanan warga yang tidak pernah dilaporkan itu persis sama dengan angka yang dua puluh tahun lalu disebut-sebut di desa ini, angka yang membuat satu keluarga dituduh menggelapkan uang, melarikan diri, dan tidak pernah kembali.
+
+"Opung." Utami menahan kertas besar itu agar tidak terlipat tertiup angin danau. "Siapa yang dulu dituduh dalam kejadian itu?"
+
+Opung menatap amplop cokelat di meja lama sekali. Tongkatnya bergetar halus di tangannya.
+
+"Orang yang menulis alamat di amplop itu, Tami. Orang yang tulisannya sedang kamu pegang."

@@ -1,0 +1,19 @@
+# Bab 35: Togar Berdiri di Gereja
+
+Hari Minggu itu kursi Johan di gereja kosong, dan semua orang melihat kekosongannya.
+
+Ibadah selesai seperti biasa. Tetapi sebelum jemaat bubar, Samuel tidak menutup dengan pengumuman. Ia membuka dengan doa pendek, bukan untuk acara itu, melainkan untuk siapa pun yang hari itu harus mengatakan sesuatu yang berat, lalu membuka buku catatan jemaat di mimbar dan berkata bahwa ada seorang anggota yang meminta kesaksiannya ditulis, dan gereja ini mencatat apa yang dikatakan di hadapannya. Seorang majelis tua bertanya dari bangkunya apakah hal seperti ini pantas dibawa ke dalam ibadah. Samuel menjawab tanpa meninggikan suara: "Justru di sini. Di luar sana kesaksian bisa dibeli. Di sini ia dicatat di hadapan Tuhan dan tetangganya." Togar bangkit dari bangku ketiga. Laki laki yang selama ini berbicara dengan suara setengah berbisik itu berdiri dengan kedua tangan menggenggam tepi bangku di depannya.
+
+"Nama saya Togar. Petugas kantor koperasi." Suaranya bergetar di kalimat pertama, lalu menemukan jalannya. "Surat pencabutan pernyataan yang saya tandatangani malam itu, saya tandatangani karena saya diancam. Dipindah lebih jauh. Simpanan istri saya dibekukan. Dilaporkan mengambil arsip. Malam ini, di hadapan jemaat dan di hadapan Tuhan, saya mencabut pencabutan itu. Pernyataan pertama saya yang benar. Sayalah yang diperintah mengangkat buku kas hijau dari rumah ketua ke mobil, dan sayalah yang menggantung kunci kuningan di paku supaya terdengar bila ruang arsip dibuka."
+
+Samuel menulis. Dua orang majelis menandatangani di bawah catatan itu. Tidak ada tepuk tangan, tidak ada sorak. Hanya diam yang panjang, dan seorang ibu tua di bangku belakang yang mengangguk angguk sambil menangis tanpa suara. Maruli berdiri sesudahnya dan mengatakan satu kalimat saja, bahwa pernyataannya di rumah Opung dulu tetap berlaku seluruhnya, dan Samuel mencatatnya juga.
+
+Sore harinya, kumpul kecil di rumah Opung membaca foto foto halaman buku kas hijau yang dicetak Marta di tempat fotokopi pasar. Setiap anggota menemukan namanya, menemukan tanda silang di samping setorannya, dan menulis angkanya sendiri di buku kecil masing masing. Ibu Riana, yang dulu mengambil kembali bukunya karena takut, membacakan angkanya sendiri keras keras untuk pertama kali: sebelas tahun simpanan wajib, dan di kolom keterangan buku kas hijau, setorannya selama tiga tahun terakhir ditulis sebagai biaya operasional. "Jadi uang saya yang membelikan bensin orang," katanya, dan tawa kecil yang pahit menyebar di beranda itu, tawa orang yang akhirnya mengerti ke mana uangnya pergi. Utami tidak menambahkan apa apa. Angka itu sudah bicara sendiri, dan kali ini yang mengucapkannya adalah pemiliknya. Opung melatih pernyataannya sekali lagi, kali ini tanpa berhenti di tengah, tanpa menoleh kepada siapa pun untuk meminta dibantu.
+
+Malamnya, dua petugas Polsek mengetuk pintu rumah Togar dengan surat laporan Johan Hutagalung: penggelapan barang milik koperasi, buku kas hijau yang diangkat dari rumah ketua tanpa izin. Tetangga berdatangan ke ujung gang, berdiri dalam gelap tanpa bersuara, seperti jemaat kedua dalam satu hari.
+
+Togar berganti baju dengan tenang. Ia menyerahkan kunci rumah kepada istrinya dan menyebutkan letak surat surat keluarga di laci, dengan suara orang menitipkan hal hal kecil yang penting. Istrinya memegang lengannya sampai ke pintu. Kepada Utami, yang tiba dengan napas tersengal dari rumah Opung dan langsung membuka mulut untuk membantah petugas, Togar menggeleng lebih dulu. Ia hanya berkata satu hal, dan kali ini suaranya tidak bergetar sama sekali.
+
+"Bu Utami, jangan urus saya dulu. Urus rapatnya. Keterangan saya sudah tercatat di dua tempat."
+
+Mobil petugas itu menyusuri jalan tepi danau dengan lampu yang memantul di air, dan kampung yang baru saja belajar mencatat menyaksikannya pergi dalam diam.
