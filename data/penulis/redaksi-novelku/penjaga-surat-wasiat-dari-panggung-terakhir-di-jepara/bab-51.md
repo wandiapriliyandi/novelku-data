@@ -1,0 +1,17 @@
+# Bab 51: Berdampingan, Belum Menyatu
+
+Tiga hari sesudah perjanjian tertulis itu, sentra tenun Troso terdengar lagi seperti dirinya yang dulu. Bunyi alat tenun dari rumah-rumah penenun datang bersahutan sejak pagi, tidak lagi diselingi bisik-bisik orang membaca kabar di teleponnya. Dua toko mitra yang dulu membatalkan pesanan mengirim pesanan baru, dan Sari mencatatnya di arsip dengan tanggal dan jumlah, lalu menulis satu baris tambahan di bawahnya: pesanan pertama sesudah sengketa selesai.
+
+Di balai sentra, Sari menempelkan catatan perbaikan arsipnya sendiri di papan pengumuman, di sebelah salinan perjanjian BPSK. Catatan itu menyebut halaman buku besar yang pernah ia hapus, tanggal pengembaliannya, dan teguran tertulis yang ia terima, semuanya atas namanya sendiri. Bu Lastri membacanya sambil berdiri memegang lungsi, lalu berkata bahwa arsip yang berani mencatat kesalahannya sendiri adalah arsip yang bisa dipercaya, dan kembali ke alat tenunnya.
+
+Pak Darto pulang dari puskesmas pada hari kedua, diantar mobil puskesmas dengan mantri yang berpesan dua kali bahwa lelaki tua itu boleh duduk, tidak boleh lelah, dan harus kembali memeriksakan jantungnya minggu depan. Ia menolak berbaring setibanya di rumahnya. Ia minta didudukkan di beranda menghadap jalan kampung, dengan kursi yang sama seperti kursinya di sisi kelir malam itu. Ketika Gilang menjenguk sore harinya, Pak Darto hanya berkata bahwa penjaga pintu sudah pulang ke pintunya sendiri, dan hari menggantung foto itu akan ia hadiri duduk di rumah Hakim, bukan diusung, karena ia berniat datang sebagai tamu, bukan sebagai beban.
+
+Soal permintaan Haji Badrun dibicarakan keluarga itu malamnya di meja makan, tanpa berkas dan tanpa urutan. Bu Ratna yang memutuskan, sambil tangannya tetap memilin benang seperti ia memutuskan semua hal penting dalam hidupnya.
+
+"Suruh datang," katanya. "Duduk di belakang, bersama warga. Orang yang pernah menekan rumah ini boleh melihat rumah ini berdiri lagi. Itu bukan hadiah untuk dia. Itu pelajaran yang tidak bisa ia beli."
+
+Bu Sarinah datang keesokan paginya membawa melati, bukan untuk makam, melainkan untuk ditaruh di vas ruang tengah rumah Hakim, pertama kali dalam tiga puluh tahun ia masuk rumah itu sebagai tamu dan bukan sebagai orang yang menunggu di luar pagar. Ia dan Bu Ratna duduk bersebelahan memilin benang tanpa banyak bicara, dan ketiadaan bicara itu tidak lagi terasa seperti dinding.
+
+Sore harinya Gilang berada di kebun belakang, mencabut rumput di antara bedeng cabai dan kangkung yang ia tanam sebelum semua ini mulai. Tanah di bawah kukunya, bau daun yang diremas, dan bunyi tenun dari rumah ibunya membuat napasnya teratur dengan cara yang tidak pernah bisa diberikan prosedur mana pun. Ia sudah memutuskan urutan hari itu nanti: pagi untuk rumah, foto digantung oleh tangan-tangan yang menjaganya, dan sesudahnya, di pendopo, satu lilin pertama di dekat kelir yang sudah gelap sejak malam panggung.
+
+Di meja kerja kakeknya, foto keluarga dan potongan wajah Bu Sarinah muda kini tergeletak berdampingan di atas kain bersih, belum disatukan. Lubang di foto itu dan potongan di sebelahnya cocok seperti dua potong kain yang memang pernah menjadi satu. Gilang memandangnya lama tanpa menyentuhnya. Tidak ada lagi yang mengejarnya dari benda itu. Yang tersisa hanya menunggu hari yang sudah ditentukan, dan untuk pertama kali dalam hidupnya, Gilang Hakim membiarkan sesuatu yang penting menunggu tanpa merasa harus menyelesaikannya malam itu juga.

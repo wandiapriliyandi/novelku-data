@@ -93,3 +93,59 @@ Gilang Hakim, petugas pemadam kebakaran yang diam-diam takut pada api kecil — 
 | unsur_ilmu_sisipan | hukum dasar |
 | nilai_akhlak_diusung | rasa syukur |
 | elemen_pendukung_khas | foto/arsip keluarga |
+
+## Standar Best Seller + Film v2 (dilengkapi 5 Des 2026)
+
+### 1. Logline (memuat harga)
+Gilang Hakim, pemadam kebakaran yang diam-diam takut pada api kecil, harus menggelar panggung terakhir wayang kulit yang sudah dianggap mustahil selama tiga puluh tahun agar saksi terakhir mau membuka wasiat kakeknya dan menyelamatkan nama serta usaha tenun keluarganya; harga yang harus ia bayar adalah berhenti bersembunyi di balik bukti dan mengakui ketakutannya sendiri di hadapan seluruh kampung.
+
+### 2. Busur tokoh utama
+- Mau: menyelesaikan sengketa tenun keluarga dan menemukan surat wasiat kakek tanpa mengorbankan nama baik siapa pun.
+- Butuh: mengakui ketakutan yang selama ini ia sembunyikan, dan berani bicara tanpa perisai berkas.
+- Luka ganda: (a) luka terlihat: takut fisik pada api kecil (api kompor, lilin, lampu minyak) sejak kebakaran kecil di rumah tenun pada masa kecilnya, terlihat dari caranya menahan napas dan menggeser badan menjauh setiap ada nyala kecil di dekatnya; (b) kebiasaan salah yang diulang: setiap rasa takut dan setiap pertanyaan menyakitkan ia ubah menjadi bukti, catatan, dan prosedur, sehingga ia selalu menang dengan berkas tetapi tidak pernah benar-benar bertanya atau mengaku.
+- Pilihan klimaks: di panggung terakhir, Gilang menyalakan lampu blencong dengan tangannya sendiri di hadapan warga dan mengakui ketakutannya dengan suara yang didengar semua orang sebelum Pak Darto bercerita; ia menyembuhkan kebiasaan salahnya dengan membuka diri tanpa bukti di tangan.
+- Keadaan akhir: foto keluarga dipajang kembali dengan wajah yang ditempel utuh, wasiat dibacakan dan diterima semua pihak, sengketa dagang ditutup dengan perjanjian tertulis, dan Gilang menyalakan lilin pertama di panggung itu tanpa gemetar.
+
+### 3. Peta taruhan per sepertiga
+- Sepertiga awal (bab 1-18): taruhan nama baik dan nafkah. Tuduhan kain cacat mengancam nama Tenun Ratna dan penghasilan para penenun; yang dipertaruhkan adalah malu dan kerugian dagang.
+- Sepertiga tengah (bab 19-37): taruhan keutuhan keluarga. Wasiat yang hilang membuat pembagian alat tenun dan rumah produksi menggantung; keluarga mulai terbelah, warga sentra ikut berpihak, dan Pak Darto yang menua bisa hilang selamanya sebelum sempat bercerita.
+- Sepertiga akhir (bab 38-55): taruhan kehormatan dan kebenaran masa lalu. Bila panggung terakhir gagal, nama kakek tetap tercemar, pelaku lama tidak pernah bernama, keluarga pecah untuk selamanya, dan Gilang pulang dengan ketakutannya tetap utuh dan tersembunyi.
+
+### 4. Tiga adegan besar visual
+- Awal (sekitar bab 8): kebakaran kecil di dapur pewarnaan sentra. Api kompor menjilat tepi kain yang baru dicelup, para penenun bergerak cepat, tetapi Gilang justru membeku di ambang pintu dengan selang di tangan; Sari menutup gas dan memadamkan api. Sesudahnya semua orang memuji ketenangan Gilang, padahal hanya Sari yang melihat tangannya gemetar.
+- Tengah (sekitar bab 28): pertunjukan separuh di pendopo gagal. Gamelan tidak lengkap, kelir dipasang miring, Pak Darto bangkit dari duduknya dan pulang tanpa bicara sementara warga menahan tawa. Sesudahnya keluarga sadar panggung terakhir tidak bisa diakali: syarat saksi tidak menerima versi ringkas.
+- Klimaks (bab 41-47): panggung terakhir digelar penuh dengan gotong royong warga sentra. Gilang menyalakan blencong dengan tangannya sendiri, mengakui takutnya di hadapan penonton, lalu Pak Darto bercerita sampai tuntas: peta dari ingatan menunjuk tempat wasiat disimpan, wajah dalam foto terungkap, dan pelaku lama yang memecah keluarga ini akhirnya bernama.
+- Gambar poster: seorang pemadam berseragam lengkap memegang foto keluarga yang wajahnya berlubang, berdiri di depan kelir wayang kulit yang menyala oleh lampu blencong, separuh wajahnya diterangi api kecil yang selama ini ia takuti.
+
+### 5. Subplot cermin
+Sari Wulandari mengarsipkan semua transaksi dan percakapan orang lain dengan rapi, tetapi diam-diam menghapus satu arsip lama yang menyangkut keluarganya sendiri karena takut nama keluarganya tercemar. Di tengah cerita ia memulihkan arsip itu dan menyerahkannya kepada Gilang meski tahu risikonya; keberanian Sari membuka apa yang ia sembunyikan menjadi cermin yang mendahului dan menantang keberanian Gilang untuk membuka apa yang ia sembunyikan di panggung terakhir.
+
+### 6. Daftar tanam dan panen (komposisi v2)
+1. Aturan dunia (ditanam bab 1 lewat penolakan Bu Ratna bercerita di luar syarat panggung): dipanen di tengah saat potongan cerita yang dibuka di luar panggung berbalik menjadi fitnah, dan dipanen penuh di klimaks saat cerita dibuka secara sah di hadapan panggung terakhir.
+2. Benda: foto keluarga berlubang wajah dan potongan wajah yang hilang; ditanam bab 1, dicari sepanjang cerita, dipanen di akhir saat wajah ditempel kembali dan foto dipajang utuh di bab terakhir.
+3. Kalimat: kalimat ikonik (butir 10); ditanam bab 1 sebagai kalimat prosedur soal bukti, dipanen di klimaks dengan makna berubah sebagai pengakuan.
+4. Bebas: tulisan kakek di balik foto, "peta ini digambar dari ingatan, maaf kalau meleset"; ditanam bab 1, meleset sungguhan di tengah cerita dan hampir menggagalkan pencarian, lalu diluruskan oleh ingatan Pak Darto di klimaks.
+5. Bebas: api kecil lampu minyak dan lilin yang selalu membuat Gilang menggeser badan menjauh; ditanam bab 1, berulang sebagai tanda yang hanya diperhatikan Sari, dipanen di bab terakhir saat Gilang menyalakan lilin pertama di panggung dengan tangannya sendiri tanpa gemetar.
+
+### 7. Aturan dunia
+"Di keluarga Hakim, kebenaran masa lalu hanya sah bila diucapkan di hadapan panggung terakhir, dan siapa pun yang membukanya di luar panggung akan menanggung sendiri akibatnya."
+- Awal: Bu Ratna menolak menjawab pertanyaan Gilang dan menyerahkannya pada syarat Pak Darto; Gilang memakai versi kerjanya dalam sengketa dagang, yaitu kebenaran harus berani diucapkan terbuka dengan bukti, bukan dibisikkan.
+- Tengah: ada pihak yang membocorkan potongan cerita lama di luar panggung; potongan itu berbalik menjadi fitnah, sengketa keluarga memburuk, dan Pak Darto makin menutup diri.
+- Klimaks: kebenaran diucapkan penuh di hadapan panggung terakhir di depan warga; karena diucapkan di tempat yang sah, semua pihak menerimanya dan wasiat bisa dibacakan tanpa pengadilan.
+
+### 8. Jenis lawan
+Lawan utama berjenis orang: Haji Badrun, pembeli besar yang menunggangi sengketa untuk menekan keluarga. Lawan penentu di klimaks adalah diri sendiri: ketakutan Gilang pada api kecil dan kebiasaannya bersembunyi di balik bukti.
+
+### 9. Suara tokoh
+- Gilang Hakim: kalimat pendek, faktual, berurutan seperti laporan dinas; kalimat khasnya "Kita buka buktinya satu-satu" dan kebiasaan menyebut urutan langkah sebelum bertindak. Ia tidak pernah mengatakan langsung bahwa ia takut; ia menggantinya dengan kata prosedur seperti "belum aman" dan "tunggu".
+- Sari Wulandari: kalimat cepat dan rapi, selalu menambatkan omongan pada tanggal, angka, dan arsip ("Pemesanan tanggal 14, masuk arsip saya"); register hangat keseharian dengan istilah pemasaran yang praktis. Ia tidak pernah mengatakan langsung bahwa ada arsip yang ia hilangkan; ia menggantinya dengan "itu tidak ada di catatan saya".
+- Pak Darto: kalimat lambat, berputar, penuh syarat dan perumpamaan panggung; ia tidak pernah menolak dengan kata tidak, ia selalu menjawab dengan syarat yang belum terpenuhi.
+
+### 10. Kalimat ikonik
+"Kebenaran butuh saksi, bukan bisik-bisik." (5 kata, lahir dari aturan dunia: kebenaran hanya sah bila diucapkan terbuka di hadapan saksi, bukan dibisikkan di luar panggung.)
+- Kemunculan pertama (bab 1): diucapkan Gilang kepada Haji Badrun sebagai kalimat prosedur saat membuka berkas bukti transaksi; bunyinya biasa, soal tata cara menyelesaikan sengketa.
+- Kemunculan klimaks (bab 41-47): diucapkan Gilang tentang dirinya sendiri di panggung terakhir sebelum menyalakan blencong; maknanya berubah menjadi pengakuan bahwa selama ini ia sendiri hidup dari bisik-bisik dan ketakutan yang tidak pernah disaksikan siapa pun.
+- Uji cabut: dicabut dari novel, kalimat ini tetap berdiri sebagai kutipan tentang keberanian membuka kebenaran di depan orang banyak.
+
+### 11. Uji trailer bab 1
+Kejadian bab 1 yang menjadi trailer: laci meja kerja kakek yang terkunci sepuluh tahun ditemukan terbuka tiga senti, berisi satu-satunya foto keluarga yang wajahnya disobek rapi dan peta dari ingatan di baliknya. Siapa pun yang mendengar kejadian ini saja akan menebak seluruh novelnya: ada kebenaran keluarga yang sengaja dikunci, ada wajah yang sengaja dihapus, ada peta yang harus disusun ulang, dan ada saksi yang hanya mau bicara dengan syarat mustahil bernama panggung terakhir.
