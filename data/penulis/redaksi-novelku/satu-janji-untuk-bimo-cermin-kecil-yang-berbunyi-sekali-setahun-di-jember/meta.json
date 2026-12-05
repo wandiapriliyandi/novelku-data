@@ -4,6 +4,86 @@
       "file": "bab-01.md",
       "judul": "Lencana Nomor Tujuh",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Kartu Indeks di Balik Cermin",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Payung Lipat di Siang Bolong",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Stempel di Gudang Obat",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Orang yang Paling Setia Menunggu",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Surat Kedua di Musim yang Sama",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Daftar yang Harus Kosong",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Fotokopi Resep",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Lampu yang Bergoyang",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Nama Kecil di Punggung Lencana",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Surat Ketiga",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Pertanyaan Pertama",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Malam Cermin Berbunyi",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Peti Sinyal di Puger",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Tujuh Belas Hari",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Di Hadapan Direksi",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Jam Empat di Kantin",
+      "nomor": 17
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +94,13 @@
     "Inspiratif"
   ],
   "judul": "Empat Puluh Hari Terakhir",
-  "jumlah_bab": 1,
+  "jumlah_bab": 17,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Bimo Cakrawala, mantan penjaga mercusuar yang kini menjadi penjaga malam Rumah Sakit Kabupaten Jember, mendapat kabar rumah sakit itu akan ditutup dalam empat puluh hari. Satu-satunya penyelamat adalah berkas wakaf asli yang hilang sejak 1979 — dan petunjuknya datang lewat lencana pegawai nomor tujuh milik ayahnya yang terbawa hujan pertama, serta surat tanpa nama bertuliskan tangan ibunya yang telah lama meninggal. Novel ringan pola miniseri: target 17 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Bimo Cakrawala, mantan penjaga mercusuar yang kini menjadi penjaga malam Rumah Sakit Kabupaten Jember, mendapat kabar rumah sakit itu akan ditutup dalam empat puluh hari. Satu-satunya penyelamat adalah berkas wakaf asli yang hilang sejak 1979 ,  dan petunjuknya datang lewat lencana pegawai nomor tujuh milik ayahnya yang terbawa hujan pertama, serta surat tanpa nama bertuliskan tangan ibunya yang telah lama meninggal. Novel ringan pola miniseri: 17 bab, tamat.",
   "slug": "satu-janji-untuk-bimo-cermin-kecil-yang-berbunyi-sekali-setahun-di-jember",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
