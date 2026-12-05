@@ -4,6 +4,201 @@
       "file": "bab-01.md",
       "judul": "Kalender yang Berhenti",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Nama untuk yang Dirasakan Dimas",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Kain untuk Pengantin",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Halaman yang Dipotong",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Giliran Dimas Berdiri Sendiri",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Daun yang Setengah Sobek",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Benang Emas di Lantai Arsip",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Foto di Dinding Bengkel",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Sebelas Ting",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Menunggu di Dalam",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Tamu Tengah Malam",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Ujung Benang Emas",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Tiga Hari untuk Kalender",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Peti di Belakang Tumpukan",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Bakarlah Kalender Itu",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Bisikan di Balik Pintu",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Tiga Ketukan",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Napas yang Dihitung",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Foto yang Utuh",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Nama yang Disebut",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Tepi Terakhir",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Setengah Janji",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Anak yang Datang Menagih Janji",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Anak Perempuan di Kereta Senja",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Untuk Siapa Janji Ini Bekerja",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Pengajian di Bawah Gerhana",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Daun yang Jatuh",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Foto yang Dibuka Bingkainya",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Sebelum Dentang Kedua Belas",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Peti Dibuka Tengah Malam",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Suara yang Tidak Keluar",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Mulut yang Memutuskan",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Namaku Parman",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Nama yang Pulang",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Pagi Sesudah Nama Pulang",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Kain yang Tidak Berubah",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Satu Hari Maju",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Nama di Bawah Kain",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Kunci Kuningan",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Tanggal Hari Ini",
+      "nomor": 40
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +209,13 @@
     "Inspiratif"
   ],
   "judul": "Motif yang Berubah Sendiri",
-  "jumlah_bab": 1,
+  "jumlah_bab": 40,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Prasetyo Indra, penenun muda Cepu yang motif tenunnya selalu berubah sendiri, bekerja paruh waktu di stasiun kecil kotanya. Suatu pagi ia menemukan kalender dinding tua yang berhenti di tanggal malam gerhana terakhir, tersimpan di ruang arsip yang seharusnya terkunci — dan setiap tengah malam kalender itu berbunyi. Bersama kepala stasiun yang pendiam, apoteker tua yang meracik obat untuk pasien tanpa nama, dan guru mengaji musala stasiun, Prasetyo menelusuri janji lama yang dibuat pada malam gerhana itu, janji yang ternyata berkaitan dengan awal karier mentor yang paling ia kagumi. Novel ringan pola miniseri: target 40 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Prasetyo Indra, penenun muda Cepu yang motif tenunnya selalu berubah sendiri, bekerja paruh waktu di stasiun kecil kotanya. Suatu pagi ia menemukan kalender dinding tua yang berhenti di tanggal malam gerhana terakhir, tersimpan di ruang arsip yang seharusnya terkunci, dan setiap tengah malam kalender itu berbunyi. Bersama kepala stasiun yang pendiam, apoteker tua yang meracik obat untuk pasien tanpa nama, dan guru mengaji musala stasiun, Prasetyo menelusuri janji lama yang dibuat pada malam gerhana itu, janji yang ternyata berkaitan dengan awal karier mentor yang paling ia kagumi. Novel ringan pola miniseri: 40 bab, tamat.",
   "slug": "bendera-lama-dari-pasar-malam-terakhir-yang-tertinggal-di-cepu",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
