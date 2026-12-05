@@ -4,6 +4,101 @@
       "file": "bab-01.md",
       "judul": "Payung Hitam di Depan Pintu",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Kaset yang Berhenti Sebelum Nama",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Julukan yang Kembali Pulang",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Pasien Terakhir di Apotek Tua",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Halaman yang Hilang dari Buku Penagih",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Buku Kas di Atas Meja Musyawarah",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Yang Mengantar Buku Itu Pulang",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Kartu Sensus Tahun 1985",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Tangan-Tangan yang Terangkat",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Anak yang Lemas di Pangkuan",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Suara yang Berhenti Sebelum Nama",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Benang yang Berhenti di Tengah",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Jasa Menunggu",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Hujan Turun Lebih Dulu",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Nama yang Akhirnya Disebut",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Kertas yang Saya Simpan Sendiri",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Apa yang Jatuh dari Payung Itu",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Buku Ditutup, Dasar Dibuka",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Nama Itu, Utuh",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Tangan yang Tidak Gemetar",
+      "nomor": 20
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +109,13 @@
     "Sejarah"
   ],
   "judul": "Kehilangan Uang Kas di Hari Pertama",
-  "jumlah_bab": 1,
+  "jumlah_bab": 20,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Zaki Gunawan, bendahara Koperasi Adat Wae Rebo yang sejak SMA dicap menghilangkan uang kas kelas, kedatangan penagih paling tak terduga: Mama Fina, apoteker tua dari Labuan Bajo, yang menagih hutang koperasi dari tahun 1978. Bersamaan dengan hujan pertama, payung hitam dari kapal yang tak pernah tercatat muncul di depan pintu rumah adat, dan satu-satunya petunjuk adalah kaset rekaman siaran radio yang hilang separuh serta surat wasiat tetua yang belum pernah dibacakan. Novel ringan pola miniseri: target 20 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Zaki Gunawan, bendahara Koperasi Adat Wae Rebo yang sejak SMA dicap menghilangkan uang kas kelas, kedatangan penagih paling tak terduga: Mama Fina, apoteker tua dari Labuan Bajo, yang menagih hutang koperasi dari tahun 1978. Bersamaan dengan hujan pertama, payung hitam dari kapal yang tak pernah tercatat muncul di depan pintu rumah adat, dan satu-satunya petunjuk adalah kaset rekaman siaran radio yang hilang separuh serta surat wasiat tetua yang belum pernah dibacakan. Novel ringan pola miniseri: 20 bab, tamat.",
   "slug": "rekaman-siaran-yang-hilang-separuh-yang-tertinggal-di-wae-rebo",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }

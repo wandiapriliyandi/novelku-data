@@ -93,3 +93,46 @@ Zaki Gunawan, bendahara Koperasi Adat Wae Rebo yang sejak SMA terkenal karena pe
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | sifat pemaaf |
 | elemen_pendukung_khas | tidak ada elemen pendukung khas |
+
+## Standar Best Seller + Film v2 (dilengkapi 5 Des 2026)
+
+**1. Logline (memuat harga):** Zaki Gunawan, bendahara koperasi yang seumur hidup membuktikan dirinya bisa dipercaya memegang uang orang, harus membuktikan koperasi tidak berhutang sejak 1978 sebelum penagih tua membawa perkara ini ke tanah leluhur, dan harga yang harus ia bayar adalah nama baik kakeknya sendiri, penjamin pinjaman itu, yang selama ini ia lindungi dengan diam.
+
+**2. Busur tokoh utama (Zaki Gunawan, ISFJ):**
+- Mau (want): membuktikan koperasi tidak berhutang dan dirinya layak dipercaya memegang uang orang banyak.
+- Butuh (need): berhenti membuktikan diri lewat catatan dan mulai berani terbuka; kepercayaan lahir dari keberanian membuka kebenaran di depan orang, bukan dari buku yang rapi.
+- Luka ganda: (a) luka terlihat: julukan "Bendahara Hilang" sejak SMA karena uang kas kelas raib di hari pertama ia menjabat, dan tangannya yang gemetar setiap memegang buku kas di depan orang banyak; (b) kebiasaan salah yang diulang: mencatat segalanya secara berlebihan dan menyembunyikan apa yang tidak bisa ia kendalikan, termasuk kertas tulisan tangan kakeknya soal pinjaman 1978 yang ia temukan tiga minggu sebelum cerita mulai dan ia simpan sendiri alih-alih membawanya ke keluarga.
+- Pilihan klimaks yang mengakui/menyembuhkan kebiasaan salah: Zaki sendiri yang meminta wasiat Amé tua dibacakan di Mbaru Niang di hadapan seluruh keluarga dan membacakan kertas kakeknya dengan suara keras, padahal pembacaan itu bisa mengukuhkan bahwa kakeknya memang penjamin hutang; ia memilih kebenaran terbuka di atas catatan yang aman.
+- Keadaan akhir: menutup buku kas lama dengan tangan tidak gemetar, dan untuk pertama kali membiarkan satu hal penting tidak ia catat, melainkan ia ucapkan.
+
+**3. Peta taruhan per sepertiga:**
+- Sepertiga awal (bab 1-7): taruhan pribadi. Nama baik Zaki dipertanyakan oleh satu penagih tua; hutang 1978 belum terbukti, arsip koperasi hanya sampai 1995, dan satu-satunya saksi lisan adalah kaset yang hilang separuh.
+- Sepertiga tengah (bab 8-13): taruhan komunitas. Setiap petunjuk justru memperbesar angka hutang, warga mulai membicarakan lagi hilangnya uang kas kelas Zaki dulu, kedudukan Zaki sebagai bendahara digoyang, dan keraguan berubah dari bisik-bisik menjadi tuntutan agar ia mundur.
+- Sepertiga akhir (bab 14-20): taruhan leluhur dan kehormatan keluarga. Mama Fina mengancam membawa perkara ke tanah leluhur, wasiat harus dibacakan apa pun isinya, dan yang dipertaruhkan bukan lagi uang melainkan nama kakek Zaki dan sejarah koperasi itu sendiri.
+
+**4. Tiga adegan besar visual:**
+- Awal (bab 1): Hujan pertama musim itu mengguyur tujuh rumah kerucut Wae Rebo; di ambang pintu Mbaru Niang tergeletak payung hitam yang tidak pernah dibuka, dan dari mobil bak yang berhenti di jalan kampung turun perempuan tua berkerudung abu-abu bertongkat, menatap payung itu seperti menatap orang yang bangkit dari kubur.
+- Tengah (bab 10-11): Di dalam Mbaru Niang yang remang, Zaki memutar kaset siaran 1978 di depan warga; suara penyiar tua menyebut kapal terdampar dan pinjaman koperasi, lalu kaset berhenti tepat sebelum nama penjamin disebut, dan dalam diam itu seseorang di belakang berbisik, "Bendahara Hilang."
+- Klimaks (bab 15-17): Seluruh perwakilan keluarga duduk melingkar di Mbaru Niang; wasiat tetua dibacakan, lalu dengan izin adat payung hitam dibuka untuk pertama kali dalam empat puluh enam tahun, dan isinya jatuh ke lantai kayu di hadapan semua orang.
+- Gambar poster novel: sebuah payung hitam yang masih terkatup berdiri tegak di depan pintu rumah kerucut Mbaru Niang di tengah hujan pertama, sementara seorang pemuda memeluk buku kas memandanginya dari ambang pintu.
+
+**5. Subplot cermin:** Aldo Jemalu, sepupu Zaki, menghadapi versi kecil dari masalah yang sama: ia menutupi setiap kesalahan dan rasa takutnya dengan candaan, termasuk satu kesalahan lamanya mengelola uang rombongan wisata yang tidak pernah ia akui lurus. Saat klimaks menuntut ada saksi yang bicara serius, Aldo harus memilih berhenti bercanda dan mengakui kesalahannya sendiri di depan keluarga; keberaniannya berkomentar langsung pada pilihan Zaki: yang satu bersembunyi di balik catatan, yang satu bersembunyi di balik tawa, dan hanya yang berani membuka tutupnya yang selesai.
+
+**6. Daftar tanam dan panen (komposisi v2):**
+1. Aturan dunia (ditanam bab 1, dipakai tengah, dipanen klimaks): hutang adat tidak hangus oleh waktu dan hanya pembacaan wasiat di Mbaru Niang yang bisa menutup perkara pinjaman 1978.
+2. Benda (ditanam bab 1, kembali bab terakhir): payung hitam yang tidak pernah dibuka, milik juru mudi kapal tak tercatat, yang muncul sendiri di depan pintu rumah adat.
+3. Kalimat (ditanam bab 1, berubah makna di klimaks): kalimat ikonik "Hutang tidak hangus oleh waktu."
+4. Bebas (ditanam bab 1, dipanen akhir): kaset siaran Radio Manggarai 1978 yang hilang separuh; separuh yang menyebut nama penjamin ditemukan di tempat paling tidak disangka sesudah perkara selesai.
+5. Bebas (ditanam bab 1, dipanen klimaks): kertas tulisan tangan kakek Zaki, "untuk pinjaman tahun itu, tanyakan pada wasiat Amé tua, jangan pada manusia," yang Zaki sembunyikan dan akhirnya ia bacakan sendiri di depan keluarga.
+
+**7. Aturan dunia (satu kalimat):** Di Wae Rebo, hutang adat tidak hangus oleh waktu dan berpindah ke generasi berikutnya sampai dilunasi atau dibuktikan tidak pernah ada, dan perkara hutang lama hanya bisa ditutup oleh pembacaan wasiat tetua di dalam Mbaru Niang di hadapan seluruh perwakilan keluarga sesudah hujan pertama. Dipakai/dilanggar di awal (bab 1: Mama Fina menagih lintas generasi dan wasiat belum boleh dibacakan sebelum hujan pertama, padahal hujan sudah turun), di tengah (bab 8-13: warga menuntut perkara ditutup tanpa wasiat, dan Zaki tergoda menyelesaikan dengan catatannya sendiri, akibatnya keraguan justru membesar), dan di klimaks (bab 15-17: wasiat dibacakan sesuai aturan, dan akibatnya perkara benar-benar tertutup, satu arah atau arah sebaliknya).
+
+**8. Jenis lawan:** keadaan-sistem, yaitu norma adat tentang hutang lintas generasi ditambah keraguan warga desa yang hidup kembali dari trauma lama Zaki; Mama Fina adalah pembawa tuntutan sistem itu, bukan penjahat, dan lawan kedua adalah diri Zaki sendiri yang bersembunyi di balik catatan.
+
+**9. Suara tokoh:**
+- Zaki Gunawan (ISFJ): kalimat pendek, rapi, dan terukur seperti entri buku kas; kebiasaan khasnya menyebut dan mencatat, "Saya catat dulu," serta menyebut angka dan waktu dengan persis ("Pukul 16.40. Satu buah. Pemilik belum diketahui."). Ia tidak pernah mengatakan langsung bahwa ia takut, bahwa ia malu, atau bahwa ia menyembunyikan kertas kakeknya; ketiganya hanya terbaca dari tangannya yang gemetar dan dari hal-hal yang tidak masuk catatannya.
+- Mama Fina (ENTJ): kalimat lembut di permukaan tetapi selalu berakhir sebagai keputusan; kebiasaan khasnya menghitung waktu dengan panen dan tahun ("Panen kopi sudah lewat empat puluh enam kali, Nak") dan memanggil semua orang "Nak" sambil tidak memberi ruang bantahan. Ia tidak pernah mengatakan langsung bahwa yang ia cari sebenarnya penutup dan pengakuan, bukan uang, dan tidak pernah mengakui bahwa ingatannya sendiri bisa saja menyimpan luka, bukan hanya fakta.
+
+**10. Kalimat ikonik:** "Hutang tidak hangus oleh waktu." (5 kata, lahir dari aturan dunia nomor 7). Kemunculan pertama: diucapkan Mama Fina dengan bunyi biasa sebagai dasar tagihannya di bab 1. Kemunculan klimaks: diucapkan kembali sesudah wasiat dibacakan dengan makna berubah, bahwa yang tidak hangus bukan hanya hutang uang, melainkan juga pelunasan dan pengorbanan kakeknya yang tidak tercatat; kalimat ini tetap bermakna sebagai kutipan di luar novel (uji cabut lulus), dan bila dicabut, tagihan Mama Fina kehilangan dasar adatnya dan klimaks kehilangan kalimat penutup lingkarannya.
+
+**11. Uji trailer bab 1:** Kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novel: bersama hujan pertama, sebuah payung hitam yang tidak pernah dibuka muncul sendiri di depan pintu rumah adat, dan seorang perempuan tua datang menagih hutang koperasi tahun 1978 yang satu-satunya buktinya adalah kaset siaran yang hilang separuh dan wasiat yang belum pernah dibacakan. Dari satu kejadian itu pendengar sudah menebak akan ada penelusuran arsip dan kaset, wasiat yang akhirnya dibacakan di depan keluarga, dan payung yang pada akhirnya harus dibuka.
