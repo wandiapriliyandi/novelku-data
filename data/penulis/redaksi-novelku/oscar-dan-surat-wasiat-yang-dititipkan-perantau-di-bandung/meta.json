@@ -4,6 +4,91 @@
       "file": "bab-01.md",
       "judul": "Nama di Saku Seragam",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Pukul 19.47",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Blocking yang Belum Diajarkan",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Lembar Terakhir Arsip",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Simpul Pengaman",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Cap Ayahnya",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Anak Penjaga Jam",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Segel yang Berasap",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Gladi Malam Hari",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Fakta, Opini, dan Kabar",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Yang Berani Mengaku Lebih Dulu",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Nama Ayahnya, Ditulis Benar",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Di Binder Ketiga",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Tiga Tangan",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Jam Itu Berjalan Lagi",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Pagi Sesudah Lonceng",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Anak yang Pulang Paling Akhir",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Nama di Daftar Pemeran",
+      "nomor": 18
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +99,13 @@
     "Inspiratif"
   ],
   "judul": "Selalu Jadi Pengganti",
-  "jumlah_bab": 1,
+  "jumlah_bab": 18,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Oscar Paramitha, siswa SMA di Bandung yang seumur hidupnya hanya dikenal sebagai pemain sandiwara pengganti, mendapat kesempatan kedua: setelah kecelakaan panggung di pentas kelulusannya, ia terbangun kembali di awal tahun ajaran terakhirnya. Pengumuman pembongkaran gudang properti membuatnya menjadi orang terakhir yang memegang seragam lama teater — seragam dengan nama yang dijahit ulang, tersimpan dalam peti terkunci tiga lapis, yang sakunya menyimpan surat wasiat pendiri sekolah yang ditujukan kepadanya secara pribadi. Untuk membacanya, ia harus melatih Bima, pemeran utama yang paling tidak ia sukai, untuk menggantikan posisinya. Novel ringan pola miniseri: target 18 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Oscar Paramitha, siswa SMA di Bandung yang seumur hidupnya hanya dikenal sebagai pemain sandiwara pengganti, mendapat kesempatan kedua: setelah kecelakaan panggung di pentas kelulusannya, ia terbangun kembali di awal tahun ajaran terakhirnya. Pengumuman pembongkaran gudang properti membuatnya menjadi orang terakhir yang memegang seragam lama teater ,  seragam dengan nama yang dijahit ulang, tersimpan dalam peti terkunci tiga lapis, yang sakunya menyimpan surat wasiat pendiri sekolah yang ditujukan kepadanya secara pribadi. Untuk membacanya, ia harus melatih Bima, pemeran utama yang paling tidak ia sukai, untuk menggantikan posisinya. Novel ringan pola miniseri: 18 bab, tamat.",
   "slug": "oscar-dan-surat-wasiat-yang-dititipkan-perantau-di-bandung",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
