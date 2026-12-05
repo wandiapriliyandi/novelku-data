@@ -6,13 +6,19 @@ Festival tahunan padepokan baru saja dibuka. Para pesilat dari empat perguruan t
 
 Di gagang pintu gudang, pintu yang selama aku hidup tidak pernah kulihat terbuka, pintu yang selalu dikunci dan tidak pernah dijelaskan alasannya oleh siapa pun, tergantung sebuah lencana pegawai kuningan bernomor tujuh, berayun-ayun kena angin hujan, masih basah seperti baru saja dipakai menempuh perjalanan jauh.
 
-Namaku Yusra Yudha. Umurku tujuh belas tahun. Sepulang sekolah aku menempa besi di bengkel kecil peninggalan ayahku, orang bilang aku pandai besi terakhir di desa ini, dan tiga kali seminggu aku berlatih silat di padepokan ini. Aku tahu setiap sudut padepokan, kecuali satu: apa yang ada di balik pintu gudang itu.
+Sebagai pandai besi, aku membaca logam lebih dulu sebelum membaca apa pun. Kuningan itu tua. Tempaannya tidak rata, tepi-tepinya aus dimakan tangan yang memegangnya bertahun-tahun. Bukan barang baru, dan bukan barang mainan.
+
+Namaku Yusra Yudha. Umurku tujuh belas tahun. Sepulang sekolah aku menempa besi di bengkel kecil peninggalan ayahku. Orang bilang aku pandai besi terakhir di desa ini, dan tiga kali seminggu aku berlatih silat di padepokan ini. Aku tahu setiap sudut padepokan, kecuali satu: apa yang ada di balik pintu gudang itu.
 
 "Jangan disentuh!" Abah Encu berseru ketika beberapa pesilat muda berdiri. Suaranya menggelegar mengalahkan hujan. "Lencana itu... lencana petugas gudang. Nomor tujuh."
 
-Pak Haji Sulaeman, juru kunci kami, sudah berlutut di depan pintu dengan payung di atas lencana itu, seperti melindungi bayi. Tangannya gemetar. "Tiga puluh tahun, Bah. Tiga puluh tahun lencana ini hilang."
+Seorang pesilat muda mengulurkan tangan, penasaran. Pak Haji Sulaeman, juru kunci kami, sudah berlutut di depan pintu dengan payung di atas lencana itu, seperti melindungi bayi. Tangannya gemetar. Ia menepis tangan pesilat itu, pelan tetapi tegas.
 
-Aku mendekat, ikut berlutut. Di balik lencana itu ada ukiran kecil yang hampir hilang dimakan usia: gambar perahu dan tumpukan karung, dan di bawahnya huruf-huruf tua. Aku membacanya pelan, dan dadaku berdegup, karena aku mengenali gambar itu dari buku sejarah dan dari kunjungan sekolah kami ke Banten Lama.
+"Yang dijaga bersama, tak boleh dibuka sendiri," katanya, datar saja, seperti menyebut aturan lama yang tidak perlu dijelaskan lagi. Lalu suaranya turun, hampir hilang ditelan hujan. "Tiga puluh tahun, Bah. Tiga puluh tahun lencana ini hilang."
+
+Tiga puluh tahun. Pertanyaan berdesakan di kepalaku. Kenapa hilang? Kenapa kembali malam ini? Dan yang paling keras: kenapa tidak pernah ada satu pun orang di padepokan ini yang mau bercerita kepadaku tentang pintu itu? Tetapi seperti biasa, pertanyaan-pertanyaan itu berhenti di tenggorokan. Aku mendekat, ikut berlutut, dan yang keluar dari mulutku justru pertanyaan tentang benda.
+
+Di balik lencana itu ada ukiran kecil yang hampir hilang dimakan usia: gambar perahu dan tumpukan karung, dan di bawahnya huruf-huruf tua. Tanganku, tangan yang setiap hari memegang palu tempa tanpa gentar, ikut gemetar saat menyentuh tepi ukiran itu. Aku membacanya pelan, karena aku mengenali gambar itu dari buku sejarah dan dari kunjungan sekolah kami ke Banten Lama.
 
 "Ini bukan lencana padepokan," kataku. Semua kepala menoleh kepadaku. "Ini lencana petugas gudang pelabuhan. Zaman Kesultanan Banten, gudang-gudang lada di pelabuhan dijaga petugas bernomor. Banten dulu pelabuhan lada dunia, pedagang dari mana-mana berlabuh di sini, dan gudang adalah jantungnya. Kalau lencana ini asli... gudang kita ini bukan gudang biasa. Tanah padepokan ini bekas gudang dagang kesultanan."
 
