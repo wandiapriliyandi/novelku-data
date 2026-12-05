@@ -93,3 +93,53 @@ Dian Damayanti, penyiar radio bersuara merdu yang gagap di dunia nyata, menemuka
 | unsur_ilmu_sisipan | kelautan |
 | nilai_akhlak_diusung | kejujuran |
 | elemen_pendukung_khas | silsilah keluarga |
+
+## Standar Best Seller + Film v2 (dilengkapi 5 Des 2026)
+
+### 1. Logline (memuat harga)
+Dian Damayanti, penyiar yang hanya berani bersuara dari balik mikrofon, memakai jam saku berdetak mundur untuk membuktikan bahwa kakeknya adalah pewaris sah Sanggar Tari Sekar Kemuning yang dihapus dari silsilah, dengan harga membuka rahasia keturunannya sendiri di hadapan dua keluarga yang bersengketa dan kehilangan satu-satunya tempat persembunyiannya: ketidakterlihatan sebagai penengah netral.
+
+### 2. Busur tokoh utama (luka ganda)
+- **Mau (want):** Sanggar Sekar Kemuning, tempat ia belajar menari sejak kecil, tidak jatuh ke tangan yang salah; sengketa dua keluarga selesai tanpa sanggar dijual atau ditutup.
+- **Butuh (need):** Mengakui namanya sendiri. Dian harus berhenti bersuara hanya untuk orang lain dan berani menyatakan, dengan mulutnya sendiri dan berhadapan langsung, siapa dirinya dalam silsilah sanggar.
+- **Luka terlihat:** Gagap saat berbicara berhadapan langsung. Di udara suaranya mantap dan hangat; di depan orang, kalimatnya patah-patah, sehingga semua orang menganggapnya tidak bisa dipercaya memegang urusan besar.
+- **Kebiasaan salah yang diulang (luka kedua):** Bersembunyi di balik mikrofon. Setiap kali kebenaran harus diucapkan kepada orangnya langsung, Dian mengubahnya menjadi "siaran", "pengumuman", atau pertanyaan memutar; ia menyampaikan kebenaran kepada semua orang kecuali kepada orang yang bersangkutan, dan tidak pernah menyebut namanya sendiri dalam kebenaran itu.
+- **Pilihan klimaks yang menyembuhkan kebiasaan salah:** Pada pembukaan buku induk (bab 32–37), Dian mematikan mikrofon, berdiri di hadapan kedua keluarga dan Mbah Wirya, lalu mengucapkan pengakuan keturunannya dengan suaranya sendiri yang gagap, tanpa perantara siaran. Ia mengakui kebiasaan bersembunyinya di depan orang-orang yang selama ini ia hindari.
+- **Keadaan akhir:** Dian berbicara langsung di hadapan kedua keluarga; gagapnya masih ada, tetapi tidak lagi ia rasakan sebagai kekurangan, dan namanya tercatat terbuka sebagai cucu pewaris yang dipulihkan.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1–14):** Taruhan pribadi dan nama baik. Dian melanggar aturan studio demi siaran darurat, detak jam mulai membocorkan kebohongan kecil orang-orang di sekitarnya, dan rahasia keturunannya terancam terbongkar sebelum ia siap; yang dipertaruhkan adalah pekerjaannya, kredibilitas suaranya, dan keselamatan dirinya sebagai penengah.
+- **Sepertiga tengah (bab 15–28):** Taruhan komunitas. Sengketa menjadi konsumsi publik lewat "Suara Sekar"; kedua keluarga menekan Dian dari dua arah, kenetralannya runtuh, dokumen dan saksi saling membatalkan, dan sanggar terancam dibekukan kegiatannya; yang dipertaruhkan adalah keberlangsungan sanggar dan kepercayaan warga kota.
+- **Sepertiga akhir (bab 29–43):** Taruhan kehormatan dan identitas. Pembukaan buku induk penari pertama akan memutuskan untuk selamanya: nama kakek Dian dipulihkan atau dihapus untuk kedua kalinya, sanggar menjadi milik bersama atau hilang dari kedua keluarga; yang dipertaruhkan adalah nama keluarganya sendiri, dan Dian harus membayar dengan bersuara langsung.
+
+### 4. Tiga adegan besar visual + poster
+- **Awal (bab 1):** Studio radio gelap di luar jam siaran. Dian sendirian di depan mikrofon darurat, jam saku perak berdetak mundur di meja siarannya, sementara di pesisir selatan badai menghantam pantai, merobohkan tenda acara, dan membalikkan perahu kosong yang batal dinaiki rombongan sanggar. Sesudah adegan ini, suara Dian tidak lagi bisa dianggap suara biasa.
+- **Tengah (sekitar bab 20–24):** Siaran langsung "Suara Sekar" dengan perwakilan kedua keluarga duduk satu studio. Jam saku diletakkan di tengah meja; setiap kali salah satu pihak membesar-besarkan klaimnya, detak mundur jam terdengar makin cepat lewat pengeras studio, dan ribuan pendengar mendengarnya. Sesudah adegan ini, tidak ada lagi pihak yang berani berbohong sembarangan di ruang publik kota.
+- **Klimaks (bab 32–37):** Aula sanggar, gamelan mengalun pelan. Buku induk penari pertama dibuka di hadapan kedua keluarga; Mbah Wirya akhirnya mengakui penghapusan nama yang ia sembunyikan dua generasi, dan Dian mematikan mikrofon lalu berbicara langsung. Di telapak tangannya, detak mundur jam perlahan berhenti untuk pertama kalinya.
+- **Gambar poster:** Jam saku perak dengan jarum menunjuk mundur, tergeletak di atas buku induk silsilah yang terbuka, di antara dua baris keluarga yang saling membelakangi, sementara seorang perempuan memegang mikrofon yang dimatikan.
+
+### 5. Subplot cermin
+Raka, teknisi siaran Dian, mencatat semua kejadian studio dalam bukunya, termasuk yang tidak penting, tetapi tidak pernah berani menyatakan pendapatnya sendiri dengan suara; kebenaran baginya hanya aman bila tertulis dan tidak bertuan. Ini versi kecil dari masalah Dian: ia pun menyembunyikan suaranya, hanya medianya kertas, bukan mikrofon. Ketika pada fase akhir catatan Raka menjadi bukti urutan kejadian yang tidak bisa dibantah kedua keluarga, Raka dipaksa membacakan catatannya dengan suaranya sendiri di hadapan orang-orang yang ia catat; keberaniannya yang terlambat tetapi nyata mengomentari pilihan Dian: suara yang disembunyikan, setepat apa pun isinya, tidak menyelamatkan siapa pun sampai diucapkan.
+
+### 6. Daftar tanam dan panen (komposisi v2)
+1. **Aturan dunia (tanam bab 1, panen klimaks bab 32–37):** Jam berdetak mundur selama kebohongan silsilah belum diakui; di bab 1 detaknya melambat sesudah ucapan jujur Laras, dan di klimaks detaknya berhenti ketika Mbah Wirya mengakui penghapusan nama.
+2. **Benda (tanam bab 1, panen bab terakhir):** Jam saku perak berantai putus dan berkaca retak satu garis. Di bab terakhir, jam yang sudah berdetak normal itu disimpan terbuka di sanggar di samping buku induk, sebagai penanda masa ketika kebenaran masih berjalan mundur.
+3. **Kalimat (tanam bab 1, panen klimaks):** Kalimat ikonik "Yang jujur membuat detaknya berhenti." Diucapkan Dian dengan datar di bab 1 sebagai pengamatan; di klimaks kalimat yang sama diucapkan kembali sesudah pengakuan Mbah Wirya, dan maknanya berubah menjadi keputusan: kejujuran bukan lagi pengamatan, melainkan tindakan yang menghentikan lima puluh tahun kepalsuan.
+4. **Bebas 1 (tanam bab 1, panen fase akhir):** Buku catatan Raka yang mencatat semua kejadian studio, termasuk arah dan kecepatan detak jam pada malam siaran darurat; catatan itu kelak menjadi bukti urutan waktu yang meruntuhkan klaim palsu salah satu keluarga.
+5. **Bebas 2 (tanam bab 1, panen tengah dan akhir):** Ajar kakek nelayan, "Kalau awan berdiri seperti gunung dan perutnya menghitam, laut sedang menahan napas." Ilmu membaca awan, angin berbalik, dan camar terbang rendah menyelamatkan rombongan di bab 1, dipakai kembali Dian untuk membaca "cuaca" manusia di sekitarnya, dan kembali diucapkan di bab terakhir ketika ia menatap langit pesisir bersama keluarga yang sudah berdamai.
+
+### 7. Aturan dunia (satu kalimat)
+Selama ada kebohongan tentang silsilah sanggar yang belum diakui, jam saku perak berdetak mundur, makin besar bohongnya makin cepat detaknya, dan kebohongan itu tidak bisa disembunyikan dari siapa pun yang mendengar detaknya. **Akibat bila dipakai/dilanggar:** setiap orang yang berbohong soal silsilah di dekat jam membocorkan dirinya sendiri lewat bunyi; jam dipakai di awal (bab 1: detak melambat sesudah kejujuran Laras, memberi Dian petunjuk pertama cara kerjanya), di tengah (siaran langsung: detak yang mengeras menelanjangi klaim berlebihan kedua keluarga di depan publik), dan di klimaks (bab 32–37: detak berhenti untuk pertama kalinya ketika penghapusan nama diakui oleh orang yang menyembunyikannya).
+
+### 8. Jenis lawan
+**Sistem / keadaan:** aturan buku induk penari pertama ("nama yang dihapus dianggap tidak pernah ada") dan tata waris sanggar yang membenarkan penghapusan itu. Kedua keluarga dan Mbah Wirya adalah pembawa sistem ini, bukan lawan utamanya; yang harus dikalahkan Dian adalah aturan yang membuat kebenaran tidak punya tempat tercatat.
+
+### 9. Suara tokoh
+- **Dian Damayanti (tokoh utama):** Di udara: kalimat panjang, mengalir, hangat, memakai bayangan laut dan cuaca ("laut sedang menahan napas"), menyapa pendengar seolah satu orang di dapur. Berhadapan langsung: kalimat pendek dan patah, gagap pada suku kata pertama, sering memulai dengan "anu" atau mengulang kata, lalu memilih diam. Yang tidak pernah ia katakan langsung: "saya cucu pewaris sanggar" dan tuduhan "kamu berbohong"; keduanya selalu ia ubah menjadi pertanyaan atau pengumuman siaran.
+- **Laras Prameswari (lawan/pasangan utama):** Kalimat lengkap, rapi, dan dingin; kosakata dokumen dan prosedur ("sesuai catatan resmi", "berdasarkan berkas", "kita ikuti aturannya"), menyebut semua orang dengan nama dan gelar lengkap. Yang tidak pernah ia katakan langsung: bahwa ia takut kehilangan sanggar dan bahwa keluarganya mungkin salah; ketakutannya selalu tampil sebagai ketertiban berkas.
+
+### 10. Kalimat ikonik
+**"Yang jujur membuat detaknya berhenti."** (5 kata, lahir dari aturan dunia jam yang berdetak mundur). Muncul pertama di bab 1 sebagai gumaman pengamatan Dian ketika detak melambat sesudah ucapan jujur Laras; muncul kembali di klimaks (bab 32–37) dengan makna berubah, sebagai penegasan sesudah pengakuan yang menghentikan detak jam. **Uji cabut:** di luar novel, kalimat ini tetap berdiri sebagai kutipan tentang kejujuran yang menghentikan sesuatu yang berjalan mundur; bila kalimat ini dicabut, klimaks kehilangan penanda verbalnya dan pembaca tidak punya kalimat untuk dibawa pulang.
+
+### 11. Uji trailer bab 1
+Kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novel: panggilan telepon perempuan tua di akhir bab 1, "Jam itu milik kakekmu. Dan kakekmu adalah anak yang kami hapus dari buku induk sanggar, lima puluh tahun lalu." Satu kalimat itu memuat seluruh janji cerita: jam ajaib, pewaris yang dihapus, rahasia dua generasi, dan seorang cucu penyiar yang akan dipaksa membuktikan silsilahnya sendiri. Penyelamatan rombongan sanggar dari badai lewat ilmu membaca awan adalah bukti pembuka bahwa suara perempuan ini menyelamatkan orang, tetapi wahyu panggilan telepon itulah trailer novel ini.
