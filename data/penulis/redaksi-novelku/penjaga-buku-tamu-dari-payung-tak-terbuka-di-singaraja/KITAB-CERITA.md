@@ -93,3 +93,46 @@ Aisyah Adiwangsa, detektif swasta yang hanya mau dibayar dengan makanan, datang 
 | unsur_ilmu_sisipan | matematika dan logika |
 | nilai_akhlak_diusung | rasa syukur |
 | elemen_pendukung_khas | foto/arsip keluarga |
+
+## Standar Best Seller + Film v2 (dilengkapi 5 Des 2026)
+
+1. **Logline berharga:** Aisyah Adiwangsa, detektif swasta yang hanya mau dibayar dengan makanan, menyentuh foto berwajah sobek yang sembilan tahun tak berani disentuh siapa pun di vihara bukit di Singaraja, dan demi menuntaskan rahasia lagu terlarang serta wajah dalam foto itu untuk melunasi utang budi masa kecilnya, ia harus membayar dengan pernikahan kontrak dan satu-satunya kebebasan yang paling ia jaga: hak untuk pergi begitu sebuah urusan selesai.
+
+2. **Busur tokoh utama (Aisyah Adiwangsa):**
+   - Mau: menuntaskan kasus foto keluarga dan lagu terlarang, melunasi utang budi masa kecilnya, lalu pulang.
+   - Butuh: berhenti memperlakukan setiap kedekatan sebagai utang yang harus segera ditutup; berani tinggal dan menjadi bagian, bukan hanya menyelesaikan lalu pergi.
+   - Luka ganda: (a) luka terlihat: yatim piatu, semasa kecil pernah tersesat di pasar dan diselamatkan keluarga pengelola vihara, sejak itu hidup membawa rasa berutang yang tidak pernah lunas; (b) kebiasaan salah yang diulang: setiap urusan ia tutup secepat mungkin lalu ia pergi sebelum terikat, dan ia hanya mau dibayar makanan supaya tidak ada orang yang berutang uang atau perasaan kepadanya, dan ia sendiri tidak berutang apa pun kepada siapa pun.
+   - Pilihan klimaks yang mengakui/menyembuhkan kebiasaan salahnya: pada perayaan besar (bab 24-27), ketika lagu terlarang hampir dinyanyikan orang yang tidak tahu larangannya, Aisyah memilih tidak menghentikannya dan menuntaskan lagu serta rahasia wajah itu di depan semua orang; sesudahnya ia mengakui kebiasaan larinya dengan memutuskan masa depan pernikahan kontrak itu berdua secara dewasa, bukan melarikan diri begitu kasus selesai.
+   - Keadaan akhir: foto terpasang kembali utuh, utang budi lunas bukan dengan pekerjaan melainkan dengan keberanian tinggal, dan Aisyah yang di awal datang untuk menyelesaikan lalu pergi, di akhir memutuskan sebagai keluarga.
+
+3. **Peta taruhan per sepertiga:**
+   - Sepertiga awal (bab 1-11): nama dan kebebasan pribadi. Aturan foto mengikat Aisyah; harga akses arsip keluarga adalah pernikahan kontrak. Yang dipertaruhkan: kebebasannya dan nama baiknya sebagai detektif.
+   - Sepertiga tengah (bab 12-22): keluarga dan kepercayaan. Setiap petunjuk (buku tamu, payung yang tidak pernah dibuka, rute penumpang terakhir, penolakan Komang Raka melewati satu jalan sesudah gelap) mengancam kehormatan keluarga pengelola dan orang yang menyimpan rahasia; pernikahan kontrak mulai menuntut kejujuran perasaan. Yang dipertaruhkan: kepercayaan Wayan dan keutuhan keluarga.
+   - Sepertiga akhir (bab 23-32): kehormatan di depan umum dan kebenaran seumur hidup. Pada perayaan besar, rahasia bisa terbongkar di depan seluruh tamu. Yang dipertaruhkan: nama keluarga, nasib lagu dan wajah dalam foto, dan apakah Aisyah tinggal atau pergi selamanya.
+
+4. **Tiga adegan besar visual + poster:**
+   - Awal (bab 1): ruang arsip pada pagi hari; Aisyah mengangkat foto berwajah sobek dari dinding sementara Wayan terlambat melarang dan Bhante hanya diam memandang. Sesudahnya Aisyah resmi terikat aturan foto.
+   - Tengah (bab pertengahan): akad pernikahan kontrak yang hening di vihara; Aisyah menulis namanya sebagai anggota keluarga demi akses arsip, sementara payung hitam terlipat bersandar di dekat mereka, tidak dibuka. Sesudahnya arsip terbuka, tetapi batas kontrak mulai retak oleh kedekatan yang nyata.
+   - Klimaks (bab 24-27): perayaan besar di halaman vihara; seseorang yang tidak tahu larangannya mulai menyanyikan lagu terlarang, dan Aisyah berdiri membiarkan lagu itu selesai sementara identitas wajah dalam foto terungkap di depan semua orang. Sesudahnya rahasia keluarga tidak lagi dijaga dengan diam.
+   - Poster: Aisyah mengangkat foto berbingkai dengan lubang oval pada wajah di tengahnya, cahaya sore menembus lubang itu ke wajah Aisyah, payung hitam terlipat bersandar pada bingkai, vihara bukit di latar belakang.
+
+5. **Subplot cermin:** Wayan Sudirta menghadapi versi kecil dari masalah Aisyah: ia menjaga payung warisan kakeknya yang tidak pernah ia buka, sama seperti Aisyah menjaga hatinya yang tidak pernah ia buka; ia taat pada semua larangan keluarga tanpa pernah bertanya alasannya. Ketika Wayan akhirnya berani membuka, atau mengizinkan dibukanya, payung itu di akhir cerita, pilihannya mengomentari pilihan Aisyah: yang dijaga tertutup tidak melindungi siapa pun, ia hanya menunda penyelesaian.
+
+6. **Tanam-panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas):**
+   - (Aturan dunia) Aturan foto penumpang terakhir: siapa menyentuh foto itu wajib menuntaskan urusannya. Ditanam di bab 1 lewat mulut Wayan; dipakai di tengah untuk menahan Aisyah ketika ia ingin berhenti di tengah penyelidikan; dipanen di klimaks ketika Aisyah sendiri memakai aturan itu untuk membenarkan lagu terlarang dituntaskan di depan semua orang.
+   - (Benda) Payung hitam yang tidak pernah dibuka. Ditanam di bab 1 (payung Wayan, dan payung kedua berinisial penumpang terakhir di bawah pohon kamboja); diganggu di tengah (kesempatan membukanya selalu ditolak); dipanen di bab terakhir: potongan wajah foto selama ini disimpan di tempat yang dijaga payung itu, dan foto terpasang kembali utuh.
+   - (Kalimat) "Yang disentuh harus diselesaikan." Ditanam di bab 1 dari mulut Wayan sebagai bunyi aturan yang biasa; dipanen di klimaks dari mulut Aisyah dengan makna berubah: bukan lagi soal foto, melainkan soal hidupnya sendiri yang ia sentuh di vihara ini dan tidak boleh ia tinggalkan setengah jalan.
+   - (Bebas 1) Buku tamu penjaga vihara. Ditanam di bab 1 (Aisyah wajib mencatat nama; satu baris terakhir bertinta cokelat di halaman sebelum namanya); dipanen di tengah dan akhir: catatan penumpang terakhir di buku itu menjadi bukti penghubung identitas wajah dalam foto.
+   - (Bebas 2) Metode tongkat bayangan dan peta tua perjalanan penumpang terakhir. Ditanam di bab 1 (Aisyah menemukan jalan pulang ke vihara dan menemukan payung kedua); dipanen di tengah dan akhir: membaca rute lama penumpang terakhir dengan arah mata angin yang sama menuntun Aisyah ke tempat potongan foto disembunyikan.
+
+7. **Aturan dunia:** "Siapa menyentuh foto penumpang terakhir wajib menyelesaikan urusannya sampai tuntas." Akibat bila dilanggar: urusan foto itu tidak pernah selesai dan terus menagih penuntasnya; rahasianya tetap membebani rumah itu dan orang yang menyentuhnya. Dipakai di awal (bab 1, Aisyah terikat begitu mengangkat foto), di tengah (keluarga memakai aturan itu untuk menahan Aisyah tetap tinggal dan menyelidiki), dan di klimaks (Aisyah memakai aturan yang sama untuk menuntaskan lagu dan wajah di depan umum).
+
+8. **Jenis lawan:** sistem/keadaan, yaitu aturan diam keluarga pengelola vihara (larangan menyanyikan lagu itu, larangan membicarakan penumpang terakhir, arsip yang hanya boleh diakses anggota keluarga) yang dijaga turun-temurun dan berwajah pada kerabat dalam keluarga yang menegakkannya; lapisan terdalamnya adalah diri Aisyah sendiri, kebiasaannya menutup urusan lalu pergi.
+
+9. **Suara tokoh:**
+   - Aisyah Adiwangsa (ESFP): kalimat pendek sampai sedang, ringan, cepat akrab; ia menakar segala hal dengan gurauan dan makanan (misalnya membagi urusannya menjadi "urusan pertama" dan "urusan kedua: makan siang jam berapa"). Yang tidak pernah ia katakan langsung: bahwa ia takut berutang dan takut ditinggal; ia menggantinya dengan lelucon soal bayaran makanan dan anggapan bahwa semua bisa dianggap lunas.
+   - Wayan Sudirta: kalimat pendek dan hemat, register tenang dan formal ringan; ia hampir selalu berlindung di balik kutipan aturan dan kata kakeknya ("Kata Kakek...", "tidak dibicarakan di rumah ini"). Yang tidak pernah ia katakan langsung: keraguannya pada larangan keluarga dan keinginannya agar Aisyah tinggal; ia membicarakannya lewat payung dan aturan.
+
+10. **Kalimat ikonik:** "Yang disentuh harus diselesaikan." (4 kata), lahir dari aturan dunia foto penumpang terakhir. Kemunculan pertama di bab 1 dari mulut Wayan sebagai bunyi aturan keluarga yang biasa; kemunculan klimaks dari mulut Aisyah dengan makna berubah, tentang hidup dan kedekatannya sendiri. Uji cabut: di luar novel, kalimat ini tetap utuh sebagai pegangan tentang menuntaskan apa pun yang berani dimulai; mencabutnya dari klimaks meruntuhkan alasan Aisyah membiarkan lagu terlarang itu selesai dinyanyikan.
+
+11. **Uji trailer bab 1:** peristiwa Aisyah mengangkat foto berwajah sobek yang sembilan tahun tidak berani disentuh siapa pun, lalu mendengar bahwa siapa menyentuhnya wajib menyelesaikan urusannya. Satu peristiwa itu memuat seluruh novel: misteri wajah dan lagu terlarang, utang budi masa kecil, pernikahan kontrak demi arsip, dan pilihan akhir untuk menuntaskan atau lari.

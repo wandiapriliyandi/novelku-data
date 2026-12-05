@@ -1,29 +1,33 @@
 # Bab 1: Foto dengan Wajah yang Disobek
 
-Tidak ada yang berani menyentuh foto keluarga itu selama sembilan tahun, kecuali Aisyah, dan pagi itu, di ruang arsip vihara di bukit itu, ia mengangkatnya dari dinding tanpa ragu.
+Tidak ada yang berani menyentuh foto keluarga itu selama sembilan tahun, kecuali Aisyah. Pagi itu, di ruang arsip vihara di bukit, ia mengangkatnya dari dinding tanpa ragu, dan debu sembilan tahun beterbangan di cahaya yang masuk dari jendela kecil.
 
-"Jangan…" Wayan Sudirta, cucu pengelola vihara, terlambat setengah detik. "Sudah. Ibu sudah menyentuhnya. Kata Kakek, siapa yang menyentuh foto itu harus menyelesaikan urusannya."
+"Jangan…" Wayan Sudirta, cucu pengelola vihara, terlambat setengah detik. Ia memandang tangan Aisyah seperti memandang api. "Sudah terlanjur. Kata Kakek, yang disentuh harus diselesaikan. Siapa pun yang menyentuh foto itu wajib menuntaskan urusannya sampai tuntas."
 
-Foto itu berbingkai kayu gelap: enam orang berpose di depan vihara, tersenyum ke kamera, kecuali satu orang di tengah yang wajahnya disobek bersih dari kertas foto, menyisakan lubang berbentuk oval. Di bawahnya, tulisan tangan kecil: *Keluarga dan penumpang terakhir kami.*
+Foto itu berbingkai kayu gelap. Enam orang berpose di depan vihara, tersenyum ke kamera, kecuali satu orang di tengah yang wajahnya disobek bersih dari kertas foto, menyisakan lubang oval. Lewat lubang itu cahaya jatuh ke telapak tangan Aisyah. Di bawahnya, tulisan tangan kecil: *Keluarga dan penumpang terakhir kami.*
 
-Aisyah Adiwangsa adalah detektif swasta. Ia hanya menerima bayaran berupa makanan, aturan yang membuat separuh Singaraja menganggapnya gila dan separuh lagi menganggapnya penyelamat. Ia datang ke vihara ini bukan karena dibayar. Ia datang karena utang budi: tiga puluh tahun lalu, seseorang dari keluarga ini pernah menyelamatkan Aisyah kecil yang tersesat di pasar. Dan minggu lalu, sepucuk surat tanpa nama memintanya datang: *Foto itu menunggu orang yang berani. Kami rasa orangnya adalah kamu.*
+Jari Aisyah berhenti di tepi lubang itu. Tiga puluh tahun lalu ia pernah jadi anak hilang di pasar Singaraja, menangis di antara lapak sayur, sampai seseorang dari keluarga ini menggandengnya pulang. Ia tidak pernah tahu siapa. Ia hanya tahu utang itu belum pernah terbayar, dan minggu lalu sepucuk surat tanpa nama tiba di rumahnya: *Foto itu menunggu orang yang berani. Kami rasa orangnya adalah kamu.*
 
-"Penumpang terakhir," kata Aisyah. "Siapa dia?"
+"Jadi ini urusanku sekarang," katanya ringan, lalu tersenyum. "Baik. Urusan pertama: penumpang terakhir ini siapa? Urusan kedua: makan siang di sini jam berapa?"
 
-Bhante Dharma, biksu sepuh yang duduk di sudut ruangan, membuka mata. "Orang yang wajahnya tidak boleh diingat," katanya, satu kalimat, lalu kembali diam, dan Aisyah paham ia tidak akan mendapat kalimat kedua hari ini.
+Ia memang begitu. Aisyah Adiwangsa, detektif swasta, hanya menerima bayaran berupa makanan. Separuh Singaraja menganggapnya gila, separuh lagi menganggapnya penyelamat. Wayan tidak menjawab soal makan siang. "Penumpang terakhir tidak dibicarakan di rumah ini," katanya.
 
-Sore itu Aisyah turun bukit membeli persediaan untuk dapur vihara, ditemani peta tua kawasan yang diberikan Made Ayu, juru masak vihara. Peta kertas itu gambar tangan, berskala kira-kira, dengan tanda vihara, sungai kecil, dan jalan setapak ke desa. Di persimpangan bambu, Aisyah salah memilih belokan, jalan setapaknya tertutup semak yang baru ditebas, tidak sama dengan di peta. Sepuluh menit berjalan, ia tidak lagi mengenali satu pun penanda. Matahari condong ke barat, dan perbukitan mulai gelap dari bawah.
+Bhante Dharma, biksu sepuh yang duduk di sudut ruangan, membuka mata. "Orang yang wajahnya tidak boleh diingat," katanya, satu kalimat, lalu kembali diam. Aisyah paham ia tidak akan mendapat kalimat kedua hari ini.
 
-Aisyah tidak panik. Ia melakukan yang diajarkan pembina pramukanya bertahun-tahun lalu, dan yang selalu ia pakai setiap tersesat dalam kasus-kasusnya.
+Pagi tadi, di gerbang, Wayan menyuruhnya menulis nama di buku tamu penjaga, sebab vihara ini hanya menerima tamu yang tercatat. Halaman sebelum namanya sudah menguning. Satu baris terakhir di halaman itu bertinta cokelat, dan perut Aisyah sempat berdesir tanpa sebab. Saat itu ia mengira itu lapar.
 
-Ia mencari tanah datar, menancapkan tongkat kayu tegak lurus, lalu menandai ujung bayangan tongkat itu dengan batu kecil. Titik pertama: arah barat, karena bayangan matahari selalu bergerak dari barat ke timur seiring bumi berotasi. Ia menunggu sambil menenangkan napas, menghitung waktu dari ponselnya yang tidak bersinyal: lima belas menit. Bayangan bergerak. Ia menandai ujung bayangan yang baru dengan batu kedua: arah timur. Garis dari batu pertama ke batu kedua adalah garis barat–timur; garis tegak lurusnya adalah utara–selatan.
+Sore harinya Aisyah turun bukit membeli persediaan untuk dapur, berbekal peta tua gambar tangan pemberian Made Ayu, juru masak vihara. Ada tanda vihara, sungai kecil, dan jalan setapak ke desa. Di persimpangan bambu ia salah belokan: jalan setapaknya tertutup semak yang baru ditebas, tidak sama dengan di peta. Sepuluh menit berjalan, tidak ada satu pun penanda yang ia kenali. Matahari condong ke barat dan perbukitan mulai gelap dari bawah.
 
-"Vihara di utara desa," gumamnya, mencocokkan dengan peta tua. "Berarti aku harus naik, ke arah bayangan terpendek tadi."
+Aisyah tidak panik. Ia melakukan yang diajarkan pembina pramukanya bertahun-tahun lalu, yang selalu ia pakai setiap tersesat dalam kasus-kasusnya.
 
-Dua puluh menit kemudian ia melihat atap vihara di antara pepohonan, dan tepat di tikungan terakhir, di bawah pohon kamboja tua, ia berhenti.
+Ia mencari tanah datar, menancapkan tongkat kayu tegak, dan menandai ujung bayangannya dengan batu kecil: titik pertama, arah barat, karena bayangan matahari bergerak dari barat ke timur seiring bumi berotasi. Ponselnya tidak bersinyal, tetapi penunjuk waktunya jalan. Lima belas menit ia menunggu sambil mengatur napas. Bayangan bergeser. Batu kedua menandai ujung bayangan yang baru: arah timur. Garis dari batu pertama ke batu kedua adalah garis barat-timur; garis tegak lurusnya adalah utara-selatan.
 
-Di tanah, setengah tertutup daun kering, ada sebuah payung hitam terlipat rapi. Payung yang tidak pernah dibuka. Persis seperti payung yang selalu dibawa Wayan, yang kata Made Ayu adalah warisan kakeknya dan tidak pernah dibuka sejak puluhan tahun.
+"Vihara di utara desa," gumamnya, mencocokkan dengan peta tua. "Berarti naik, ke arah bayangan terpendek tadi."
 
-Hanya saja payung ini bukan milik Wayan. Di gagangnya terukir inisial yang sama dengan inisial di bawah foto keluarga di ruang arsip, inisial penumpang terakhir.
+Dua puluh menit kemudian atap vihara tampak di antara pepohonan. Di tikungan terakhir, di bawah pohon kamboja tua, ia berhenti.
+
+Di tanah, setengah tertutup daun kering, terlipat rapi sebuah payung hitam. Payung yang tidak pernah dibuka, persis seperti yang selalu dibawa Wayan, yang kata Made Ayu adalah warisan kakeknya dan tidak pernah dibuka sejak puluhan tahun.
+
+Hanya saja payung ini bukan milik Wayan. Di gagangnya terukir inisial yang sama dengan inisial di bawah foto keluarga di ruang arsip. Inisial penumpang terakhir.
 
 Dan dari arah vihara, samar-samar, terdengar seseorang menyenandungkan sebuah lagu. Lagu yang oleh semua penghuni vihara dilarang untuk dinyanyikan.
