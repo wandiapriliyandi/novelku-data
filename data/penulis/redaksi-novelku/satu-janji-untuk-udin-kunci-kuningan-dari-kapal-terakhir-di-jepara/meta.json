@@ -4,6 +4,181 @@
       "file": "bab-01.md",
       "judul": "Terompet Itu Diserahkan Kembali",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Bengkel yang Berhenti Sehari",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Kertas yang Disimpan Laras",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Kabar Berjalan Lebih Dulu",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Buku Catatan Bunga",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Syarat yang Tidak Ditulis Besar-Besar",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Dibacakan dengan Suara Keras",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Dua Keluarga, Satu Meja",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Piutang yang Dibeli Orang",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Tanda Tangan yang Sama",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Pertanyaan di Tengah Malam",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Teh yang Sudah Dingin",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Piutang yang Berpindah Tangan",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Sembilan Rumah, Satu Tenggat",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Apa Kata Orang",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Bau Masakan Ibu",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Bapak yang Bicara Sendiri",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Akad di Bawah Cermin Berkain",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Surat yang Akhirnya Terkirim",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Sembilan Pintu, Sembilan Angka",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Harga yang Ketiga",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Jangan Bayar karena Takut",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Berkas Disiplin",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Daftar yang Menipis",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Nama Mbah Kakung",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Malam Sebelum Bunyi",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Saksi yang Masih Hidup",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Kunci Itu Berputar",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Setiap Perubahan Ada Harganya",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Nama yang Sudah Dipilih",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Terompet Berbunyi Sekali",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Harga yang Paling Mahal",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Kain Itu Turun",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Tanda Tangan yang Tidak Dihentikan",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Perjanjian yang Selesai",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Tahun Pertama Tanpa Jerat",
+      "nomor": 36
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +189,13 @@
     "Misteri & Thriller"
   ],
   "judul": "Penjual Bunga yang Tahu Semua Kabar",
-  "jumlah_bab": 1,
+  "jumlah_bab": 36,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Udin Santika, penjual bunga di Jepara yang selalu tahu kabar kota sebelum koran terbit, terbangun kembali tepat satu tahun sebelum keluarganya kehilangan bengkel tenun akibat jerat pinjaman online ilegal. Berbekal ingatan masa depan dan pemahaman tentang bunga, cicilan, serta ciri-ciri pinjol ilegal, ia bertekad mencegah ayahnya menandatangani pinjaman itu. Bersama Laras, pegawai bank yang hafal tanda tangan nasabah lama, ia menelusuri jalan kredit yang sehat — dan memburu bukti perjanjian lama yang tersembunyi di balik cermin tua yang selalu ditutup kain di rumah tenun keluarganya. Novel ringan pola miniseri: target 36 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Udin Santika, penjual bunga di Jepara yang selalu tahu kabar kota sebelum koran terbit, terbangun kembali tepat satu tahun sebelum keluarganya kehilangan bengkel tenun akibat jerat pinjaman online ilegal. Berbekal ingatan masa depan dan pemahaman tentang bunga, cicilan, serta ciri-ciri pinjol ilegal, ia bertekad mencegah ayahnya menandatangani pinjaman itu. Bersama Laras, pegawai bank yang hafal tanda tangan nasabah lama, ia menelusuri jalan kredit yang sehat ,  dan memburu bukti perjanjian lama yang tersembunyi di balik cermin tua yang selalu ditutup kain di rumah tenun keluarganya. Novel ringan pola miniseri: 36 bab, tamat.",
   "slug": "satu-janji-untuk-udin-kunci-kuningan-dari-kapal-terakhir-di-jepara",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }

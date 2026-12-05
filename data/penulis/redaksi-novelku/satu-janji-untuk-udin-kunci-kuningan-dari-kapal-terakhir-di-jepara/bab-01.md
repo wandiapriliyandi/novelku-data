@@ -1,41 +1,41 @@
 # Bab 1: Terompet Itu Diserahkan Kembali
 
-Seorang anak kecil menyerahkan terompet tua itu kepada Udin Santika sambil berbisik bahwa waktunya hampir habis, dan Udin langsung tahu tanggal hari ini, karena setahun yang lalu ia mendengar bisikan yang persis sama, dari anak yang sama, di depan bengkel tenun ayahnya di Jepara.
+Terompet kuningan itu dingin di tangan Udin Santika, dan bisikan anak kecil tadi masih berdengung di telinganya: waktunya hampir habis.
 
-"Pak Udin, kata Nek Sari, terompetnya harus dipegang Bapak hari ini. Katanya... waktunya hampir habis."
+Dito, cucu tetangga sebelah, sudah berlari menjauh. Udin berdiri di depan bengkel tenun ayahnya di Jepara sambil menggenggam terompet keluarga Santika, terompet yang hanya boleh dibunyikan sekali setahun, pada hari tenggat, hari ketika keputusan terbesar keluarga diambil sebelum matahari terbenam. Tanggal hari ini ia hafal di luar kepala, karena setahun yang lalu, pada hari yang sama, ayahnya menandatangani pinjaman dari aplikasi di ponsel Rendi.
 
-Dito, cucu tetangga sebelah, berlari pergi sebelum Udin sempat bertanya. Terompet kuningan itu dingin di tangannya. Terompet keluarga Santika, yang menurut adat rumah tenun mereka hanya boleh dibunyikan sekali setahun: pada hari tenggat, hari ketika keputusan terbesar keluarga diambil sebelum matahari terbenam.
+Sesudah hari itu datang bulan-bulan yang tidak akan pernah ia lupakan. Telepon tengah malam. Pesan ancaman yang masuk ke semua kontak ayahnya. Utang sepuluh juta yang membengkak melewati tiga puluh juta karena bunga dan denda yang tidak pernah dijelaskan di awal. Bengkel tenun disegel. Lalu malam terakhir yang ia ingat: ia berlari menyeberang jalan di depan bengkel sambil memeluk berkas, dan lampu mobil memenuhi pandangannya.
 
-Setahun lalu, pada hari ini, ayahnya menandatangani pinjaman dari aplikasi di ponsel Rendi, perantara yang tersenyum terlalu lebar. Udin hanya menonton. Lalu datang bulan-bulan penagihan: telepon tengah malam, pesan ancaman ke kontak ayahnya, utang sepuluh juta yang membengkak menjadi tiga puluh juta lebih karena bunga dan denda harian yang tak pernah dijelaskan di awal. Lalu bengkel tenun disegel. Lalu, pada malam terakhir yang ia ingat, Udin berlari menyeberang jalan di depan bengkel membawa berkas terakhir, dan lampu mobil memenuhi pandangannya.
+Sekarang ia berdiri lagi di pagi itu, berumur dua puluh tujuh tahun, dengan ingatan satu tahun penuh di kepalanya.
 
-Sekarang ia berdiri lagi di pagi itu, dengan ingatan satu tahun penuh di kepalanya.
-
-Udin berlari masuk ke rumah tenun. Ayahnya, Pak Toha, duduk di ruang tengah dengan ponsel di tangan dan Rendi di kursi tamu, tersenyum sambil mengetuk map plastik.
+Dari dalam rumah tenun terdengar suara Rendi, perantara pinjaman yang tersenyum terlalu lebar itu. Udin masuk dan menemukan ayahnya duduk dengan ponsel di tangan, sementara map plastik terbuka di pangkuan Rendi.
 
 "Pak Udin pulang," kata Rendi riang. "Pas sekali. Pak Toha tinggal tanda tangan persetujuan di aplikasi. Dana sepuluh juta cair hari ini juga. Cicilannya kecil, cuma empat ratus ribu sebulan. Promo, bunga nol persen."
 
-Udin menahan tangan ayahnya. "Tunggu, Pak. Kita baca dulu semuanya. Pelan-pelan."
+Udin menahan tangan ayahnya sebelum jempol itu menyentuh layar. "Tunggu, Pak. Kita baca dulu semuanya. Pelan-pelan."
 
-Rendi tertawa, tetapi matanya menyipit. Tetangga mulai berkerumun di teras, kabar di kampung tenun menyebar lebih cepat dari koran, dan Udin, penjual bunga yang hafal semua kabar dan harga, punya reputasi untuk dipertaruhkan. Maka Rendi memasang jebakannya di depan semua orang:
+Pak Toha mengerutkan kening. "Bengkel butuh modal minggu ini, Din. Pesanan kain menumpuk. Apa kata orang kalau bengkel Santika berhenti menenun?"
 
-"Kita taruhan saja, Din. Di depan bapak-bapak ini. Kau hitung di kertas sekarang juga. Kalau hitunganmu benar bahwa pinjaman sepuluh juta ini membengkak jadi lebih dari dua puluh juta dalam setahun, saya pergi dan pengajuan ayahmu saya batalkan. Tapi kalau hitunganmu ngawur, ayahmu tanda tangan sekarang juga, dan kau akui di depan semua orang kau cuma sok tahu."
+"Setiap perubahan ada harganya, Pak," kata Udin. "Anak tahu bengkel butuh modal. Tapi harga yang ini biar anak yang menanggung. Jangan tanda tangan sebelum kita hitung sama-sama."
 
-Teras rumah tenun itu senyap. Ini bukan lagi soal uang. Kalau Udin kalah, ia malu sekampung dan ayahnya tetap menandatangani; kalau ia menang, Rendi angkat kaki di depan saksi.
+Tetangga mulai berkerumun di teras. Di kampung tenun, kabar berjalan lebih cepat daripada koran, dan Udin adalah penjual bunga yang hafal semua kabar dan semua harga di kota ini. Rendi memandang kerumunan itu, lalu memasang jebakannya di depan semua orang.
 
-"Ambilkan kertas bungkus bunga dan pensil," kata Udin. Tangannya dingin, tetapi suaranya tak gemetar, ia sudah pernah menjalani tahun ini; sekarang ia hanya harus membuktikannya dengan angka, bukan ingatan.
+"Kita taruhan saja, Din," katanya. "Kau hitung di kertas, sekarang juga. Kalau hitunganmu benar bahwa pinjaman sepuluh juta ini membengkak jadi lebih dari dua puluh juta dalam setahun, saya pergi dan pengajuan ayahmu saya batalkan. Tapi kalau hitunganmu ngawur, ayahmu tanda tangan saat ini juga, dan kau akui di depan bapak-bapak ini bahwa kau cuma sok tahu."
 
-Ia menulis besar-besar agar semua melihat. "Satu: yang diterima ayah saya bukan sepuluh juta. Ada biaya layanan sembilan persen dipotong di depan. Yang masuk hanya sembilan juta seratus ribu. Dua: bunga nol persen hanya bulan pertama. Bulan kedua sampai kedua belas, bunga berjalan dari pokok awal sepuluh juta, bukan dari sisa utang, bunga flat, jadi bebannya tak pernah turun. Tiga: cicilan empat ratus ribu yang kedengarannya kecil itu, kalau dijumlahkan dua belas bulan ditambah bunga dan biaya-biayanya, totalnya sudah lewat lima belas juta. Empat, dan ini yang paling jahat, denda keterlambatan dihitung per hari dari seluruh sisa utang. Telat satu bulan, dendanya lebih besar dari cicilannya. Telat tiga bulan, seperti dialami keluarga Pak Dullah tahun lalu, total utang ini lewat tiga puluh juta."
+Teras rumah tenun itu senyap. Udin meminta kertas bungkus bunga dan pensil, lalu menulis besar-besar agar semua orang bisa membaca.
 
-Ia meletakkan pensil. "Silakan periksa. Halaman syaratnya ada di ponsel Ayah. Angka tidak bisa diajak kompromi."
+"Satu, yang diterima Ayah bukan sepuluh juta. Ada biaya layanan sembilan persen yang dipotong di depan, jadi yang masuk hanya sembilan juta seratus ribu. Dua, bunga nol persen hanya berlaku bulan pertama. Bulan kedua sampai kedua belas, bunga dihitung dari pokok awal sepuluh juta, bukan dari sisa utang. Namanya bunga flat, jadi bebannya tidak pernah turun. Tiga, cicilan empat ratus ribu yang kedengarannya kecil itu, kalau dijumlahkan setahun penuh bersama bunga dan biaya-biayanya, jumlahnya sudah lewat lima belas juta. Empat, yang paling jahat, denda keterlambatan dihitung per hari dari seluruh sisa utang. Telat satu bulan, dendanya lebih besar daripada cicilannya. Telat tiga bulan, seperti yang dialami keluarga Pak Dullah tahun lalu, jumlah utang ini lewat tiga puluh juta."
 
-Rendi membuka halaman syarat itu dengan wajah berubah, mencari celah, dan tidak menemukannya, karena semua angka Udin ada di sana, di huruf-huruf kecil yang tak pernah dibaca siapa pun sampai selesai.
+Ia meletakkan pensil. "Semua angka itu ada di halaman syarat di ponsel Ayah. Silakan periksa sendiri. Dan satu lagi, pinjaman daring yang legal berizin dan diawasi OJK, namanya bisa dicek siapa pun. Aplikasi ini tidak ada di daftar itu. Aplikasi resmi juga tidak pernah meminta akses ke seluruh kontak dan galeri ponsel peminjam."
 
-"Dan satu lagi," kata Udin pelan. "Pinjaman daring yang legal berizin dan diawasi OJK, namanya bisa dicek siapa pun. Aplikasi ini tidak ada di daftar itu. Dan aplikasi resmi tidak meminta akses ke seluruh kontak dan galeri ponsel peminjam."
+Rendi membuka halaman syarat itu lama sekali, mencari celah, dan tidak menemukannya. Satu per satu tetangga mengangguk. Rendi mengambil map plastiknya dan pergi tanpa senyum, kalah oleh selembar kertas bungkus bunga.
 
-Satu per satu tetangga mengangguk. Taruhan itu selesai. Rendi mengambil map plastiknya dan pergi tanpa senyum, kalah oleh selembar kertas bungkus bunga. Saat itu juga, Nek Sari muncul dari dapur membawa kunci kuningan besar, kunci lemari arsip keluarga, yang katanya berasal dari zaman kapal terakhir masih berlabuh di pantai Jepara. Nenek itu menatap Udin lama, lalu berkata dengan suara yang hanya didengar Udin:
+Udin menghela napas lega. Lalu, tanpa sebab yang jelas, ia mencoba mengingat lagu yang dulu disenandungkan ibunya setiap kali menenun, lagu yang ia hafal sejak kecil. Melodinya tidak ada. Yang tersisa hanya diam, seperti benang yang putus di tengah kain. Ia menepis rasa aneh itu. Mungkin hanya gugup.
 
-"Kau bicara seperti orang yang sudah pernah kehilangan bengkel ini sekali, Din."
+Saat itu Nek Sari muncul dari dapur membawa kunci kuningan besar, kunci lemari arsip keluarga yang katanya berasal dari zaman kapal terakhir masih berlabuh di pantai Jepara. Nenek itu menatap Udin lama sekali.
 
-Udin membeku. Nek Sari tersenyum tipis dan menunjuk ke arah cermin lama di ruang tenun, cermin besar yang selalu ditutup kain putih, tak pernah dibuka, tak pernah dijelaskan alasannya.
+"Kau bicara seperti orang yang sudah pernah kehilangan bengkel ini sekali, Din," katanya pelan, hanya untuk telinga Udin.
 
-"Kalau kau mau menyelamatkan ayahmu," bisik neneknya, "mulai dari cermin itu. Di baliknya ada perjanjian pertama keluarga ini, dan alasan kenapa kain itu tidak boleh dibuka sebelum ada yang berani membaca angka sampai selesai."
+Udin membeku. Nek Sari mengangguk ke arah cermin besar di ruang tenun, cermin yang selalu ditutup kain putih, tidak pernah dibuka, dan tidak pernah dijelaskan alasannya.
+
+"Kalau kau mau menyelamatkan ayahmu, mulai dari cermin itu. Di baliknya ada perjanjian pertama keluarga ini, dan alasan kenapa kain itu tidak boleh dibuka sebelum ada yang berani membaca angka sampai selesai."
