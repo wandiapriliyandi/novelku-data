@@ -95,3 +95,54 @@ Fauzi Firmansyah, wartawan magang yang selalu datang paling dulu, ditempatkan me
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | rasa syukur |
 | elemen_pendukung_khas | tidak ada elemen pendukung khas |
+
+## Standar Best Seller + Film v2 (dilengkapi 5 Des 2026)
+
+### 1. Logline (memuat harga)
+Fauzi Firmansyah, wartawan magang yang ingin diakui sebagai wartawan tetap, memakai radio tua penangkap siaran esok hari untuk membendung kabar bohong imunisasi dan menyelamatkan tradisi lonceng kecil rumah sakit kabupaten; harganya: ia harus berani bertindak dan bersaksi di depan umum tanpa bukti rekaman apa pun, mempertaruhkan nama baik dan masa depannya, lalu pada akhirnya melepaskan radio itu sendiri.
+
+### 2. Busur tokoh utama dan luka ganda
+- **Mau (want):** menjadi wartawan tetap dan membuktikan berita yang benar bisa mengalahkan kabar bohong.
+- **Butuh (need):** berani melakukan hal yang benar dari keyakinannya sendiri, bukan dari kepastian yang disuapkan siaran esok hari.
+- **Luka terlihat:** Fauzi anak angkat yang tidak pernah tahu siapa yang melahirkannya; setiap awal bulan ia mendengar lonceng dibunyikan untuk kelahiran pertama bayi orang lain, kelahiran yang selalu punya nama dan keluarga, tidak seperti kelahirannya sendiri.
+- **Kebiasaan salah yang diulang:** menunggu bukti lengkap sebelum bertindak. Ia mencatat segalanya di buku saku, tetapi menunda bicara dan bersaksi sampai ada kepastian; radio esok hari membuat kebiasaan itu terasa aman, padahal itu cara ia bersembunyi.
+- **Pilihan klimaks yang menyembuhkan kebiasaan salah:** di bab 41–47 Fauzi membunyikan lonceng pada waktu yang tidak biasa dan bersaksi di hadapan warga dan direksi hanya berbekal catatan dan ingatannya, tanpa rekaman, tanpa menunggu siaran berikutnya; ia mengakui di depan semua orang bahwa selama ini ia menunggu kepastian karena takut salah.
+- **Keadaan akhir:** tradisi berjalan dengan makna yang dipahami generasi baru, dan radio berhenti menyiarkan esok hari karena Fauzi sudah bertindak tanpa disuruh berita.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1–18):** taruhan personal dan satu kampung. Nama baik Fauzi sebagai magang yang dianggap mengada-ada, dan jadwal imunisasi Kampung Krajan yang terancam batal oleh satu pesan berantai.
+- **Sepertiga tengah (bab 19–37):** taruhan melebar ke rumah sakit dan kepercayaan warga. Setiap berita yang diubah Fauzi mengubah berita berikutnya; Direktur Wijaya memakai kegaduhan itu untuk mendorong pengambilalihan rumah sakit kabupaten oleh jaringan swastanya dan menghapus tradisi lama atas nama modernisasi.
+- **Sepertiga akhir (bab 38–55):** taruhan menjadi hidup dan warisan. Siaran terakhir menyebut lonceng tidak berbunyi bulan ini; pesan misterius bab 1 terancam jadi kenyataan: bila lonceng berhenti, ada orang yang berhenti bernapas. Fauzi mempertaruhkan karier, nama baik, dan keselamatan saksi terakhir.
+
+### 4. Tiga adegan besar visual
+- **Awal (bab 1–3):** Pagi masih gelap di meja informasi rumah sakit yang sepi; Fauzi sendirian membuka paket berbungkus koran lama dan radio tua berjarum kuningan menyiarkan berita besok dengan suara jernih, lalu mati. Ia berlari ke warung kopi depan rumah sakit dan membendung pesan berantai "JANGAN IMUNISASI ANAKMU" di hadapan ibu-ibu yang menggendong bayi mereka.
+- **Tengah (sekitar bab 27–30):** Di halaman rumah sakit, di depan kamera dan direksi, Direktur Wijaya memerintahkan lonceng kecil dicopot dari menara lama dan dibawa pergi dengan truk sebagai simbol modernisasi; keesokan paginya, sebelum jam kerja, lonceng itu sudah tergantung lagi di tempatnya, dan Wijaya untuk pertama kalinya menolak difoto di dekatnya.
+- **Klimaks (bab 41–47):** Pada waktu yang tidak biasa, di luar awal bulan, Fauzi menaiki menara lama dan membunyikan lonceng kecil di hadapan warga kampung, kader posyandu, dan direksi; saksi peristiwa lama akhirnya bicara dan alasan tradisi dijaga terbuka, sementara radio tua di bawah terdiam tidak menyiarkan apa pun.
+- **Gambar poster:** Seorang pemuda membunyikan lonceng kecil di menara tua rumah sakit saat fajar, radio tua tergeletak diam di kakinya, dan seluruh kampung menengadah dari halaman.
+
+### 5. Subplot cermin
+Bu Sari, kader posyandu yang cerewet dan berani membela orang lain, menghadapi versi kecil dari masalah Fauzi: saat keluarganya sendiri meragukan imunisasi cucunya, ia terdiam dan menunggu dr. Ratna yang bicara, menunggu suara resmi seperti Fauzi menunggu siaran. Keputusannya membawa sendiri cucunya ke posyandu dan menjelaskan cara kerja vaksin dengan kata-katanya sendiri, tanpa menunggu siapa pun, mendahului dan mengomentari pilihan klimaks Fauzi: yang benar tidak perlu menunggu disuruh.
+
+### 6. Daftar tanam dan panen (komposisi v2)
+1. **Aturan dunia:** siaran esok hari hanya terdengar sekali dan tidak bisa direkam. Ditanam bab 1 (Fauzi gagal memutar ulang dan hasil rekaman ponselnya hanya desis), dipanen di tengah (satu siaran yang terlambat ia catat membuat satu petunjuk hilang dan satu peristiwa buruk tidak tercegah), dipanen di klimaks (Fauzi bertindak dari satu kali dengar, tanpa kesempatan kedua).
+2. **Benda:** lonceng kecil yang selalu kembali ke gantungannya. Ditanam bab 1 lewat cerita petugas keamanan, dipanen di tengah (lonceng kembali sesudah dicopot direksi), dipanen di bab terakhir (lonceng dibunyikan untuk kelahiran pertama awal bulan dengan makna baru).
+3. **Kalimat:** "Esok hanya datang sekali." Ditanam bab 1 diucapkan Fauzi kepada petugas keamanan sebagai alasan kerja biasa, dipanen di klimaks dengan makna berubah: karena esok hanya datang sekali, hari ini tidak boleh ditunda.
+4. **Bebas:** pesan SMS dari nomor tak dikenal di bab 1, "ada orang yang akan berhenti bernapas". Dipanen di klimaks: terungkap siapa pengirimnya dan siapa orang yang dimaksud, yaitu saksi peristiwa lama itu sendiri.
+5. **Bebas:** Direktur Wijaya tidak pernah mau difoto di dekat lonceng kecil. Ditanam sejak awal sebagai keanehan kecil, dipanen menjelang klimaks: alasannya berkaitan dengan peristiwa lama yang disembunyikan keluarganya.
+6. **Bebas:** boneka tangan dr. Ratna untuk menenangkan anak yang diimunisasi. Ditanam bab awal, dipanen di akhir: boneka yang sama menenangkan anak pertama yang lahir di awal bulan terakhir, anak yang kelahirannya dibunyikan lonceng.
+
+### 7. Aturan dunia (satu kalimat)
+Siaran esok hari dari radio tua hanya terdengar satu kali pada jam yang sama setiap pagi dan tidak dapat direkam, sehingga siapa pun yang tidak mencatat dan bertindak dari satu kali dengar itu akan kehilangan esok harinya selamanya. Dipakai di awal (bab 1: Fauzi mencatat karena siaran tidak bisa diulang), dilanggar/dipakai di tengah (Fauzi terlambat mencatat satu siaran dan menanggung akibatnya), dan menentukan klimaks (berita terakhir hanya didengar sekali; Fauzi harus memilih bertindak atau kehilangan segalanya).
+
+### 8. Jenis lawan
+Lawan utama berjenis **orang**: Direktur Wijaya, pemilik jaringan rumah sakit swasta yang ingin mengambil alih rumah sakit kabupaten dan menghapus tradisi lonceng. Ia bekerja lewat **sistem** (kekuasaan direksi, uang, dan bahasa modernisasi), dan di dalam diri Fauzi ada lawan ketiga, **diri sendiri**: kebiasaan menunggu kepastian sebelum berani benar.
+
+### 9. Suara tokoh
+- **Fauzi Firmansyah (INFJ):** kalimat khasnya adalah pertanyaan pencatat, "Boleh saya catat?", dan kebiasaan mengulang kata kunci lawan bicara sebelum menjawab. Kalimatnya pendek dan rapi saat gugup, mengalir hanya saat menjelaskan hal yang ia yakini seperti cara kerja vaksin. Register baku ringan dan sopan, selalu "Bu" dan "Pak". Yang tidak pernah ia katakan langsung: bahwa ia takut salah, dan bahwa ia ingin tahu siapa yang melahirkannya.
+- **Direktur Wijaya:** kalimat panjang, halus, dan mengalir seperti siaran pers; kata khasnya "modernisasi" dan "demi kenyamanan pasien", ditutup senyum dan kalimat penenang, "Kita bicarakan baik-baik, ya." Ramah di depan kamera, tidak pernah meninggikan suara. Yang tidak pernah ia katakan langsung: bahwa ia ingin tradisi lonceng hilang, dan apa yang keluarganya sembunyikan dari peristiwa lama itu.
+
+### 10. Kalimat ikonik
+**"Esok hanya datang sekali."** (4 kata, lahir dari aturan dunia: siaran esok hari hanya terdengar satu kali.) Muncul pertama di bab 1 diucapkan Fauzi kepada petugas keamanan sebagai alasan buru-buru yang biasa; muncul lagi di klimaks bab 41–47 dengan makna berubah, diucapkan sebelum ia membunyikan lonceng pada waktu yang tidak biasa: karena esok hanya datang sekali, kebenaran tidak boleh menunggu besok. Uji cabut lulus: di luar novel pun kalimatnya berdiri sebagai pegangan untuk tidak menunda hal yang benar.
+
+### 11. Uji trailer bab 1
+Kejadian bab 1 yang membuat orang menebak seluruh novel: sebuah radio tua tanpa pengirim menyiarkan berita besok tentang geger kabar bohong imunisasi, dan sesudah Fauzi mengubah berita pertama itu, pesan misterius tiba menyatakan lonceng kecil rumah sakit tidak akan berbunyi bulan ini, dan bila lonceng itu berhenti, ada orang yang akan berhenti bernapas. Dari dua kejadian itu pendengar sudah bisa menebak seluruh janji cerita: Fauzi akan memakai berita esok hari untuk mencegah kejadian buruk satu per satu, sampai tiba di berita terakhir yang hanya bisa ia cegah dengan keberaniannya sendiri.

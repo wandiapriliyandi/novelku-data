@@ -4,19 +4,23 @@ Paket itu datang lewat pos tanpa nama pengirim, dibungkus koran lama, dan tidak 
 
 "Radio lagi," kata petugas keamanan, mundur selangkah. "Bulan lalu juga ada. Dibuang ke gudang, besoknya sudah di meja informasi lagi. Persis kayak lonceng kecil di menara itu. Barang-barang di rumah sakit ini tidak suka dibuang, Mas."
 
-Fauzi Firmansyah, wartawan magang yang selalu datang paling dulu, hari ini ia tiba pukul setengah enam, sebelum dokter jaga berganti, membuka bungkusan itu di meja informasi. Radio tua. Kayu cokelat, tombol kuningan, jarum penala berlapis debu. Ia memutar tombolnya.
+Fauzi Firmansyah, wartawan magang yang selalu datang paling dulu, tiba hari ini pukul setengah enam, sebelum dokter jaga berganti. Bau karbol masih menggantung di lobi yang sepi. Ia menatap paket itu, lalu menatap petugas keamanan yang masih menjaga jarak.
 
-Statis. Lalu suara penyiar yang jernih, terlalu jernih untuk radio setua itu:
+"Ditunggu saja dulu, Mas, sampai orang kantor datang," kata petugas itu.
+
+"Esok hanya datang sekali, Pak," kata Fauzi, dan ia membuka bungkusnya di meja informasi.
+
+Radio tua. Kayu cokelat, tombol kuningan, jarum penala berlapis debu. Ia memutar tombolnya. Statis. Lalu suara penyiar yang jernih, terlalu jernih untuk radio setua itu:
 
 *"...dan besok, Selasa pagi, posyandu di Kampung Krajan, Jember, diperkirakan geger setelah beredar pesan berantai yang menyebut imunisasi membuat anak demam tinggi dan berbahaya. Puluhan orang tua membatalkan imunisasi anak mereka. Petugas puskesmas kewalahan membendung kabar yang tidak benar tersebut..."*
 
-Fauzi membeku. Hari ini Senin. Dan Kampung Krajan adalah kampung tepat di sebelah rumah sakit ini, kampung tempat jadwal imunisasi dasar lengkap digelar... besok pagi.
+Fauzi membeku. Hari ini Senin. Dan Kampung Krajan adalah kampung tepat di sebelah rumah sakit ini, kampung tempat jadwal imunisasi dasar lengkap digelar besok pagi.
 
-Ia memutar penala ke segala arah. Tidak ada stasiun lain. Hanya siaran itu, yang kemudian beralih ke berita cuaca esok hari, lalu mati dengan bunyi klik pelan, seperti radio yang memang hanya punya satu pesan untuk disampaikan.
+Ia memutar penala ke segala arah. Tidak ada stasiun lain. Ia menekan tombol rekam di ponselnya dan mendekatkannya ke pengeras suara, tetapi siaran itu tidak mengulang apa pun. Berita berganti ke cuaca esok hari, lalu mati dengan bunyi klik pelan, seperti radio yang memang hanya punya satu pesan untuk disampaikan. Ketika rekaman itu ia putar kembali, yang terdengar hanya desis kosong. Siaran itu datang sekali, dan tidak mau ditahan.
 
-Fauzi tidak percaya ramalan. Ia wartawan, magang, memang, tetapi wartawan. Yang ia percaya adalah catatan. Ia menulis di buku sakunya: *Radio menyiarkan berita BESOK. Cek: apakah pesan berantai itu sudah beredar HARI INI?*
+Fauzi tidak percaya ramalan. Ia wartawan, magang memang, tetapi wartawan. Yang ia percaya adalah catatan. Tangannya sedikit gemetar saat ia menulis di buku sakunya: *Radio menyiarkan berita BESOK. Cek: apakah pesan berantai itu sudah beredar HARI INI?*
 
-Lima menit kemudian, di warung kopi depan rumah sakit, ia menemukan jawabannya. Tiga ibu-ibu sedang membicarakan pesan di grup WhatsApp kampung: foto suntikan, tulisan besar-besar, "JANGAN IMUNISASI ANAKMU". Salah satu ibu itu, Bu Lastri, menggendong bayi berusia sembilan bulan yang besok seharusnya mendapat imunisasi campak/MR.
+Lima menit kemudian, di warung kopi depan rumah sakit, ia menemukan jawabannya. Tiga ibu-ibu sedang membicarakan pesan di grup WhatsApp kampung: foto suntikan, tulisan besar-besar, "JANGAN IMUNISASI ANAKMU". Salah satu ibu itu, Bu Lastri, menggendong bayi berusia sembilan bulan yang besok seharusnya mendapat imunisasi campak/MR. Pelukannya pada sang bayi mengerat setiap kali ia membaca ulang pesan itu.
 
 Fauzi tidak langsung berdebat. Ia teringat ajaran dr. Ratna, dokter anak rumah sakit ini, yang pernah ia wawancarai: orang yang takut tidak butuh dimarahi, butuh dijelaskan dengan bahasa yang masuk akal.
 

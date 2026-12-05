@@ -4,6 +4,276 @@
       "file": "bab-01.md",
       "judul": "Siaran Esok Hari",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Janji di Posyandu",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Berita Hari Kamis",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Demam Hari Kamis",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Lantai Sembilan",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Saksi di Ruang Arsip",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Suara Bu Sari Sendiri",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Arsip Tidak Boleh Hilang",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Lelaki Tua Akan Pergi",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Pasien Tanpa Nama",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Halaman yang Disimpan",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Gembok di Pintu Menara",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Yang Menarik Tali",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Pesan Berantai Kedua",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Siaran yang Terlambat",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Kunci Inventaris",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Lonceng Malam Ini",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Hari Ketujuh",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Jejak di Tangga Menara",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Nama di Halaman Itu",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Dinyatakan Palsu",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Alamat di Balik Inventaris",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Rumah Pendana",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Api di Rumah Kosong",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Wartawan Pembakar",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Pengumuman Besok Pagi",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Truk di Bawah Menara",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Sudah Tergantung Lagi",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Dituduh Mengatur Sandiwara",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Satu Tarikan di Waktu yang Bukan Waktunya",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Nama yang Dipanggil Pak Wiryo",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Tujuh Hari Dimulai dari Meja Notaris",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Siaran tentang Besok Sore",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Kesaksian Dipindah ke Besok Pagi",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Lantai Sembilan, Sekali Lagi",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Malam Terakhir Tujuh Hari",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Kursi Roda yang Kosong",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Map Kulit di Meja Notaris",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Penjaga Datang dengan Kursi Roda",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Yang Tidak Pernah Difoto",
+      "nomor": 40
+    },
+    {
+      "file": "bab-41.md",
+      "judul": "Dua Pintu pada Jam yang Sama",
+      "nomor": 41
+    },
+    {
+      "file": "bab-42.md",
+      "judul": "Nama di Berita Acara",
+      "nomor": 42
+    },
+    {
+      "file": "bab-43.md",
+      "judul": "Satu Kalimat dari Mulut Saksi",
+      "nomor": 43
+    },
+    {
+      "file": "bab-44.md",
+      "judul": "Yang Berdiri dari Baris Kedua",
+      "nomor": 44
+    },
+    {
+      "file": "bab-45.md",
+      "judul": "Bangku Dekat Menara",
+      "nomor": 45
+    },
+    {
+      "file": "bab-46.md",
+      "judul": "Nama yang Diberi Malam Itu",
+      "nomor": 46
+    },
+    {
+      "file": "bab-47.md",
+      "judul": "Bunyi Sebelum Maghrib",
+      "nomor": 47
+    },
+    {
+      "file": "bab-48.md",
+      "judul": "Berita Kemarin",
+      "nomor": 48
+    },
+    {
+      "file": "bab-49.md",
+      "judul": "Foto di Dekat Lonceng",
+      "nomor": 49
+    },
+    {
+      "file": "bab-50.md",
+      "judul": "Wartawan Tetap",
+      "nomor": 50
+    },
+    {
+      "file": "bab-51.md",
+      "judul": "Dua Alarm",
+      "nomor": 51
+    },
+    {
+      "file": "bab-52.md",
+      "judul": "Bunyi Awal Bulan",
+      "nomor": 52
+    },
+    {
+      "file": "bab-53.md",
+      "judul": "Penjaga Pulang",
+      "nomor": 53
+    },
+    {
+      "file": "bab-54.md",
+      "judul": "Halaman Berikutnya",
+      "nomor": 54
+    },
+    {
+      "file": "bab-55.md",
+      "judul": "Esok Hanya Datang Sekali",
+      "nomor": 55
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +284,13 @@
     "Sejarah"
   ],
   "judul": "Radio Esok Hari",
-  "jumlah_bab": 1,
+  "jumlah_bab": 55,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Fauzi Firmansyah, wartawan magang yang selalu datang paling dulu, meliput rumah sakit kabupaten di Jember ketika sebuah paket tanpa pengirim tiba berisi radio tua yang menangkap siaran esok hari. Siaran pertama memperingatkannya tentang kabar bohong soal imunisasi yang akan menggegerkan kampung sebelah — dan Fauzi memakai penjelasan sederhana tentang cara kerja vaksin untuk meluruskannya sebelum terlambat. Tetapi radio itu juga membawa kabar tentang lonceng kecil rumah sakit yang selalu kembali ke tempatnya dan tradisi lama yang tidak pernah boleh dihentikan, yang tahun ini terancam berhenti selamanya. Novel ringan pola miniseri: target 55 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Fauzi Firmansyah, wartawan magang yang selalu datang paling dulu, meliput rumah sakit kabupaten di Jember ketika sebuah paket tanpa pengirim tiba berisi radio tua yang menangkap siaran esok hari. Siaran pertama memperingatkannya tentang kabar bohong soal imunisasi yang akan menggegerkan kampung sebelah, dan Fauzi memakai penjelasan sederhana tentang cara kerja vaksin untuk meluruskannya sebelum terlambat. Tetapi radio itu juga membawa kabar tentang lonceng kecil rumah sakit yang selalu kembali ke tempatnya dan tradisi lama yang tidak pernah boleh dihentikan, yang tahun ini terancam berhenti selamanya. Novel ringan pola miniseri: 55 bab, tamat.",
   "slug": "fauzi-dan-lonceng-kecil-yang-selalu-kembali-di-jember",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
