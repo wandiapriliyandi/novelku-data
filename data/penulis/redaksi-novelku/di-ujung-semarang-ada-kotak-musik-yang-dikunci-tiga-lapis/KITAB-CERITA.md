@@ -102,3 +102,63 @@ Sekar Handoko, operator bendungan yang mendengar suara dari pintu air, menjalani
 | unsur_ilmu_sisipan | biologi/sains alam |
 | nilai_akhlak_diusung | rasa syukur |
 | elemen_pendukung_khas | foto/arsip keluarga |
+
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline (memuat harga)
+Sekar Handoko, guru SD penjaga sungai dan gereja tua di sebuah kampung di Semarang, harus menjaga botol berisi gulungan kertas dari musim kemarau terpanjang tetap tertutup sampai waktunya sambil menelusuri jurnal pendiri kampung yang hilang separuh, dan harga yang harus ia bayar adalah nama baiknya sendiri, karena kebohongan kecil yang ia ucapkan demi melindungi botol itu tumbuh menjadi skandal yang mengancam tempatnya di kampung.
+
+### 2. Busur tokoh dan luka ganda
+- **Mau:** menjaga botol tetap tertutup sampai waktunya, menemukan jurnal pendiri yang hilang separuh, dan menjaga sungai serta gereja tua kampungnya.
+- **Butuh:** berani jujur dan menanggung sendiri akibat perbuatannya, bukan menutupi kebenaran dengan kebohongan yang terasa baik.
+- **Luka terlihat:** sejak remaja ia hidup dengan pertanyaan yang tidak pernah dijawab Nenek tentang isi botol, dan menyaksikan sungai kampungnya makin kotor serta gereja tua makin sepi, seolah kampungnya perlahan ditinggalkan.
+- **Kebiasaan salah yang diulang:** berbohong kecil demi kebaikan. Setiap kali kebenaran terasa akan menyakiti orang atau menimbulkan keributan, Sekar memilih menutupinya sedikit, dan sedikit itu membesar dari bab ke bab.
+- **Pilihan klimaks:** di puncak festival (bab 17-18), di depan warga, Sekar bisa membuka botol lebih awal untuk membersihkan namanya, tetapi ia memilih mengakui semua kebohongannya dan menanggung akibatnya sendiri, membiarkan botol tetap tertutup sampai waktunya.
+- **Keadaan akhir:** ia tidak lagi menyembunyikan apa pun; warga memandang sungai dan pendiri kampung dengan cara baru, dan Sekar menjaga keduanya dengan terbuka.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1-7):** taruhan pribadi. Rasa penasaran, janji lama kepada Nenek, dan kebohongan kecil pertama; nama baik Sekar mulai dipertaruhkan di lingkaran kecil kampung.
+- **Sepertiga tengah (bab 8-15):** taruhan melebar ke komunitas. Festival tahunan mendekat, kejadian aneh berulang, konflik warga dengan pembuang limbah memuncak, dan nama Sekar terseret; yang dipertaruhkan kini kepercayaan warga, masa depan gereja tua, dan sungai itu sendiri.
+- **Sepertiga akhir (bab 16-22):** taruhan puncak. Kehormatan dan tempat Sekar di kampungnya; ia harus memilih antara menyelamatkan namanya dengan membuka botol lebih awal atau menyelamatkan kebenaran dengan mengaku. Akhirnya yang dipertaruhkan adalah warisan pendiri kampung dan cara seluruh warga memandang sungai mereka.
+
+### 4. Dunia khas
+Kampung kecil di Semarang di sekitar gereja tua dan sungai kecil yang membelah kampung: dasar sungai yang retak di musim kemarau, pintu air peninggalan kakek Sekar, kerja bakti dan bank sampah, papan larangan di jembatan, festival tahunan kampung, dan suara air yang bagi Sekar terdengar seperti bicara. Satu benda mengikat semuanya: botol kaca hijau berisi gulungan kertas yang tidak menua.
+
+### 5. Tiga adegan besar visual
+1. **Awal (bab 1):** di bawah jembatan, di tengah tumpukan sampah hasil kerja bakti, Sekar mengangkat botol kaca hijau yang persis sama dengan yang ia temukan sepuluh tahun lalu; anak-anak dan warga mengelilinginya, dan di gerbang gereja seorang perempuan tua tak dikenal berdiri membawa amplop cokelat. Sesudah adegan ini, Sekar mengucapkan kebohongan kecil pertamanya.
+2. **Tengah (bab 11-12):** malam persiapan festival, tumpukan limbah ditemukan dibuang ke sungai dan Sekar dituduh menutupi pelakunya karena kebohongan-kebohongannya mulai terbongkar satu per satu; konfrontasi terjadi di balai warga dengan botol berada di tengah meja. Sesudah adegan ini, tidak ada lagi warga yang sepenuhnya percaya padanya.
+3. **Klimaks (bab 17-18):** di puncak festival, di depan seluruh warga dan dengan sungai sebagai latar, Sekar memegang botol dan semua orang menunggu ia membukanya untuk membuktikan dirinya; ia justru meletakkan botol itu dan mengakui kebohongannya satu per satu. Sesudah adegan ini, akibatnya jatuh kepadanya, bukan kepada botol.
+- **Gambar poster:** seorang perempuan memegang botol kaca hijau berisi gulungan kertas putih di depan gerbang gereja tua, sementara sungai kecil berkilau di belakangnya dan seluruh kampung menatapnya dalam diam.
+
+### 6. Suara tokoh
+- **Sekar (narator, ISFP):** kalimat pendek dan lembut, kuat pada pengamatan bunyi, air, dan benda; ia tidak pernah mengatakan langsung bahwa ia takut atau penasaran, dan ia tidak pernah menyebut perbuatannya sendiri sebagai bohong, melainkan selalu "demi kebaikan".
+- **Nenek Wirya:** kalimat sangat pendek, datar, selalu mengandung maksud kedua; ia tidak pernah menjelaskan alasan perintahnya.
+- **Yosua (ISTP):** kalimat praktis seperlunya, lebih banyak bertindak daripada bicara; ia tidak pernah mengungkapkan perasaannya kepada Sekar secara langsung.
+- **Pak Bram:** kalimat seperti pengumuman, keras dan resmi, suka mengumumkan segala hal; ia tidak pernah mengakui kesalahan di depan orang banyak.
+- **Dita:** pertanyaan langsung tanpa basa-basi dan mencatat semua kejadian di buku tulisnya; ia tidak pernah mau berbohong untuk menyenangkan orang dewasa.
+
+### 7. Subplot cermin
+Dita, murid kelas enam Sekar, menyimpan buku catatan kampungnya dan pernah berbohong kecil kepada temannya demi melindungi seseorang. Ketika catatannya terbongkar, Dita memilih mengaku lebih dulu dan menerima akibat yang ringan. Hasil pilihan Dita mengomentari pilihan Sekar: pengakuan yang ditunda membuat akibatnya jauh lebih besar daripada kebenaran itu sendiri.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+1. **Aturan:** larangan membuka botol sebelum waktunya, ditanam di bab 1, diuji oleh tekanan warga di bab 12, dipanen di bab 17-18 saat Sekar menolak melanggarnya, dan ditutup di bab 22 saat botol dibuka pada waktunya.
+2. **Benda:** botol kaca hijau dengan goresan kecil di lehernya, ditanam di bab 1, dikenali kembali lewat catatan jurnal di bab 14, dipanen di bab 22 ketika akhirnya dibuka.
+3. **Kalimat:** kalimat ikonik di bawah, ditanam di bab 1 diucapkan Nenek, dipanen di bab 17-18 diucapkan Sekar dengan makna yang berubah.
+4. **Bebas 1:** amplop cokelat perempuan tua di gerbang gereja, ditanam di bab 1, dibuka maknanya bertahap dan dipanen di bab 19: perempuan itu adalah keturunan penjaga jurnal pendiri, dan amplopnya berisi petunjuk menuju separuh jurnal yang hilang.
+5. **Bebas 2:** gabus botol yang diputar setengah putaran oleh Sekar di bab 1, menjadi bahan tuduhan di bab 13 bahwa ia sudah membuka botol, dan dibersihkan di bab 18 lewat pengakuannya sendiri tentang apa yang sebenarnya ia lakukan.
+
+### 9. Aturan dunia
+Satu kalimat: **Botol hanya boleh dibuka pada waktunya; siapa membuka lebih awal, ia menanggung sendiri akibatnya.**
+- **Awal (bab 1):** Nenek melarang dan Sekar menurut saat remaja; sepuluh tahun kemudian ia setengah melanggarnya dengan memutar gabus botol setengah putaran.
+- **Tengah (bab 12):** di tengah tekanan festival dan tuduhan warga, Sekar tergoda membuka botol lebih awal untuk membuktikan dirinya; aturan itu menahannya, dan sebagai gantinya kebohongannya yang membesar.
+- **Klimaks (bab 17-18):** Sekar memilih menanggung sendiri akibat kebohongannya dan membiarkan botol tetap tertutup; botol baru dibuka pada waktunya di bab 22, dan isinya mengubah cara warga memandang sungai serta pendiri kampung mereka.
+
+### 10. Lawan
+Lawan utama adalah **diri sendiri**: kebiasaan Sekar berbohong kecil demi kebaikan. Lawan luar yang menekannya adalah sistem kampung itu sendiri (jadwal festival, desakan Pak Bram dan warga) serta pihak yang membuang limbah ke sungai.
+
+### 11. Kalimat ikonik
+**"Yang membaca menanggung sendiri akibatnya."** (5 kata), lahir dari aturan dunia. Muncul pertama di bab 1 diucapkan Nenek sebagai peringatan biasa tentang botol. Muncul kembali di bab 17-18 diucapkan Sekar di depan warga dengan makna berubah: bukan lagi soal isi botol, melainkan pernyataannya bahwa ia menanggung sendiri akibat kebohongan dan pilihannya. Uji cabut: di luar novel, kalimat ini tetap bermakna sebagai peringatan bahwa mengetahui kebenaran berarti memikul tanggung jawabnya.
+
+### Uji trailer bab 1
+Kejadian bab 1 yang menjadi miniatur seluruh novel: seorang anak lima belas tahun menemukan botol berisi gulungan kertas di dasar sungai yang kering, dilarang membukanya, dan menurut; sepuluh tahun kemudian botol yang sama persis, tidak menua sedikit pun, muncul lagi saat sungai dibersihkan, ia mengucapkan kebohongan kecil pertamanya untuk menyembunyikannya, dan seorang perempuan tak dikenal datang di gerbang gereja mengaku telah menunggu sepuluh tahun. Bila kejadian ini diceritakan, pendengar dapat menebak seluruh janji cerita: misteri botol yang tidak menua, larangan yang mengikat, kebohongan yang tumbuh menjadi skandal, dan kebenaran yang pada akhirnya harus ditanggung sendiri.

@@ -1,1 +1,131 @@
-{"bab":[{"file":"bab-01.md","judul":"Botol yang Kembali Pagi Ini","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Romansa","Keluarga","Fiksi Ilmiah"],"judul":"Botol Musim Kemarau","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Sekar Handoko, operator bendungan yang mendengar suara dari pintu air, menjalani hari-harinya di gereja tua di Semarang. Konflik pecah ketika kebohongan kecil yang ia buat demi kebaikan tumbuh menjadi skandal satu kota kecil Di tengah pusaran festival tahunan yang selalu diganggu kejadian aneh, ia harus mengungkap isi jurnal pendiri yang hilang separuh sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"di-ujung-semarang-ada-kotak-musik-yang-dikunci-tiga-lapis","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Botol yang Kembali Pagi Ini",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Sepuluh Tahun Menunggu",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Separuh Jurnal yang Pertama",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Catatan Tidak Boleh Bohong",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Bekas Sidik Jari",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Sampah yang Tidak Hancur",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Karung yang Dibongkar",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Gulungan yang Bergerak",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Tumpukan di Bawah Jembatan",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Demi Kebaikan Festival",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Botol di Tengah Meja",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Sejak Kemarin Sore",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Gabus yang Bergeser",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Goresan di Leher Botol",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Sehari Sebelum Festival",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Botol di Tanganku",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Botol yang Tidak Kubuka",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Akibatnya Aku yang Menanggung",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Kunci Kecil dari Amplop Cokelat",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Separuh yang Ditulis Kakek",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Menunggu Air Turun",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Pada Waktunya",
+      "nomor": 22
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Romansa",
+    "Keluarga",
+    "Fiksi Ilmiah"
+  ],
+  "judul": "Botol Musim Kemarau",
+  "jumlah_bab": 22,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Sekar Handoko, operator bendungan yang mendengar suara dari pintu air, menjalani hari-harinya di gereja tua di Semarang. Konflik pecah ketika kebohongan kecil yang ia buat demi kebaikan tumbuh menjadi skandal satu kota kecil Di tengah pusaran festival tahunan yang selalu diganggu kejadian aneh, ia harus mengungkap isi jurnal pendiri yang hilang separuh sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "di-ujung-semarang-ada-kotak-musik-yang-dikunci-tiga-lapis",
+  "status": "tamat",
+  "unggulan": false
+}
