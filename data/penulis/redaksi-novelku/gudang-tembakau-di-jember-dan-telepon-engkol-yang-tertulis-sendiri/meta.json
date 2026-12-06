@@ -1,1 +1,246 @@
-{"bab":[{"file":"bab-01.md","judul":"Orang Asing Mencari Lonceng","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Keluarga","Remaja","Fantasi"],"judul":"Lonceng Kecil untuk Lestari","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Lestari Kusumawardani, ustaz muda yang hafalannya kalah dari santrinya, menjalani hari-harinya di gudang tembakau di Jember. Konflik pecah ketika keluarganya menuntut ia pulang justru saat tempat itu paling membutuhkannya Di tengah pusaran penjaga parkir yang mencatat semua pelat nomor, ia harus mengungkap alasan satu lagu dilarang dinyanyikan sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"gudang-tembakau-di-jember-dan-telepon-engkol-yang-tertulis-sendiri","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Orang Asing Mencari Lonceng",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Cucu Guru Pertama",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Lonceng Berbunyi untuk Siapa",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Delapan Belas Persen",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Buku Lagu yang Sobek",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Pikap Tanpa Lampu",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Anak Timbangan Besi",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Timbangan yang Sembuh Sendiri",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Satu Bait yang Dilarang",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Dua Kabar untuk Hari Jumat",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Tas yang Sudah Dikemas",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Satu Pertanyaan untuk Ibu",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Mutu yang Turun Sendiri",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Lemari Guru Sastro",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Istirahat dari Gudang",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Nama di Surat Larangan",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Tanda Tangan Paling Muda",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Harga Khusus",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Besok Pagi Buku Itu Dibuka",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Dua Belas Persen",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Tiga Hari Tanpa Pembeli",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Tulisan Kapur di Papan Kelas",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Lonceng Pengganti",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Bait yang Dinyanyikan Anak Kecil",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Pengakuan Pak Dullah",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Jabat Tangan di Senja Hari",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Hari Ketiga",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Klausul Tanah Sekolah",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Ayah Akan Datang Sendiri",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Sedan Hitam Malam Itu",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Syarat dari Pak Wiryo",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Tas Kain untuk Pulang",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Daun di Atas Meja",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Anak Timbang yang Hilang",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Jarum yang Ramah",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Diam Juga Bisa Berbohong",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Nama Terakhir di Buku Itu",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Sedan yang Pergi Sendiri",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Kunci yang Dikembalikan Dua Kali",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Kelas yang Dibuka Pagi Hari",
+      "nomor": 40
+    },
+    {
+      "file": "bab-41.md",
+      "judul": "Dua Belas Persen di Papan Baru",
+      "nomor": 41
+    },
+    {
+      "file": "bab-42.md",
+      "judul": "Bait Terakhir dari Berkas Lama",
+      "nomor": 42
+    },
+    {
+      "file": "bab-43.md",
+      "judul": "Satu Bunyi Lagi",
+      "nomor": 43
+    },
+    {
+      "file": "bab-44.md",
+      "judul": "Lagu yang Dinyanyikan Lagi",
+      "nomor": 44
+    },
+    {
+      "file": "bab-45.md",
+      "judul": "Pelat Pertama Musim Ini",
+      "nomor": 45
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Keluarga",
+    "Remaja",
+    "Fantasi"
+  ],
+  "judul": "Lonceng Kecil untuk Lestari",
+  "jumlah_bab": 45,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Lestari Kusumawardani, ustaz muda yang hafalannya kalah dari santrinya, menjalani hari-harinya di gudang tembakau di Jember. Konflik pecah ketika keluarganya menuntut ia pulang justru saat tempat itu paling membutuhkannya Di tengah pusaran penjaga parkir yang mencatat semua pelat nomor, ia harus mengungkap alasan satu lagu dilarang dinyanyikan sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "gudang-tembakau-di-jember-dan-telepon-engkol-yang-tertulis-sendiri",
+  "status": "tamat",
+  "unggulan": false
+}

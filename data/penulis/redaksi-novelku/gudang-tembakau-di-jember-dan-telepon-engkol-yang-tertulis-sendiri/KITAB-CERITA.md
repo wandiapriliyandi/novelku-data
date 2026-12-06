@@ -102,3 +102,59 @@ Lestari Kusumawardani, ustaz muda yang hafalannya kalah dari santrinya, menjalan
 | unsur_ilmu_sisipan | matematika dan logika |
 | nilai_akhlak_diusung | kejujuran |
 | elemen_pendukung_khas | tidak ada elemen pendukung khas |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline berharga
+Lestari Kusumawardani, santri yang membela petani gudang tembakau pamannya dari kecurangan potongan harga, memburu kebenaran di balik lonceng kecil yang berbunyi setiap ada bohong disembunyikan dan lagu lama yang dilarang dinyanyikan, dan harga yang harus ia bayar adalah kepatuhannya sendiri: ia harus berani menentang perintah keluarganya dan orang-orang yang ia hormati, atau pulang dan kehilangan satu-satunya tempat yang benar-benar membutuhkannya.
+
+### 2. Busur tokoh utama dan luka ganda
+- Mau: melindungi petani kecil dari kecurangan timbangan dan potongan harga, serta membuktikan kepada keluarganya bahwa ia dibutuhkan di gudang dan pesantren itu.
+- Butuh: berani bicara dan memilih untuk dirinya sendiri, bukan hanya patuh lalu diam.
+- Luka terlihat: hafalannya kalah dari santri-santri juniornya, sehingga ia diremehkan sebagai ustaz dan keluarganya menganggap pengabdiannya di gudang sekadar pelarian dari kegagalan itu.
+- Kebiasaan salah yang diulang: kepatuhan buta. Setiap ditekan orang yang lebih tua atau lebih berkuasa, entah mandor, orang tua kampung, atau keluarganya sendiri, Lestari menunduk dan diam, bahkan ketika ia tahu kebenaran dan bahkan ketika dirinya sendiri yang dituduh.
+- Pilihan klimaks: di bab 36 sampai 38, pada penimbangan terbuka terakhir, Lestari menolak diam untuk dirinya sendiri. Ia membuka buku utang lama di depan seluruh kampung, menyebut nama pemberi perintah kecurangan, dan menolak perintah pulang yang disampaikan lewat orang yang ia hormati, dengan kata-katanya sendiri.
+- Keadaan akhir: ia memutuskan masa depannya sendiri dengan kepala tegak; tinggal atau pulang adalah pilihannya, bukan perintah orang lain.
+
+### 3. Peta taruhan per sepertiga
+- Sepertiga awal (bab 1 sampai 15): taruhan berupa uang harian petani dan nama baik Lestari. Satu petani bisa kehilangan lebih dari lima ratus ribu rupiah dalam sehari, dan Lestari berisiko dicap pengacau oleh kampungnya sendiri.
+- Sepertiga tengah (bab 16 sampai 30): taruhan naik menjadi keberlangsungan gudang dan nama baik Pak Haji Mahmud. Kecurangan terbukti berpola dan dilindungi orang yang lebih besar, sementara keluarga menuntut Lestari pulang. Bila kalah, gudang jatuh dan para petani terikat utang kepada orang yang menipu mereka.
+- Sepertiga akhir (bab 31 sampai 45): taruhan menjadi masa depan Lestari sendiri, tanah sekolah tua, dan terkubur atau terbukanya kebenaran lama di balik lagu terlarang. Bila ia diam sekali lagi, kecurangan terakhir menang dan ia pulang membawa diamnya seumur hidup.
+
+### 4. Dunia khas
+Gudang tembakau di Jember pada musim panen: bau daun yang dijemur dan difermentasi, papan kesepakatan potongan yang digantung di dinding, timbangan besar gudang dan timbangan kecil milik petani, buku utang lama pemilik gudang, pesantren di sebelahnya, dan sekolah tua dengan lonceng kecil peninggalan guru pertama yang berbunyi tanpa angin. Aturan tidak tertulis kampung itu: angka yang diumumkan mandor tidak dibantah di depan orang banyak, dan lagu lama itu tidak dinyanyikan oleh siapa pun.
+
+### 5. Tiga adegan besar visual
+1. Bab 1, gudang tembakau: Lestari menulis hitungan potongan dua belas persen besar-besar di papan di depan empat puluh petani, dan pengakuan Pak Karso terpotong oleh masuknya pemilik gudang bersama orang asing yang mencari lonceng.
+2. Bab 24, halaman sekolah tua pada malam acara kampung: seorang anak menyanyikan bait lagu terlarang, lonceng kecil berbunyi sendiri tanpa angin, dan orang-orang tua membeku; Lestari sadar bahwa lagu dan lonceng menjaga rahasia yang sama.
+3. Bab 37, penimbangan terbuka terakhir di halaman gudang: di hadapan seluruh kampung, Lestari menghitung ulang panen di papan besar, membuka buku utang lama, dan mengucapkan kalimat ikonik tentang dirinya sendiri sebelum menyebut nama pemberi perintah kecurangan.
+- Gambar poster: seorang santri muda berdiri di depan papan gudang menuliskan angka besar-besar, sementara lonceng kecil di menara sekolah tua berayun tanpa angin dan puluhan petani membisu menatapnya.
+
+### 6. Suara tokoh
+- Lestari: kalimat pendek, tertib, dan berurutan seperti daftar; ia berlindung di balik angka dan aturan. Ia tidak pernah mengatakan bahwa ia takut atau bahwa dirinya yang tersakiti; rasa sakitnya selalu ia ucapkan sebagai hitungan orang lain.
+- Nadia (narator): kalimat panjang dan cerewet, selalu menyelipkan pelat nomor dan perincian kecil yang dianggap orang tidak penting. Ia tidak pernah bisa menyimpan rahasia tanpa mencatatnya lebih dulu.
+- Pak Karso: selalu tersenyum dan memakai sapaan manis seperti "Nduk"; kalimatnya panjang, halus, dan berputar. Ia tidak pernah menyebut angka potongan tanpa tersenyum, dan tidak pernah mengaku bahwa perintah datang darinya.
+- Pak Haji Mahmud: bicara pelan mengikuti irama tasbih, suka mengutip kata orang tua dulu. Ia tidak pernah menuduh siapa pun secara langsung.
+- Sari: kalimat pendek dan blak-blakan, hafal harga daun setiap musim sejak kecil. Ia tidak pernah bicara tentang takut; yang ia sebut selalu uang sekolah dan kilogram.
+
+### 7. Subplot cermin
+Sari menghadapi versi kecil dari masalah Lestari: sejak kecil ia hafal harga daun dan tahu potongan ayahnya selalu salah, tetapi ia diam bertahun-tahun karena keluarganya membutuhkan pekerjaan memilah daun di gudang itu. Di bab 33 Sari lebih dulu berani bersuara di depan orang banyak tentang timbangan ayahnya. Keberaniannya yang berskala satu keluarga mengomentari dan mendahului pilihan Lestari, yang harus berani dalam skala seluruh kampung di klimaks: diam yang sama, harga yang sama, keputusan yang sama.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+1. Aturan dunia: lonceng berbunyi saat pengakuan Pak Karso terpotong (bab 1), berbunyi lagi pada malam lagu terlarang dinyanyikan dan orang-orang tua menolak bercerita (bab 24), dan berbunyi di klimaks ketika Lestari sendiri hampir memilih diam (bab 36).
+2. Benda: buku utang lama Pak Haji Mahmud, terlihat di tangannya sejak bab 1, dibuka di bab 20 dan menunjukkan potongan resmi memang selalu dua belas persen, lalu dipanen di bab 37 sebagai bukti tertulis tentang siapa yang memerintahkan perubahan potongan.
+3. Kalimat: "Diam juga bisa berbohong." diucapkan Lestari kepada para petani di bab 1, dan kembali di bab 36 dengan makna berubah, diucapkan tentang dirinya sendiri tepat sebelum ia membuka kebenaran terakhir.
+4. Bebas 1: buku catatan pelat nomor Nadia, ditanam di bab 1 saat ia mencatat mobil orang asing, dipanen di bab 30 ketika catatan pelatnya membuktikan kendaraan orang besar di balik Pak Karso datang ke gudang pada malam timbangan diganti.
+5. Bebas 2: satu bait lagu terlarang yang disenandungkan Sari dan langsung disuruh berhenti, ditanam di bab 9, dipanen di bab 42 ketika lirik lengkapnya terungkap sebagai kesaksian guru pertama tentang tanah sekolah yang diambil orang, alasan lagu itu dilarang selama ini.
+
+### 9. Aturan dunia
+Satu kalimat: lonceng kecil peninggalan guru pertama berbunyi tanpa angin setiap kali ada kebenaran yang disembunyikan di dekatnya, dan siapa yang mendengarnya lalu tetap diam ikut memikul bohong itu. Akibat bila dilanggar, yaitu didengar tetapi didiamkan: bohong itu menempel pada orang yang diam, dan lonceng akan berbunyi lagi dengan cara yang lebih tidak bisa diabaikan, pada saat yang paling menentukan baginya. Pemakaian: awal di bab 1, berbunyi saat pengakuan Pak Karso terpotong oleh kedatangan pemilik gudang; tengah di bab 24, berbunyi saat lagu terlarang dinyanyikan dan orang-orang tua menolak menjelaskan alasannya; klimaks di bab 36, berbunyi ketika yang menyembunyikan kebenaran adalah Lestari sendiri, sehingga aturan itu berbalik menuntutnya bicara.
+
+### 10. Jenis lawan
+Lawan utama berjenis orang: Pak Karso, mandor gudang yang mengatur timbangan dan pembayaran petani. Di belakangnya berdiri sistem kecurangan yang melindunginya, yaitu orang besar yang memberi perintah dan ikut menikmati hasil potongan, terungkap bertahap di bab 13 sampai 28. Lawan batin Lestari adalah dirinya sendiri, kepatuhan buta yang membuatnya diam, dan lawan inilah yang sebenarnya dikalahkan di klimaks.
+
+### 11. Kalimat ikonik dan uji cabut
+Kalimat ikonik: "Diam juga bisa berbohong." Empat kata, lahir dari aturan dunia: lonceng menghukum kebenaran yang disembunyikan, dan diam adalah cara paling umum untuk menyembunyikannya. Kemunculan pertama di bab 1 sebagai kalimat biasa, diucapkan Lestari kepada para petani agar berani bersuara soal potongan. Kemunculan kedua di bab 36 dengan makna berubah: Lestari mengucapkannya tentang dirinya sendiri, mengakui bahwa kepatuhannya selama ini adalah kebohongan yang ia pelihara, tepat sebelum ia bicara. Uji cabut: dicabut dari novel ini pun, kalimat itu tetap berdiri sebagai kebenaran umum tentang diam di hadapan kesalahan dan bisa dikutip siapa pun yang pernah memilih diam.
+
+### Uji trailer bab 1
+Kejadian bab 1 yang menjadi trailer: orang asing turun dari mobil dan tidak menanyakan alamat siapa pun, melainkan lonceng kecil yang berbunyi tanpa angin serta nama Lestari; di dalam gudang, Lestari membongkar potongan tiga puluh persen menjadi dua belas persen lewat hitungan persentase di depan semua petani; pengakuan mandor terpotong oleh masuknya pemilik gudang; dan lonceng berbunyi sekali tanpa angin tepat ketika kebenaran hampir terucap. Diceritakan dalam satu menit, bab 1 menjanjikan seluruh novel: lonceng yang menghukum kebohongan, kecurangan yang bersembunyi di balik angka, dan seorang gadis yang harus belajar bahwa diam pun bisa berbohong.
