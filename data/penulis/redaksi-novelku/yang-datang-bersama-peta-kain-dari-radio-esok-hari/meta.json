@@ -1,1 +1,166 @@
-{"bab":[{"file":"bab-01.md","judul":"Catatan Kecil di Arena","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Sekolah","Religi","Drama"],"judul":"Tetangga yang Kucari","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Intan Indrawati, pengacara baru yang kalah di sidang pertamanya, menjalani hari-harinya di arena e-sports kecil di Bandung. Konflik pecah ketika orang yang ia cari selama ini ternyata tinggal paling dekat dengannya Di tengah pusaran foto lama yang orangnya berubah posisi, ia harus mengungkap kebenaran di balik satu foto lama sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"yang-datang-bersama-peta-kain-dari-radio-esok-hari","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Catatan Kecil di Arena",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Rapat Pukul Delapan",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Buku Tulis Halaman Pertama",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Tanda Tangan Damar",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Kopi yang Masih Panas",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Surat dari Dinas",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Iuran Anggota Nomor Satu",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Foto yang Berpindah",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Tanda Tangan dari Orang Hilang",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Paraf Satu Huruf",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Tawaran untuk Bima",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Bukan Satu Orang",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Dua Kali Lipat",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Kartu Biru",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Final dalam Gelap",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Rapat Tandingan",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Buku yang Dibuka",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Tanda Tangan di Luar Rapat",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Klausul Terakhir",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Pertanyaan Ketiga",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Tempat yang Kosong",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Dua Belas Kursi",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Bukan Satu Orang",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Lampu yang Dipindahkan",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Tetangga Sebelah",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Pertanyaan yang Disimpan",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Foto yang Baru",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Paraf Satu Huruf",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Tempat Semula",
+      "nomor": 29
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Sekolah",
+    "Religi",
+    "Drama"
+  ],
+  "judul": "Tetangga yang Kucari",
+  "jumlah_bab": 29,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Intan Indrawati, pengacara baru yang kalah di sidang pertamanya, menjalani hari-harinya di arena e-sports kecil di Bandung. Konflik pecah ketika orang yang ia cari selama ini ternyata tinggal paling dekat dengannya Di tengah pusaran foto lama yang orangnya berubah posisi, ia harus mengungkap kebenaran di balik satu foto lama sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "yang-datang-bersama-peta-kain-dari-radio-esok-hari",
+  "status": "tamat",
+  "unggulan": false
+}
