@@ -1,1 +1,125 @@
-{"bab":[{"file":"bab-01.md","judul":"Jangan Sentuh Lampu Itu","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Terlahir Kembali","Petualangan"],"judul":"Bunga yang Tak Dikenal","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Bayu Hapsari, penyanyi kafe yang suaranya hilang setiap hari Minggu, menjalani hari-harinya di taman kota di Surabaya. Konflik pecah ketika saingan lamanya kembali dengan tawaran yang terlalu bagus untuk ditolak Di tengah pusaran ekspedisi mencari tempat yang hilang dari peta, ia harus mengungkap lokasi ruang yang dihapus dari denah sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"ketika-bayu-menemukan-kotak-kayu-yang-berembun-dari-dalam","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Jangan Sentuh Lampu Itu",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Bunga yang Tidak Ada di Katalog",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Hari Kedua",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Yang Sinta Sembunyikan",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Menyelamatkan Trembesi",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Peta yang Hilang",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Patok Merah",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Yang Sinta Putuskan",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Foto di Ponsel Sinta",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Gerobak yang Pulang Kosong",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Malam Penjagaan di Pendopo",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Halaman yang Hilang",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Sebelum Hari Minggu",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Yang Tidak Perlu Dilindungi Lagi",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Malam Sebelum Minggu",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Hari Tanpa Suara",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Papan-Papan Itu Bicara",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Kertas Empat Puluh Tahun",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Perempuan yang Menanam Bunga Itu",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Kolam yang Bernapas Lagi",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Jawaban dengan Suara Sendiri",
+      "nomor": 21
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Terlahir Kembali",
+    "Petualangan"
+  ],
+  "judul": "Bunga yang Tak Dikenal",
+  "jumlah_bab": 21,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Bayu Hapsari, penyanyi kafe yang suaranya hilang setiap hari Minggu, menjalani hari-harinya di taman kota di Surabaya. Konflik pecah ketika saingan lamanya kembali dengan tawaran yang terlalu bagus untuk ditolak Di tengah pusaran ekspedisi mencari tempat yang hilang dari peta, ia harus mengungkap lokasi ruang yang dihapus dari denah sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "ketika-bayu-menemukan-kotak-kayu-yang-berembun-dari-dalam",
+  "status": "tamat",
+  "unggulan": false
+}
