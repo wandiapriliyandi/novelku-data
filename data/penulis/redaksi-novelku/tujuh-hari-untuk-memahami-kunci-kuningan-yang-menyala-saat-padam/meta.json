@@ -1,1 +1,176 @@
-{"bab":[{"file":"bab-01.md","judul":"Orang Asing di Pintu Barat","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Horor","Sejarah","Fiksi Ilmiah"],"judul":"Sebelum Kebakaran Itu","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Jelita Fauzan, sekretaris desa yang menyimpan semua arsip banjir, menjalani hari-harinya di keraton kecil di Cirebon. Konflik pecah ketika festival/pertandingan tahunan menjadi taruhan terakhir reputasi tempat itu Di tengah pusaran detektif swasta yang hanya menerima kasus kehilangan, ia harus mengungkap kebenaran di balik satu foto lama sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"tujuh-hari-untuk-memahami-kunci-kuningan-yang-menyala-saat-padam","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Orang Asing di Pintu Barat",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Perempuan yang Menolak Ditulis",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Gerak yang Tidak Diajarkan",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Tujuh Hari Sebelum Pengumuman",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Halaman yang Dijahit",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Benang Itu Benang Saya",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Tamu yang Datang Lebih Dulu",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Pinangan untuk Kirana",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Cap Saya Sendiri",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Menghadap",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Harga Sebuah Nama",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Pagi Sesudah Kebakaran",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Gerak Orang yang Dipanggil Turun",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Arsip yang Menolak Dibuka",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Cucu Penari Itu",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Foto yang Berpindah dalam Gelap",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Dokumenter Itu Tayang",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Jahitan Tahun Kebakaran",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Nama di Bawah Jahitan",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Surat dari Jakarta",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Siapa Memegang Gunting",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Tangan yang Memegang Gunting",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Nama yang Sudah Disiapkan",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Anggukan",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Nama yang Dijahit Ulang Tetap Nama",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Sampai Lagu Selesai",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Yang Menyuruhnya Diam",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Nama Saya Sudah Pulang",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Benang Pertama",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Tanpa Kamera",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Tinta Baru",
+      "nomor": 31
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Horor",
+    "Sejarah",
+    "Fiksi Ilmiah"
+  ],
+  "judul": "Sebelum Kebakaran Itu",
+  "jumlah_bab": 31,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Jelita Fauzan, sekretaris desa yang menyimpan semua arsip banjir, menjalani hari-harinya di keraton kecil di Cirebon. Konflik pecah ketika festival/pertandingan tahunan menjadi taruhan terakhir reputasi tempat itu Di tengah pusaran detektif swasta yang hanya menerima kasus kehilangan, ia harus mengungkap kebenaran di balik satu foto lama sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "tujuh-hari-untuk-memahami-kunci-kuningan-yang-menyala-saat-padam",
+  "status": "tamat",
+  "unggulan": false
+}

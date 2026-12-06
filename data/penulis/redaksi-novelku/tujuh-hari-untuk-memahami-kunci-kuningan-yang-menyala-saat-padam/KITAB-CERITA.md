@@ -100,3 +100,69 @@ Jelita Fauzan adalah sekretaris sekaligus penjaga arsip sebuah keraton kecil di 
 | unsur_ilmu_sisipan | geografi dan alam |
 | nilai_akhlak_diusung | keadilan |
 | elemen_pendukung_khas | foto/arsip keluarga |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline berharga
+Jelita Fauzan, penjaga arsip keraton kecil di Cirebon, harus membuktikan motif pada seragam penari lama adalah karya komunitasnya sebelum rumah produksi luar kota mengklaimnya dan festival tahun ini menentukan nasib keraton, dengan harga membuka rahasia kebakaran puluhan tahun lalu dan mengucapkan nama yang selama ini dilarang disebut, meski itu bisa menghancurkan perempuan tua pemilik nama itu dan cucunya.
+Uji ceritakan ulang 30 detik: lolos bila pendengar langsung bertanya siapa pemilik nama yang dijahit ulang itu dan mengapa namanya harus diganti.
+
+### 2. Busur tokoh dan luka ganda
+- **Mau:** membuktikan hak cipta motif seragam atas nama sanggar keraton, menggagalkan klaim Rumah Produksi Cakrawala, dan menyelamatkan festival serta pengelolaan keraton.
+- **Butuh:** belajar bahwa bukti yang hanya disimpan tidak membela siapa pun; kebenaran arsip menuntut keberanian untuk diucapkan dan ditanggung akibatnya.
+- **Luka terlihat:** tiga bulan sebelum cerita, sebuah akun besar menjual kaus bermotif gerbang keraton tanpa izin dan Jelita tidak punya satu pun bukti tertulis yang rapi untuk melawan. Pengageng menegurnya di hadapan perangkat keraton, dan sejak itu ia dicap penjaga arsip yang gagal menjaga milik keraton.
+- **Kebiasaan salah yang diulang:** Jelita berlindung di balik kertas. Setiap ancaman ia jawab dengan register, map, dan prosedur; setiap orang ia perlakukan sebagai berkas yang bisa ditata. Ia berencana memakai pengakuan perempuan pemilik nama itu sebagai alat bukti, tanpa bertanya harga yang harus dibayar perempuan itu.
+- **Pilihan klimaks:** pada malam festival (bab 25), Jelita melanggar aturan diam keraton dengan mengucapkan sendiri nama asli dan kebenaran kebakaran di depan publik, sesudah meminta izin pemiliknya, dan menolak menjadikan perempuan tua itu alat bukti yang dipajang. Ia menanggung risiko kehilangan kepercayaan pengageng dan posisinya sebagai penjaga arsip.
+- **Keadaan akhir:** Jelita tetap penjaga arsip, tetapi arsip baginya bukan lagi benteng untuk bersembunyi; ia menjadi orang yang berani mengucapkan apa yang dicatatnya.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1-10):** reputasi Jelita dan hak atas motif. Taruhannya malu dan kalah klaim.
+- **Sepertiga tengah (bab 11-21):** nasib festival dan pengelolaan keraton. Taruhannya kehilangan rumah budaya komunitas; tekanan rumah produksi naik dari tawaran dana menjadi jalur resmi, dan foto lama mulai berubah posisi.
+- **Sepertiga akhir (bab 22-31):** nama baik seorang perempuan tua, masa depan cucunya Kirana, dan posisi Jelita sendiri. Taruhannya kehormatan orang, bukan lagi sekadar karya.
+
+### 4. Dunia khas
+Keraton kecil di Cirebon dengan lemari besi arsip berbau kapur barus dan kertas tua; seragam hanya keluar dengan sarung tangan katun dan dicatat di buku register; pintu barat tempat tamu tak diundang selalu datang; bunyi tongkat diketukkan ke lantai batu; kain putih pembungkus seragam; daftar penari serta catatan banjir dan kebakaran yang disimpan seperti kitab keluarga; kios suvenir tempat Jelita berdagang pada hari libur; dan foto arsip yang kadang menunjukkan orang berdiri di posisi berbeda dari ingatan semua orang.
+
+### 5. Tiga adegan besar visual
+1. **Awal (bab 1):** di ruang arsip, Bagas mengangkat telepon untuk memotret motif dan Jelita menutup meja kaca sambil membuka register; adegan berakhir dengan masuknya perempuan tua pemilik nama asli dari pintu barat. Yang berubah: klaim motif berubah menjadi misteri nama.
+2. **Tengah (bab 16):** di ruang arsip yang listriknya padam pada malam pemeriksaan foto, foto festival terakhir menunjukkan penari berdiri di posisi berbeda dari foto yang sama pada siang harinya, dan Kirana mengenali gerak tari pada foto itu sebagai gerak yang tidak pernah diajarkan sanggar. Yang berubah: penyelidikan dokumen berubah menjadi kesaksian yang hidup, dan horor arsip menjadi bukti.
+3. **Klimaks (bab 25):** di panggung festival malam hari, di depan publik dan perwakilan rumah produksi, Jelita membuka arsip tertua, mengucapkan nama asli penari dan kebenaran kebakaran, lalu Kirana menari memakai motif itu. Yang berubah: nama yang disembunyikan puluhan tahun dipulihkan di tempat ia dulu dihapus.
+- **Poster:** di bawah lampu panggung festival malam, Jelita mengangkat seragam penari merah marun dengan jahitan nama berbeda warna di dadanya, sementara perempuan tua berkerudung putih berdiri di kegelapan pintu barat menatapnya.
+
+### 6. Suara tokoh
+- **Jelita Fauzan (ENTP):** kalimat cepat dan pendek, suka membalas pertanyaan dengan pertanyaan, selalu punya tiga jalan keluar dan menyebutnya satu per satu. Sapaannya sopan menusuk; lawan dipanggil Pak atau Bu dengan hormat yang berlebihan. Ia tidak pernah mengatakan langsung bahwa ia takut atau tidak tahu; ia menggantinya dengan kalimat tentang bukti dan prosedur.
+- **Bagas Pradana (INTP):** tenang dan analitis, kalimat panjang bersyarat yang sering diawali kata kalau. Ia tersenyum dan memotret ketika orang lain tegang. Ia tidak pernah mengancam langsung; tekanan selalu ia bungkus sebagai tawaran dana dan bantuan.
+- **Raden Mas Haryo Wicaksono:** bicara sangat pelan, kalimat pendek yang bersifat keputusan, tidak pernah menjelaskan alasan.
+- **Kirana Larasati:** lugas dan berani, berpikir lewat gerak; ia lebih dulu menirukan posisi tubuh dalam foto sebelum bisa menjelaskannya dengan kata.
+- **Mbok Darsih:** bicara seperlunya dan sering menjawab dengan tindakan menjahit. Ia tidak pernah mengucapkan nama asli penari itu, dalam keadaan apa pun, sampai bab klimaks.
+- **Perempuan pemilik nama asli (nenek Kirana):** kalimat pendek dan hemat, setiap kata seperti dibayar mahal; ia menyebut nama masa mudanya hanya satu kali, di klimaks.
+
+### 7. Subplot cermin
+Kirana menghadapi versi kecil masalah Jelita: ia ingin menari memakai motif warisan sanggar, tetapi menyembunyikan bahwa penari bernama terlarang itu adalah neneknya sendiri, karena takut dicap cucu perempuan pembawa aib. Jelita bersembunyi di balik kertas, Kirana bersembunyi di balik diam. Di tengah cerita Kirana lebih dulu berani: ia mengaku di depan sanggar siapa neneknya dan tetap menari. Keberanian Kirana menjadi cermin yang memaksa Jelita berani mengucapkan kebenaran di klimaks, dan pilihan Jelita kemudian melindungi Kirana dari cap yang sama.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+1. **Aturan dunia (tanam bab 1):** aturan diam tentang nama yang dijahit ulang. Dipakai di bab 14, ketika Jelita menolak permintaan rumah produksi membuka arsip tertua dan penyelidikan buntu. Dipanen di bab 25, ketika Jelita melanggarnya di panggung festival.
+2. **Benda (tanam bab 1):** seragam merah marun dengan benang jahitan nama yang warnanya berbeda. Dipanen di bab 18, ketika jahitan itu terbukti buatan tangan Mbok Darsih pada tahun kebakaran, dan di bab 26, ketika Kirana menari dengan nama neneknya diumumkan.
+3. **Kalimat (tanam bab 1):** kalimat ikonik pada butir 11. Dipanen di bab 25 dengan makna yang berubah.
+4. **Bebas 1 (tanam bab 1):** foto tertua festival terakhir yang disebut di dalam register. Dipanen di bab 16, ketika posisi penari dalam foto berubah, dan di bab 25, ketika foto yang sama membuktikan penari itu berdiri jauh dari sumber api pada malam kebakaran.
+5. **Bebas 2 (tanam bab 1):** buku register arsip dan pengajuan pencatatan ciptaan ke DJKI. Dipanen di bab 20, ketika surat pencatatan ciptaan terbit dan menjadi alat bukti awal yang sah, dan di bab 31, ketika register diperbarui: nama pencipta motif dicatat utuh dan nama asli penari ditulis kembali dengan tinta baru.
+Pola wahyu ganda mengikuti daftar ini: bab 12 membuka rahasia pertama, nama diganti karena penari itu dituduh menyebabkan kebakaran dan diusir diam-diam; bab 22 membuka rahasia yang lebih besar, nama itu diganti oleh Mbok Darsih untuk melindungi anak penari tersebut dari cap anak pembakar keraton, dan foto membuktikan penari itu tidak berada di dekat sumber api.
+
+### 9. Aturan dunia
+Satu kalimat: di keraton ini seragam lama hanya boleh dikeluarkan penjaga arsip untuk keperluan resmi, dan nama yang dijahit ulang di dadanya tidak boleh diucapkan oleh siapa pun yang mengalami kebakaran, karena mengucapkan nama itu berarti membuka kembali aib kebakaran di depan seluruh keraton.
+- **Awal (bab 1):** Jelita mematuhi aturan; ia mengeluarkan seragam hanya untuk keperluan resmi dan menolak menjawab mengapa nama itu diganti.
+- **Tengah (bab 14):** aturan menjadi perisai sekaligus penjara; Jelita menolak membuka arsip tertua, penyelidikan buntu, dan rumah produksi memanfaatkan kebisuan keraton.
+- **Klimaks (bab 25):** Jelita melanggar aturan diam itu di panggung festival dengan izin pemilik nama. Akibatnya aib lama terbuka, tetapi kebenaran yang sama memulihkan nama penari itu, membuktikan asal motif, dan menyelamatkan festival.
+
+### 10. Lawan
+Lawan utama adalah sistem: mesin klaim Rumah Produksi Cakrawala yang bekerja lewat dokumen, sponsor, dan tekanan resmi, ditambah aturan diam keraton sendiri yang membuat kebenaran tidak pernah bisa dibuktikan. Bagas Pradana adalah wajah manusiawi sistem itu, bukan penjahat pribadi. Lawan kedua adalah diri Jelita sendiri, yaitu kebiasaannya berlindung di balik kertas.
+
+### 11. Kalimat ikonik dan tema
+- **Kalimat ikonik:** "Nama yang dijahit ulang tetap nama." Enam kata, lahir dari aturan dunia tentang nama yang dilarang diucapkan.
+- **Kemunculan pertama (bab 1):** diucapkan Jelita sebagai jawaban aman seorang penjaga arsip ketika Bagas menanyakan mengapa nama penari harus diganti; bunyinya teknis, seolah hanya soal catatan.
+- **Kemunculan kedua (bab 25):** diucapkan Jelita di panggung festival sebelum menyebut nama asli penari itu; maknanya berubah menjadi pernyataan bahwa perempuan itu tidak pernah kehilangan namanya, dan nama itu dipulihkan malam itu juga.
+- **Uji cabut:** di luar novel, kalimat ini tetap bermakna sebagai kutipan tentang identitas yang diganti, diperbaiki, atau disembunyikan orang lain; nama seseorang tidak hilang hanya karena jahitannya diganti.
+- **Tema satu kalimat:** kebenaran yang hanya disimpan akan ikut membusuk dalam arsip, sedangkan kebenaran yang diucapkan dengan tanggung jawab memulihkan nama orang.
+
+### 12. Uji trailer bab 1
+Kejadian bab 1 yang menjadi trailer seluruh novel: orang asing datang ke keraton bukan untuk menanyakan alamat siapa pun, melainkan seragam penari dari festival terakhir sebelum kebakaran yang namanya dijahit ulang; ia gagal memotret motifnya karena register hak cipta Jelita, menekan lewat taruhan festival tahun ini, lalu bertanya mengapa nama penari itu harus diganti, dan sebelum Jelita menjawab, pemilik asli nama itu masuk sendiri dari pintu barat dan mengaku. Satu bab memuat seluruh janji cerita: klaim motif, misteri nama, horor arsip, dan harga sebuah nama.
