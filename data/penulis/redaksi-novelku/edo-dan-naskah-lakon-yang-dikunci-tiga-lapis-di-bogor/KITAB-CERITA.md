@@ -92,3 +92,63 @@ Edo Firmansyah adalah petani muda yang mewarisi utang dan kebun kopi keluarganya
 | unsur_ilmu_sisipan | bahasa dan sastra |
 | nilai_akhlak_diusung | bakti |
 | elemen_pendukung_khas | dokumen/surat di dalam cerita |
+
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline berharga
+Edo Firmansyah, petani muda yatim pewaris utang dan kebun kopi, harus menemukan berkas pendirian SMA Al-Ikhlas dalam 40 hari dengan membaca ukiran aksara Sunda yang muncul satu per satu pada kotak musik pendiri sekolah, dan harga yang harus ia bayar adalah membongkar rahasia yang disembunyikan keluarganya selama dua generasi serta mengaku di depan semua orang bahwa pendiri sekolah itu darah dagingnya sendiri.
+
+### 2. Busur tokoh dan luka ganda
+- Mau: menyelamatkan sekolah dari penutupan dan melunasi utang keluarganya dengan cara yang jujur.
+- Butuh: berani bicara dan mengaku, bukan hanya bekerja dalam diam.
+- Luka terlihat: yatim, mewarisi utang ayahnya dan kebun kopi kecil yang nyaris gagal, berstatus anak petani penerima beasiswa kerja yang merawat kebun sekolah.
+- Kebiasaan salah yang diulang: menyembunyikan apa yang ia tahu dan siapa dirinya. Edo sudah lama tahu nama belakang pendiri sekolah sama dengan namanya, tetapi ia diam, berharap kerja tangannya saja cukup dan kebenaran akan datang tanpa ia harus mengaku.
+- Pilihan klimaks: pada hari Jumat terakhir sebelum tenggat (bab 24), di perpustakaan, di hadapan yayasan dan pihak pengembang, Edo membaca naskah lakon terakhir sampai selesai lalu mengaku dengan suara lantang bahwa pendiri sekolah adalah kakak kandung kakeknya dan ia adalah keturunan penjaga wakaf itu, meski pengakuan itu membuka risiko berkas dituduh direkayasa demi kepentingan keluarganya.
+- Keadaan akhir: Edo tidak lagi bersembunyi; ia mengelola koperasi kebun sekolah secara terbuka sebagai keturunan pendiri yang diakui, bukan sebagai anak beasiswa yang menumpang.
+
+### 3. Peta taruhan per sepertiga
+- Sepertiga awal (bab 1 sampai 10): malu dan tempat tinggal. Sekolah diumumkan tutup dalam 40 hari; yang terancam adalah tempat Edo belajar, bekerja, dan tidur. Utang keluarga mulai ditagih, petunjuk pertama muncul, dan Edo menyimpan sendiri rahasia nama Firmansyah.
+- Sepertiga tengah (bab 11 sampai 19): kehilangan dan kepercayaan. Tenggat menyusut, pihak pengembang menekan yayasan, kebun kopi keluarga terancam dijual untuk menutup utang, dan Edo dituduh mengarang petunjuk demi menyelamatkan dirinya sendiri. Sekali ia melompati urutan petunjuk dan kehilangan hari karena ukiran berikutnya tidak terbaca.
+- Sepertiga akhir (bab 20 sampai 29): kehormatan dan keluarga. Yang dipertaruhkan bukan lagi sekolah saja, melainkan nama dua generasi: apakah keluarga Firmansyah diakui sebagai darah pendiri dan penjaga wakaf, atau selamanya dicap pemalsu berkas.
+
+### 4. Dunia khas
+SMA berasrama Al-Ikhlas di Bogor: kebun kopi sekolah yang dirawat siswa pekerja, lonceng asrama yang mengatur hari, gedung kesenian lama dengan panggung dari papan yang tidak pernah dipaku, ruang arsip yang pernah kebanjiran, dan kotak musik kayu berukir bunga asing yang hanya berbunyi mengikuti bunyi lonceng serta selalu berhenti tepat sebelum nada terakhir. Aksara Sunda hidup di dunia ini sebagai tulisan kerja: ukiran pada tutup kotak, naskah lakon lama, dan buku catatan seorang nelayan yang tidak pernah melaut hari Jumat.
+
+### 5. Tiga adegan besar visual
+- Awal (bab 1): di aula, pengumuman penutupan 40 hari diucapkan tanpa mikrofon; sesudahnya, di ruang kepala sekolah, kotak musik berhenti tepat sebelum nada terakhir dan baris ukiran aksara Sunda pertama muncul di tutupnya di depan mata Edo.
+- Tengah (bab 14): di gedung kesenian lama saat hujan sore Bogor dan listrik padam, Edo membacakan naskah lakon pertama yang ditemukan di bawah papan panggung di hadapan siswa asrama; kotak musik berbunyi mengikuti lonceng, dan halaman penentu naskah itu ternyata terkunci tiga lapis.
+- Klimaks (bab 22 sampai 25): di perpustakaan pada hari Jumat terakhir sebelum tenggat, dengan yayasan dan pihak pengembang menyaksikan, Edo membaca naskah lakon terakhir sampai selesai, baris ukiran terakhir terbaca, dan berkas pendirian ditemukan; di tempat yang sama ia mengaku sebagai keturunan pendiri.
+- Gambar poster: seorang pemuda berkapur tanah memegang kotak musik kayu berukir bunga asing yang terbuka di depan panggung tua, sementara baris-baris aksara Sunda muncul satu per satu di tutup kotak dan melodinya berhenti sebelum nada terakhir.
+
+### 6. Suara dan register tokoh
+- Edo Firmansyah (INTP): kalimat pendek dan faktual, menjawab dengan fakta aksara, musim, dan angka; memanggil guru dengan "Pak" dan "Ustazah". Yang tidak pernah ia katakan langsung: "aku takut", dan bahwa pendiri sekolah adalah keluarganya.
+- Pak Haji Darmawan: kalimat singkat yang seperti sudah ditimbang, sering hanya satu kalimat untuk satu keputusan; tidak pernah menjelaskan alasannya dua kali dan tidak pernah memuji berlebihan.
+- Ustazah Salma: lembut, memakai sapaan "Nak", sering menyelipkan istilah bahasa dan aksara; yang tidak pernah ia akui sampai klimaks: ia menyimpan kunci cadangan yang tidak tercatat.
+- Fajar (ENFP, pasangan dinamika Edo): cepat, banyak bertanya, celetukan anak kota, merekam hal aneh dengan kamera ponsel; makin tegang keadaan, makin banyak ia bicara.
+- Pihak pengembang dan yayasan: bahasa surat resmi, tenggat, dan pasal; mereka menyebut Edo "penerima beasiswa kerja", tidak pernah menyebut namanya.
+
+### 7. Subplot cermin
+Ustazah Salma menghadapi versi kecil dari masalah Edo: ia menyimpan kunci cadangan sekolah yang tidak tercatat, disembunyikan bertahun-tahun demi kebaikan sekolah, sama seperti Edo menyembunyikan rahasia namanya demi menghindari masalah. Pada klimaks, kunci tidak tercatat itulah yang membuka kunci terakhir naskah lakon, dan Salma harus lebih dulu mengaku di depan kepala sekolah bahwa kunci itu ada dan tidak pernah ia catat. Pengakuannya yang kecil dan jujur mendahului serta memberi Edo keberanian untuk pengakuannya yang besar.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+- Aturan dunia (tanam bab 1, dipakai bab 5, dilanggar bab 13, dipatuhi bab 22 sampai 24): petunjuk harus diikuti berurutan; melompati satu membuat petunjuk berikutnya tidak terbaca.
+- Benda (tanam bab 1, panen bab 29): kotak musik yang selalu berhenti sebelum nada terakhir; pada bab terakhir, sesudah berkas ditemukan dan sekolah selamat, kotak itu untuk pertama kalinya memainkan nada terakhirnya lalu diam.
+- Kalimat (tanam bab 1, muncul lagi bab 12, panen bab 24): kalimat ikonik "Tangan bekerja, kotak bicara."
+- Bebas 1 (tanam bab 1, panen bab 17 dan 23): buku tulis Kakek bersampul batik; catatan hari Jumat dan catatan utang lunas di dalamnya ternyata cocok dengan urutan petunjuk dan membuktikan garis keluarga penjaga.
+- Bebas 2 (tanam bab 1, dibuka bab 8, kembali bab 29): papan panggung yang tidak pernah dipaku; di bawahnya naskah lakon pertama ditemukan, dan pada bab terakhir panggung itu dipakai lagi untuk pementasan lakon pendiri, kali ini papannya dipaku oleh Edo sebagai tanda lingkaran yang tertutup.
+
+### 9. Aturan dunia
+Satu kalimat: ukiran petunjuk pada kotak musik hanya muncul satu baris setiap kali Edo menyelesaikan satu tugas kebun sekolah tanpa disuruh, dan baris itu hanya terbaca bila petunjuk sebelumnya sudah diikuti; melompati satu petunjuk membuat petunjuk berikutnya tidak terbaca. Akibat bila dilanggar: ukiran berikutnya tidak muncul atau tidak terbaca dan hari yang tersisa terbuang, seperti terjadi pada bab 13 ketika Edo mencoba membaca naskah lakon terakhir lebih dulu karena terdesak tenggat. Pemakaian: awal (bab 1, baris pertama terbaca; bab 5, baris baru muncul sesudah Edo menyelesaikan tugas kebun tanpa disuruh), tengah (bab 13, dilanggar dan berakibat), klimaks (bab 22 sampai 24, urutan terakhir dipatuhi sampai selesai dan baris terakhir terbaca).
+
+### 10. Lawan
+Jenis lawan: orang dan sistem, ditambah diri sendiri. Lawan orang adalah pihak pengembang dan pengurus yayasan yang kalah sengketa dan menunggu sekolah tutup (atasan atau elite lawan). Lawan sistem adalah sengketa tanah, tenggat 40 hari, dan utang keluarga yang ditagih bersamaan. Lawan batin adalah kebiasaan Edo sendiri menyembunyikan kebenaran dan berharap kerja diam cukup untuk menyelamatkan semua orang.
+
+### 11. Kalimat ikonik
+"Tangan bekerja, kotak bicara." (empat kata). Lahir dari aturan dunia: kotak musik hanya "berbicara" memberi petunjuk kepada orang yang bekerja dengan tangannya. Kemunculan pertama: bab 1, diucapkan Pak Haji Darmawan sebagai penjelasan biasa saat menyerahkan kotak. Kemunculan berikutnya: bab 12, diucapkan Edo kepada dirinya sendiri saat petunjuk tidak kunjung muncul. Panen klimaks: bab 24, Edo mengucapkannya di depan yayasan dan pengembang dengan makna yang berubah: kerja yang dituntut kotak kali ini bukan kerja tangan, melainkan keberanian mengaku, dan sesudah ia mengaku, baris ukiran terakhir terbaca. Uji cabut: di luar novel, kalimat ini tetap bermakna sebagai kutipan tentang jawaban yang hanya datang kepada orang yang mau bekerja lebih dulu.
+
+### Uji trailer bab 1
+Kejadian bab 1 yang menjadi miniatur janji seluruh cerita: pada pagi pengumuman penutupan sekolah dalam 40 hari, siswa pekerja kebun penerima beasiswa menerima kotak musik pendiri yang berhenti tepat sebelum nada terakhir, membaca baris ukiran aksara Sunda yang tidak bisa dibaca guru mana pun, dan menemukan baris kedua yang menyebut namanya sendiri sebagai penjaga. Bila kejadian ini diceritakan, pendengar akan menebak seluruh novelnya: perburuan berkas lewat petunjuk aksara Sunda yang dibayar dengan kerja, melawan tenggat penutupan, menuju rahasia keluarga dua generasi.
+
+### Tema
+Warisan sejati bukanlah tanah atau utang, melainkan amanah yang hanya bisa dijaga oleh orang yang berani mengaku dan bekerja.
