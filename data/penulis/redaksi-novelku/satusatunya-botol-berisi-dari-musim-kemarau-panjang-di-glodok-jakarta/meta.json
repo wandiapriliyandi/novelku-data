@@ -1,1 +1,300 @@
-{"bab":[{"file":"bab-01.md","judul":"Lipatan yang Terbalik","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Balas Dendam","Keluarga"],"judul":"Wira dan Bendera Lamanya","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Wira Utami, perias yang mendengar cerita terakhir setiap orang, menjalani hari-harinya di toko jam di Glodok, Jakarta. Konflik pecah ketika bencana kecil membuka kerusakan besar yang selama ini ditutup-tutupi Di tengah pusaran benda pusaka yang dicari dua pihak, ia harus mengungkap alasan sebenarnya satu orang menghilang sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"satusatunya-botol-berisi-dari-musim-kemarau-panjang-di-glodok-jakarta","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Lipatan yang Terbalik",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Map Kedua",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Tulisan Tangan Ayah",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Kata Sementara",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Formulir yang Sudah Tercentang",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Kalimat Terakhir Surat Itu",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Kata Penjaga",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Tawaran yang Manis",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Fotokopi di Bawah Pintu",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Kata yang Diganti",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Sosialisasi Penataan",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Daftar Isi Toko",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Surat Keberatan",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Berita Acara yang Tidak Pernah Ada",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Tiga Pekan Sebelum Retak",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Nama yang Belum Ditulis",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Koma yang Digarisbawahi",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Malam Terakhir Ayah Bekerja",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Papan Sejarah yang Diganti",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Pernah Dipajang",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Tanda Tangan yang Sama",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Register yang Kosong",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Foto yang Dipertanyakan",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Arsip yang Dipindahkan",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Jahitan yang Belum Selesai",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Berhenti di Koma",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Draf yang Sudah Memutuskan",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Tiga Jam Berdentang Bersama",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Yang Dipindahkan Malam Itu",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Sidang Dipercepat",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Tawaran untuk Ayah",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Jawaban Lewat Telepon",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Satu Lembar yang Akan Datang",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Surat Jalan Pak Darso",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Yang Harus Diserahkan",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Foto Tanpa Pengirim",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Lantai Keramik Putih",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Nama yang Ditandatangani",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Catatan di Pinggir Halaman",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Malam Sebelum Sidang",
+      "nomor": 40
+    },
+    {
+      "file": "bab-41.md",
+      "judul": "Amplop di Meja Sidang",
+      "nomor": 41
+    },
+    {
+      "file": "bab-42.md",
+      "judul": "Koma yang Lurus",
+      "nomor": 42
+    },
+    {
+      "file": "bab-43.md",
+      "judul": "Tiga Kunci",
+      "nomor": 43
+    },
+    {
+      "file": "bab-44.md",
+      "judul": "Tangan Kosong",
+      "nomor": 44
+    },
+    {
+      "file": "bab-45.md",
+      "judul": "Berhenti di Koma",
+      "nomor": 45
+    },
+    {
+      "file": "bab-46.md",
+      "judul": "Yang Tertulis Benar",
+      "nomor": 46
+    },
+    {
+      "file": "bab-47.md",
+      "judul": "Dibacakan untuk Pak Sastro",
+      "nomor": 47
+    },
+    {
+      "file": "bab-48.md",
+      "judul": "Tanpa Map",
+      "nomor": 48
+    },
+    {
+      "file": "bab-49.md",
+      "judul": "Nama yang Dibacakan",
+      "nomor": 49
+    },
+    {
+      "file": "bab-50.md",
+      "judul": "Pukul Enam Lagi",
+      "nomor": 50
+    },
+    {
+      "file": "bab-51.md",
+      "judul": "Ayahmu yang Menaikkannya",
+      "nomor": 51
+    },
+    {
+      "file": "bab-52.md",
+      "judul": "Kotak Kayu Kecil",
+      "nomor": 52
+    },
+    {
+      "file": "bab-53.md",
+      "judul": "Di Depan Bendera Itu Sendiri",
+      "nomor": 53
+    },
+    {
+      "file": "bab-54.md",
+      "judul": "Kalimat yang Tidak Bisa Ibu Koreksi",
+      "nomor": 54
+    },
+    {
+      "file": "bab-55.md",
+      "judul": "Tusuk Terakhir",
+      "nomor": 55
+    },
+    {
+      "file": "bab-56.md",
+      "judul": "Berita Acara Terakhir",
+      "nomor": 56
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Balas Dendam",
+    "Keluarga"
+  ],
+  "judul": "Wira dan Bendera Lamanya",
+  "jumlah_bab": 56,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Wira Utami, perias yang mendengar cerita terakhir setiap orang, menjalani hari-harinya di toko jam di Glodok, Jakarta. Konflik pecah ketika bencana kecil membuka kerusakan besar yang selama ini ditutup-tutupi Di tengah pusaran benda pusaka yang dicari dua pihak, ia harus mengungkap alasan sebenarnya satu orang menghilang sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "satusatunya-botol-berisi-dari-musim-kemarau-panjang-di-glodok-jakarta",
+  "status": "tamat",
+  "unggulan": false
+}
