@@ -100,3 +100,63 @@ Vania Laksmana adalah santri senior di sebuah lembaga pendidikan kecil di tepi r
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | sifat pemaaf |
 | elemen_pendukung_khas | foto/arsip keluarga |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline (memuat harga)
+Vania Laksmana, santri yatim yang takut pulang, berpacu dengan hitungan 40 hari untuk menemukan berkas hak tanah lembaga dan membuat Mbah Sumi bicara, dan harga yang harus ia bayar adalah berani meminta dengan suaranya sendiri, lalu pulang dan mengetuk pintu rumah yang tidak pernah membalas suratnya. Uji ceritakan ulang 30 detik: orang yang mendengarnya akan bertanya, "Kenapa ia takut pulang, dan siapa perempuan yang wajahnya disobek dari foto itu?"
+
+### 2. Busur tokoh utama dan luka ganda
+- **Mau:** lembaga tidak ditutup, berkas ditemukan, dan foto terjawab tanpa ia harus membuka lukanya sendiri.
+- **Butuh:** berani bersuara untuk dirinya sendiri dan berdamai dengan rumah yang membuangnya.
+- **Luka terlihat:** Vania yatim, dikirim ke lembaga, dan surat-suratnya ke rumah tidak pernah dibalas; baginya pulang berarti ditolak sekali lagi.
+- **Kebiasaan salah yang diulang:** setiap kali takut atau membutuhkan sesuatu, Vania mengurus orang lain dan membungkam kebutuhannya sendiri. Ia menunggu izin, menunggu ditanya, menunggu keadaan berubah; ia tidak pernah meminta lebih dulu.
+- **Pilihan klimaks:** di bab 37 Vania meminta izin menyentuh foto itu dengan suara keras di depan Bu Nyai dan petugas, mengucapkan nama perempuan yang disobek itu, dan sesudahnya memilih pulang bukan karena diusir, melainkan karena ia sendiri yang mengetuk.
+- **Keadaan akhir:** lembaga selamat, wajah yang disobek bernama kembali, dan Vania berani pulang untuk pertama kalinya dengan kepala tegak.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1-15):** taruhan tempat tinggal. Hitungan 40 hari dimulai, berkas hak tanah tidak ada di tempatnya, foto tidak boleh disentuh, dan perempuan yang wajahnya mirip separuh foto tiba di gerbang. Bila gagal, Vania kehilangan satu-satunya rumah yang ia punya.
+- **Sepertiga tengah (bab 16-31):** taruhan naik ke kehormatan dan keselamatan penghuni. Pihak yang mengincar tanah menekan lewat surat dan petugas, penghuni lama membocorkan potongan cerita malam itu satu per satu, dan Mbah Sumi jatuh sakit sehingga saksi satu-satunya bisa hilang sebelum bicara.
+- **Sepertiga akhir (bab 32-46):** taruhan menjadi nama dan masa depan. Berkas bersegel merah harus dibuka di depan petugas pada hari terakhir; bila gagal, lembaga bubar, penghuni terpencar, dan nama perempuan yang disobek hilang untuk selamanya. Klimaks di bab 34-39.
+
+### 4. Dunia khas
+Lembaga kecil di tepi rawa gambut Palangkaraya: papan hitungan hari di halaman yang diganti setiap pagi dan dibaca semua penghuni, asap gambut yang masuk dari celah jendela dan membuat rak arsip lembap, ruang arsip yang menyimpan foto terlarang, lemari kesehatan dengan obat berlabel lingkaran hijau, biru, dan merah, serta perawat malam yang setiap malam mendengar cerita yang sama dari penghuni lama. Bahasa marah Bu Nyai adalah dua ketukan pelan di meja.
+
+### 5. Tiga adegan besar visual
+- **Awal (bab 1):** Bu Nyai berteriak untuk pertama kalinya dalam tiga puluh tahun di ruang arsip, hanya karena satu tangan hampir menyentuh foto yang wajah tengahnya berlubang.
+- **Tengah (bab 23):** malam ketika asap gambut menutup lembaga dan listrik padam; semua penghuni lama bercerita hal yang sama dalam gelap, dan untuk pertama kalinya satu detail berubah ketika Mbah Sumi menyebut separuh nama lalu berhenti.
+- **Klimaks (bab 37):** di depan petugas dan seluruh penghuni, Vania meminta izin dengan suaranya sendiri, membuka berkas bersegel merah, dan mengangkat foto itu sementara Mbah Sumi akhirnya mengucapkan nama yang selama dua puluh tahun ia tahan.
+- **Poster:** seorang santri muda memegang foto keluarga yang wajah tengahnya berlubang, berdiri di depan papan bertuliskan angka 1, sementara asap gambut menelan gerbang lembaga di belakangnya.
+
+### 6. Suara tokoh
+- **Vania:** kalimat pendek dan sopan, selalu mendahulukan orang lain; memanggil "Bu Nyai" dan "Mbah"; tidak pernah mengatakan "saya takut pulang", ia selalu berkata "lembaga ini rumah saya".
+- **Bu Nyai:** bicara singkat dan tidak pernah menjelaskan alasan; menegur dengan dua ketukan di meja; satu-satunya hal yang tidak pernah ia lakukan adalah meninggikan suara, sampai bab 1 memecahkannya.
+- **Mbah Sumi:** menolak membicarakan masa lalu; bicara hanya soal obat, cuaca, dan hal kecil hari itu, selalu sambil merapikan obatnya yang tersusun sangat rapi; nama perempuan dalam foto adalah kalimat yang tidak pernah ia ucapkan.
+- **Dina:** kalimat cepat dan tumpang tindih, mengakui kesalahan sebelum ditanya; tidak pernah berbohong, hanya terburu-buru.
+- **Ustaz Farhan:** ringan dan suka bercanda soal arsip; hafal letak semua berkas kecuali berkas yang sedang dicari semua orang.
+
+### 7. Subplot cermin
+Dina hampir mencelakai Mbah Sumi karena bertindak sebelum membaca label obat. Sesudah kejadian itu Dina malu dan ingin pergi diam-diam karena takut disalahkan. Vania menahannya dan mengajarinya mengakui kesalahan di depan Bu Nyai serta membaca sebelum bertindak, dan Dina berani mengakui lalu bertahan. Cermin ini mengomentari Vania: ia pandai membaca keadaan semua orang, tetapi tidak pernah berani mengakui ketakutannya sendiri dan meminta untuk dirinya.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+- **Aturan dunia (butir 9):** ditanam bab 1 ketika Bu Nyai melarang foto disentuh tanpa izinnya; ditaati dengan harga mahal di bab 18, ketika Vania membiarkan kesempatan memindahkan foto lewat karena tidak berani meminta izin; dipanen bab 37, ketika Vania akhirnya meminta izin dengan suara keras dan Bu Nyai menjawab dengan dua ketukan.
+- **Benda: foto keluarga yang satu wajahnya disobek.** Ditanam bab 1; dipanen bab 38 ketika wajah itu dinamai kembali, dan bab 46 ketika foto dipajang lagi dengan nama tertulis di bawahnya.
+- **Kalimat: kalimat ikonik pada butir 11.** Ditanam bab 1 dengan makna biasa tentang foto; diulang bab 24 oleh Mbah Sumi dalam potongan bicara pertamanya; dipanen bab 38 dengan makna berubah, diucapkan Vania tentang perempuan itu dan tentang dirinya sendiri.
+- **Bebas 1: cerita yang sama yang didengar perawat malam setiap malam.** Ditanam bab 1 dan 2; dipanen bab 30, ketika satu detail cerita berubah untuk pertama kalinya dan menunjukkan letak berkas bersegel merah.
+- **Bebas 2: dua ketukan meja Bu Nyai.** Ditanam bab 1 sebagai tanda teguran; dipanen bab 37 sebagai tanda izin, dan bab 46 sebagai tanda restu ketika Vania berangkat pulang.
+
+### 9. Aturan dunia
+Satu kalimat: foto keluarga Mbah Sumi tidak boleh disentuh atau dipindah oleh siapa pun tanpa izin Bu Nyai, dan siapa melanggarnya menanggung sendiri rahasia yang disembunyikan foto itu. Akibat bila dilanggar: pelanggar kehilangan kepercayaan Bu Nyai dan harus menghadapi sendiri kebenaran yang selama dua puluh tahun ditolak semua orang. Pemakaian: di awal (bab 1) aturan diucapkan Bu Nyai dan Vania mematuhinya; di tengah (bab 18) Vania menaatinya dengan harga mahal dan kehilangan satu kesempatan; di klimaks (bab 37) Vania tidak melanggarnya, ia mengubahnya dengan meminta izin secara terbuka, dan aturan itu berubah dari larangan menjadi jalan masuk kebenaran.
+
+### 10. Lawan
+Lawan utama adalah diri sendiri: ketakutan Vania pada pulang dan kebiasaannya membungkam kebutuhannya sendiri, cermin dari diamnya Mbah Sumi. Tekanan luar datang dari sistem: batas 40 hari, berkas hak tanah yang hilang, dan pihak yang berkepentingan atas tanah lembaga. Tidak ada penjahat tunggal; yang harus dikalahkan Vania adalah diamnya sendiri.
+
+### 11. Kalimat ikonik
+**"Yang disobek tetap keluarga."** (4 kata)
+Kalimat ini lahir dari aturan dunia: foto itu dilindungi justru karena orang yang disobek darinya tetap keluarga. Kemunculan pertama di bab 1, diucapkan Bu Nyai dengan makna biasa tentang foto. Kemunculan klimaks di bab 38, diucapkan Vania dengan makna berubah: perempuan yang dihapus itu bernama kembali, dan Vania sendiri, yang merasa disobek dari rumahnya, tetap keluarga yang berhak pulang. Uji cabut: di luar novel, kalimat ini tetap berdiri sebagai kutipan tentang keluarga yang tidak berhenti menjadi keluarga hanya karena satu orang dihapus dari cerita.
+
+### Uji trailer bab 1
+Kejadian bab 1 yang menjadi trailer: seorang pemimpin yang tidak pernah berteriak selama tiga puluh tahun berteriak hanya karena satu foto, seorang santri menggagalkan pemberian obat yang salah dengan membaca labelnya, dan malamnya separuh wajah foto itu datang sendiri ke gerbang lembaga. Siapa mendengar bab 1 dapat menebak seluruh novelnya: misteri satu orang yang dihapus dari keluarga, berpacu dengan hari penutupan, dan hanya bisa selesai bila orang-orang yang diam akhirnya berani bicara.
+
+### Tema
+Satu kalimat: keberanian untuk tetap menyebut keluarga sebagai keluarga, termasuk bagian yang paling menyakitkan.

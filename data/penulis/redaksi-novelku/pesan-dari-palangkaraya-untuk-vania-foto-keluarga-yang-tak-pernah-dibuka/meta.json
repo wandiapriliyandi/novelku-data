@@ -1,1 +1,250 @@
-{"bab":[{"file":"bab-01.md","judul":"Jangan Sentuh Foto Itu","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Keluarga","Drama"],"judul":"Vania Mencari Foto Keluarga yang Hilang","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Vania Laksmana, santri senior yang diam-diam takut pulang, menjalani hari-harinya di rawa gambut di Palangkaraya. Konflik pecah ketika lembaga tempatnya bekerja akan ditutup dalam 40 hari dan hanya satu berkas lama yang bisa menyelamatkannya Di tengah pusaran perawat malam yang pasiennya selalu bercerita sama, ia harus mengungkap isi berkas bersegel merah sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"pesan-dari-palangkaraya-untuk-vania-foto-keluarga-yang-tak-pernah-dibuka","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Jangan Sentuh Foto Itu",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Perempuan yang Tidak Mengetuk",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Buku Pinjam yang Dirobek",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Dina Berani Mengaku",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Surat Penutupan",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Malam Sebelum Dia Pergi",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Daftar Surat yang Tidak Terkirim",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Obat Tanpa Resep",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Kalimat yang Dilanjutkan Ratna",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Selimut untuk Ratna",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Tim yang Datang Lebih Awal",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Foto yang Harus Dicatat",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Surat dari Ahli Waris",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Pertanyaan Ratna",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Panas di Tengah Malam",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Kartu di Lemari C",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Gembok yang Masih Berminyak",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Pesan yang Dihapus",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Kunci di Bawah Rak Obat",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Map yang Kosong",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Patok yang Bergeser",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Tempat Cerita Berhenti",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Malam Tanpa Listrik",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Yang Disobek Tetap Keluarga",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Pertanyaan untuk Ratna",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Di Bawah Papan Pendapa",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Akhirnya Bertanya",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Surat Pertama",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Telepon dari Rumah Ratna",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Satu Baris yang Berubah",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Izin Kedua",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Surat yang Dibaca Malam Ini",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Di Belakang Foto",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Lelaki di Dermaga",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Tiga Hari Lagi",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Surat yang Ditahan Sepuluh Tahun",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Izin yang Diucapkan Keras",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Nama yang Kembali",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Surat yang Selesai Ditulis",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Amplop dari Rumah",
+      "nomor": 40
+    },
+    {
+      "file": "bab-41.md",
+      "judul": "Pintu yang Tidak Pernah Dikunci",
+      "nomor": 41
+    },
+    {
+      "file": "bab-42.md",
+      "judul": "Nama di Bawah Foto",
+      "nomor": 42
+    },
+    {
+      "file": "bab-43.md",
+      "judul": "Cerita yang Selesai",
+      "nomor": 43
+    },
+    {
+      "file": "bab-44.md",
+      "judul": "Tas yang Disiapkan",
+      "nomor": 44
+    },
+    {
+      "file": "bab-45.md",
+      "judul": "Jangan Dijemput",
+      "nomor": 45
+    },
+    {
+      "file": "bab-46.md",
+      "judul": "Ketukan Pertama",
+      "nomor": 46
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Keluarga",
+    "Drama"
+  ],
+  "judul": "Vania Mencari Foto Keluarga yang Hilang",
+  "jumlah_bab": 46,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Vania Laksmana, santri senior yang diam-diam takut pulang, menjalani hari-harinya di rawa gambut di Palangkaraya. Konflik pecah ketika lembaga tempatnya bekerja akan ditutup dalam 40 hari dan hanya satu berkas lama yang bisa menyelamatkannya Di tengah pusaran perawat malam yang pasiennya selalu bercerita sama, ia harus mengungkap isi berkas bersegel merah sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "pesan-dari-palangkaraya-untuk-vania-foto-keluarga-yang-tak-pernah-dibuka",
+  "status": "tamat",
+  "unggulan": false
+}
