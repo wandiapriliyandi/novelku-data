@@ -100,3 +100,62 @@ Elok Yudhistira adalah siswa beasiswa perusahaan yang tinggal di mes pekerja keb
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | rasa syukur |
 | elemen_pendukung_khas | dokumen/surat di dalam cerita |
+
+## Standar Best Seller + Film v2 (dilengkapi 7 Des 2026)
+
+### 1. Logline (memuat harga)
+Elok Yudhistira, siswa beasiswa anak buruh petik, menelusuri isi rekaman siaran pasar malam terakhir yang tidak pernah mengudara demi membuktikan dirinya layak tanpa belas kasihan, dan harus membayarnya dengan membuka rahasia yang paling ia jaga: ia tinggal di mes pekerja nomor empat, tepat di halaman kebun yang sejarahnya sedang ia bongkar.
+
+### 2. Busur tokoh utama dan luka ganda
+- Mau: lulus dengan beasiswa tanpa satu pun orang tahu ia anak mes pekerja.
+- Butuh: berhenti mengukur harga dirinya dari alamat rumahnya.
+- Luka terlihat: stigma anak buruh petik; di sekolah ia dianggap menerima beasiswa karena belas kasihan perusahaan, dan ejekan itu pernah membuatnya pulang berjalan kaki keliling kebun agar tidak terlihat turun di gerbang mes.
+- Kebiasaan salah yang diulang: setiap kali hampir ketahuan, Elok menghilang, berbohong soal asal-usulnya, dan menolong orang hanya dari balik layar tanpa pernah tampil dengan namanya sendiri.
+- Pilihan klimaks: di bab 19 Elok sendiri yang menekan tombol putar rekaman itu di depan seluruh balai dan menyebut namanya serta alamat mes nomor empat dengan suara lantang, mengakui kebiasaan bersembunyinya di hadapan orang-orang yang selama ini ia hindari.
+- Keadaan akhir: Elok berhenti menyembunyikan dari mana ia berasal; satu pihak menanggung akibat tragis dari isi rekaman, dan Elok menerimanya tanpa kembali bersembunyi.
+
+### 3. Peta taruhan per sepertiga
+- Sepertiga awal (bab 1-8): taruhan pribadi. Alamat mes Elok nyaris terbongkar, gosip beasiswa belas kasihan menyebar, dan posisinya sebagai jurnalis majalah sekolah mulai dipertanyakan.
+- Sepertiga tengah (bab 9-16): taruhan keluarga dan komunitas. Wabah penyakit mulut dan kuku mengancam ternak kampung, kontrak lama kebun termasuk urusan tanah dan pernikahan antar keluarga pemilik dan pengelola mulai terbuka, dan para pekerja mes terancam kehilangan tempat tinggal.
+- Sepertiga akhir (bab 17-24): taruhan kehormatan dan masa depan kebun. Keputusan besar tentang tanah akan ditandatangani, rekaman diputar di depan orang-orang yang berhak mendengarnya, dan satu keluarga harus menanggung akibat pengakuan di dalamnya.
+
+### 4. Dunia khas
+Kebun cokelat di Kolaka pada musim kemarau: barisan mes pekerja bernomor dengan lampu teras kuning, balai kebun dengan rak pajangan sejarah (foto pendiri, timbangan kuningan, kotak gulungan rekaman), bau biji cokelat yang difermentasi, bunyi lonceng tanda mulai petik, dan legenda pasar malam terakhir yang hanya diceritakan setengah-setengah oleh orang-orang tua kebun.
+
+### 5. Tiga adegan besar visual dan poster
+- Awal (bab 1): di balai yang penuh pekerja, kotak rekaman meluncur dari rak, casing-nya retak di lantai, dan gulungan pitanya menggelinding berhenti tepat di kaki siswa beasiswa yang paling ingin tidak terlihat. Sesudah adegan ini, semua mata kebun tertuju pada Elok dan pada benda yang dilarang diputar itu.
+- Tengah (bab 12): pada malam hari di gudang arsip, Damar dan Elok memutar gulungan itu diam-diam; yang keluar hanya bunyi pasar malam dan satu kalimat pengakuan yang terpotong sebelum pita berhenti, lalu Pak Hasan muncul dan mematikan alat itu sambil mengaku bahwa dialah yang membatalkan siaran pada malam rekaman dibuat. Sesudah adegan ini, aturan dunia benar-benar dilanggar dan kepercayaan di kebun mulai retak.
+- Klimaks (bab 18-20): di balai yang sama dengan bab 1, tepat sebelum keputusan tanah ditandatangani, rekaman diputar penuh di depan pekerja dan keluarga pemilik, dan Elok berdiri di samping alat putar itu dengan namanya sendiri. Sesudah adegan ini, nasib tanah kebun dan keluarga Elok berubah dan tidak bisa kembali.
+- Poster: seorang remaja kurus berdiri sendirian di tengah balai kebun yang membeku, gulungan pita rekaman terurai melingkar di kakinya, sementara seluruh pekerja dan sang ahli waris menatapnya dalam diam.
+
+### 6. Suara tokoh
+- Elok Yudhistira: kalimat pendek dan rapi seperti menulis berita, selalu menyapa lengkap "Pak" dan "Bu". Yang tidak pernah ia katakan langsung: alamat rumahnya dan permintaan tolong untuk dirinya sendiri.
+- Damar Adhyasta: kalimat panjang, tenang, dan sopan, sering berhenti di tengah saat menyentuh kesalahan keluarganya. Yang tidak pernah ia katakan langsung: bahwa keluarganyalah penjahat dalam cerita rekaman itu.
+- Pak Hasan: perintah pendek dan cepat, kebiasaan memotong pembicaraan orang lain. Yang tidak pernah ia katakan langsung: isi rekaman dan perannya pada malam pasar malam terakhir.
+- Pak Rahman: sangat hemat kata, nasihatnya selalu satu kalimat. Yang tidak pernah ia katakan langsung: keluhannya sebagai buruh petik dan masa lalunya di kebun.
+- Pak La Ode: blak-blakan dengan logat kampung ringan. Yang tidak pernah ia katakan langsung: rasa takutnya, kecuali bila sudah menyangkut keselamatan ternaknya.
+
+### 7. Subplot cermin
+Pak La Ode menyembunyikan kambingnya yang mulai sakit selama dua hari karena malu dan takut rugi, versi kecil dari kebiasaan Elok menyembunyikan alamat mesnya. Ketika Pak La Ode akhirnya mengaku terbuka dan mengikuti karantina, ternak kampung selamat; keterbukaan yang menyelamatkan itu mengomentari pilihan Elok: yang disembunyikan karena malu justru membahayakan semua orang, dan yang dibuka dengan jujur justru melindungi.
+
+### 8. Tanam-panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+- Aturan dunia: larangan memutar rekaman tanpa izin keluarga pemilik ditanam di bab 1, dilanggar setengah di bab 12, dan dipanen di bab 19 ketika izin diberikan terbuka di depan umum sehingga pemutaran itu sah.
+- Benda: gulungan pita rekaman dengan casing retak ditanam di bab 1, dibawa dan disembunyikan bergantian sepanjang cerita, dan dipanen di bab 24 ketika gulungan yang sama disimpan kembali di rak balai dengan label nama perekam yang sebenarnya.
+- Kalimat: kalimat ikonik ditanam terucap di bab 1 dan dipanen bermakna berubah di bab 19.
+- Bebas 1: pengakuan Damar yang terpotong di bab 1, "tanah kebun ini dulu", ditanam sebagai pertanyaan menggantung dan dipanen lengkap di bab 18 tepat sebelum pemutaran penuh.
+- Bebas 2: kambing pertama Pak La Ode yang dipisahkan Elok di bab 1 ditanam sebagai bukti keahlian dan keberanian Elok, dan dipanen di bab 21 ketika kambing itu sembuh dan Pak La Ode bersaksi terbuka membela keluarga Elok di depan warga.
+
+### 9. Aturan dunia
+Satu kalimat: rekaman siaran dari pasar malam terakhir hanya boleh diputar dengan izin keluarga pemilik perusahaan, dan siapa pun yang memutarnya tanpa izin dianggap mencuri sejarah kebun dan kehilangan kepercayaan seluruh pekerja. Akibat bila dilanggar: pemutar kehilangan kepercayaan pekerja dan keluarga pemilik, dan bagi Elok itu berarti beasiswa serta nama baik keluarganya ikut dipertaruhkan. Dipakai dan dilanggar: di awal (bab 1) larangan itu diucapkan Pak Hasan di depan seluruh balai; di tengah (bab 12) aturan dilanggar lewat pemutaran diam-diam dan akibatnya mulai terasa; di klimaks (bab 19) aturan dipakai secara sah ketika izin diberikan di depan umum dan rekaman diputar dengan terang.
+
+### 10. Jenis lawan
+Lawan utama adalah sistem: norma masyarakat kebun yang menilai anak dari alamat mesnya, ditambah aturan keluarga pemilik yang membungkam sejarah kebun. Sistem itu berwajah manusia pada diri Pak Hasan, mandor yang menjaga larangan itu dengan tangannya sendiri.
+
+### 11. Kalimat ikonik dan uji cabut
+Kalimat ikonik: "Yang tak mengudara tetap bersuara." (5 kata, lahir dari aturan dunia tentang rekaman yang dilarang diputar). Kemunculan pertama di bab 1 terucap biasa oleh Damar sebagai kutipan perkataan ayahnya. Kemunculan kedua di bab 19 diucapkan Elok sebelum menekan tombol putar, dan maknanya berubah: kebenaran yang dibungkam puluhan tahun akhirnya berbicara juga. Uji cabut: tanpa kalimat ini, tema cerita kehilangan jangkar ucapannya; kalimat ini tetap bermakna sebagai kutipan di luar novel, tentang setiap kebenaran yang ditahan tetapi tidak pernah hilang.
+
+### Uji trailer bab 1
+Kejadian bab 1 yang menjadi miniatur janji seluruh novel: pada hari kedatangan ahli waris, kotak rekaman terlarang jatuh retak tepat di kaki siswa beasiswa yang menyembunyikan alamatnya, mandor melarangnya diputar dengan reaksi yang terlalu cepat, dan sang ahli waris mengaku keluarganyalah yang membuat rekaman itu tidak pernah mengudara. Siapa pun yang mendengar kejadian ini akan bertanya: apa isi rekaman itu, kenapa dibungkam, dan apa hubungannya dengan anak mes nomor empat itu.
+
+### Tema
+Kebenaran yang dibungkam tidak hilang; ia hanya menunggu orang yang berani mendengarkannya dengan namanya sendiri.

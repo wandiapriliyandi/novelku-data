@@ -4,23 +4,137 @@
       "file": "bab-01.md",
       "judul": "Rekaman yang Jatuh",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Laporan Tanpa Nama",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Alamat yang Tak Boleh Ditulis",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Pemandu yang Berbohong",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Harga Sebuah Sembunyi",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Pesan dari Ahli Waris",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Tamu di Teras Nomor Empat",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Nama di Daftar Acara",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Barang Pajangan Akan Dibawa Pergi",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Cerita dari Mulut Pak Karim",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Kunci Gudang Arsip",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Suara yang Terpotong",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Daftar di Papan Balai",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Halaman yang Hilang",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Satu Kalimat di Balik Pintu",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Nama di Papan Itu",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Iya, Itu Saya",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Tanah Kebun Ini Dulu",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Dengan Nama Saya Sendiri",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Pena yang Diletakkan",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Halaman yang Disimpan",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Halaman Itu Kembali",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Harga Damar",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Nama di Label Itu",
+      "nomor": 24
     }
   ],
   "cover": "sampul.jpg",
   "gambar": [],
   "genre": [
-    
     "Pernikahan Kontrak",
     "Remaja"
   ],
   "judul": "Rekaman Tanpa Suara",
-  "jumlah_bab": 1,
+  "jumlah_bab": 24,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
   "sinopsis": "Elok Yudhistira, siswa beasiswa yang menyembunyikan alamat rumahnya, menjalani hari-harinya di kebun cokelat di Kolaka. Konflik pecah ketika kedatangan orang baru mengubah semua urutan dan kebiasaan yang sudah mapan Di tengah pusaran peneliti muda yang menguji legenda kampungnya, ia harus mengungkap asal-usul satu benda pusaka sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
   "slug": "jangan-pernah-buka-naskah-lakon-dari-radio-esok-hari-itu",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
