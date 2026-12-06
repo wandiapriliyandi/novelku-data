@@ -92,3 +92,83 @@ Zahran Sekarini adalah perias jenazah terakhir dari keluarga Sekarini, keluarga 
 | unsur_ilmu_sisipan | geografi dan alam |
 | nilai_akhlak_diusung | amanah/tanggung jawab |
 | elemen_pendukung_khas | tidak ada elemen pendukung khas |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+Seksi ini merancang 11 unsur gerbang v2 dari cerita yang sudah ada di kitab ini. Tidak ada judul, slug, garis akhir, atau jumlah bab yang diubah: 25 bab, klimaks bab 19-21.
+
+### 1. Logline berharga (tokoh + yang dikejar + yang dikorbankan)
+
+Zahran Sekarini, perias jenazah yang diumumkan di pasar menjadi penjaga cermin berembun dan arsip cerita terakhir Bukittinggi, mengejar kebenaran malam gerhana dan pesan ayahnya yang tidak pernah selesai ia dengar, dan harus membayarnya dengan menikahi laki-laki yang tidak ia pilih serta membuka rahasia keluarganya sendiri di depan seluruh kota.
+
+Uji 30 detik: orang yang mendengar logline ini langsung bertanya, pesan ayahnya berkata apa, dan beranikah Zahran membayar harganya.
+
+### 2. Busur tokoh dan luka ganda
+
+- **Mau (want):** membuka arsip kota dan mendengar Datuk Rajo bicara, agar kebenaran malam gerhana tercatat sebelum saksi terakhir pergi.
+- **Butuh (need):** berhenti menjadi pendengar bagi semua orang dan mulai menjadi pembicara bagi dirinya sendiri; kebenarannya sendiri harus keluar dari mulutnya, bukan hanya kebenaran orang lain yang ia catat.
+- **Luka terlihat:** ayahnya "pergi" puluhan tahun lalu tanpa pernah ia rias wajahnya, tanpa pamit yang selesai, dan namanya tidak pernah berani ia sebut di depan cermin mana pun. Di pasar, kepergian ayahnya masih dibisikkan sebagai aib keluarga.
+- **Kebiasaan salah yang diulang (luka kedua):** Zahran mendengar, mencatat, lalu diam. Ia menyimpan semua cerita terakhir orang lain dengan rapi, tetapi pesan ayahnya sendiri ia kunci dan tidak pernah ia ceritakan kepada siapa pun, bahkan kepada ibunya. Setiap kali kebenarannya sendiri mendesak keluar, ia mengalihkannya dengan bekerja: merias, menghitung kain, membaca peta.
+- **Pilihan klimaks (bab 20):** di malam gerhana di bukit timur, di depan Datuk Rajo dan para saksi, Zahran membayar harga pesan terakhir dengan kebenarannya sendiri: ia mengucapkan isi pesan ayahnya yang belum selesai itu keras-keras dan mengakui bahwa selama ini ia yang menolak menyelesaikannya. Ia tidak lagi membiarkan arsip atau orang lain berbicara menggantikannya.
+- **Keadaan akhir:** Zahran tetap penjaga arsip, tetapi arsip dibuka untuk warga dengan aturan baru yang ia tulis sendiri, dan soal pernikahan kontrak ia memutuskan sebagai pilihan bebas, bukan sebagai syarat.
+
+### 3. Peta taruhan per sepertiga
+
+- **Sepertiga awal (bab 1-8), taruhan nama dan amanah:** cermin diserahkan di depan pasar; pesan embun pertama justru memperingatkan agar tidak percaya pesan pertama; syarat wasiat terungkap, arsip hanya terbuka bila Zahran menikah secara adat dengan cucu Datuk Rajo. Bila ia menolak, buku-buku arsip tetap terkunci dan membusuk bersama kematian para saksi. Yang dipertaruhkan: nama baik keluarga Sekarini dan amanah empat generasi.
+- **Sepertiga tengah (bab 9-17), taruhan keluarga dan kota:** pernikahan kontrak berjalan, keluarga Datuk menuduh keluarga Sekarini mencuri cerita orang, potongan embun saling bertentangan, dan ada pihak yang ingin arsip dimusnahkan atau dibeli. Rahasia Zahran sendiri nyaris tersingkap lewat kunci kedua yang disimpan Bundo Ratna. Yang dipertaruhkan: kepercayaan warga yang menitipkan cerita terakhirnya, dan keutuhan dua keluarga.
+- **Sepertiga akhir (bab 18-25), taruhan kebenaran dan harga diri:** gerhana berikutnya tiba, Datuk Rajo akhirnya bicara, dan pesan yang dicari ternyata tentang orang yang pergi, bukan orang mati: ayah Zahran. Zahran harus membayar harga pesan itu dengan kebenaran yang paling lama ia sembunyikan, di depan orang-orang yang selama ini hanya ia dengarkan. Yang dipertaruhkan: ingatan satu kota terhadap satu malam, dan berani tidaknya Zahran menjadi tokoh di ceritanya sendiri.
+
+### 4. Dunia khas
+
+Pasar Atas Bukittinggi pada pukul tujuh pagi: pengeras suara pasar, los tengah dengan meja penimbang cabai, denting sendok warung kopi. Rumah gadang keluarga Sekarini dengan lemari arsip berisi buku-buku cerita terakhir warga. Cermin kecil berbingkai kuningan yang berembun dari dalam dan menulis dengan potongan kata. Pekerjaan merias jenazah dengan peralatan dan kain kafan yang dihitung seperti stok dagangan. Adat Minangkabau: wasiat lisan, pernikahan adat, dan seorang datuk yang hanya bicara dengan peribahasa. Bukit kecil di timur kota tempat gerhana dulu disaksikan, dibaca lewat peta topografi lama peninggalan ayah Zahran. Ilmu geografi (skala, garis kontur, orientasi peta) adalah keterampilan warisan ayahnya dan alat Zahran mengambil keputusan, bukan hiasan.
+
+### 5. Tiga adegan besar visual
+
+1. **Awal (bab 1):** pengumuman kematian Mak Uniang dibacakan lewat pengeras suara pasar; di los tengah, di atas meja penimbang cabai dan di depan puluhan pedagang, kotak beludru merah dibuka dan cermin pusaka berpindah tangan. Sesudah adegan ini Zahran bukan lagi perias biasa: ia penjaga arsip di depan saksi satu pasar.
+2. **Tengah (bab 12):** akad pernikahan kontrak adat di rumah gadang, dihadiri dua keluarga yang saling curiga; di tengah prosesi yang kaku dan penuh peribahasa, cermin yang diletakkan di dekat pelaminan berembun dari dalam dan menulis potongan kata yang hanya dilihat Zahran. Sesudah adegan ini pernikahan tidak bisa lagi pura-pura hanya urusan kertas: cermin ikut menjadi saksi.
+3. **Klimaks (bab 19-21):** malam gerhana di bukit timur kota; Datuk Rajo akhirnya membuka mulut, cermin berembun penuh lalu jernih, dan Zahran mengucapkan kebenarannya sendiri di hadapan para saksi di bawah langit yang gelap di tengah malam. Sesudah adegan ini tidak ada lagi cerita yang bisa ia sembunyikan, termasuk ceritanya sendiri.
+
+**Poster (satu kalimat):** Seorang perias jenazah mengangkat cermin kecil berembun ke arah gerhana di atas bukit timur, sementara Jam Gadang dan Pasar Atas membentang kecil di bawahnya.
+
+### 6. Suara tokoh
+
+- **Zahran Sekarini (INTJ):** kalimat pendek, rapi, berurutan seperti langkah kerja merias jenazah. Sapaan hormat selalu lengkap: Bundo, Mak, Datuk. Yang tidak pernah ia katakan langsung: bahwa ia takut, bahwa ia rindu ayahnya. Perasaannya keluar sebagai kalimat kerja, misalnya "itu belum selesai" atau "biar saya yang mencatat".
+- **Rafif Rajo (ISTP):** kalimat pendek dan kering, sinis terhadap adat, humor tipis tanpa tertawa. Memanggil Zahran dengan nama saja. Yang tidak pernah ia katakan langsung: bahwa ia peduli. Kepeduliannya muncul sebagai kehadiran: ia datang, ia mengantar, ia menunggu, tanpa mengumumkan alasannya.
+- **Datuk Rajo Alam:** hanya bicara dengan peribahasa dan tidak pernah menjawab pertanyaan secara langsung. Satu peribahasa darinya adalah satu keputusan; orang lain yang harus menerjemahkan, dan terjemahan yang salah adalah risiko pendengarnya.
+- **Bundo Ratna:** berhitung seperti pedagang kain: angka, meter, harga, sisa. Kelembutannya tidak pernah berupa kata sayang, melainkan berupa kunci kedua yang ia simpan belasan tahun dan makanan yang ia letakkan tanpa komentar.
+- **Sari:** pertanyaan langsung tanpa basa-basi, register anak sekolah masa kini, berani menanyakan yang tidak berani ditanyakan orang dewasa, dan semua cerita pasar ia rekam dengan ponselnya.
+
+### 7. Subplot cermin
+
+Sari, keponakan Zahran, adalah penjaga arsip versi kecil dan modern: ia merekam cerita-cerita pasar dengan ponselnya, seperti Zahran menulis cerita terakhir ke buku arsip. Di tengah cerita Sari merekam pesan terakhir seorang pedagang tua tanpa sengaja, dan tergoda memutarnya untuk keluarga pedagang itu demi dipuji sebagai pembawa kabar. Ia akhirnya menahan diri: rekaman hanya ia serahkan kepada orang yang disebut namanya di dalam pesan, tanpa memutarnya di depan orang lain. Pilihan kecil Sari yang benar lebih dulu menjadi cermin bagi Zahran: menyimpan cerita orang adalah amanah, tetapi menyimpan cerita sendiri sampai membusuk adalah pengingkaran. Hasil subplot ini mengomentari pilihan klimaks Zahran, yang akhirnya berani membuka ceritanya sendiri dengan cara yang sama benarnya: diucapkan oleh pemiliknya, di depan saksi yang tepat.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+
+1. **Aturan dunia (tanam bab 1, dipakai bab 12, dibayar penuh bab 20):** aturan harga pesan. Di bab 1 Zahran membaca pesan embun pertama tetapi menolak membayar, sehingga pesan berikutnya datang sebagai peringatan yang menyesatkan. Di bab 12, sesudah akad, ia membayar satu kebenaran kecil kepada Rafif dan potongan embun untuk pertama kalinya menjadi lebih utuh. Di bab 20 ia membayar kebenaran terbesarnya dan pesan ayahnya menjadi selesai.
+2. **Benda (tanam bab 1, dipakai bab 6, panen bab 19, kembali bab 25):** peta topografi lama di dasar kotak cermin, dengan lingkaran pensil Mak Uniang dan tulisan "Di sini" di bukit timur. Di bab 6 Zahran memakai skala dan garis konturnya untuk menentukan rute naik dari timur. Di bab 19 peta yang sama memimpin rombongan ke titik saksikan gerhana. Di bab 25 Zahran menggambar lingkaran baru di peta itu, menandai tempat arsip dibuka untuk warga, sehingga peta warisan ayahnya menutup lingkaran bab 1.
+3. **Kalimat (tanam bab 1, panen bab 20):** kalimat ikonik pada label cermin, "Dengarkan dulu, baru bicara." Di bab 1 kalimat itu dibacakan keras-keras oleh Pak Lurah Pasar dan diulang Zahran sebagai tata cara kerja biasa. Di bab 20, sebelum mengucapkan kebenarannya sendiri, Zahran mengucapkan kalimat itu kepada para saksi dengan makna yang berubah: ia sudah mendengarkan semua orang selama bertahun-tahun, dan malam itu gilirannya bicara.
+4. **Bebas 1 (tanam bab 1, panen bab 20-21):** pesan embun pertama, "JANGAN PERCAYA PESAN PERTAMAKU", beserta tanggal besok di bawahnya. Ternyata pesan pertama yang tidak boleh dipercaya adalah versi resmi malam gerhana yang selama ini diceritakan kota: Datuk Rajo membukanya di klimaks, bahwa kepergian ayah Zahran bukan aib dan bukan pengkhianatan, melainkan pilihan yang dilindungi oleh kebohongan orang-orang yang mencintainya.
+5. **Bebas 2 (tanam bab 4, panen bab 18 dan 21):** kunci kedua lemari arsip yang disimpan Bundo Ratna dan tidak pernah ia sebut. Di bab 18 Bundo menyerahkan kunci itu sambil mengakui kebenarannya sendiri, dan di bab 21 kunci kedua membuka ruang dalam lemari berisi buku pertama arsip, buku tulisan tangan pendiri keluarga, yang menjadi dasar aturan baru arsip.
+
+### 9. Aturan dunia (satu kalimat)
+
+Setiap pesan terakhir yang dibaca dari cermin atau arsip menuntut harga berupa satu kebenaran yang selama ini disembunyikan pendengarnya, dan bila harga itu tidak dibayar, pesan berikutnya hanya datang sebagai potongan yang menyesatkan.
+
+- **Awal (bab 1):** aturan dipakai dan dilanggar sekaligus. Zahran membaca pesan embun pertama, menolak membayar dengan kebenarannya, dan menerima akibatnya: pesan berikutnya adalah peringatan yang membingungkan.
+- **Tengah (bab 12):** aturan dipakai dengan sadar. Sesudah akad kontrak, Zahran membayar satu kebenaran kecil dan menerima potongan pesan yang lebih utuh, bukti bahwa aturan itu bukan ancaman kosong.
+- **Klimaks (bab 20):** aturan dibayar penuh. Zahran mengucapkan kebenaran yang paling lama ia sembunyikan di depan saksi, dan pesan ayahnya menjadi satu-satunya pesan yang selesai malam itu.
+
+### 10. Lawan
+
+Lawan utama adalah **diri sendiri**: kebiasaan Zahran mendengar semua orang dan membungkam ceritanya sendiri, ditambah masa lalu keluarganya yang belum selesai. Tekanan pendukung datang dari **sistem**: adat dan wasiat lisan yang mengikat arsip pada syarat pernikahan, serta tuduhan keluarga Datuk bahwa keluarga Sekarini mencuri cerita orang. Tidak ada penjahat tunggal; yang harus dikalahkan Zahran adalah diamnya sendiri, dan klimaks membuktikan ia mengalahkannya dengan pilihan, bukan dengan kejadian.
+
+### 11. Kalimat ikonik dan uji cabut
+
+- **Kalimat:** "Dengarkan dulu, baru bicara." (4 kata, lahir dari aturan dunia: cermin hanya memberi potongan, maka pendengar wajib mendengar sampai utuh sebelum berbicara atau menghakimi, dan harga pesan hanya terbaca oleh orang yang sungguh mendengar.)
+- **Kemunculan pertama (bab 1):** dibacakan keras-keras oleh Pak Lurah Pasar dari label cermin di depan saksi pasar, lalu diulang Zahran dengan bunyi biasa, sebagai tata cara kerjanya sebagai pendengar cerita terakhir.
+- **Kemunculan kedua (bab 20):** diucapkan Zahran di bukit timur sebelum ia membayar harga pesan ayahnya; maknanya berubah, dari aturan mendengar orang lain menjadi izin bagi dirinya sendiri untuk akhirnya bicara.
+- **Uji cabut:** dicabut dari novel ini, kalimat itu tetap berdiri sebagai nasihat utuh tentang mendengar sebelum menilai, dan bisa dikutip pembaca untuk hidupnya sendiri. Di dalam novel, kalimat itu adalah poros busur Zahran: separuh cerita ia hanya mendengar, dan klimaksnya adalah keberaniannya bicara.
+
+### Uji trailer bab 1
+
+Kejadian bab 1 yang menjadi trailer seluruh novel: di pasar yang ramai, seorang perias jenazah diumumkan lewat pengeras suara menjadi penjaga cermin yang berembun dari dalam; malam harinya cermin itu menulis peringatan "JANGAN PERCAYA PESAN PERTAMAKU" dan sebuah tanggal, tanggal besok. Orang yang mendengar bab 1 diceritakan akan menebak seluruh novelnya: akan ada pesan-pesan terakhir yang saling bertentangan, rahasia tentang ayah sang penjaga, seorang saksi tua yang menolak bicara, dan harga yang harus dibayar sebelum kebenaran boleh utuh. Bab 1 adalah miniatur janji itu: warisan di depan saksi, peta warisan ayah, embun pertama, dan satu nama yang tidak berani disebut Zahran.

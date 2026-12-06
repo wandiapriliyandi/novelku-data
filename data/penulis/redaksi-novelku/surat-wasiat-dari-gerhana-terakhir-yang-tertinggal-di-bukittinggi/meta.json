@@ -4,6 +4,126 @@
       "file": "bab-01.md",
       "judul": "Cermin yang Berembun di Pagi Hari",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Jalan Memutar dari Timur",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Merias Penjaga Terakhir",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Dua Lubang Kunci",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Peribahasa Datuk",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Garis Pensil Kedua",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Syarat Dibacakan di Depan Saksi",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Tuduhan di Los Tengah",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Suara di Ponsel Sari",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Goresan di Lubang Kunci Kedua",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Malam Sebelum Akad",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Akad di Depan Lemari",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Buku Induk",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Tukang Kunci di Los Besi",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Saksi yang Hampir Pergi",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Menghitung Jalan ke Bukit",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Lampu di Lereng Barat",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Kunci di Lipatan Kebaya",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Naik dari Timur",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Dengarkan Dulu, Baru Bicara",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Buku Pertama",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Menulis Ceritaku Sendiri",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Hari Pertama Arsip Dibuka",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Embun di Siang Hari",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Lingkaran Baru di Peta Ayah",
+      "nomor": 25
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +134,13 @@
     "Sekolah"
   ],
   "judul": "Pesan Terakhir",
-  "jumlah_bab": 1,
+  "jumlah_bab": 25,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Zahran Sekarini adalah perias jenazah dari keluarga yang selama empat generasi diam-diam menyimpan arsip kota: cerita-cerita terakhir orang Bukittinggi sebelum pergi. Ketika penjaga arsip terakhir wafat, cermin kecil pusaka yang selalu berembun dari dalam diserahkan kepadanya di tengah Pasar Atas, dan wasiat lama menuntut syarat mustahil — saksi terakhir kejadian malam gerhana hanya mau bicara bila Zahran menikah dengan cucunya. Embun pertama di cermin itu justru memperingatkannya untuk tidak memercayai pesan pertama, dan menampilkan tanggal besok. Novel ringan pola miniseri: target 25 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Zahran Sekarini adalah perias jenazah dari keluarga yang selama empat generasi diam-diam menyimpan arsip kota: cerita-cerita terakhir orang Bukittinggi sebelum pergi. Ketika penjaga arsip terakhir wafat, cermin kecil pusaka yang selalu berembun dari dalam diserahkan kepadanya di tengah Pasar Atas, dan wasiat lama menuntut syarat mustahil ,  saksi terakhir kejadian malam gerhana hanya mau bicara bila Zahran menikah dengan cucunya. Embun pertama di cermin itu justru memperingatkannya untuk tidak memercayai pesan pertama, dan menampilkan tanggal besok. Novel ringan pola miniseri: 25 bab, tamat.",
   "slug": "surat-wasiat-dari-gerhana-terakhir-yang-tertinggal-di-bukittinggi",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
