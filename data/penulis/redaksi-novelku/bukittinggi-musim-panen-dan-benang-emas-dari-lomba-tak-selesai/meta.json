@@ -1,1 +1,186 @@
-{"bab":[{"file":"bab-01.md","judul":"Radio di Ruang Terkunci","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Religi","Fantasi","Fiksi Ilmiah"],"judul":"Siapa Pemilik Radio Tua?","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Fitri Krisnanda, apoteker yang meracik sambil bernyanyi, menjalani hari-harinya di pasar induk di Bukittinggi. Konflik pecah ketika ia menemukan bukti bahwa sejarah resmi tempat itu ditulis oleh pihak yang kalah Di tengah pusaran bengkel tua yang memperbaiki lebih dari mesin, ia harus mengungkap lokasi ruang yang dihapus dari denah sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"bukittinggi-musim-panen-dan-benang-emas-dari-lomba-tak-selesai","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Radio di Ruang Terkunci",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Radio yang Kusembunyikan",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Nama yang Diadili",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Harga untuk Orang Lain",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Foto di Balik Kardus",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Nama yang Terhapus",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Piagam yang Dibaca Keras",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Tanggal di Botol",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Anak yang Menyebut Nama Itu",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Uang Palsu",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Lagu yang Dikenalinya",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Api di Los Lama",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Halaman yang Diambil",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Harga yang Pindah Alamat",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Radio di Siang Bolong",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Tangan yang Gemetar",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Nama yang Diucapkan di Balai",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Pagi Inventarisasi",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Yang Berani Bicara",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Lagu yang Bukan Lagu Ibu",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Berita yang Terlalu Besar",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Peringatan yang Ditertawakan",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Persiapan yang Dituduh",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Kunci Kedua Berputar",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Siaran yang Dibiarkan Selesai",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Di Atas Meja Los",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Api yang Berubah Bentuk",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Jahitan di Kain Pembungkus",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Pengakuan Kepala Pasar",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Lagu Keluarga Pemilik Radio",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Halaman Terakhir Dibacakan",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Tidur Tanpa Beban",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Pasar Buka Seperti Biasa",
+      "nomor": 33
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Religi",
+    "Fantasi",
+    "Fiksi Ilmiah"
+  ],
+  "judul": "Siapa Pemilik Radio Tua?",
+  "jumlah_bab": 33,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Fitri Krisnanda, apoteker yang meracik sambil bernyanyi, menjalani hari-harinya di pasar induk di Bukittinggi. Konflik pecah ketika ia menemukan bukti bahwa sejarah resmi tempat itu ditulis oleh pihak yang kalah Di tengah pusaran bengkel tua yang memperbaiki lebih dari mesin, ia harus mengungkap lokasi ruang yang dihapus dari denah sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "bukittinggi-musim-panen-dan-benang-emas-dari-lomba-tak-selesai",
+  "status": "tamat",
+  "unggulan": false
+}

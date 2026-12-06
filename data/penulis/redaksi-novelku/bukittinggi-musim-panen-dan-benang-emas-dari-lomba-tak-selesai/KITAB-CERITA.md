@@ -100,3 +100,63 @@ Fitri Krisnanda, apoteker di pasar induk Bukittinggi yang biasa meracik obat sam
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | amanah/tanggung jawab |
 | elemen_pendukung_khas | foto/arsip keluarga |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline (memuat harga)
+Fitri Krisnanda, apoteker pasar induk Bukittinggi, menemukan radio kayu tua yang menyiarkan berita esok hari dan harus membuktikan kebenaran yang tidak mau didengar siapa pun demi menyelamatkan pasar dan orang-orangnya, dengan harga nama baiknya, izin apoteknya, dan rahasia asal-usulnya sendiri yang ikut terbongkar.
+Tema: kebenaran yang ditunda tetap menagih, hanya alamat tagihannya yang berpindah.
+
+### 2. Busur tokoh dan luka ganda
+- **Mau:** hidup tenang menjaga apotek, menulis catatan pasar untuk koran lokal, tidak menonjol.
+- **Butuh:** berani mengucapkan kebenaran yang ia ketahui pada saat kebenaran itu masih bisa mengubah keputusan orang, bukan sesudah semuanya terjadi.
+- **Luka terlihat:** Fitri anak angkat yang tidak pernah diberi tahu asal-usul darahnya; ia tumbuh merasa namanya pinjaman dan tempatnya di pasar hanya titipan, sehingga ia ragu dirinya berhak membela sejarah pasar.
+- **Kebiasaan salah yang diulang:** setiap kali mengetahui kebenaran yang menyakitkan, Fitri mencatatnya diam-diam, menundanya dengan alasan melindungi orang lain, dan menyelidiki sendiri. Akhir bab 1 adalah contoh pertamanya: ia memilih menyembunyikan radio dan mencari tahu sendiri siapa pemiliknya.
+- **Pilihan klimaks:** di bab 26 Fitri mengucapkan peringatan dari siaran semalam di depan seluruh pasar sebelum bukti lengkap terkumpul, dan mengakui di depan orang banyak bahwa diamnya selama ini bukan perlindungan, melainkan ketakutan.
+- **Keadaan akhir:** Fitri tidak lagi mencatat untuk dirinya sendiri; catatan pasarnya terbit dengan namanya, dan ia menerima asal-usulnya yang terungkap, pahit tetapi utuh.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1-11):** taruhan nyawa dan nama. Siaran pertama menyangkut nyawa Baim; siaran-siaran berikutnya menguji apakah Fitri gila atau benar, dan reputasinya sebagai apoteker dipertaruhkan di hadapan para pedagang.
+- **Sepertiga tengah (bab 12-22):** taruhan melebar ke pasar. Siaran mulai menyangkut kebakaran kecil, sengketa los, dan nama baik para saksi tua; Fitri menemukan sejarah resmi pasar ditulis pihak yang kalah, dan orang-orang yang tahu versi asli mulai diam atau menjauh.
+- **Sepertiga akhir (bab 23-33):** taruhan kehormatan dan warisan. Siaran mengumumkan kejadian buruk besar yang akan menimpa pasar pada puncak musim panen; Fitri harus memperingatkan semua pihak sebelum ada bukti yang bisa ia tunjukkan, dengan risiko izin apoteknya dicabut, dirinya diusir dari pasar, dan rahasia bahwa ia pewaris asli pemilik radio terbongkar bersamaan.
+
+### 4. Dunia khas
+Pasar induk Bukittinggi masa kini: los sayur yang buka sebelum subuh, gudang obat yang hanya boleh dibuka dua pemegang kunci, prasasti peringatan pasar di pintu masuk, buku peringatan yang disimpan kepala pasar, radio-radio kecil pedagang yang saling bersahutan, dan musim panen yang merangkap musim lomba. Di pasar ini berita berjalan dari mulut ke mulut lebih cepat daripada pengeras suara, dan nama baik adalah mata uang kedua sesudah uang.
+
+### 5. Tiga adegan besar visual
+- **Awal (bab 1):** gudang terkunci terbuka selebar dua jari; di atas tumpukan kardus parasetamol, radio kayu berdebu menyala sendiri, jarum gelombangnya bergerak tanpa tangan, dan penyiarnya menyebut tanggal besok.
+- **Tengah (bab 16):** Fitri meletakkan radio tua itu di los Haji Malin di hadapan pedagang yang berkerumun; siaran esok hari berbunyi menyebut pasar mereka sendiri, dan Haji Malin, yang seumur hidupnya mematikan radio apa pun di dekatnya, mengangkat tangan gemetar ke arah tombol putar itu sementara semua orang menahan napas.
+- **Klimaks (bab 26):** pada puncak keramaian musim panen, Fitri berdiri di atas meja los tengah pasar dan mengumumkan peringatan dari siaran semalam kepada ratusan pedagang; sebagian mencemooh, sebagian membeku, dan di barisan paling belakang Haji Malin untuk pertama kalinya tidak mematikan radio yang berbunyi.
+- **Poster:** seorang apoteker muda berdiri di tengah pasar yang membeku sambil memegang radio kayu tua yang menyala sendiri, semua pedagang menatapnya, dan satu lelaki tua di belakang menunduk dengan tangan berhenti di atas radionya sendiri.
+
+### 6. Suara tokoh
+- **Fitri Krisnanda (INFJ):** kalimat pendek, jernih, baku ringan; meracik obat sambil bernyanyi pelan; menyapa yang lebih tua dengan Uni dan Uda. Yang tidak pernah ia katakan langsung: bahwa ia takut, dan bahwa ia tidak tahu siapa dirinya. Ia mengganti pengakuan dengan pertanyaan.
+- **Pak Ujang (ENTJ, lawan):** kalimat perintah yang dibungkus gurauan; memanggil Fitri dengan sapaan "Tri" seolah keluarga; kalimat andalannya "saya tidak tahu apa-apa" selalu disertai senyum. Yang tidak pernah ia katakan langsung: kunci kedua ada di tangannya pada malam radio itu muncul.
+- **Haji Malin:** sangat hemat kata, bahasa Minang tua, kalimat sering berhenti di tengah. Yang tidak pernah ia katakan langsung: nama pemilik radio. Ia berbicara lewat tindakan, terutama mematikan radio.
+- **Uni Rosma:** cerewet dan cepat di pasar, kalimat panjang beruntun soal harga dan los; bila menyangkut Baim, kalimatnya pecah menjadi pendek-pendek dan berulang.
+
+### 7. Subplot cermin
+Uni Rosma menghadapi versi kecil dari masalah Fitri: ia menunda membawa Baim ke rumah sakit semalaman karena takut biaya dan malu dianggap tidak becus mengurus anak, lalu hampir membiarkan penundaan itu terkubur. Di sepertiga tengah ia mengakuinya dengan suara keras di depan dokter dan tetangga los, dan pengakuan itu diterima sebagai pertolongan, bukan aib. Pengakuan kecil Uni Rosma adalah cermin yang menunjukkan kepada Fitri bahwa kebenaran yang diucapkan memang menagih harga, tetapi harganya lebih ringan daripada kebenaran yang disimpan.
+
+### 8. Tanam dan panen (komposisi v2)
+- **Aturan dunia:** ditanam bab 1, dipakai bab 14, dibayar bab 26. Lihat butir 9.
+- **Benda:** kunci gudang kedua di tangan Pak Ujang, ditanam bab 1. Panen bab 24 dan 27: terungkap siapa yang memakai kunci itu pada malam radio muncul, dan pengakuan itu membuka rantai pengkhianatan dari dalam.
+- **Kalimat:** kalimat ikonik "Berita esok, keputusan hari ini", ditanam bab 1 diucapkan Fitri kepada Uni Rosma. Panen bab 27: Fitri mengucapkannya di depan seluruh pasar dengan makna yang berubah, bukan lagi alasan untuk bertindak diam-diam, melainkan pengakuan terbuka bahwa ia menerima harga keputusannya.
+- **Bebas 1:** lagu lama yang dinyanyikan ibu Fitri keluar dari radio pada pagi pertama, ditanam bab 1. Panen bab 30: lagu itu ternyata lagu keluarga pemilik asli radio, dan dari lagu itulah Haji Malin akhirnya bersedia menyebut nama pemiliknya.
+- **Bebas 2:** kebiasaan Haji Malin mematikan radio apa pun yang terdengar di dekatnya, ditanam bab 2. Panen bab 25 dan 26: untuk pertama kalinya ia membiarkan siaran berbunyi sampai selesai di depan orang banyak; diamnya yang berubah menjadi kesaksian.
+
+### 9. Aturan dunia
+Satu kalimat: yang disiarkan radio tentang esok hari tidak dapat dibatalkan; yang dapat diubah hanya keputusan orang yang mendengarnya, dan setiap keputusan yang berubah selalu menagih harga.
+- **Akibat bila dilanggar:** siapa pun yang berusaha membatalkan kejadiannya, atau mendengar siaran lalu tidak mengubah keputusannya, akan menyaksikan kejadian itu berlangsung persis seperti disiarkan, dan harganya jatuh lebih berat kepada orang yang paling ia sayangi.
+- **Pemakaian awal (bab 1):** Fitri mengubah keputusannya; ia tidak menjual penurun panas, melainkan merujuk Baim saat itu juga. Baim selamat, dan harganya adalah Fitri kini terikat pada rahasia radio.
+- **Pemakaian tengah (bab 14):** Fitri mencoba mencegah satu kejadian dengan menahan informasi dari orang yang bersangkutan; kejadian itu tetap berlangsung lewat jalan lain, dan orang lain yang membayar.
+- **Pemakaian klimaks (bab 26):** Fitri mengubah keputusan ratusan orang sekaligus dengan mengucapkan peringatannya di depan umum; kejadian besar itu berubah bentuk, dan harga terbesarnya jatuh kepada Fitri sendiri.
+
+### 10. Lawan
+Jenis lawan: ORANG, pengkhianat dari dalam. Pak Ujang, kepala pasar pemegang kunci gudang kedua, ENTJ, yang menjaga sejarah resmi versi pihak yang kalah demi kedudukan dan bagian tanah los keluarganya. Lawan kedua dinyatakan terus terang: diri Fitri sendiri, kebiasaan diamnya, yang harus ia kalahkan lebih dulu sebelum Pak Ujang bisa dikalahkan.
+
+### 11. Kalimat ikonik
+"Berita esok, keputusan hari ini." Lima kata, lahir dari aturan dunia: berita boleh datang dari esok hari, tetapi keputusan hanya bisa diambil hari ini. Kemunculan pertama di bab 1 sebagai kalimat biasa Fitri kepada Uni Rosma saat memutuskan rujukan Baim. Kemunculan kedua di bab 27 di depan seluruh pasar, maknanya berubah: keputusan hari ini kini berarti keberanian berkata benar sebelum bukti lengkap, dengan harga yang ia terima. Uji cabut: di luar novel, kalimat ini tetap utuh sebagai pegangan bagi siapa pun yang mendengar kabar buruk tentang esok dan harus bertindak hari ini.
+
+### Uji trailer bab 1
+Kejadian bab 1 yang menjadi miniatur seluruh novel: seorang apoteker membuka gudang obatnya yang terkunci dan menemukan radio antik yang tidak ada dalam inventaris mana pun, menyiarkan berita esok hari tentang seorang anak yang akan kritis karena terlambat dirujuk dari pasar itu. Pagi yang sama, ibu anak itu datang; apoteker itu mengenali tanda dehidrasi berat, menolak sekadar menjual penurun panas, dan merujuk anak itu saat itu juga, sehingga siaran itu tidak terjadi. Malamnya radio itu menyala lagi dan mengumumkan keputusan yang harus diambil perempuan itu sendiri besok. Siapa pun yang mendengar cerita bab 1 ini akan menebak seluruh novelnya: seorang perempuan yang memegang berita esok hari harus memutuskan, siaran demi siaran, kebenaran apa yang berani ia katakan hari ini dan harga apa yang sanggup ia bayar.
