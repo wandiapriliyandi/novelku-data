@@ -1,1 +1,100 @@
-{"bab":[{"file":"bab-01.md","judul":"Pesan Tanpa Nama","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Romansa","Petualangan"],"judul":"Mengapa Lampunya Tak Pernah Padam?","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Intan Jayanegara, pegawai kecamatan yang menemukan berkas ganda, menjalani hari-harinya di SMP satu atap di pedalaman Kalimantan. Konflik pecah ketika festival/pertandingan tahunan menjadi taruhan terakhir reputasi tempat itu Di tengah pusaran penulis pidato yang kehilangan suaranya, ia harus mengungkap isi kotak musik yang hanya berbunyi sekali setahun sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"payung-hitam-dari-tahun-1974-milik-intan","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Pesan Tanpa Nama",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Kalender di Dinding",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Dua Berkas, Satu Tanah",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Kotak yang Tidak Berbunyi",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Senyum yang Belum Selesai",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Kalimat yang Berhenti di Tengah",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Nama di Buku Induk",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Malam Tanpa Listrik",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Surat dari Keluarga Besar",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Kelas yang Kosong",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Tawaran Terakhir",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Di Balik Kalender Tertua",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Nama yang Diucapkan",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Lagu Ibu",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Datang Tanpa Berkas",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Tanggal Esok Hari",
+      "nomor": 16
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Romansa",
+    "Petualangan"
+  ],
+  "judul": "Mengapa Lampunya Tak Pernah Padam?",
+  "jumlah_bab": 16,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Intan Jayanegara, pegawai kecamatan yang menemukan berkas ganda, menjalani hari-harinya di SMP satu atap di pedalaman Kalimantan. Konflik pecah ketika festival/pertandingan tahunan menjadi taruhan terakhir reputasi tempat itu Di tengah pusaran penulis pidato yang kehilangan suaranya, ia harus mengungkap isi kotak musik yang hanya berbunyi sekali setahun sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "payung-hitam-dari-tahun-1974-milik-intan",
+  "status": "tamat",
+  "unggulan": false
+}
