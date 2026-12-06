@@ -92,3 +92,57 @@ Prasetyo Danendra, dosen muda ilmu komunikasi, pulang ke Merak sebagai pembina F
 | unsur_ilmu_sisipan | kelautan |
 | nilai_akhlak_diusung | rasa syukur |
 | elemen_pendukung_khas | tidak ada elemen pendukung khas |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline (memuat harga)
+Prasetyo Danendra, dosen muda yang pernah menyelamatkan Festival Dermaga dengan satu kebohongan tentang wasiat lisan pendiri festival, harus membongkar syarat asli wasiat itu dari kaset rekaman tahun 1998 sebelum malam terakhir festival, dan harga yang harus ia bayar adalah mengakui kebohongannya sendiri di atas panggung yang sama, di depan seluruh kota yang selama ini memercayainya.
+
+### 2. Busur tokoh dan luka ganda
+- **Mau:** festival berjalan dan nama baik dirinya serta keluarganya sebagai orang yang bisa diandalkan tetap utuh.
+- **Butuh:** berhenti menyelamatkan keadaan dengan kata-kata dan berani menanggung akibat dari kebenaran.
+- **Luka terlihat:** namanya terpampang di prasasti pintu dermaga sebagai pemberi izin yang dipercaya warga; seluruh Merak menatapnya sebagai penjamin festival, sehingga kebohongannya bukan lagi miliknya sendiri.
+- **Kebiasaan salah yang diulang:** improvisasi kalimat penyelamat. Setiap kali keadaan mendesak, entah izin dipersoalkan, rencana penimbunan mangrove ditekan, atau sponsor mengancam mundur, refleks pertamanya adalah mengarang kalimat yang menenangkan semua orang.
+- **Pilihan klimaks:** pada malam terakhir festival (bab 35), sebelum pengeras suara mengulang kebohongannya, Prasetyo naik ke panggung dan mengakui sendiri bahwa izin wasiat itu karangannya, lalu membacakan syarat asli ketiga. Ia menyembuhkan kebiasaan salahnya dengan melakukan kebalikannya di tempat yang sama.
+- **Keadaan akhir:** prasasti diganti dengan aturan festival yang transparan; Prasetyo tidak lagi dikenal sebagai penjamin, melainkan sebagai orang yang pernah salah dan mengaku.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1-14), taruhan nama:** kaset menyebut nama Prasetyo di depan dua ribu orang; syarat pertama terbongkar; skandal mulai menyebar dan posisinya sebagai pembina dipertanyakan.
+- **Sepertiga tengah (bab 15-28), taruhan kampung:** perusahaan memakai skandal dan brosur berisi kalimat karangannya untuk menekan warga agar menyetujui penimbunan mangrove; sponsor mengancam mundur; pelanggaran syarat kedua memicu kejadian aneh yang mengancam festival dan tambak warga.
+- **Sepertiga akhir (bab 29-43), taruhan kehormatan:** malam terakhir mendekat; bila Prasetyo diam, pengeras suara akan mengulang kebohongannya di depan kota; bila ia mengaku, ia kehilangan nama baiknya, tetapi festival dan mangrove selamat dengan dasar yang jujur.
+
+### 4. Dunia khas
+Dermaga feri Merak dan kampung nelayan di sekitarnya: hidup diatur jadwal feri dan pasang surut, gudang radio Bang Udin menyimpan kaset siaran festival sejak 1998, prasasti kecil di pintu dermaga mengabadikan kalimat yang dikutip semua orang, dan hutan mangrove di belakang dermaga adalah benteng tambak warga.
+
+### 5. Tiga adegan besar visual
+- **Awal (bab 1):** malam pembukaan, dua ribu warga memenuhi dermaga; kaset tahun 1998 diputar dari meja mixer Bang Udin dan menyebut nama lengkap Prasetyo yang sedang berdiri di sisi panggung memegang map acara. Yang berubah: rahasia yang selama ini aman menjadi urusan seluruh kota.
+- **Tengah (bab 21):** sidang warga di balai kampung ketika air pasang mulai menggenangi lantai; perusahaan menunjukkan brosur berisi kalimat karangan Prasetyo sebagai dasar penimbunan mangrove, dan Prasetyo harus memilih membela mangrove dengan data atau membela namanya sendiri. Yang berubah: kebohongannya berhenti menjadi alat penyelamat dan menjadi senjata lawan.
+- **Klimaks (bab 35):** malam terakhir festival di panggung dermaga di atas air pasang; pengeras suara mulai berdesis untuk mengulang kebohongan tahun lalu, dan Prasetyo merebut mikrofon untuk mengaku lebih dulu. Yang berubah: ia menanggung sendiri akibat yang selama ini ia takuti.
+- **Poster:** seorang pria berdiri sendirian di panggung dermaga pada malam terakhir festival, menghadap mikrofon dan ribuan warga, sementara sebuah kaset tua berputar di sampingnya dan air pasang naik gelap di bawah panggung.
+
+### 6. Suara tokoh
+- **Prasetyo:** kalimat rapi dan meyakinkan seperti dosen, suka membuka penjelasan dengan kata "begini"; tidak pernah mengatakan "saya berbohong" secara langsung sebelum klimaks, ia selalu berlindung di balik kalimat "saya hanya menyampaikan".
+- **Laras:** kalimat pendek, tegas, tanpa basa-basi; tetap memanggil "Bapak" kepada Prasetyo bahkan ketika marah; tidak pernah meminta tolong, ia memerintah dengan data, dan semua bukti ia simpan dalam map plastik bening.
+- **Pak Haji Dulah:** bicara dengan perumpamaan pasang surut dan musim ikan, kalimat panjang berirama seperti petuah; tidak pernah menyebut nama orang ketika menegur, ia menegur keadaannya.
+- **Bang Udin:** bahasa penyiar radio, membuka dengan "permisi, permisi", menyebut tahun dan frekuensi seperti menyebut nama orang; tidak pernah membuang atau menghapus rekaman apa pun.
+- **Nadia:** bahasa media sosial yang cepat dan ceplas-ceplos, merekam dulu baru bertanya; tidak pernah menulis keterangan unggahan yang jujur bila versi dramatis lebih banyak ditonton.
+
+### 7. Subplot cermin
+Nadia, keponakan Prasetyo, pernah mengunggah potongan video festival yang ia sunting agar tampak dramatis; potongan itu menyebar dan membuat seorang warga dituduh mencuri dana festival. Nadia menghadapi versi kecil dari masalah pamannya: satu ketidakjujuran kecil yang tumbuh besar karena disebarkan banyak orang. Di bab 30 ia mengunggah koreksi terbuka dan meminta maaf di akun resmi festival. Keberaniannya mengomentari pilihan Prasetyo: mengaku lebih dulu jauh lebih ringan daripada menunggu dibongkar.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+- **Aturan dunia:** syarat pertama wasiat ditanam di bab 1 lewat kaset; dipanen di bab 35 ketika pengeras suara hendak mengulang kebohongan Prasetyo di malam terakhir.
+- **Benda:** prasasti kecil di pintu dermaga yang memuat kalimat karangan Prasetyo, ditanam di bab 1; dipanen di bab 43 ketika prasasti itu diganti dengan aturan festival yang baru dan jujur.
+- **Kalimat:** kalimat ikonik "Suara dusta selalu pulang" ditanam di bab 1 dari mulut Pak Haji Dulah; dipanen di bab 35 ketika Prasetyo mengucapkannya sendiri sebelum mengaku.
+- **Bebas 1:** frasa "dan lahan di belakangnya" dalam brosur festival, ditanam di bab 1; dipanen di bab 21 ketika perusahaan memakainya sebagai dasar penimbunan mangrove, dan di bab 38 ketika frasa itu resmi dicabut dari semua dokumen festival.
+- **Bebas 2:** tangga wahyu syarat wasiat: syarat kedua ditemukan di bab 9, syarat ketiga ditemukan di bab 30, dan keduanya dibacakan utuh pada klimaks bab 35-37.
+
+### 9. Aturan dunia
+Satu kalimat: kebohongan yang diucapkan dari panggung dermaga akan diulang oleh pengeras suara kepada pemiliknya pada malam terakhir festival. Akibat bila aturan ini bekerja atas seorang pendusta: suara dustanya kembali terdengar di depan seluruh kota pada malam terakhir, tanpa bisa dihentikan oleh pemiliknya. Pemakaian dalam cerita: awal (bab 1, kaset membacakan syarat pertama beserta akibatnya), tengah (bab 18, satu kalimat dusta kecil panitia di panggung membuat pengeras suara berdesis mengulang potongannya lebih awal sebagai peringatan), klimaks (bab 35, aturan itu hampir menelan Prasetyo dan ia mendahuluinya dengan pengakuan).
+
+### 10. Lawan
+Lawan utama berjenis diri sendiri: kebiasaan Prasetyo menyelamatkan keadaan dengan kebohongan kecil. Lawan pendukung berjenis sistem: perusahaan yang memanfaatkan skandal dan kalimat karangannya untuk menimbun mangrove, ditambah sengketa ahli waris yang menekan dari sisi izin. Keduanya hanya bisa menang selama Prasetyo tetap diam.
+
+### 11. Kalimat ikonik dan uji trailer bab 1
+- **Kalimat ikonik:** "Suara dusta selalu pulang." Empat kata, lahir dari aturan dunia tentang suara dusta yang dikembalikan kepada pemiliknya. Kemunculan pertama di bab 1 sebagai petuah biasa dari Pak Haji Dulah; kemunculan kembali di bab 35 dari mulut Prasetyo sendiri dengan makna berubah: bukan lagi ancaman, melainkan alasan ia memilih mengaku sebelum suaranya dipulangkan secara paksa. Uji cabut: kalimat ini tetap bermakna sebagai peribahasa tentang kebohongan yang selalu kembali kepada pemiliknya, bahkan di luar novel ini.
+- **Uji trailer bab 1:** kejadian bab 1 yang menjual seluruh novel adalah kaset siaran tahun 1998 yang, diputar di tengah kerumunan pembukaan festival, menyebut nama lengkap seorang dosen muda yang sedang berdiri di sisi panggung malam itu. Siapa pun yang mendengar premis itu akan menebak seluruh novel: satu kebohongan lama yang dibongkar oleh suara dari masa lalu.
