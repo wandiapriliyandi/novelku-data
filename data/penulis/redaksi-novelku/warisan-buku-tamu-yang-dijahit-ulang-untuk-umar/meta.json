@@ -1,1 +1,111 @@
-{"bab":[{"file":"bab-01.md","judul":"Tuduhan di Depan Semua Orang","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Pernikahan Kontrak","Keluarga","Fantasi"],"judul":"Satu Ruang Terlalu Banyak","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Umar Rahardjo, montir yang bisa memperbaiki apa pun kecuali hubungannya dengan ayahnya, menjalani hari-harinya di hutan pinus wisata di Lembang. Konflik pecah ketika festival/pertandingan tahunan menjadi taruhan terakhir reputasi tempat itu Di tengah pusaran benda pusaka yang dicari dua pihak, ia harus mengungkap alasan satu pintu selalu dikunci sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"warisan-buku-tamu-yang-dijahit-ulang-untuk-umar","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Tuduhan di Depan Semua Orang",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Halaman yang Disobek",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Tamu Menjelang Magrib",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Pasak di Tepi Jalan",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Nama Anak yang Dititipkan",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Tanda Tangan Ayah",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Setiap Sudut Diukur",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Foto Itu",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Garis di Tanah Kosong",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Di Rumah Ayah",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Titik yang Sama",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Sabuk yang Menahan",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Salinan yang Tersisa",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Ukur Dulu, Baru Tuduh",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Anak yang Dititipkan",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Bertanya Lebih Dulu",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Kolom yang Terisi",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Dijaga Bersama",
+      "nomor": 18
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Pernikahan Kontrak",
+    "Keluarga",
+    "Fantasi"
+  ],
+  "judul": "Satu Ruang Terlalu Banyak",
+  "jumlah_bab": 18,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Umar Rahardjo, montir yang bisa memperbaiki apa pun kecuali hubungannya dengan ayahnya, menjalani hari-harinya di hutan pinus wisata di Lembang. Konflik pecah ketika festival/pertandingan tahunan menjadi taruhan terakhir reputasi tempat itu Di tengah pusaran benda pusaka yang dicari dua pihak, ia harus mengungkap alasan satu pintu selalu dikunci sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "warisan-buku-tamu-yang-dijahit-ulang-untuk-umar",
+  "status": "tamat",
+  "unggulan": false
+}
