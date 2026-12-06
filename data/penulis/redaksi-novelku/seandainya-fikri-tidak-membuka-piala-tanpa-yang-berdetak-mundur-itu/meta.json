@@ -1,1 +1,211 @@
-{"bab":[{"file":"bab-01.md","judul":"Catatan Tanpa Nama","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Horor","Sejarah","Inspiratif"],"judul":"Murid yang Tak Pernah Kupilih","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Fikri Pratama, penyanyi kafe yang suaranya hilang setiap hari Minggu, menjalani hari-harinya di rumah gadang kaum di Agam. Konflik pecah ketika ia harus melatih orang yang paling tidak ia sukai untuk menggantikan posisinya Di tengah pusaran petugas loket yang menukar tiket orang-orang tertentu, ia harus mengungkap asal-usul satu benda pusaka sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"seandainya-fikri-tidak-membuka-piala-tanpa-yang-berdetak-mundur-itu","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Catatan Tanpa Nama",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Tidak Ada Siapa-Siapa di Luar",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Buku Terakhir Penjaga Lama",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Mata yang Lebih Tajam",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Minggu Tanpa Suara",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Subuh yang Disembunyikan",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Enam Puluh Enam Hari",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Kata yang Tersisa",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Tinta yang Masih Basah",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Dua Orang yang Bisa Menulis",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Dompet yang Tebal",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Bilik yang Terlalu Bersih",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Pintu yang Ditutup Ayah Datuk",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Foto di Lemari Arsip",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Tangan yang Menangkap Kunci",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Yang Terdengar oleh Satu Orang",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Jaga Tengah Malam",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Suara yang Menipis",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Yang Dibaca Rangga",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Enam Hari Minggu Terakhir",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Buku yang Bukan Buku Penjagaan",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Halaman Pertama di Dompet",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Lima Malam Lagi",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Cahaya di Bilik Tua",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Utang Janji",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Tangan yang Berhenti",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Yang Ditunggu di Bilik Itu",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Tasbih yang Putus",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Suara yang Habis Sebelum Malam",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Tangan yang Melepaskan",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Tulisan Tangan Datuk",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Serah Terima di Hari Minggu",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Nama yang Akhirnya Disebut",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Nama yang Ditulis Kembali",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Satu Lagu Penuh",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Malam Angin Kencang",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Cerita Sampai Selesai",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Nama yang Pulang",
+      "nomor": 38
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Horor",
+    "Sejarah",
+    "Inspiratif"
+  ],
+  "judul": "Murid yang Tak Pernah Kupilih",
+  "jumlah_bab": 38,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Fikri Pratama, penyanyi kafe yang suaranya hilang setiap hari Minggu, menjalani hari-harinya di rumah gadang kaum di Agam. Konflik pecah ketika ia harus melatih orang yang paling tidak ia sukai untuk menggantikan posisinya Di tengah pusaran petugas loket yang menukar tiket orang-orang tertentu, ia harus mengungkap asal-usul satu benda pusaka sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "seandainya-fikri-tidak-membuka-piala-tanpa-yang-berdetak-mundur-itu",
+  "status": "tamat",
+  "unggulan": false
+}
