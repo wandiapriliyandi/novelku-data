@@ -100,3 +100,59 @@ Di sebuah radio komunitas kecil di Salatiga, ada buku tamu tua bersampul kain ba
 | unsur_ilmu_sisipan | teknologi dan digital |
 | nilai_akhlak_diusung | bakti |
 | elemen_pendukung_khas | resep/buku warisan |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline berharga
+Zaki Galunggung, penyiar sukarelawan yang menjaga radio komunitas peninggalan kakeknya, harus membuktikan kebenaran nama orang mati yang terus tertulis di buku tamu dan meluruskan kabar bohong sebelum auditor dari pusat menutup radio itu, dengan harga yang harus ia bayar: ia harus berani menyiarkan kebenaran yang belum sempurna di depan warga dan membuka rahasia yang selama ini ia simpan sendirian, termasuk rahasia pernikahan kontrak Bu Hastuti yang ia jaga demi nama baik radio.
+
+### 2. Busur tokoh dan luka ganda
+- **Mau (want):** radio komunitas tetap dipercaya warga dan lolos pemeriksaan auditor, sehingga warisan kakeknya tidak dijual dan tidak ditutup.
+- **Butuh (need):** berani menyampaikan kebenaran sebelum semuanya pasti, dan menyampaikan koreksi dengan cara yang menenangkan perasaan orang, bukan hanya dengan data.
+- **Luka terlihat:** pada siaran langsung pertamanya setahun lalu, Zaki membacakan kabar duka yang ternyata keliru, orang yang dikabarkan meninggal ternyata masih hidup, dan sejak itu ia takut bicara langsung tanpa naskah yang sudah terverifikasi penuh.
+- **Kebiasaan salah yang diulang (luka kedua):** setiap menemukan hal ganjil atau kabar penting, Zaki menyimpannya sendiri, memeriksanya sendirian, dan menunda bicara sampai bukti lengkap, sehingga orang lain selalu bergerak lebih dulu dengan kabar yang salah; ia juga membetulkan orang dengan nada menghakimi, seperti menegur Dedi di depan warga.
+- **Pilihan klimaks (bab 27 sampai 31):** di hadapan auditor dan warga, dalam siaran langsung, Zaki mengakui di udara apa yang sudah terverifikasi dan apa yang belum, membuka buku tamu apa adanya tanpa menghapus satu baris pun, dan menyerahkan penilaian kepada warga. Di momen itu ia mengakui kebiasaan menundanya dan meminta maaf, membuktikan ia berubah.
+- **Keadaan akhir:** Zaki menjadi penyiar yang berani jujur tentang ketidakpastian; buku tamu akhirnya ditandatangani terbuka di depan semua orang dan radio kembali dipercaya.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1 sampai 12):** satu kabar bohong membuat kepercayaan warga goyah; taruhannya malu dan nama baik radio. Zaki dan Rara menelusuri arsip dan daftar tamu bertahun-tahun.
+- **Sepertiga tengah (bab 13 sampai 24):** pernikahan kontrak Bu Hastuti terancam terbongkar dan pihak yang ingin gedung radio dijual menyebar kabar bohong baru; taruhannya naik menjadi izin siar dan tempat radio berdiri.
+- **Sepertiga akhir (bab 25 sampai 36):** auditor membuka semua catatan; taruhannya keberadaan radio itu sendiri dan janji lama pendiri yang tersembunyi di balik nama yang selalu kembali.
+
+### 4. Dunia khas
+Radio komunitas kecil di sebuah kampung di Salatiga: studio sempit dengan meja siar dan lampu indikator merah, pemancar tua, meja resepsionis kecil tempat buku tamu bersampul kain batik lusuh diletakkan, papan pengumuman kelurahan, grup pesan warga yang cepat panas, dan jam siaran pagi Bu Hastuti yang ditunggu warga. Kehidupan radio bergantung pada satu mata uang: kepercayaan pendengar.
+
+### 5. Tiga adegan besar visual
+1. **Awal (bab 1):** tengah malam di studio yang kosong dan gelap, buku tamu terbuka sendiri tanpa disentuh, berhenti pada halaman berisi nama dengan tinta yang masih basah.
+2. **Tengah (sekitar bab 18):** kabar bohong tentang pernikahan Bu Hastuti meledak pada jam siaran pagi; warga berdatangan ke studio yang sempit dan Zaki berdiri di antara mikrofon dan pintu, dipaksa memilih antara menahan kebenaran atau bicara sekarang.
+3. **Klimaks (bab 27 sampai 31):** siaran langsung pemeriksaan auditor; buku tamu dibuka di atas meja siar di hadapan warga dan auditor, dan nama yang selalu kembali dibacakan apa adanya di udara.
+- **Poster:** seorang pelajar duduk sendirian di studio radio yang gelap, menatap buku tamu bersampul batik yang terbuka sendiri dengan tinta masih basah, lampu indikator siar menyala merah di belakangnya.
+
+### 6. Suara tokoh
+- **Zaki Galunggung (INTJ):** kalimat pendek dan tersusun, suka mengurutkan langkah dengan kata pertama, kedua, ketiga; memanggil orang dengan sebutan hormat (Bu, Mbah, Pak). Yang tidak pernah ia katakan langsung: "saya takut" dan "saya belum tahu"; keduanya ia hindari dengan kalimat "belum terverifikasi".
+- **Bu Hastuti (ENFP):** hangat dan cepat menenangkan, seperti suara paginya di udara; memanggil anak muda dengan "Nak" dan "Dik", kalimatnya panjang dan mengalir. Yang tidak pernah ia katakan langsung: apa pun tentang pernikahannya sendiri.
+- **Dedi Kurnia:** ceplas-ceplos, suka membesar-besarkan, kalimat pendek bernada heboh, ciri khasnya "sudah kubilang". Yang tidak pernah ia akui langsung: bahwa dialah sumber separuh kabar heboh di kampung.
+- **Rara Ayu:** cepat, berani, dan suka bertanya balik; kalimatnya singkat dan menantang kesimpulan orang. Yang tidak pernah ia katakan langsung: bahwa ia sebenarnya mengagumi ketelitian Zaki.
+- **Mbah Wiryo:** bicara pelan, sedikit, sesekali menyelipkan kata Jawa halus; sering berhenti sejenak sebelum menjawab soal masa lalu.
+
+### 7. Subplot cermin
+Dedi adalah cermin terbalik Zaki: Zaki menahan kebenaran terlalu lama, Dedi menyebarkan kabar sebelum memeriksanya. Di tengah cerita, satu kabar yang Dedi besarkan ternyata keliru dan merugikan warga; Dedi berani meminta maaf di udara lebih dulu, dan permintaan maaf itu justru mengembalikan kepercayaan pendengar kepadanya. Hasilnya mengomentari pilihan Zaki: mengakui kekeliruan lebih cepat daripada kebenaran yang sempurna tetapi terlambat, dan itulah yang akhirnya Zaki tiru pada klimaks.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+1. **Aturan dunia (tanam bab 1):** nama yang tertulis di buku tamu dianggap benar-benar datang. Dipakai dan diuji di tengah (bab 13 sampai 18, Zaki tergoda menyembunyikan baris itu demi melindungi radio) dan dipanen pada klimaks (bab 27 sampai 31, Zaki menolak menghapusnya dan membacakannya apa adanya).
+2. **Benda (tanam bab 1):** buku tamu bersampul kain batik lusuh dengan kolom jam kedatangan yang selalu kosong pada baris-baris Wiryo Atmojo. Dipanen di bab terakhir (bab 36): untuk pertama kalinya kolom jam itu terisi, karena nama itu akhirnya ditandatangani dan dicatat petugas di depan semua orang.
+3. **Kalimat (tanam bab 1):** kalimat ikonik "Yang tertulis, pernah datang." diucapkan Zaki menirukan kakeknya. Dipanen pada klimaks (bab 29) dengan makna yang berubah.
+4. **Bebas 1 (tanam bab 1):** tanggal yang sama setiap tahun pada baris nama itu. Dipanen bab 27 sampai 28: tanggal itu ternyata tanggal janji lama pendiri radio, hari berdirinya stasiun yang dirayakan tanpa pernah dijelaskan.
+5. **Bebas 2 (tanam bab 1):** ucapan kakek bahwa buku tamu adalah nyawa radio ini. Dipanen bab 35 sampai 36: warga berbondong menandatangani buku tamu secara terbuka, dan buku itu kembali menjadi nyawa rumah radio.
+
+### 9. Aturan dunia
+**Aturan:** di radio ini, nama yang tertulis di buku tamu dianggap benar-benar datang dan menjadi bagian dari rumah radio; satu nama yang tertulis tanpa ada tamu yang datang berarti seluruh catatan rumah ini bisa dianggap bohong. **Akibat bila dilanggar:** kepercayaan warga pada semua arsip radio runtuh, dan auditor berhak menilai catatan stasiun tidak sah, yang mengancam izin siar. **Dipakai di awal** (bab 1, Zaki menemukan pelanggarannya: nama orang yang tidak pernah terlihat datang), **di tengah** (bab 13 sampai 18, Zaki tergoda menghapus atau menyembunyikan baris itu agar radio selamat dari penilaian auditor), dan **di klimaks** (bab 27 sampai 31, Zaki memilih mematuhi aturan dengan cara yang lebih jujur: baris itu dibiarkan, dibacakan, dan dijelaskan di depan semua orang).
+
+### 10. Lawan
+Lawan utama berjenis **sistem**: kepentingan pihak yang ingin gedung radio dijual, yang bekerja lewat penyebaran kabar bohong dan tekanan pemeriksaan auditor, bukan lewat satu penjahat tunggal. Lawan itu diperberat oleh **lawan diri sendiri**: kebiasaan Zaki menunda kebenaran sampai bukti sempurna, yang berkali-kali memberi ruang bagi kabar bohong untuk menang lebih dulu.
+
+### 11. Kalimat ikonik
+**"Yang tertulis, pernah datang."** (4 kata). Lahir dari aturan dunia tentang buku tamu. Kemunculan pertama di bab 1 sebagai kalimat biasa, ucapan warisan kakek yang ditirukan Zaki di studio yang kosong. Kemunculan kedua pada klimaks (bab 29) dengan makna berubah: Zaki mengucapkannya di siaran langsung untuk menyatakan bahwa nama itu memang ditulis oleh seseorang yang setia datang menepati janji, dan bahwa catatan yang jujur tidak perlu dihapus. **Uji cabut:** kalimat ini tetap bermakna sebagai kutipan di luar novel, sebagai pegangan tentang catatan, janji, dan kebenaran yang meninggalkan jejak.
+
+### Uji trailer bab 1
+Kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novelnya: di studio radio yang kosong tengah malam, sebuah buku tamu terbuka sendiri dan menampilkan nama orang yang sudah meninggal dua belas tahun, sementara keesokan paginya radio yang sama diserang kabar bohong bahwa pemerintah menutupnya. Satu bab memuat janji lengkap novel ini: misteri nama yang selalu kembali, perjuangan melawan kabar bohong dengan literasi media, dan ancaman pemeriksaan auditor yang menggantung sampai akhir.

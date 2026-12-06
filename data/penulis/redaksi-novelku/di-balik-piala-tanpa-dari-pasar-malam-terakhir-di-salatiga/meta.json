@@ -1,1 +1,201 @@
-{"bab":[{"file":"bab-01.md","judul":"Nama yang Sama Setiap Tahun","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Pernikahan Kontrak","Komedi","Sejarah"],"judul":"Zaki dan Buku Tamu Terakhir","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Zaki Galunggung, pandemi besi terakhir di desanya, menjalani hari-harinya di radio komunitas di Salatiga. Konflik pecah ketika kedatangan auditor dari pusat membuka semua catatan yang selama ini disembunyikan Di tengah pusaran arsip lama yang membuka kasus baru, ia harus mengungkap isi buku catatan bersampul kain sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"di-balik-piala-tanpa-dari-pasar-malam-terakhir-di-salatiga","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Nama yang Sama Setiap Tahun",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Tulisan Tangan Orang Mati",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Nama Ketiga yang Dicoret",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Map Ketujuh",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Kabar dari Warung Kopi",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Tangan yang Gemetar",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Buku Tamu di Balai Warga",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Suara dari Kaset Lama",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Pena yang Tidak Pernah Dipakai",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Nama yang Hampir Terbaca",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Foto yang Beredar Lebih Dulu",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Titik Kecil di Daftar Piket",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Tangan di Atas Buku Tamu",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Pemilik Gedung Datang",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Foto yang Dipotong",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Kabar yang Tidak Menunggu",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Amplop Hasil Uji",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Di Antara Mikrofon dan Pintu",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Pasal Terakhir Perjanjian",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Permintaan Maaf di Udara",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Nama yang Akan Dibaca",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Kaset yang Kembali",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Tamu dari Kantor Pengacara",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Tamu Tengah Malam",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Naskah yang Dibuang",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Satu Jam Terakhir",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Nama yang Diucapkan Sendiri",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Yang Belum Terverifikasi",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Yang Tertulis, Pernah Datang",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Keputusan Bersyarat",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Di Depan Semua Orang",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Tamu Pagi Hari",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Keputusan Dewan Keluarga",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Buku Itu Tetap di Studio",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Nyawa Radio",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Jam yang Terisi",
+      "nomor": 36
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Pernikahan Kontrak",
+    "Komedi",
+    "Sejarah"
+  ],
+  "judul": "Zaki dan Buku Tamu Terakhir",
+  "jumlah_bab": 36,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Zaki Galunggung, pandemi besi terakhir di desanya, menjalani hari-harinya di radio komunitas di Salatiga. Konflik pecah ketika kedatangan auditor dari pusat membuka semua catatan yang selama ini disembunyikan Di tengah pusaran arsip lama yang membuka kasus baru, ia harus mengungkap isi buku catatan bersampul kain sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "di-balik-piala-tanpa-dari-pasar-malam-terakhir-di-salatiga",
+  "status": "tamat",
+  "unggulan": false
+}
