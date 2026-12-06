@@ -1,1 +1,201 @@
-{"bab":[{"file":"bab-01.md","judul":"Tuduhan di Hari Pertama","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Komedi","Sejarah","Fiksi Ilmiah"],"judul":"Penutup yang Jatuh Hati","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Cinta Pradana, apoteker yang meracik sambil bernyanyi, menjalani hari-harinya di kampung nelayan di Pangandaran. Konflik pecah ketika ia ditugaskan menutup tempat itu, tetapi jatuh hati pada orang-orangnya Di tengah pusaran taman kota tempat semua orang menitipkan rahasia, ia harus mengungkap identitas orang dalam foto yang wajahnya disobek sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"kunci-kuningan-dari-kereta-terakhir-bukan-milik-siapasiapa","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Tuduhan di Hari Pertama",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Inventaris Hari Pertama",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Jam yang Berhenti",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Kunci yang Hilang",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Foto di Dinding",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Buku Tiga Puluh Tahun",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Antrean Sejak Subuh",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Kunci Kuningan di Balai",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Nama di Balik Sobekan",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Daftar Pemusnahan",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Sesak Tengah Malam",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Pukul 16.40 Lagi",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Kelas Membaca Label",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Pulpen yang Tidak Berhenti",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Hari Verifikasi",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Saya di Sini, Pak",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Awan di Atas Dermaga",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Badai Tengah Malam",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Giliran Jaga",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Laci Berkunci Kuningan",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Tablet Terakhir",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Angkot Subuh",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Empat Belas Nama",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Nama di Daftar Jaga",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Kunci yang Dikembalikan",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Pengakuan Ujang",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Pak Bram Tiba",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Buku Itu Dibuka",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Saya Tidak Menandatangani",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Payung Itu Dibuka",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Pulang Tanpa Tanda Tangan",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Hari-Hari Peninjauan",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Sidang di Kecamatan",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Jawaban yang Ditulis Sendiri",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Halaman Berikutnya",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Jam Itu Bergerak Lagi",
+      "nomor": 36
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Komedi",
+    "Sejarah",
+    "Fiksi Ilmiah"
+  ],
+  "judul": "Penutup yang Jatuh Hati",
+  "jumlah_bab": 36,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Cinta Pradana, apoteker yang meracik sambil bernyanyi, menjalani hari-harinya di kampung nelayan di Pangandaran. Konflik pecah ketika ia ditugaskan menutup tempat itu, tetapi jatuh hati pada orang-orangnya Di tengah pusaran taman kota tempat semua orang menitipkan rahasia, ia harus mengungkap identitas orang dalam foto yang wajahnya disobek sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "kunci-kuningan-dari-kereta-terakhir-bukan-milik-siapasiapa",
+  "status": "tamat",
+  "unggulan": false
+}

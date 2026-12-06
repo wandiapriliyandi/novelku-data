@@ -1,0 +1,17 @@
+# Bab 34: Jawaban yang Ditulis Sendiri
+
+Malam itu balai kampung tidak bubar sampai lewat pukul sepuluh. Warga berdebat seperti pada hari pertama Cinta datang, hanya kali ini mereka berdebat untuk mempertahankannya. Sebagian berkata apoteker pengganti pun tidak apa-apa, yang penting apotek tetap buka. Sebagian lain menolak keras. "Apoteker kota tidak hafal nama pasien," kata Ujang dari atas bangku. "Dia tidak tahu tablet siapa yang tidak boleh putus." Bu Eha memeluk daftar pemakai obat darah tinggi seperti memeluk daftar keluarganya sendiri. "Empat belas orang ini, siapa yang memanggil nama kami satu per satu kalau bukan dia?"
+
+Cinta mendengarkan semuanya dari kursi paling depan, tanpa membela diri. Di kepalanya, angka-angka berbaris rapi seperti biasa. Apoteker pengganti akan tinggal di mana? Kampung ini tidak punya rumah dinas. Ia akan datang dengan angkot yang hanya lewat dua kali sehari, dan pulang sebelum malam, padahal Rafi sesak napas pada tengah malam dan Yusuf robek betisnya lewat tengah malam. Kontrak petugas pengganti biasanya satu tahun, lalu berganti lagi, dan setiap pergantian berarti nama-nama harus dihafal dari nol oleh orang baru. Di atas kertas tawaran itu rapi. Di kampung ini, tawaran itu bocor di mana-mana.
+
+Menjelang tengah malam, Haji Darma mengetuk lantai dengan tongkatnya satu kali, dan balai menjadi diam. "Sudah," katanya. "Yang ditanya dinas itu dia, bukan kita. Biar dia menjawab dengan namanya sendiri. Itu yang selama ini dia pelajari di sini, bukan begitu, Nak?"
+
+Cinta mengangguk. Ia pulang ke apotek dan duduk di meja racik, di bawah jam dinding yang jarumnya berhenti di pukul 16.40. Ia mengambil kertas dinas dan menulis jawabannya dengan pulpennya sendiri, pelan, satu kalimat satu keputusan. Ia mengakui tiga pelanggaran administrasinya tanpa kecuali dan menerima sanksi teguran tertulis serta pembatalan peninjauan promosinya. Ia menolak mutasi. Sebagai gantinya ia mengajukan permohonan resmi untuk ditetapkan sebagai penanggung jawab Apotek Desa Sumber Sehat dengan masa tugas khusus dua tahun di kampung itu, bersedia dievaluasi setiap tahun, dan bersedia menerima sanksi lebih berat bila melanggar lagi. Di baris terakhir ia menulis: apotek ini tidak kekurangan apoteker, apotek ini hanya hampir kehilangan orang yang mau tinggal, dan orang itu sudah memutuskan.
+
+Ia menandatangani jawaban itu sampai selesai, lalu melipatnya ke dalam amplop. Besok panitia akan datang mengambilnya, dan ia akan membacakan jawaban yang sama dengan mulutnya sendiri sebelum menyerahkannya. Tidak ada lagi kalimat orang lain di mulutnya.
+
+Sebelum tidur ia memeriksa persediaan gudang satu kali lagi, seperti orang yang menghitung bekal untuk tinggal lama. Tablet darah tinggi cukup untuk dua puluh tiga hari. Inhaler ada dua, satu di rak depan dan satu di laci meja racik. Di buku kecilnya ia menulis daftar pesanan bulan depan, lengkap dengan nama empat belas pemakainya, dan menggarisbawahinya dua kali.
+
+Pagi harinya, pukul enam, Cinta membuka apotek seperti biasa dan menemukan buku catatan tiga puluh tahun tergeletak terbuka di meja racik. Bukan di rak belakang tempat ia biasa menyimpannya. Di halaman kosong pertama sesudah catatan terakhir Haji Darma, ada tulisan tangan penjaga tua itu, tinta baru, satu baris pendek. Cinta membacanya dua kali dan tangannya berhenti di tepi halaman.
+
+Di baris itu tertulis nama Haji Darma sendiri, lengkap dengan keterangan yang ditulisnya semalam: penjaga lama pamit, penjaga berikutnya sudah ada.

@@ -1,37 +1,47 @@
 # Bab 1: Tuduhan di Hari Pertama
 
-Cinta Pradana turun dari angkot dengan koper kecil dan map cokelat berisi surat tugas yang sudah ia baca sebelas kali. Isinya pendek: Apotek Desa Sumber Sehat di kampung nelayan Pangandaran dinyatakan tidak memenuhi standar, dan ia ditugaskan menutupnya dalam waktu empat belas hari. Menandatangani berita acara, menginventarisasi obat, mengunci pintu untuk terakhir kali. Sederhana. Setidaknya begitu bunyi suratnya.
+Cinta Pradana turun dari angkot dengan koper kecil dan map cokelat berisi surat tugas yang sudah ia baca sebelas kali. Isinya pendek: Apotek Desa Sumber Sehat di kampung nelayan Pangandaran dinyatakan tidak memenuhi standar, dan ia ditugaskan menutupnya dalam empat belas hari. Berita acara ditandatangani, obat diinventarisasi, pintu dikunci untuk terakhir kali. Sederhana, di atas kertas.
 
 Yang tidak tertulis di surat itu adalah seratus pasang mata yang menunggunya di balai kampung.
 
-"Ini Mbak Cinta dari dinas?" tanya seorang lelaki tua berkopiah, yang kemudian ia ketahui bernama Haji Darma, penunggu apotek itu selama tiga puluh tahun. "Yang mau menutup apotek kami?"
+"Ini Mbak Cinta dari dinas?" tanya lelaki tua berkopiah di barisan depan. Haji Darma, penunggu apotek itu selama tiga puluh tahun. "Yang mau menutup apotek kami?"
 
-"Saya hanya menjalankan tugas, Pak," kata Cinta selembut mungkin. "Nanti warga bisa berobat ke puskesmas kecamatan. Ada angkot dua kali sehari."
+"Saya ditugaskan memeriksa dan menutup Apotek Sumber Sehat, Pak," kata Cinta. Rapi, seperti yang ia latih semalaman. "Empat belas hari. Sesudah itu, warga berobat ke puskesmas kecamatan."
 
-"Dua kali sehari," ulang seorang ibu sambil menggendong anak. "Kalau anak saya sakit jam dua malam, Mbak?"
+"Dua kali angkot sehari," kata seorang ibu muda sambil menggendong anak, Bu Ratna namanya. "Kalau anak saya sakit jam dua malam, Mbak?"
 
-Cinta belum sempat menjawab ketika seorang pemuda berdiri dan menunjuk ke sudut ruangan, ke arah payung hitam besar yang tergantung di paku dinding balai, terbungkus plastik bening dan tali rafia.
+Cinta belum sempat menjawab. Seorang pemuda berdiri dan menunjuk ke sudut ruangan, ke payung hitam besar yang tergantung di paku dinding, terbungkus plastik bening dan diikat tali rafia.
 
-"Itu! Payung itu!" serunya. "Kemarin masih di apotek, sekarang sudah di sini. Pasti Mbak yang menyembunyikannya, supaya ada alasan menutup apotek kami! Payung itu pusaka kampung, tidak pernah dibuka sejak zaman kakek saya!"
+"Itu! Payung itu!" seru Ujang, dan suaranya memantul ke seluruh balai. "Kemarin masih di apotek, sekarang sudah di sini. Pasti Mbak yang menyembunyikannya, supaya ada alasan menutup apotek kami! Payung itu pusaka kampung. Tidak pernah dibuka sejak zaman kakek saya!"
 
-Ruangan langsung meledak. Cinta mengangkat kedua tangan, jantungnya berdegup kencang, tetapi sebelum ia bisa membela diri, tangis anak kecil memotong keributan itu. Ibu yang menggendong anak tadi kini berdiri panik di dekat pintu. Anaknya, balita berusia sekitar dua tahun, menggigil dan tubuhnya menegang sebentar.
+Ruangan meledak. Cinta mengangkat kedua tangan. Saat itulah Haji Darma berdiri, pelan sekali, dan ruangan mengikutinya menjadi sunyi.
 
-"Barusan saya kasih obat, kok malah begini," kata si ibu gemetar sambil menunjukkan strip obat dari warung. "Kata yang jual, ini antibiotik, manjur."
+"Payung itu tidak hilang, Ujang." Lelaki tua itu menatap payungnya, bukan menatap Cinta. "Payung ini hanya untuk yang tinggal. Yang berniat pergi tidak akan berani menyentuhnya, apalagi menyembunyikannya."
 
-Cinta meraih strip itu dan membaca labelnya di bawah cahaya lampu. Amoksisilin 500 miligram, dosis dewasa. Dan di bagian bawah kemasan, tertulis dengan huruf kecil tanggal kedaluwarsa yang sudah lewat tujuh bulan.
+"Tapi kemarin..."
 
-"Bu, dengarkan saya," kata Cinta cepat tetapi jelas, sambil menyangga tubuh anak itu dalam posisi miring yang aman. "Obat ini dosis orang dewasa, dan sudah kedaluwarsa. Antibiotik juga tidak boleh dibeli bebas tanpa resep dokter, apalagi untuk anak sekecil ini. Dosis anak dihitung dari berat badannya, bukan setengah-setengah menurut kira-kira. Kalau diteruskan, anak Ibu bisa keracunan atau alerginya kambuh, dan itu jauh lebih berbahaya."
+Tangis anak kecil memotong kalimat Ujang. Bu Ratna sudah berdiri di dekat pintu, wajahnya pucat. Balitanya, sekitar dua tahun, menggigil di gendongannya, dan tubuh kecil itu menegang sebentar, lalu lemas.
+
+"Barusan saya kasih obat, kok malah begini," kata Bu Ratna gemetar sambil menyodorkan strip obat dari warung. "Kata yang jual, ini antibiotik. Manjur."
+
+Cinta meraih strip itu dan membacakan labelnya keras-keras, seperti membacakan vonis.
+
+"Amoksisilin. Lima ratus miligram. Ini dosis orang dewasa, Bu." Jarinya turun ke baris kecil di bawah kemasan. "Dan tanggal kedaluwarsanya sudah lewat tujuh bulan."
+
+Ia menahan tubuh anak itu miring di lengannya, aman dari lidahnya sendiri, dan bersenandung sangat pelan, kebiasaan tangannya setiap kali bekerja di bawah tekanan. "Dengarkan saya. Antibiotik tidak boleh dibeli bebas tanpa resep dokter. Dosis anak dihitung dari berat badannya, bukan setengah dari dosis dewasa menurut kira-kira. Obat ini diteruskan, anak Ibu bisa keracunan."
 
 "Terus anak saya bagaimana?"
 
-"Kita bawa ke puskesmas sekarang. Pak Haji, tolong mobilnya." Cinta menatap ruangan yang mendadak sunyi. "Dan jangan beri obat apa pun lagi sebelum dokter memeriksa."
+"Kita bawa ke puskesmas. Sekarang." Cinta menatap Haji Darma. "Pak Haji, mobilnya. Dan jangan beri obat apa pun lagi sebelum dokter memeriksa."
 
-Perjalanan sepuluh menit itu terasa seperti satu jam. Di puskesmas, dokter jaga mengangguk setelah memeriksa anak itu. "Untung cepat dibawa, dan untung obatnya baru terminum satu kali," katanya. "Kalau diteruskan dua hari, ceritanya bisa lain."
+Perjalanan sepuluh menit itu terasa seperti satu jam. Di puskesmas, Dokter Sari memeriksa anak itu dengan gerakan cepat dan irit kata. "Baru satu kali minum. Untung," katanya. "Diteruskan dua hari, ceritanya lain."
 
-Ketika Cinta kembali ke balai menjelang magrib, ruangan sudah sepi. Tinggal Haji Darma dan payung hitam itu. Lelaki tua itu menatapnya lama, lalu berkata, "Tiga puluh tahun payung itu di apotek saya. Tidak pernah dibuka. Katanya, payung itu hanya boleh dibuka oleh orang yang berniat tinggal, bukan oleh orang yang berniat pergi."
+Menjelang magrib, Cinta kembali ke balai. Ruangan sudah sepi. Tinggal Haji Darma, dan payung hitam itu.
 
-Cinta menelan ludah. Di pangkuannya, map cokelat itu terasa berat. Surat penutupan di dalamnya hanya menunggu satu tanda tangan: tanda tangannya.
+"Tiga puluh tahun saya menunggu apotek itu, Mbak," kata lelaki tua itu. "Payungnya tidak pernah dibuka."
 
-Ia mengambil pulpen. Ujung pulpen itu sudah menyentuh kertas ketika Haji Darma berkata lagi, sangat pelan, "Kalau Mbak tanda tangan, besok anak yang tadi itu mau berobat ke mana?"
+Cinta membuka map cokelat di pangkuannya. Berita acara penutupan terhampar di halaman pertama, kolom tanda tangannya kosong dan putih. Ia mengambil pulpen. Ujung pulpen itu menyentuh kertas.
 
-Pulpen Cinta berhenti tepat di tengah tarikan garis pertama tanda tangannya.
+"Kalau Mbak tanda tangan," kata Haji Darma, sangat pelan, "besok anak yang tadi itu mau berobat ke mana?"
+
+Pulpen Cinta berhenti, tepat di tengah tarikan garis pertama tanda tangannya.
