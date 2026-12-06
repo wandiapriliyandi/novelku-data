@@ -4,6 +4,81 @@
       "file": "bab-01.md",
       "judul": "Siaran yang Mengumumkan Namaku",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Keputusan yang Tidak Ditarik Kembali",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Tengah Malam Pertama",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Penyiar Kecil",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Pinus Tahun Itu",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Laci yang Terkunci Ganda",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Kolom yang Kosong",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Utas yang Tidak Mau Lepas",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Ruang Siar yang Digembok",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Berita Acara",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Sepuluh Persen",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Berkas Tujuh Belas",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Malam Peringatan",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Benang Lepas Hanya oleh Kebenaran",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Kolom yang Terisi",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Nama di Bawah Pinus",
+      "nomor": 16
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +89,13 @@
     "Fiksi Ilmiah"
   ],
   "judul": "Rahasia Benang Emas Nomor Tujuh",
-  "jumlah_bab": 1,
+  "jumlah_bab": 16,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Fitri Anindita kembali sebagai guru ke SMA Nurul Falah di tepi hutan pinus Lembang — sekolah berasrama yang dua belas tahun lalu mengeluarkannya karena fitnah pencurian benda pusaka. Ia justru mewarisi jabatan yang tidak diinginkan siapa pun: penjaga pusaka nomor tujuh, penjaga ikat tenun dengan tujuh utas benang emas. Di tengah upacara, pengeras suara tua memutar rekaman siaran radio sekolah tahun 1987 yang tidak pernah mengudara, dan suara dari masa lalu itu mengumumkan namanya sebagai penjaga ketujuh — lengkap dengan nomor berkas pengeluarannya yang seharusnya sudah hilang terbakar. Novel ringan pola miniseri: target 16 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Fitri Anindita kembali sebagai guru ke SMA Nurul Falah di tepi hutan pinus Lembang ,  sekolah berasrama yang dua belas tahun lalu mengeluarkannya karena fitnah pencurian benda pusaka. Ia justru mewarisi jabatan yang tidak diinginkan siapa pun: penjaga pusaka nomor tujuh, penjaga ikat tenun dengan tujuh utas benang emas. Di tengah upacara, pengeras suara tua memutar rekaman siaran radio sekolah tahun 1987 yang tidak pernah mengudara, dan suara dari masa lalu itu mengumumkan namanya sebagai penjaga ketujuh ,  lengkap dengan nomor berkas pengeluarannya yang seharusnya sudah hilang terbakar. Novel ringan pola miniseri: 16 bab, tamat.",
   "slug": "rahasia-benang-emas-nomor-tujuh-di-lembang",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
