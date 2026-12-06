@@ -100,3 +100,66 @@ Hesti Fadlilah adalah mahasiswa tingkat akhir yang penelitiannya tentang benteng
 | unsur_ilmu_sisipan | matematika dan logika |
 | nilai_akhlak_diusung | kejujuran |
 | elemen_pendukung_khas | foto/arsip keluarga |
+
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline (memuat harga)
+Hesti Fadlilah, mahasiswa tingkat akhir yang penelitiannya ditertawakan dosennya sendiri, memburu kebenaran di balik payung hitam guru pertama dan kecurangan harga di kawasan benteng Banda Neira dengan satu-satunya senjatanya, matematika persentase; harga yang harus ia bayar adalah membuka buku catatannya sendiri di depan semua orang, termasuk satu kesalahan catat yang selama ini ia sembunyikan, sambil mempertaruhkan kelulusannya.
+
+### 2. Busur tokoh utama dan luka ganda
+- **Mau:** membuktikan penelitiannya benar dan lulus dengan nama baik.
+- **Butuh:** berani menjawab tuduhan tentang dirinya sendiri, bukan hanya membongkar kesalahan orang lain.
+- **Luka terlihat:** penelitiannya ditertawakan Dr. Ratna dan teman-teman sekelasnya; sebagai anak beasiswa dari keluarga miskin, satu kegagalan berarti pulang tanpa gelar.
+- **Kebiasaan salah yang diulang:** setiap kali terpojok, Hesti menyerang balik dengan hitungan tentang kesalahan orang lain dan menghindari pertanyaan tentang dirinya. Pola ini tampak sejak bab 1: dituduh menyembunyikan payung, ia menjawab dengan membongkar diskon Johan, dan pertanyaan kenapa kunci ruang penyimpanan terlalu lama di tangannya tidak pernah ia jawab.
+- **Pilihan klimaks:** di pertemuan terbuka bab 36, sebelum menuntut hitungan perusahaan dibuka, Hesti membuka buku catatannya sendiri dan mengakui kesalahan catatnya di depan warga, perusahaan, dan Dr. Ratna. Untuk pertama kalinya ia menjawab tuduhan tentang dirinya secara langsung.
+- **Keadaan akhir:** penelitiannya diakui bukan karena ia tak bercela, tetapi karena ia berani menunjukkan hitungannya sendiri, termasuk yang salah.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1-15), nama baik dan penelitian:** Hesti terancam dilarang masuk kawasan benteng dan gagal skripsi bila tuduhan Johan dipercaya.
+- **Sepertiga tengah (bab 16-30), nafkah warga:** sistem harga baru Vera mengancam pedagang kecil tergusur satu per satu, dan Salim terancam disingkirkan dari kawasan tanpa pernah tercatat sebagai pegawai.
+- **Sepertiga akhir (bab 31-45), sejarah dan hak atas benteng:** selisih kas bertahun-tahun dan isi payung menentukan siapa penjaga sah benteng dan siapa berhak mengelolanya; Hesti mempertaruhkan kelulusan dan nama baiknya lewat pengakuan terbuka.
+
+### 4. Dunia khas
+Benteng kolonial di Banda Neira dengan halaman gerbang berundakan, papan pengumuman harga bertuliskan kapur, pengeras suara yang mengumumkan semua harga dan perubahan, ruang penyimpanan tempat payung hitam guru pertama disimpan, dan bau pala dari karung-karung pedagang. Urutan dan kebiasaan lama dihafal semua warga; siapa pun yang mengumumkan harga tanpa hitungan terbuka dianggap berdusta.
+
+### 5. Tiga adegan besar visual
+- **Awal (bab 1):** di halaman gerbang yang ramai, Johan menuduh dari undakan dengan pengeras suara; Hesti menulis hitungan diskon dengan kapur besar-besar di papan harga, dan payung hitam diletakkan di meja batu di tengah halaman sementara tangan Hesti berhenti di udara. Yang berubah: kerumunan berbalik dari menuduh menjadi menghitung.
+- **Tengah (bab 22):** pada Jumat sore, Vera mengumumkan tarif baru lewat pengeras suara seperti biasa, tetapi kali ini Salim berdiri dan menyebutkan harga lama tahun demi tahun dari ingatannya, dan Hesti menuliskan keduanya berdampingan di papan sampai halaman penuh dan pengunjung berhenti berbelanja. Yang berubah: kebiasaan Jumat sore Vera untuk pertama kalinya mendapat bantahan di depan umum.
+- **Klimaks (bab 36-37):** pertemuan terbuka di halaman benteng; Hesti membuka buku catatannya sendiri di atas meja batu, mengakui kesalahannya, lalu perhitungan lengkap kecurangan kas ditunjukkan angka demi angka, dan payung hitam akhirnya dibuka di depan semua orang. Yang berubah: isi payung menamai penjaga yang tidak pernah tercatat, dan aturan lama benteng ditegakkan kembali.
+- **Poster:** seorang mahasiswi muda memegang payung hitam yang terbuka di tengah halaman benteng kolonial, sementara di belakangnya papan harga penuh tulisan kapur berisi hitungan yang dibaca kerumunan.
+
+### 6. Suara tokoh
+- **Hesti (ESFJ):** hangat dan teratur, menyapa semua orang dengan Pak dan Bu; bila tertekan ia berbicara dalam angka dan persen. Yang tidak pernah ia katakan langsung: bahwa ia takut gagal dan malu pada catatannya sendiri; ia selalu berkata, "kita hitung lagi saja."
+- **Salim:** lambat dan berumpama; menjawab hampir semua pertanyaan dengan harga barang dari tahun tertentu yang ia hafal. Yang tidak pernah ia katakan langsung: namanya sendiri sebagai pegawai benteng.
+- **Vera (ESFP):** cepat, ceria, dan resmi dengan bahasa perusahaan; mengumumkan perubahan selalu pada Jumat sore dan selalu menyebut persen tanpa menyebut harga dasarnya. Yang tidak pernah ia katakan langsung: angka awal dari semua hitungannya.
+- **Johan:** paling keras suaranya, penuh kata paling: diskon paling besar, barang paling langka. Ia tidak pernah menurunkan suara, kecuali ketika angka di papan tidak berpihak kepadanya.
+- **Dr. Ratna:** kering dan akademis; satu kalimat khasnya adalah tuntutan untuk menunjukkan sumber setiap angka. Ia menertawakan dugaan, tetapi membela hitungan yang bisa ditunjukkan.
+
+### 7. Subplot cermin
+Salim menghadapi versi kecil dari masalah Hesti: ia juga menghindari pertanyaan tentang dirinya, dan setiap kali ditanya statusnya ia menjawab dengan hafalan harga tahun-tahun lalu. Selama puluhan tahun ia membuktikan dirinya berguna tanpa pernah menuntut namanya dicatat. Hasilnya mengomentari pilihan Hesti: ketika Hesti akhirnya berani membuka catatannya sendiri di bab 36, Salim untuk pertama kalinya mengizinkan namanya ditulis, dan pengakuan dua orang yang selama ini menghindar itu saling menguatkan di pertemuan yang sama.
+
+### 8. Tanam-panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+- **Aturan dunia (tanam bab 1, dilanggar bab 20, panen bab 36):** Hesti menyebut aturan lama benteng di depan kerumunan; Vera melanggarnya dengan mengumumkan tarif lewat pengeras suara tanpa dasar hitungan dan menyegel laporan kas; di klimaks aturan itu ditegakkan ketika perusahaan dipaksa menunjukkan hitungannya di depan semua orang.
+- **Benda (tanam bab 1, panen bab 37 dan bab 45):** payung hitam guru pertama yang tidak pernah dibuka; dibuka di bab 37 dan isinya menamai penjaga yang tidak tercatat; di bab 45 payung itu dipajang terbuka di gerbang benteng pada pengumuman harga pertama yang jujur.
+- **Kalimat (tanam bab 1, panen bab 36):** kalimat ikonik di bawah; pertama sebagai tantangan biasa kepada Johan, kembali di klimaks diucapkan Hesti tentang catatannya sendiri sebelum ia membukanya.
+- **Bebas 1 (tanam bab 1, panen bab 35):** catatan bertanggal di buku penelitian Hesti tentang harga kerang dua ratus lima puluh ribu; pola yang sama ditemukan di buku kas resmi benteng dan menjadi bukti bahwa trik menaikkan harga dulu bukan kebetulan satu toko.
+- **Bebas 2 (tanam bab 3, panen bab 34):** kebiasaan Vera mengumumkan perubahan pada Jumat sore ketika tidak ada yang bisa membantah; Hesti membaliknya dengan memaksa pertemuan terbuka diadakan pada Jumat sore, sehingga panggung yang selama ini melindungi Vera menjadi panggung pembantaiannya.
+
+### 9. Aturan dunia
+Satu kalimat: di kawasan benteng, harga hanya sah bila hitungannya bisa ditunjukkan di depan semua orang, dan siapa pun yang mengumumkan harga tanpa hitungan terbuka dianggap berdusta serta kehilangan hak mengumumkan harga di halaman benteng.
+- **Dipakai di awal (bab 1):** Hesti memakai aturan ini untuk membalikkan tuduhan Johan dan membongkar trik diskonnya di papan harga.
+- **Dilanggar di tengah (bab 20):** Vera mengumumkan tarif baru dan laporan kas perusahaan tanpa pernah menunjukkan dasar hitungannya, berlindung pada segel perusahaan.
+- **Dipakai dan ditegakkan di klimaks (bab 36):** Hesti menuntut aturan yang sama berlaku untuk semua, termasuk dirinya; sesudah ia membuka catatannya sendiri, perusahaan tidak lagi bisa menolak menunjukkan hitungannya, dan hak mengumumkan harga Johan dicabut di depan warga.
+
+### 10. Lawan
+Jenis lawan: **sistem**, yaitu perusahaan pengelola kawasan wisata benteng dan aturan harga tertutupnya, yang berwajah Vera Anggraini sebagai manajer dan berkaki tangan Johan Pattipeiluhu sebagai pedagang terbesar di gerbang. Lapisan lawan diri sendiri ada pada kebiasaan Hesti menghindar, yang harus ia kalahkan lebih dulu sebelum sistem itu bisa dikalahkan.
+
+### 11. Kalimat ikonik
+**"Tunjukkan hitungannya di depan semua orang."** (6 kata, lahir dari aturan dunia benteng.)
+- **Kemunculan pertama (bab 1):** diucapkan Hesti kepada Johan sebagai tantangan biasa tentang diskon kerang hias.
+- **Kemunculan kedua (bab 36):** diucapkan Hesti tentang buku catatannya sendiri di pertemuan terbuka; bunyinya sama, maknanya berubah, karena kali ini yang dituntut menunjukkan hitungan adalah dirinya.
+- **Uji cabut:** di luar novel, kalimat ini tetap berdiri sebagai tuntutan kejujuran angka kepada siapa pun yang mengumumkan harga, diskon, atau laporan kepada publik.
+
+### Uji trailer bab 1
+Kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novelnya: seorang mahasiswa dituduh di depan umum menyembunyikan payung keramat guru pertama, membalikkan tuduhan itu dengan membongkar trik diskon penuduhnya memakai hitungan persentase di papan harga, lalu ditantang membuka payung tersebut di depan semua orang dan tangannya berhenti di udara. Adegan ini memuat semua janji novelnya sekaligus: aturan harga yang harus ditunjukkan hitungannya, ilmu persentase sebagai senjata tokoh, misteri payung dan penjaga tak tercatat, serta kebiasaan tokoh utama menyerang angka orang lain sambil menghindari pertanyaan tentang dirinya.
