@@ -1,1 +1,116 @@
-{"bab":[{"file":"bab-01.md","judul":"Pesan Tanpa Nama di Loket Tiga","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Terlahir Kembali","Petualangan","Inspiratif"],"judul":"Satu Tempat Kosong","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Baskara Zahwa, perawat malam yang penakut tapi teliti, menjalani hari-harinya di terminal bus antar kota di Purwokerto. Konflik pecah ketika satu tempat kosong di daftar resmi menjadi rebutan semua pihak Di tengah pusaran ekspedisi mencari tempat yang hilang dari peta, ia harus mengungkap isi buku catatan bersampul kain sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"baskara-mencari-benang-emas-dari-siaran-terakhir-yang-hilang","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Pesan Tanpa Nama di Loket Tiga",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Titipan Bukan Hadiah",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Lelaki yang Menyebut Kursi Tujuh",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Kabar yang Beredar di Jalur Dua",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Amplop Cokelat",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Titipan yang Ditolak",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Berangkat Setengah Rute",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Satu Penumpang yang Hampir Tertinggal",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Meja Pengelola",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Nama yang Dicoret di Pintu Air",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Dosis untuk Anak Kecil",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Nama di Alas Piala",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Tanggal di Surat Itu",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Halaman Kursi Tujuh",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Saya Berangkat",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Menghitung Kursi Tujuh",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Satu Huruf Lagi",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Sekali Baca",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Berangkat dan Pulang",
+      "nomor": 19
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Terlahir Kembali",
+    "Petualangan",
+    "Inspiratif"
+  ],
+  "judul": "Satu Tempat Kosong",
+  "jumlah_bab": 19,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Baskara Zahwa, perawat malam yang penakut tapi teliti, menjalani hari-harinya di terminal bus antar kota di Purwokerto. Konflik pecah ketika satu tempat kosong di daftar resmi menjadi rebutan semua pihak Di tengah pusaran ekspedisi mencari tempat yang hilang dari peta, ia harus mengungkap isi buku catatan bersampul kain sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "baskara-mencari-benang-emas-dari-siaran-terakhir-yang-hilang",
+  "status": "tamat",
+  "unggulan": false
+}
