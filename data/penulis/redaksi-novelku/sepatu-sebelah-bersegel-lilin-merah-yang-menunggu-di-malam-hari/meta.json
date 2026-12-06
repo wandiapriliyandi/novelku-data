@@ -1,1 +1,140 @@
-{"bab":[{"file":"bab-01.md","judul":"Pengumuman Pagi Itu","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Sekolah","Misteri & Thriller"],"judul":"Piala yang Selalu Kembali","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Pandu Adiwangsa, dokter hewan yang lebih akrab dengan hewan daripada manusia, menjalani hari-harinya di kota tambang di Sawahlunto. Konflik pecah ketika ia dituduh melakukan kesalahan yang sebenarnya dilakukan orang yang paling ia lindungi Di tengah pusaran taman kota tempat semua orang menitipkan rahasia, ia harus mengungkap kesalahan dalam sejarah resmi yang diajarkan turun-temurun sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"sepatu-sebelah-bersegel-lilin-merah-yang-menunggu-di-malam-hari","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Pengumuman Pagi Itu",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Plakat Tanpa Nama",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Tinta yang Masih Baru",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Satu Tahun yang Hilang",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Sekrup Kuningan",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Tiga Hari",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Tangan di Atas Piala",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Anak yang Tidak Pulang",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Di Teras Puskesmas",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Gosokan Pensil",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Bukan Anak Sekolah Ini",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Lemari yang Terkunci",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Beban yang Dilempar",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Kampung di Bawah",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Pena di Atas Kertas",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Besok Saya Cerita",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Semuanya, Dok",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Di Depan Lemari Kaca",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Yang Pulang Jangan Ditolak",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Nama yang Tercatat Kembali",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Halaman yang Saya Sobek Sendiri",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Orang yang Pulang",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Sore di Bangku Beringin",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Nama Itu Diukir Kembali",
+      "nomor": 24
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Sekolah",
+    "Misteri & Thriller"
+  ],
+  "judul": "Piala yang Selalu Kembali",
+  "jumlah_bab": 24,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Pandu Adiwangsa, dokter hewan yang lebih akrab dengan hewan daripada manusia, menjalani hari-harinya di kota tambang di Sawahlunto. Konflik pecah ketika ia dituduh melakukan kesalahan yang sebenarnya dilakukan orang yang paling ia lindungi Di tengah pusaran taman kota tempat semua orang menitipkan rahasia, ia harus mengungkap kesalahan dalam sejarah resmi yang diajarkan turun-temurun sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "sepatu-sebelah-bersegel-lilin-merah-yang-menunggu-di-malam-hari",
+  "status": "tamat",
+  "unggulan": false
+}
