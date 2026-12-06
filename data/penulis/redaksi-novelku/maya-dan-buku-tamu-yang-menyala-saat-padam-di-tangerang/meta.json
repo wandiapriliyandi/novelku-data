@@ -4,6 +4,96 @@
       "file": "bab-01.md",
       "judul": "Satu-Satunya yang Menyala",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Sepatu yang Kering",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Nama Bapakku di Buku Itu",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Jalur yang Tidak Ada di Gambar",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Surat Tagihan",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Yang Belum Nona Akui",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Nama-Nama yang Diantar Pulang",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Foto Kelas 1983",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Malam Itu Lampunya Kecil",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Dibacakan dengan Keras",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Saksi yang Tak Dikenal",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Ruang di Balik Dinding",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Satu yang Belum Pulang",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Nama Asli",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Satu Pertanyaan",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Yang Menjaga Tak Perlu Tercatat",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Patok Terakhir",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Nama di Dinding",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Api Kecil",
+      "nomor": 19
     }
   ],
   "cover": "sampul.jpg",
@@ -13,13 +103,13 @@
     "Horor"
   ],
   "judul": "Penjaga yang Tak Pernah Tercatat",
-  "jumlah_bab": 1,
+  "jumlah_bab": 19,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Maya Adiwangsa, petugas pemadam yang diam-diam takut pada api kecil, menjadi narasumber podcast horor di studio Ruang Jaga, Tangerang — gedung bekas sekolah teater dengan topeng pertunjukan tua yang konon menangis saat hujan. Ketika listrik padam di tengah rekaman, hanya topeng itu yang tampak menyala, dan buku tamu lama yang terkunci menulis sendiri sebuah peringatan. Di tengah hutang lama studio yang ditagih keluarga misterius, Maya harus mengungkap identitas sang penjaga gedung yang tidak pernah tercatat sebagai pegawai di mana pun. Novel ringan pola miniseri: target 19 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Maya Adiwangsa, petugas pemadam yang diam-diam takut pada api kecil, menjadi narasumber podcast horor di studio Ruang Jaga, Tangerang ,  gedung bekas sekolah teater dengan topeng pertunjukan tua yang konon menangis saat hujan. Ketika listrik padam di tengah rekaman, hanya topeng itu yang tampak menyala, dan buku tamu lama yang terkunci menulis sendiri sebuah peringatan. Di tengah hutang lama studio yang ditagih keluarga misterius, Maya harus mengungkap identitas sang penjaga gedung yang tidak pernah tercatat sebagai pegawai di mana pun. Novel ringan pola miniseri: 19 bab, tamat.",
   "slug": "maya-dan-buku-tamu-yang-menyala-saat-padam-di-tangerang",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
