@@ -100,3 +100,63 @@ Jaya Jelita adalah penjual bunga di gerbang pabrik gula tua di Tegal yang tahu k
 | unsur_ilmu_sisipan | kesehatan/medis |
 | nilai_akhlak_diusung | amanah/tanggung jawab |
 | elemen_pendukung_khas | peta dunia/tempat |
+
+## Standar Best Seller + Film v2 (dilengkapi 7 Des 2026)
+
+### 1. Logline (memuat harga)
+Jaya Jelita, penjual bunga di gerbang pabrik gula tua yang tahu semua kabar sebelum koran terbit, berjuang membuktikan bahwa lelaki tua yang namanya dicoret dari silsilah keluarga pendiri pabrik benar-benar pernah ada, dan harga yang harus ia bayar adalah kios yang ia bangun selama sembilan belas tahun beserta namanya sendiri yang selama ini tidak pernah tercatat di mana pun.
+
+### 2. Busur tokoh utama dan luka ganda
+- **Mau:** mempertahankan kios bunga dan kehidupannya di gerbang pabrik sampai musim terakhir pabrik selesai.
+- **Butuh:** berani mencatat dan memperjuangkan namanya sendiri, bukan hanya kisah orang lain.
+- **Luka terlihat:** suaminya meninggal bertahun-tahun lalu dan keluarga suaminya tidak pernah menuliskan nama Jaya ke dalam buku silsilah mereka karena ia hanya menantu penjual bunga; secara resmi, sembilan belas tahun hidupnya di gerbang pabrik tidak tercatat di dokumen mana pun, sehingga hak atas kiosnya pun tidak punya bukti tertulis.
+- **Kebiasaan salah yang diulang:** Jaya memutuskan segala hal untuk orang lain dengan cepat dan tegas, menyimpan kabar semua orang, tetapi tidak pernah meminta tolong, tidak pernah bercerita tentang dirinya, dan tidak pernah menuliskan namanya sendiri di buku catatannya.
+- **Pilihan klimaks:** di bab 40 Jaya membuka kebenaran tentang nama yang dicoret di depan keluarga pendiri dan direksi, sambil membiarkan Pak Danu sendiri yang memutuskan apakah namanya ditulis kembali, dan untuk pertama kalinya Jaya mengucapkan namanya sendiri sebagai pihak yang berhak didengar, dengan risiko kiosnya ditutup dan ia kehilangan satu-satunya tempat yang mengakuinya.
+- **Keadaan akhir:** Jaya tidak lagi hanya menjadi saksi kisah orang lain; namanya tertulis, dan ia memutuskan sendiri nasib kiosnya.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1 sampai 17):** taruhan pribadi. Jadwal pembongkaran diumumkan, kios Jaya terancam, dan ia memutuskan menolong Pak Danu secara diam-diam. Yang dipertaruhkan: kepercayaan warga dan statusnya sebagai saksi netral.
+- **Sepertiga tengah (bab 18 sampai 34):** taruhan keluarga dan tanah. Ternyata lebih dari satu nama hilang dari silsilah, dan hak atas tanah pabrik bergantung pada silsilah itu. Direksi mempercepat pembongkaran dan Jaya dituduh mengarang kabar, sehingga reputasinya runtuh.
+- **Sepertiga akhir (bab 35 sampai 50):** taruhan kehormatan dan keberadaan. Pembongkaran dijadwalkan sebelum bukti lengkap terkumpul. Jaya ditawari keselamatan kiosnya dengan syarat diam, dan ia harus memilih antara kiosnya dan kebenaran dua nama yang tidak tercatat, namanya sendiri dan nama Pak Danu.
+
+### 4. Dunia khas
+Pabrik gula tua di Tegal pada musim terakhirnya: gerbang pabrik tempat kabar bergerak lebih cepat daripada pengumuman resmi, kios bunga yang menjadi ruang tunggu semua rahasia, sirene pergantian shift, bau tetes tebu dan gula gosong, warung kopi Sari, dan makam penjaga pabrik tempat melati Mbah Karsih ditaruh setiap pukul lima lewat sepuluh. Di dunia ini, tercatat berarti ada, dan tidak tercatat berarti dianggap tidak pernah lahir.
+
+### 5. Tiga adegan besar visual
+- **Awal (bab 5):** Jaya membentangkan peta kain sebesar taplak meja di atas meja kiosnya di depan para pekerja yang berkerumun saat gerbang dibuka, dan semua orang terdiam melihat pohon keluarga pendiri dengan satu nama dicoret sampai kainnya hampir robek.
+- **Tengah (bab 25):** Jaya dan Pak Danu membuka ruang yang ditembok di dalam pabrik mengikuti denah peta kain, tepat ketika sirene shift berbunyi dan lampu pabrik menyala satu per satu, dan di dalam ruang itu mereka menemukan bukti bahwa silsilah resmi ditulis ulang.
+- **Klimaks (bab 40):** di halaman pabrik, dengan buldoser menunggu di gerbang dan seluruh warga gerbang, keluarga pendiri, serta direksi hadir, Jaya membentangkan peta kain dan Pak Danu berdiri menyebut namanya sendiri untuk pertama kali di depan keluarganya.
+- **Gambar poster:** seorang penjual bunga membentangkan peta kain bergambar pohon keluarga di depan gerbang pabrik gula tua, satu nama tercoret tebal di cabang paling bawah, sementara sebuah buldoser menunggu di belakangnya dan seorang lelaki tua berdiri memegang foto.
+
+### 6. Suara tokoh
+- **Jaya Jelita:** kalimat pendek, tegas, selalu menyebut nama lawan bicara, dan menutup pembicaraan dengan keputusan, contohnya "Sudah. Berangkat sekarang." Ia tidak pernah mengatakan bahwa ia takut dilupakan, dan tidak pernah meminta tolong untuk dirinya sendiri.
+- **Pak Danu Atmojo:** kalimat panjang dan tertata seperti surat yang sudah ia latih puluhan tahun, memanggil Jaya dengan sebutan Ibu Jaya. Ia tidak pernah mengatakan bahwa ia ingin diakui; yang ia katakan hanya bahwa kebenaran harus dicatat.
+- **Sari Wulandari:** kalimat cepat dan berulang, penuh pertanyaan saat panik, dan berhenti total bila menyangkut keselamatan Bimo. Ia tidak pernah mengatakan bahwa ia takut dianggap ibu yang gagal.
+- **Mbah Karsih:** kalimat singkat bernada Jawa, selalu tepat waktu seperti kebiasaannya, dan tidak pernah menjelaskan alasannya kepada siapa pun.
+- **Pak Baskoro (kepala keluarga Atmojo sekarang, ESTP):** kalimat pendek penuh angka, tenggat, dan tawaran, berbicara seperti sedang bernegosiasi. Ia tidak pernah mengucapkan nama Pak Danu, dan selalu menyebutnya "urusan lama".
+
+### 7. Subplot cermin
+Sari menghadapi versi kecil dari masalah yang sama: Bimo belum tercatat dalam kartu keluarga karena pernikahan Sari belum dicatat secara resmi, sehingga saat Bimo dirawat di rumah sakit, administrasi meminta dokumen yang tidak ia punya. Jaya membantu Sari mengurus pencatatan nama Bimo di tengah cerita (bab 20 sampai 22). Hasilnya mengomentari pilihan tokoh utama: nama anak itu akhirnya tercatat karena ibunya berani mengurusnya tepat waktu, dan keberhasilan kecil itu yang membuat Jaya sadar bahwa namanya sendiri pun menunggu keberanian yang sama.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+1. **Aturan dunia (aturan silsilah):** ditanam di bab 1 lewat pesan pada peta kain, dilanggar Jaya secara terbuka di bab 25, dan dipanen di bab 40 ketika nama itu ditulis kembali di depan keluarga.
+2. **Benda (foto tua Pak Danu):** ditanam di bab 1 saat Pak Danu datang memegangnya, dipanen di bab 33 ketika foto itu membuktikan keberadaan Danu kecil di depan rumah dinas pendiri, dan kembali di bab 41 sebagai bukti yang diterima keluarga.
+3. **Kalimat (kalimat ikonik):** ditanam di bab 1 ketika Jaya mengucapkannya tentang nama mandor yang dicoret dari daftar lembur, dan dipanen di bab 40 dengan makna yang berubah tentang nama Pak Danu, lalu ditutup di bab 50.
+4. **Bebas 1 (sudut peta kain yang robek):** ditanam di bab 3 ketika Jaya menyadari satu sudut peta hilang, dipanen di bab 36 ketika potongan itu ternyata disimpan Mbah Karsih dan memuat nama kedua yang dihapus.
+5. **Bebas 2 (buku catatan kabar Jaya):** ditanam di bab 2 ketika Jaya mencatat kabar semua orang kecuali dirinya, dipanen di bab 44 ketika catatan bertahun-tahun itu menjadi bukti kronologi yang diterima keluarga, dan di bab 50 ketika Jaya akhirnya menulis namanya sendiri di halaman pertama buku itu.
+
+### 9. Aturan dunia
+Satu kalimat: di keluarga pendiri pabrik, nama yang dicoret dari silsilah dianggap tidak pernah lahir, dan siapa pun yang mencari atau menyebut nama itu ikut menanggung aib keluarga dan kehilangan haknya di hadapan keluarga.
+Akibat bila dilanggar: orang yang melanggarnya kehilangan pengakuan keluarga, hak atas tanah dan warisan, serta statusnya sebagai saksi yang dipercaya warga.
+Pemakaian dan pelanggaran: awal (bab 1, pesan larangan tertulis di peta kain dan Jaya mulai bertanya), tengah (bab 25, Jaya menyebut nama Pak Danu terang-terangan di pertemuan warga dan keluarga menolak mengakuinya sehingga Jaya kehilangan status saksi netral), klimaks (bab 40, aturan itu dipatahkan ketika nama Pak Danu ditulis kembali di depan keluarga pendiri dan direksi).
+
+### 10. Lawan
+Lawan utama adalah sistem: aturan penghapusan nama dalam silsilah keluarga pendiri yang menyatu dengan keputusan bisnis direksi tentang tanah pabrik. Sistem itu diwujudkan oleh Pak Baskoro, kepala keluarga Atmojo sekarang yang diuntungkan oleh penghapusan nama tersebut. Lawan kedua adalah diri Jaya sendiri: kebiasaannya memutuskan untuk semua orang dan tidak pernah mencatat atau memperjuangkan dirinya.
+
+### 11. Kalimat ikonik
+"Yang dicoret bukan berarti tiada." (5 kata, lahir dari aturan silsilah: coretan di atas kertas tidak menghapus keberadaan seseorang.)
+Kemunculan: bab 1 diucapkan Jaya secara biasa tentang nama seorang mandor yang dicoret dari daftar lembur; bab 40 diucapkan kembali di klimaks dengan makna berubah tentang nama Pak Danu; bab 50 menjadi penutup lingkaran.
+Uji cabut: di luar novel, kalimat ini tetap bermakna sebagai kutipan tentang orang-orang yang dilupakan dan dihapus dari catatan, sehingga lolos uji cabut.
+
+### 12. Uji trailer bab 1
+Kejadian bab 1 yang, bila diceritakan dalam 30 detik, membuat orang menebak seluruh novelnya: seorang lelaki tua datang ke kios bunga di gerbang pabrik yang akan dibongkar, membawa foto tua, dan mengaku bahwa nama yang dicoret dari peta silsilah keluarga pendiri pabrik itu adalah namanya. Bab 1 juga menanam janji temanya lewat keputusan cepat Jaya menyelamatkan Bimo yang dehidrasi: di cerita ini, yang menentukan seseorang selamat dan diakui adalah keberanian orang lain untuk bertindak dan mencatat namanya.

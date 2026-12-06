@@ -1,0 +1,17 @@
+# Bab 45: Nama Penyusun
+
+Map folio itu tergeletak di meja kios sepanjang malam, terbuka pada halaman pertamanya, dan baris kosong di bawah judul itu memandang Jaya setiap kali ia lewat. Menuliskan nama orang lain adalah pekerjaan yang ia lakukan sembilan belas tahun tanpa berpikir. Menuliskan namanya sendiri di atas dokumen resmi, sebagai pihak yang menyusun dan bertanggung jawab, adalah hal yang belum pernah ia lakukan seumur hidupnya, dan tangannya berhenti setiap kali pulpennya mendekati baris itu.
+
+"Kenapa berhenti, Ibu Jaya?" tanya Pak Danu yang datang pagi-pagi membawa kabar bahwa Mbah Karsih tidur nyenyak sesudah hari pemeriksaan. "Nama itu nama Ibu sendiri. Bukan nama orang yang harus Ibu jaga perasaannya."
+
+"Karena selama ini nama saya tidak pernah diminta dokumen mana pun, Pak Danu," kata Jaya. "Daftar penilaian tidak memuatnya. Daftar saksi tidak memuatnya. Kartu keluarga suami saya tidak memuatnya. Saya terbiasa menjadi orang yang menulis, bukan orang yang ditulis."
+
+Pak Danu duduk di bangku panjang dan menjawab dengan kalimat panjangnya yang tertata, seperti surat yang sudah ia siapkan sejak kemarin. "Empat puluh tahun saya menunggu nama saya ditulis kembali oleh orang lain, Ibu Jaya, dan pelajaran paling pahit dari penantian itu adalah bahwa tidak ada orang yang bisa menuliskan nama kita dengan benar kecuali kita sendiri yang lebih dulu berani mengucapkannya. Kemarin Ibu mengucapkan nama Ibu di halaman pabrik sebagai pihak. Hari ini kertas ini hanya meminta Ibu melakukan hal yang sama dengan pulpen."
+
+Sari datang membawa sarapan dan ikut berdiri di depan meja. "Tulis saja, Bu Jaya," katanya cepat, dengan cara bicaranya yang berulang bila ia cemas. "Tulis saja. Kalau nama Bimo bisa masuk kartu keluarga karena saya berani datang dan mengucapkannya, nama Bu Jaya juga bisa. Tulis saja. Saya yang menyaksikan. Saya tanda tangan di bawahnya sebagai saksi, biar tidak sendirian."
+
+Jaya memandang dua orang itu bergantian, penjual bunga yang selama sembilan belas tahun memutuskan segala hal untuk semua orang dan tidak pernah sekali pun meminta ditemani. Lalu ia menarik napas, duduk tegak, dan menulis di baris kosong itu dengan huruf yang jelas dan tidak tergesa: Disusun oleh Jaya Jelita, pemilik kios bunga gerbang pabrik gula, disaksikan oleh nama-nama yang tercantum di dalamnya. Di bawahnya ia membubuhkan tanda tangannya, tanda tangan yang selama ini hanya muncul di bon utang bunga dan kwitansi melati, kini berdiri di atas dokumen yang akan masuk arsip yayasan.
+
+Map itu diserahkan kembali ke kantor yayasan sebelum pukul sepuluh, dan jawaban resmi datang lebih cepat daripada yang diduga siapa pun: tiga hari kemudian, dibacakan Pak Harno di papan pengumuman gerbang di depan warga yang menahan napas. Peninjauan menyatakan daftar ahli waris yang menjadi alas pengalihan tanah dua puluh tahun lalu terbukti lahir dari silsilah yang diubah, sehingga pengalihan itu dibekukan dan pengosongan kompleks dibatalkan untuk musim ini dan musim berikutnya sampai peninjauan selesai. Pabrik tetap beroperasi. Dan karena daftar resmi warga gerbang terbukti tidak memuat nama-nama yang sebenarnya menempati lahan itu, yayasan memerintahkan penyusunan ulang daftar warga gerbang dari awal, berdasarkan kenyataan di lapangan.
+
+Pak Harno melipat surat itu dan memandang ke arah kios bunga. "Satu hal lagi yang tertulis di surat ini," katanya. "Penyusunan daftar baru itu diminta dikerjakan oleh penyusun kronologi yang sudah diperiksa kemarin. Namanya tertulis di surat ini. Lengkap. Jaya Jelita."

@@ -1,0 +1,19 @@
+# Bab 43: Tujuh Hari dalam Satu Malam
+
+Kabar kedatangan tim yayasan besok pagi menyebar dari kios bunga sebelum sirene shift pertama berbunyi, dan sebelum pukul tujuh halaman gerbang sudah lebih ramai daripada hari pasar. Jaya tidak membiarkan keramaian itu berubah menjadi kepanikan. Ia menempelkan kertas folio kronologi yang sudah ia salin ke papan di samping daftar warga, lalu berdiri dengan pensil di tangan dan suara yang cukup keras untuk didengar baris paling belakang.
+
+"Dengar baik-baik," katanya. "Besok yayasan datang bukan untuk mengusir. Mereka datang memeriksa urutan peristiwa. Yang saya butuhkan dari kalian bukan teriakan. Yang saya butuhkan tanggal yang benar. Siapa yang merasa tahun kelahirannya saya tulis keliru, maju. Siapa yang ingat tahun sumur timur digali, maju. Satu-satu. Sebut nama kalian dulu sebelum bicara."
+
+Maka pagi itu kios bunga berubah menjadi meja pemeriksaan yang dikerjakan warga sendiri. Pak Gito membetulkan tahun ia mulai menjaga malam, bergeser satu tahun dari yang tertulis karena ia masuk sesudah anak keduanya lahir, dan Jaya mencoret lalu menulis ulang di depan matanya. Ibu penjaga warung ujung menambahkan tahun warungnya pertama berdiri, tahun yang tidak ada di catatan mana pun karena waktu itu ia berjualan dari pikulan. Seorang pekerja muda menunjuk baris tentang banjir yang menenggelamkan sisi timur dan berkata banjir itu terjadi dua tahun lebih awal, buktinya adiknya lahir di pengungsian dan sekarang umurnya bisa dihitung. Jaya menulis, mencoret, dan menulis lagi, dan setiap coretan ia lakukan di depan pemilik ingatannya, tidak pernah di belakang punggung siapa pun.
+
+Pak Danu berdiri di sisi papan, menjawab pertanyaan tentang tahun-tahun lama dengan kalimat-kalimatnya yang tertata. "Pada tahun itu rumah dinas mengecat ulang gerbangnya," katanya. "Saya ingat karena dari luar pagar saya melihat nama keluarga kami ditulis kembali di papan nama, dan nama saya tidak ikut ditulis. Tahun itu juga tahun terakhir ayah saya memimpin panen."
+
+Menjelang siang, Sari datang membawa makan siang dan kabar dari rumah Mbah Karsih. "Mbah sudah bisa duduk lama, Bu Jaya. Mantri bilang cairannya sudah cukup. Tadi dia tanya, besok itu hari apa. Saya jawab besok ada tamu dari yayasan. Dia bilang, tamu boleh datang, asal jangan menyuruh orang yang tidak ada di daftar untuk menunggu di luar."
+
+Jaya tersenyum mendengar pesan itu, pesan dari perempuan yang seumur hidupnya tidak pernah terlambat dan tidak pernah mau menunggu di luar urusan apa pun. Tetapi senyum itu hilang ketika sore harinya Pak Harno datang membawa map dan kabar dari kantor administrasi. Daftar saksi yang akan diterima yayasan besok sudah disusun kantor, katanya, berdasarkan daftar resmi. Nama Pak Tamin tidak ada di dalamnya karena statusnya sudah diberhentikan. Nama Pak Danu ada, dengan catatan "pihak keluarga". Dan satu nama lagi diminta yayasan secara khusus sebagai penandatangan terakhir kronologi, karena tanpa nama itu rangkaian empat puluh tahun dianggap tidak punya penjaga yang menyaksikan dari awal sampai akhir.
+
+"Siapa?" tanya Jaya.
+
+"Mbah Karsih," kata Pak Harno. "Penjaga pabrik. Satu-satunya orang yang ada di gerbang ini dari tahun pertama sampai hari ini, selain Pak Danu. Yayasan minta tanda tangannya, atau cap jempolnya, di halaman terakhir kronologi. Besok pagi. Di hadapan tim."
+
+Jaya memandang ke arah rumah kecil di ujung jalan gerbang, tempat perempuan tua itu terbaring sesudah ditandu pulang dari halaman pabrik. Perempuan yang menyimpan sudut kain empat puluh tahun di bawah kasurnya, yang menyerahkan titipannya dengan tubuh yang hampir tidak sanggup duduk. Besok pagi, tim yayasan akan meminta perempuan itu membubuhkan cap jempol pada kertas yang menyatakan ia menyaksikan semuanya, di hadapan orang-orang yang selama empat puluh tahun tidak pernah menanyakan apa yang ia saksikan.
