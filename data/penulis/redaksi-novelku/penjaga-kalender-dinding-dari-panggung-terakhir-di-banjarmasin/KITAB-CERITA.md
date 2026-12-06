@@ -93,3 +93,86 @@ Puspita Dewantara, penjaga mercusuar yang bertahun-tahun menunggu satu kapal yan
 | unsur_ilmu_sisipan | kelautan |
 | nilai_akhlak_diusung | rasa syukur |
 | elemen_pendukung_khas | foto/arsip keluarga |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline berharga
+
+Seorang mantan penjaga mercusuar yang pulang mewarisi jabatan kepala paguyuban pasar terapung harus membuktikan hutan mangrove muara adalah tembok hidup kampung dan membuka wasiat pendiri pasar sebelum tanah tepi sungai dijual ke perusahaan properti, dan ia membayarnya dengan kebenaran yang paling menyakitkan: ayah yang ia tunggu bertahun-tahun ternyata sudah lama pulang ke pasar ini, lalu memilih pergi selamanya agar wasiat itu tidak bisa ditekan oleh siapa pun.
+
+Uji ceritakan ulang 30 detik: orang yang mendengar logline ini akan bertanya bagaimana wasiat itu dibuka dan apa yang terjadi pada ayahnya. Bila tidak, logline belum matang.
+
+### 2. Busur tokoh utama dan luka ganda (Puspita Dewantara, ESFJ)
+
+- **Mau:** hidup tenang di darat sesudah bertahun-tahun di menara mercusuar, jauh dari urusan orang banyak.
+- **Butuh:** berhenti menunggu dan menjaga sendirian; berani membagi beban kebenaran kepada orang-orang yang ikut menanggung akibatnya.
+- **Luka terlihat:** ayahnya pergi merantau dan tidak pernah kembali. Puspita menghabiskan bertahun-tahun menyalakan lampu menara untuk satu kapal yang tidak pernah datang.
+- **Kebiasaan salah yang diulang:** menanggung semua yang ia tahu sendirian. Seperti penjaga menara yang selalu bekerja seorang diri, ia menyimpan foto utuh tiket, kecurigaannya tentang wajah ayahnya, dan ketakutannya, tanpa pernah meminta bantuan atau membaginya kepada paguyuban. Kebiasaan ini berulang di awal dan tengah cerita dan hampir membuat pasar kehilangan tanahnya, karena bukti terkuat hanya ada di kepalanya satu orang.
+- **Pilihan klimaks:** di bab 28-31, pada tanggal kalender panggung terakhir, Puspita memilih membuka wasiat dan foto ayahnya di atas air di hadapan tiga generasi pedagang, mengakui di depan semua orang bahwa orang dalam foto itu adalah ayahnya dan bahwa selama ini ia menyimpannya sendirian. Pilihan ini menyembuhkan kebiasaan salahnya: kebenaran tidak lagi ia jaga sendiri, melainkan ditanggung bersama oleh paguyuban yang memutuskan bersama.
+- **Keadaan akhir:** Puspita tetap kepala paguyuban, tetapi memimpin dengan cara berbagi: kalender baru digantung berdampingan dengan kalender lama, tiket dipajang utuh, dan keputusan diambil bersama di atas air.
+
+### 3. Peta taruhan per sepertiga cerita
+
+- **Sepertiga awal (bab 1-12), taruhan nama dan kepercayaan:** pelanggaran aturan tertua di hari pertama mengguncang kepercayaan pedagang kepada kepala paguyuban baru. Tawaran pembelian Galang Pradana datang. Yang dipertaruhkan: nama baik Puspita dan sah tidaknya kepemimpinannya di mata pasar.
+- **Sepertiga tengah (bab 13-25), taruhan tanah dan mata pencarian:** Galang mengajukan pembelian resmi dengan harga yang menggoda sebagian pedagang. Puspita melawan dengan bukti mangrove: susur tepi bermangrove dan tepi gundul, anak ikan di akar, catatan rob warga. Identitas orang dalam foto makin dekat ke ayahnya lewat cerita Mak Icih. Yang dipertaruhkan: tanah tepi sungai, hutan mangrove, dan penghidupan seluruh pasar.
+- **Sepertiga akhir (bab 26-37), taruhan warisan dan kehormatan:** tanggal pada kalender panggung terakhir tiba. Wasiat dibuka di atas air di hadapan tiga generasi. Yang dipertaruhkan: status milik bersama tanah dan mangrove untuk selamanya, serta kehormatan nama ayah Puspita yang selama ini disobek dari sejarah pasar.
+
+Taruhan tidak pernah turun: dari nama, naik ke tanah, naik ke warisan dan nama keluarga.
+
+### 4. Dunia khas
+
+Pasar terapung Banjarmasin di muara sungai: keputusan hanya sah di atas air saat pasar berlangsung dan dihadiri tiga generasi pedagang; balai paguyuban menyimpan kalender dinding pasang surut warisan pendiri dan tiket kereta tua yang tidak pernah dipakai; hutan mangrove di muara adalah tembok hidup kampung dengan akar napas tempat anak ikan, udang, dan kepiting berlindung; bau angin dibaca untuk menebak pasang; harga barang dihafal empat puluh tahun oleh pedagang tertua. Detail yang hanya ada di novel ini: tiket yang hanya boleh dilihat sepotong, kalender yang halamannya berasal dari panggung perpisahan pendiri, dan foto lama yang wajahnya disobek dari semua salinan.
+
+### 5. Tiga adegan besar visual
+
+1. **Awal (bab 1):** di tengah pasar yang bergoyang, kepala paguyuban baru memotret tiket wasiat secara utuh dan pada hasil fotonya muncul wajah utuh orang yang selama ini disobek dari foto lama pasar, tepat ketika klotok putih CEO properti masuk dari muara. Yang berubah: Puspita memegang rahasia terbesar pasar sendirian sejak jam pertamanya menjabat.
+2. **Tengah (sekitar bab 19):** saat surut terendah, Puspita mengajak Galang berjalan kaki menyusuri tepi bermangrove lalu tepi gundul yang runtuh; Galang salah menyebut nama ikan di depan anak-anak ikan yang berlindung di akar mangrove, sementara di tepi gundul air pasang kemarin masuk sampai dapur warga. Yang berubah: lawan mulai menghitung dengan cara yang tidak diajarkan ruang rapat, dan pedagang melihat perbedaan itu dengan mata sendiri.
+3. **Klimaks (bab 28-31):** pada tanggal kalender panggung terakhir, wasiat pendiri dibuka di atas air saat pasar berlangsung, dihadiri tiga generasi pedagang; foto ayah Puspita yang utuh ditunjukkan kepada semua orang dan tanah tepi sungai dinyatakan milik bersama yang tidak boleh dijual. Yang berubah: rahasia yang dijaga sepotong demi sepotong selama puluhan tahun menjadi keputusan bersama, dan tawaran pembelian gugur di atas air.
+
+**Poster (satu kalimat):** Seorang perempuan berdiri di haluan klotok di tengah pasar terapung yang ramai, mengangkat tiket kereta tua ke arah cahaya pagi, sementara hutan mangrove hijau membentang di belakangnya dan foto lama berwajah utuh tergantung di dinding balai.
+
+### 6. Suara tokoh
+
+- **Puspita Dewantara (ESFJ):** sapaan hormat ke semua orang ("Haji", "Mak", "Pak Galang"); kalimat pendek, tenang, bertahap, suka mengurutkan langkah ("selangkah demi selangkah"); yang tidak pernah ia katakan langsung: bahwa ia menunggu ayahnya, dan bahwa ia takut.
+- **Galang Pradana (ISTJ):** bahasa korporat dan angka, menyebut jadwal dan target, membawa tablet rancangan ke mana-mana; selalu salah menyebut nama ikan setempat; yang tidak pernah ia katakan langsung: bahwa ia mulai ragu pada rancangannya sendiri.
+- **Haji Imran:** kalimat pendek dan ketus, peribahasa pasar, hafal harga barang sejak empat puluh tahun lalu; tidak pernah berutang kata, artinya tidak pernah memuji secara langsung; pujian tertingginya adalah diam dan mengangguk.
+- **Mak Icih:** lembut dan berputar, bercerita lewat ingatan keluarga orang lain ("kata keluarga si anu dulu..."); menyebut orang yang sudah meninggal dengan "yang sudah berpulang"; yang tidak pernah ia katakan langsung: nama orang dalam foto, sebelum waktunya.
+- **Rudi:** ceria, laporan seperti membaca cuaca dan pasang, menyapa Puspita dengan "Kak Pus"; yang tidak pernah ia katakan langsung: bahwa ia juga sedang menunggu seseorang.
+
+Register baku ringan dipertahankan konsisten per penutur di semua bab; polesan wajib memeriksa register tiap tokoh.
+
+### 7. Subplot cermin
+
+Rudi, juru mudi klotok paguyuban, bertahun-tahun menunggu kakaknya yang pergi bekerja di kapal dan tidak pernah mengirim kabar; setiap pasang besar ia tetap datang ke dermaga. Di tengah cerita Rudi memilih berhenti menunggu sendirian: ia meminta bantuan paguyuban menulis surat resmi ke perusahaan pelayaran, dan kabar yang datang menyatakan kakaknya sudah berkeluarga di perantauan dan tidak akan pulang. Hasil subplot ini mengomentari pilihan tokoh utama: yang ditunggu tidak selalu pulang, dan beban yang dibagi terbukti lebih ringan daripada beban yang dijaga sendiri. Rudi yang lebih dulu berani membagi bebannya menjadi cermin bagi Puspita, yang baru berani melakukannya di klimaks.
+
+### 8. Tanam-panen komposisi v2 (1 aturan + 1 benda + 1 kalimat + 2 bebas)
+
+1. **Aturan dunia (ditanam bab 1):** aturan tiket hanya boleh dilihat sepotong demi sepotong. Dipakai resmi di tengah (sekitar bab 13): dalam sidang paguyuban di atas air, tiket dibaca sepotong secara sah oleh kepala paguyuban di hadapan tiga generasi. Dipanen di klimaks (bab 28-31): pada tanggal kalender, wasiat dibuka utuh secara terbuka, aturan lama berakhir karena tujuannya tercapai.
+2. **Benda (ditanam bab 1):** tiket kereta tua yang tidak pernah dipakai. Dipakai di tengah (sekitar bab 20): rute dan tanggal pada tiket terbukti sama dengan tanggal terakhir kalender dinding balai. Dipanen di akhir (bab 37): tiket dipajang utuh di balai karena tidak ada lagi yang perlu disembunyikan.
+3. **Kalimat (ditanam bab 1):** kalimat ikonik "Sepotong demi sepotong, kebenaran tetap datang" diucapkan Haji Imran sebagai pesan pendiri pasar. Dipanen di klimaks (bab 30): Puspita mengucapkannya kembali saat membuka wasiat, dengan makna berubah; kebenaran kini datang utuh, pada waktunya, dan tidak lagi ditanggung satu orang.
+4. **Bebas 1 (ditanam bab 1):** foto lama pasar dengan satu wajah yang selalu disobek; di foto Puspita wajah itu utuh untuk pertama kalinya. Dikonfirmasi di tengah (sekitar bab 24) lewat cerita terakhir yang didengar Mak Icih dari keluarga pendiri. Dipanen di klimaks dan akhir: foto ayah Puspita dipasang utuh di balai paguyuban (bab 31 dan 37).
+5. **Bebas 2 (ditanam bab 1):** kalender dinding pasang surut yang tanggal terakhirnya sama dengan tanggal pada tiket. Dipakai di tengah (sekitar bab 27): halaman terakhir kalender menjadi hitung mundur resmi pasar. Dipanen di klimaks (bab 28): tanggal itu tiba dan wasiat boleh dibuka.
+
+### 9. Aturan dunia
+
+**Aturan satu kalimat:** Tiket wasiat pendiri pasar hanya boleh dilihat sepotong demi sepotong oleh kepala paguyuban yang menjabat, dan siapa pun yang melihatnya utuh sebelum tanggal pada kalender tiba harus menanggung sendiri rahasia dan akibatnya sampai tanggal itu datang.
+
+- **Awal (bab 1):** aturan dilanggar. Puspita memotret tiket secara utuh di hari pertamanya; akibatnya ia sendirian memegang wajah ayahnya dan tulisan di balik tiket, dan tidak bisa membaginya kepada siapa pun tanpa merusak kepercayaan pasar.
+- **Tengah (sekitar bab 13):** aturan dipakai secara sah. Dalam sidang di atas air, tiket dibaca sepotong demi sepotong di hadapan tiga generasi, dan cara resmi ini yang membuat bukti wasiat diterima paguyuban.
+- **Klimaks (bab 28-31):** aturan dipenuhi sampai selesai. Pada tanggal kalender panggung terakhir, wasiat dibuka utuh di depan semua orang; aturan berakhir dengan sendirinya karena rahasia yang dijaganya sudah menjadi milik bersama.
+
+### 10. Jenis lawan
+
+Lawan utama adalah **orang**: Galang Pradana, CEO SungaiProperti Group, yang digerakkan oleh **sistem** logika properti sungai (tanah dinilai dari gambar rancangan dan harga beli, bukan dari fungsi hidupnya). Lapisan ketiga adalah **diri sendiri**: kebiasaan Puspita menanggung dan menunggu sendirian, yang harus ia kalahkan agar bukti dan wasiat bisa menjadi kekuatan bersama. Urutan berat lawan: orang dan sistem menekan dari luar sepanjang cerita, tetapi kemenangan akhir ditentukan oleh kekalahan lawan diri sendiri di klimaks.
+
+### 11. Kalimat ikonik dan uji cabut
+
+**Kalimat ikonik:** "Sepotong demi sepotong, kebenaran tetap datang." (Enam kata, lahir dari aturan dunia tentang tiket yang hanya boleh dilihat sepotong.)
+
+- **Kemunculan pertama (bab 1):** diucapkan Haji Imran kepada Puspita sebagai pesan pendiri pasar, bunyi biasa, sekadar teguran dan pengingat aturan.
+- **Kemunculan kedua (bab 30, klimaks):** diucapkan Puspita saat membuka wasiat di atas air; maknanya berubah: kebenaran yang dijaga sepotong demi sepotong selama puluhan tahun akhirnya datang utuh, dan ia tidak lagi menanggungnya sendirian.
+- **Uji cabut:** dicabut dari novelnya, kalimat ini tetap bermakna sebagai kutipan tentang kesabaran dan kebenaran yang tiba pada waktunya. Lulus uji cabut.
+
+### Uji trailer bab 1
+
+Kejadian bab 1: di hari pertamanya sebagai kepala paguyuban, Puspita melanggar aturan paling tua pasar dengan memotret tiket wasiat pendiri secara utuh, dan pada foto itu muncul wajah ayahnya pada foto lama yang selama ini selalu disobek, tepat pada jam yang sama ketika CEO perusahaan properti datang menawar tanah tepi pasar dan hutan mangrovenya. Bila kejadian ini diceritakan kepada siapa pun, orang itu dapat menebak seluruh novelnya: warisan jabatan yang tidak diinginkan, wasiat yang dijaga sepotong demi sepotong, ayah yang hilang, dan pertarungan menyelamatkan mangrove serta tanah pasar. Bab 1 adalah miniatur janji seluruh cerita.

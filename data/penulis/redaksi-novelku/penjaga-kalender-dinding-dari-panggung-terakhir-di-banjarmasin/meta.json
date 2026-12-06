@@ -4,6 +4,186 @@
       "file": "bab-01.md",
       "judul": "Foto yang Melanggar Aturan Tertua",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Rahasia di Saku Kiri",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Akar yang Menahan Kampung",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Cerita Terakhir",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Penawaran di Atas Air",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Pasang Terbesar",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Simpul Orang Dalam",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Sepuluh Hari",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Tanda Tangan di Klotok Putih",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Harga Obat",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Yang Harus Disumpahkan",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Pengakuan di Atas Air",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Potongan Pertama",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Tangan yang Menyalin",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Tepi yang Runtuh",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Kabar dari Pelabuhan Seberang",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Susur Tepi Saat Surut Terendah",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Dapur yang Kemasukan Sungai",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Potongan Kedua",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Tanggal yang Sama",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Gergaji di Muara",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Lampu Minyak Melawan Gergaji",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Pengukuran yang Dipercepat",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Penjaga Pilihan Pendiri",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Yang Tercatat di Berita Acara",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Titipan yang Menunggu Tanggalnya",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Hitung Mundur di Halaman Terakhir",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Peti yang Pulang Lewat Air",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Potongan Terakhir",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Kebenaran yang Datang Utuh",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Foto yang Dipasang Utuh",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Satu Musim Pasang Ditimbang",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Patok Nomor Satu",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Yang Tidak Dikatakan di Balai",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Anak-Anak yang Mengajar",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Panggung yang Berdiri Lagi",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Tidak Ada Lagi yang Disembunyikan",
+      "nomor": 37
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +194,13 @@
     "Komedi"
   ],
   "judul": "Penjaga Mercusuar",
-  "jumlah_bab": 1,
+  "jumlah_bab": 37,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Puspita Dewantara, penjaga mercusuar yang bertahun-tahun menunggu satu kapal yang tak pernah datang, pulang ke Banjarmasin dan mewarisi jabatan yang tidak diinginkan siapa pun: kepala Paguyuban Pasar Terapung. Di hari pertamanya ia sudah melanggar aturan paling tua pasar dengan memotret utuh tiket kereta tua warisan pendiri pasar — dan hasil fotonya memperlihatkan wajah utuh orang dalam foto lama yang selama ini selalu disobek. Sementara seorang CEO properti hendak membeli tepi sungai dan menebang hutan mangrove terakhir di muara, Puspita memimpin para pedagang membuktikan nilai mangrove bagi kampung mereka. Novel ringan pola miniseri: target 37 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Puspita Dewantara, penjaga mercusuar yang bertahun-tahun menunggu satu kapal yang tak pernah datang, pulang ke Banjarmasin dan mewarisi jabatan yang tidak diinginkan siapa pun: kepala Paguyuban Pasar Terapung. Di hari pertamanya ia sudah melanggar aturan paling tua pasar dengan memotret utuh tiket kereta tua warisan pendiri pasar ,  dan hasil fotonya memperlihatkan wajah utuh orang dalam foto lama yang selama ini selalu disobek. Sementara seorang CEO properti hendak membeli tepi sungai dan menebang hutan mangrove terakhir di muara, Puspita memimpin para pedagang membuktikan nilai mangrove bagi kampung mereka. Novel ringan pola miniseri: 37 bab, tamat.",
   "slug": "penjaga-kalender-dinding-dari-panggung-terakhir-di-banjarmasin",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
