@@ -1,0 +1,21 @@
+# Bab 21: Siaran di Malam Hujan
+
+Hujan turun paling deras tahun ini pada malam pengamanan itu, persis seperti yang dikatakan Jali. Air menghantam atap seng gedung radio sampai suara di dalam ruangan harus meninggi untuk bisa didengar. Pukul delapan lewat sedikit, rombongan itu datang: dua petugas kelurahan dengan map plastik, empat petugas ketertiban, dan dua laki-laki berjas hujan gelap dari perusahaan, salah satunya membawa gembok besar dan rantai, yang lain membawa spanduk yang digulung. Spanduk itu dibuka sebentar oleh angin dan Andini sempat membaca tulisannya dari jendela ruang siar: PENGAMANAN ASET.
+
+Tetapi halaman gedung sudah penuh lebih dulu. Para pedagang berdiri berjejer di depan pintu dengan payung dan jas hujan plastik, tikar mereka tergulung basah di bawah emperan. Warga kampung memenuhi halaman sampai ke jalan, sebagian membawa radio kecil yang menyala. Tidak ada yang berteriak. Mereka hanya ada, puluhan orang basah kuyup, menatap rombongan itu dengan diam yang lebih keras daripada teriakan.
+
+Di ruang siar yang sempit dan berbau kabel tua, Andini duduk di depan mikrofon dengan buku catatannya yang tebal dan bungkusan kain lap di sampingnya. Lampu indikator menyala merah. Ia menarik napas, lalu mulai bersiaran.
+
+Ia membacakan semuanya. Hari pertama: piala yang pecah dan kalimat Pak Sardi. Hari-hari sesudahnya: kata Haji Mahmud tentang wakaf dan amanah, kata Bu Laras tentang nomor surat dan warisan, kata Bu Lastri tentang patungan pedagang pasar. Ia membacakan pasal perjanjian tahun 1967 yang menyebut gedung dan piala adalah milik penjaga tempat itu dan warga. Ia membacakan kata Hajjah Maryam tentang sumur bersama yang tidak pernah ditulis nama pemiliknya. Kata demi kata, persis seperti tercatat, sampai seluruh kota yang mendengarkan tahu: gedung ini bukan tidak bertuan. Gedung ini dijaga, setiap pagi disapu, setiap malam disiarkan.
+
+Di halaman, petugas yang memegang gembok mendengarkan siaran itu dari radio kecil seorang pedagang, dan rantai di tangannya berdenting pelan setiap kali tangannya bergerak. Rombongan itu mulai gelisah. Salah satu laki-laki berjas hujan berbicara lama lewat telepon di bawah emperan, menggeleng, lalu menutup teleponnya. Sementara itu telepon ruang siar berdering berkali-kali: pendengar dari kampung-kampung yang jauh menyatakan mereka mendengarkan, menyatakan gedung itu tempat anak-anak mereka mengaji dan berlatih menyanyi, menyatakan mereka sedang berjalan ke gedung radio sekarang juga, menerobos hujan.
+
+Di tengah siaran, Andini melihat dari jendela dua mobil berhenti di tepi halaman. Dari mobil pertama turun Haji Mahmud dengan payung besar, dari mobil kedua Bu Laras dengan map plastik di dada. Untuk pertama kali dalam sengketa ini, kedua kepala keluarga itu berdiri di halaman yang sama, di pihak yang sama, mendengarkan kata-kata mereka sendiri dibacakan kembali kepada seluruh kota. Kata-kata itu sudah keluar. Tidak satu pun dari mereka bisa menariknya lagi.
+
+Pukul sepuluh, petugas kelurahan membacakan berita acara dengan suara yang kalah oleh hujan: pengamanan ditunda sampai musyawarah penentuan selesai digelar. Rantai dan gembok dimasukkan kembali ke mobil. Warga bersorak kecil, lalu membubarkan diri dengan tertib, dan hujan perlahan mereda seperti ikut mendengarkan.
+
+Andini menutup siaran dengan tangan gemetar. Ketika ia keluar ke halaman yang becek, seorang kurir bermantel hujan menghampirinya dan menyerahkan amplop cokelat yang dijaga tetap kering di dalam tas plastik. Amplop itu bukan untuk redaksinya. Amplop itu dialamatkan kepada namanya sendiri.
+
+Di dalamnya ada surat somasi dari kantor kuasa hukum PT Sarana Kota. Siaran malam ini, demikian bunyinya, adalah pencemaran nama baik dan perbuatan melawan hukum yang merugikan perusahaan. Andini Galih dituntut menyampaikan permintaan maaf tertulis yang disiarkan di radionya sendiri sebelum musyawarah penentuan digelar, atau menghadapi gugatan perdata dan laporan pidana.
+
+Andini membaca surat itu dua kali di bawah lampu halaman. Selama tiga tahun ia berlindung di balik kata orang lain, dan tidak pernah ada surat seperti ini yang datang dengan namanya. Malam ini, untuk pertama kali, yang diminta menanggung kata-kata itu adalah namanya sendiri.

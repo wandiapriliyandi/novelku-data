@@ -94,3 +94,66 @@ Di atas meja kaca sebuah radio komunitas di Salatiga berdiri piala tua tanpa nam
 | unsur_ilmu_sisipan | keuangan dan usaha |
 | nilai_akhlak_diusung | rasa syukur |
 | elemen_pendukung_khas | foto/arsip keluarga |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline berharga
+Andini Galih, jurnalis muda yang selalu berlindung di balik kutipan persis kata orang lain, harus membuktikan siapa pemilik piala tanpa nama agar gedung radio komunitas di Salatiga tidak jatuh ke klaim yang salah, dan harga yang harus ia bayar adalah netralitas serta rasa amannya sendiri: ia harus berani bersaksi dengan kata-katanya sendiri di musyawarah besar dan menanggung akibatnya di depan kedua keluarga. Tema: kebenaran hanya berarti bila ada yang berani menanggungnya dengan suaranya sendiri.
+
+### 2. Busur tokoh dan luka ganda
+- **Mau:** menulis berita yang adil bagi kedua keluarga dan menuntaskan liputan tanpa memihak siapa pun.
+- **Butuh:** berani menyatakan kesimpulan dengan suaranya sendiri dan menanggung akibat dari kata-katanya.
+- **Luka terlihat:** tiga tahun lalu catatan kata demi kata Andini dikutip lepas konteks oleh redaksinya sendiri; seorang pedagang kecil kehilangan lapaknya karena berita itu. Sejak itu Andini menolak promosi tiga kali, karena pekerjaan di meja redaksi berarti kata-katanya dipotong orang lain.
+- **Kebiasaan salah yang diulang:** Andini mencatat semua kata orang lain persis seperti diucapkan, tetapi tidak pernah mencatat dan tidak pernah mengucapkan pendapatnya sendiri; setiap kali kebenaran menuntut sikap, ia menjawab dengan kutipan orang lain.
+- **Pilihan klimaks:** di musyawarah besar, Andini meletakkan buku catatannya, menyentuh pecahan piala dengan tangannya sendiri, dan menyampaikan kesimpulannya dengan kata-katanya sendiri, mengakui kebiasaan salahnya di depan kedua keluarga.
+- **Keadaan akhir:** Andini tetap jurnalis lapangan, tetapi kini menulis kolom pendapat dengan namanya sendiri dan berani menanggung kata-katanya.
+
+### 3. Peta taruhan per sepertiga
+- **Sepertiga awal (bab 1-14):** taruhan pribadi dan mata pencarian. Gedung terancam disegel, pedagang kecil di sekitar gedung dipungut liar, dan nama baik Andini dipertaruhkan karena kedua keluarga menuduhnya memihak.
+- **Sepertiga tengah (bab 15-28):** taruhan keluarga dan kehormatan. Rahasia pernikahan kontrak salah satu pihak mulai tercium, pecahan piala ternyata menyimpan petunjuk di bagian dalamnya, dan buku catatan Andini diperebutkan kedua pihak sebagai bukti; ancaman gugatan pencemaran nama baik muncul.
+- **Sepertiga akhir (bab 29-42):** taruhan tempat dan kebenaran. Musyawarah besar menentukan pemilik sah gedung; Andini harus memilih antara netralitas yang menyelamatkan kariernya dan kesaksian yang menyelamatkan gedung, dengan risiko mempermalukan salah satu keluarga bila ia salah.
+
+### 4. Dunia khas
+Gedung radio komunitas kecil di Salatiga pada musim hujan: ruang siar sempit berbau kabel tua dan minyak kayu, meja kaca tempat piala tanpa nama berdiri, kain lap yang sama dipakai Pak Sardi mengelap piala setiap pagi, buku catatan Andini yang penuh kutipan persis kata orang, dan halaman depan gedung tempat pedagang kaki lima serta petugas parkir remaja menjadi saksi harian sengketa dua keluarga.
+
+### 5. Tiga adegan besar visual
+1. **Awal (bab 1):** di ruang pertemuan kelurahan, piala tanpa nama jatuh dari meja kaca dan pecah di antara dua keluarga yang membisu; Pak Sardi berlutut memunguti pecahan dengan kain lapnya sementara Andini berdiri dengan buku catatan terbuka. Yang berubah: sengketa dokumen berubah menjadi sengketa tentang benda yang kini pecah dan harus dijawab asal-usulnya.
+2. **Tengah (bab 21):** malam hujan, rombongan penyegel datang membawa spanduk dan gembok; pedagang dan warga menahan pintu gedung sementara Andini menyiarkan langsung dari ruang siar, membacakan catatan kata demi katanya agar seluruh kota mendengar. Yang berubah: sengketa tertutup menjadi tontonan publik, dan kedua keluarga tidak bisa lagi menarik kata-kata mereka.
+3. **Klimaks (bab 34):** di musyawarah besar, Andini meletakkan buku catatannya, mengambil pecahan piala dengan tangannya sendiri, dan membuka alas piala di depan semua orang. Yang berubah: kebenaran tidak lagi datang dari dokumen kedua keluarga, melainkan dari benda yang selama ini dijaga dan dari suara Andini sendiri.
+
+**Poster:** seorang jurnalis muda berlutut di lantai ruang musyawarah mengumpulkan pecahan piala emas tanpa nama, sementara dua keluarga membisu mengelilinginya dan seorang lelaki tua memegang kain lap dengan tangan gemetar.
+
+### 6. Suara tokoh
+- **Andini Galih (INFP):** kalimat pendek dan hati-hati; hampir selalu menjawab dengan kutipan persis, misalnya "Kata Bapak sendiri kemarin..."; menyapa semua orang dengan Pak dan Bu; hal yang tidak pernah ia katakan langsung sebelum klimaks adalah pendapatnya sendiri, terutama kalimat yang diawali "menurut saya".
+- **Pak Sardi:** bicara sangat sedikit dan sering berhenti di tengah kalimat bila kebenaran terasa berat; memakai kalimat kebiasaan tempat itu; menyapa Andini dengan "Mbak Andini"; tidak pernah menuduh siapa pun.
+- **Haji Mahmud:** suara keras, kalimat panjang penuh istilah wakaf dan amanah; menyapa hadirin dengan "Saudara-saudara"; tidak pernah mengakui keraguan.
+- **Bu Laras:** suara datar dan resmi, selalu menyebut nomor surat dan tanggal; tidak pernah meninggikan suara; tidak pernah mengucapkan kata "kalah".
+- **Riko Saputra (ENFP):** cepat, hangat, suka berkelakar untuk menghindari pertanyaan; hanya menjawab persis yang ditanya; tidak pernah menawarkan keterangan lebih dulu.
+
+### 7. Subplot cermin
+Riko, remaja petugas parkir, melihat siapa yang menyenggol meja kaca pada bab 1, tetapi memilih diam karena pemungut liar di depan gedung adalah orang yang memberinya pekerjaan parkir. Sepanjang cerita Riko menghadapi versi kecil dari masalah Andini: tahu kebenaran, tetapi takut bersuara karena harga yang harus dibayar. Pada bab 30 Riko akhirnya bersaksi dengan kata-katanya sendiri dan kehilangan pekerjaan parkirnya; keberaniannya yang lebih dulu itu mengomentari dan mendahului pilihan Andini di klimaks, sekaligus menunjukkan harga nyata dari berani bersuara.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+1. **Aturan dunia:** aturan bahwa hanya penunggu yang boleh menyentuh piala. Ditanam bab 1 lewat ucapan Pak Sardi; dipakai dan dilanggar di tengah pada bab 14; dilanggar dengan sengaja oleh Andini di klimaks bab 34.
+2. **Benda:** alas piala yang berongga dan tidak pernah dibuka sejak radio berdiri, berisi foto lama pendiri radio bersama kedua keluarga. Ditanam bab 1 ketika Pak Sardi membungkus pecahan termasuk alasnya ke dalam kain lap; dipanen bab 34.
+3. **Kalimat:** kalimat ikonik "Yang menyentuh, yang menanggung." Ditanam bab 1 sebagai kalimat kebiasaan yang diucapkan Pak Sardi; dipanen bab 34 dengan makna yang berubah ketika Andini mengucapkannya sebelum mengambil pecahan piala.
+4. **Bebas 1:** buku parkir Riko yang mencatat nomor kendaraan dan jam kedatangan semua orang di halaman gedung. Ditanam bab 2; dipanen bab 30 sebagai bukti siapa yang datang pada malam ancaman penyegelan.
+5. **Bebas 2:** kalimat pengakuan Pak Sardi yang terpotong di bab 1, "Pemilik piala itu sebenarnya adalah..." Ditanam bab 1; dipanen bab 41 ketika kalimat itu akhirnya selesai dan menyebut pemilik yang sama dengan pemilik sah gedung.
+
+### 9. Aturan dunia
+Satu kalimat: di gedung radio itu, piala tanpa nama hanya boleh disentuh penunggu, dan siapa menyentuhnya tanpa hak dianggap mengambil alih tanggung jawab atas tempat itu sehingga kata-katanya tidak lagi didengar dalam musyawarah. Akibat bila dilanggar: pihak penyentuh kehilangan hak bicara dan klaimnya gugur dalam musyawarah, kecuali penyentuh berani menanggung sendiri kebenaran yang ia pegang di depan semua orang.
+- **Awal (bab 1):** aturan dipakai; Pak Sardi menolak bantuan memungut pecahan dan mengucapkan aturan itu sebagai kebiasaan lama.
+- **Tengah (bab 14):** aturan dilanggar; seorang anggota keluarga mengambil pecahan piala saat pertengkaran, dan pihaknya kehilangan hak bicara pada musyawarah berikutnya, sehingga kedua keluarga mulai takut pada benda itu, bukan hanya pada dokumen.
+- **Klimaks (bab 34):** aturan dilanggar dengan sengaja oleh Andini; ia menerima akibatnya, kehilangan hak netralnya sebagai peliput, dan justru dengan itu kesaksiannya menjadi penentu.
+
+### 10. Lawan
+Jenis lawan utama: keadaan dan sistem, yaitu sengketa klaim dua keluarga, birokrasi kelurahan, pungutan liar di sekitar gedung, dan tekanan redaksi agar liputan cepat selesai dengan satu pihak sebagai pemenang. Lawan batin: diri Andini sendiri, yaitu kebiasaannya berlindung di balik kutipan orang lain. Haji Mahmud dan Bu Laras adalah wajah manusia dari sistem itu, bukan penjahat; keduanya menjaga kehormatan keluarganya masing-masing.
+
+### 11. Kalimat ikonik
+"Yang menyentuh, yang menanggung." Empat kata, lahir dari aturan dunia tentang piala.
+- **Kemunculan pertama (bab 1):** diucapkan Pak Sardi sebagai kalimat kebiasaan ketika ia menolak bantuan memungut pecahan piala; bunyinya biasa, sekadar aturan penjaga lama.
+- **Kemunculan kedua (bab 34, klimaks):** diucapkan Andini sebelum mengambil pecahan piala dengan tangannya sendiri; maknanya berubah menjadi pernyataan berani menanggung kebenaran dengan suaranya sendiri.
+- **Uji cabut:** dicabut dari novel ini, kalimat itu tetap bermakna sebagai kutipan tentang tanggung jawab siapa pun yang berani memegang sesuatu yang rapuh dan penting; tanpa kalimat ini, pilihan klimaks Andini kehilangan jangkar ucapannya.
+
+### 12. Uji trailer bab 1
+Kejadian bab 1 yang menjadi trailer: piala tanpa nama jatuh dan pecah di tengah musyawarah dua keluarga yang memperebutkan gedung radio, satu-satunya orang yang tahu pemiliknya tidak pernah menyelesaikan kalimat pengakuannya, dan malam itu juga gedung terancam disegel. Bila kejadian ini diceritakan dalam 30 detik, pendengar akan menebak seluruh novelnya: misteri pemilik benda pusaka, dua klaim yang bertabrakan, pengakuan yang tertahan, dan perlombaan melawan penyegelan. Itulah janji yang harus dibayar cerita sampai bab 42.
