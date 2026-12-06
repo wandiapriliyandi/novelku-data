@@ -92,3 +92,59 @@ Kirana Lubna adalah barista yang hafal pesanan semua pelanggan tetap Kedai Kopi 
 | unsur_ilmu_sisipan | teknologi dan digital |
 | nilai_akhlak_diusung | amanah/tanggung jawab |
 | elemen_pendukung_khas | dokumen/surat di dalam cerita |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline berharga
+Kirana Lubna, barista yang hafal pesanan semua pelanggan tetap kedai peninggalan kakeknya, berjuang mempertahankan Kedai Kopi Purnama dan panen kopi keluarganya dari hujan barat yang datang lebih awal dan dari perjanjian lama yang menuntut pernikahan kontrak, dan harga yang harus ia bayar adalah keberanian menulis namanya sendiri: mengakui bahwa selama sebelas tahun ia hidup bersembunyi di balik nama orang lain, bahkan di buku tamu kedainya sendiri.
+
+### 2. Busur tokoh dan luka ganda
+- Mau: mempertahankan kedai dan kebun kopi keluarga, dan membuktikan bahwa bacaannya atas tanda alam dan data musim bisa dipercaya.
+- Butuh: berani memiliki hidupnya dengan namanya sendiri, bukan sekadar menjadi penjaga warisan orang lain.
+- Luka terlihat: Atok, kakek yang membesarkan dan mengajarinya membaca langit, meninggal sebelas tahun lalu; sejak itu Kirana merasa kedai ini hanya titipan yang bisa diambil kapan saja, bukan miliknya.
+- Kebiasaan salah yang diulang: Kirana berani memutuskan untuk orang lain (mempercepat panen, menasihati petani, menanggung risiko keluarga), tetapi untuk dirinya sendiri ia selalu bersembunyi: menulis catatan di buku tamu dengan nama orang lain, menunda membuka surat yang menyangkut dirinya, dan membiarkan perjanjian lama dua keluarga menentukan pernikahannya tanpa pernah menyatakan pendiriannya sendiri.
+- Pilihan klimaks: pada panen terakhir (bab 20) Kirana membuka surat paling bawah dan menulis catatan pertama di buku tamu dengan nama aslinya, di depan keluarga dua pihak, lalu menegosiasikan ulang pernikahan kontrak menjadi perjanjian usaha dengan namanya sendiri sebagai penandatangan. Pilihan itu menyembuhkan kebiasaan salahnya, bukan hanya menyelesaikan lukanya.
+- Keadaan akhir: kedai memasuki musim baru dengan papan nama yang bagian belakangnya kosong, semua surat terkirim, dan Kirana menandatangani perjanjian usaha sebagai dirinya sendiri.
+
+### 3. Peta taruhan per sepertiga
+- Sepertiga awal (bab 1-8): taruhan berupa satu musim panen keluarga dan reputasi Kirana sebagai cucu yang dianggap sok bisa membaca langit; yang dipertaruhkan adalah kepercayaan petani dan keluarga.
+- Sepertiga tengah (bab 9-17): taruhan naik menjadi kedai itu sendiri; sewa terancam berhenti dan pernikahan kontrak ditagih, sehingga yang dipertaruhkan adalah rumah, mata pencaharian, dan kebebasan Kirana memilih hidupnya.
+- Sepertiga akhir (bab 18-25): taruhan tertinggi berupa nama dan identitas Kirana sendiri; yang dipertaruhkan adalah kebenaran tentang neneknya, kehormatan dua keluarga, dan apakah kedai bertahan sebagai miliknya atau tetap menjadi titipan yang menahannya.
+
+### 4. Dunia khas
+Kedai Kopi Purnama di Banda Aceh: kedai kecil peninggalan kakek dengan telepon kabel mati yang sudah enam tahun tidak terdaftar, buku tamu yang halaman pertamanya berisi catatan puluhan tahun lalu, papan nama kayu yang bagian belakangnya menyembunyikan keranjang surat, dan kebiasaan Kirana menamai pelanggan dari pesanannya. Dunia keduanya adalah kebun kopi Gayo dan balai desa tempat jemuran darurat, tempat keputusan besar diambil dari dua bacaan: tanda alam dan data BMKG.
+
+### 5. Tiga adegan besar visual
+1. Awal (bab 1): kedai gelap pukul tiga pagi; telepon mati yang tidak terdaftar berdering dan Kirana mengangkatnya sendirian dari kamar belakang. Yang berubah: ia tahu ada keranjang surat di balik papan nama dan satu surat terlarang yang menyebut namanya.
+2. Tengah (bab 12): malam badai saat hujan barat tiba dan listrik padam di tengah pertemuan dua keluarga soal kontrak; telepon mati berdering di depan Teuku Fajar dan ayahnya, dan Kirana harus memilih mendengarkan sampai selesai di depan mereka atau memotongnya demi harga diri. Yang berubah: rahasia kedai tidak lagi hanya milik Kirana.
+3. Klimaks (bab 20): panen terakhir selesai di balai desa; di hadapan keluarga dua pihak Kirana membuka surat paling bawah, membacakannya, lalu menulis namanya sendiri di buku tamu kedai. Yang berubah: penulis catatan lama terungkap dan kontrak berubah wujud.
+- Gambar poster: seorang barista muda mengangkat gagang telepon kabel tua di kedai kopi yang gelap pukul tiga pagi, sementara di belakangnya papan nama kedai menyembunyikan keranjang berisi surat-surat tak terkirim.
+
+### 6. Suara tokoh
+- Kirana Lubna (ENFP): hangat dan cepat, kalimat pendek, menyapa pelanggan dengan pesanannya dan menjawab pertanyaan pribadi dengan menawarkan kopi. Hal yang tidak pernah ia katakan langsung: namanya sendiri secara lengkap dan kalimat aku takut. Register baku ringan dan akrab.
+- Teuku Fajar (INTP): kalimat panjang dan presisi, gemar frasa perjanjian seperti sesuai kesepakatan tertulis dan perlu dicatat, menyapa formal dengan Saudari Kirana. Hal yang tidak pernah ia katakan langsung: bahwa ia peduli; ia menunjukkannya dengan selalu datang paling dulu saat kedai butuh bantuan.
+- Mak Cik Rahmah: kalimat pendek penuh tanda alam dan peribahasa cuaca, memanggil Kirana dengan Nak, membaca hujan dari lututnya yang ngilu. Hal yang tidak pernah ia katakan langsung: penyesalannya kepada almarhum kakaknya.
+- Bang Joel: santai, membuka kabar dengan keadaan laut pagi itu, memanggil Kirana dengan Rana. Hal yang tidak pernah ia katakan langsung: bahwa pesanan yang sama selama dua puluh tahun adalah caranya menepati janji kepada Atok.
+- Cut Nyak: bicara seperti laporan resmi, angka dan persentase lebih dulu, membawa peta prakiraan yang dilaminating, memanggil Kirana dengan Na. Hal yang tidak pernah ia katakan langsung: aku tidak yakin; ia selalu berkata datanya belum cukup.
+
+### 7. Subplot cermin
+Mak Cik Rahmah menyimpan versi kecil dari masalah Kirana: puluhan tahun lalu ia menahan satu surat dan satu permintaan maaf untuk kakaknya, Haji Purnama, dan tidak pernah menyampaikannya sampai sang kakak meninggal. Di bab 17 ia akhirnya membacakan surat itu di makam Atok dan menyerahkan salinannya kepada Kirana. Hasilnya mengomentari pilihan Kirana: pesan yang ditahan tidak menjaga siapa pun, ia hanya memastikan penyesalan datang terlambat; karena itu Kirana tidak boleh menahan namanya lebih lama lagi.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+1. Aturan dunia (tanam bab 1, dipakai dan nyaris dilanggar bab 12, panen bab 20): telepon mati hanya berdering untuk pesan yang belum selesai dan pesan itu hanya boleh didengar sampai selesai; di bab 12 Kirana hampir memotongnya di depan dua keluarga dan menanggung akibatnya, di bab 20 ia mendengarkan pesan terakhir sampai tuntas tanpa bertanya.
+2. Benda (tanam bab 1, panen bab 19-20): keranjang surat di balik papan nama kedai dan surat paling bawah di dalamnya; surat itu hanya boleh dibuka sesudah panen terakhir selesai dan sesudah Kirana menulis namanya sendiri.
+3. Kalimat (tanam bab 1, panen bab 21): kalimat ikonik di bawah ini diucapkan suara Atok di telepon sebagai bunyi biasa tentang pesan yang tertunda; di bab 21 Kirana mengucapkannya sendiri saat menandatangani perjanjian usaha baru, dengan makna berubah: yang kembali bukan hanya pesan orang mati, melainkan namanya sendiri yang selama ini tertunda.
+4. Bebas 1 (tanam bab 1, panen bab 21): catatan-catatan lama di halaman pertama buku tamu dengan tulisan yang mirip tulisan Kirana; penulisnya terungkap sebagai neneknya yang juga bernama Kirana, dan Kirana menutup lingkaran dengan menulis catatan pertama memakai nama aslinya.
+5. Bebas 2 (tanam bab 1, panen bab 19): dua bacaan untuk keputusan besar, tanda alam dan data, yang dipakai Kirana mempercepat panen pertama; di panen terakhir ia memakainya lagi untuk menetapkan hari membuka surat paling bawah, membuktikan keputusan besar keluarga tidak diambil dari satu bacaan saja.
+
+### 9. Aturan dunia
+Satu kalimat: di Kopi Purnama, pesan dari orang yang sudah tiada hanya datang lewat telepon mati di luar jam buka dan hanya boleh didengar sampai selesai tanpa ditanya, dan siapa yang memotong atau menanyainya akan kehilangan kelanjutan pesan itu selamanya. Pemakaian: awal (bab 1, Kirana mendengar sampai selesai dan menerima petunjuk keranjang), tengah (bab 12, Kirana nyaris melanggarnya di depan dua keluarga dan pesan berikutnya datang terlambat satu panen), klimaks (bab 20, Kirana mendengarkan pesan terakhir sampai tuntas dan pesan itu selesai untuk selamanya).
+
+### 10. Lawan
+Jenis lawan: sistem, yaitu perjanjian lama dua keluarga yang mengikat perpanjangan sewa kedai dengan pernikahan kontrak, berwajah orang pada ayah Teuku Fajar sebagai penagihnya; lapisan kedua adalah diri Kirana sendiri, kebiasaan bersembunyi di balik nama orang lain yang membuat sistem itu mudah menahannya.
+
+### 11. Kalimat ikonik
+"Yang belum selesai akan kembali." Lima kata, lahir dari aturan dunia tentang pesan yang belum selesai. Muncul pertama kali diucapkan suara Atok lewat telepon pada bab 1 sebagai bunyi biasa tentang pesan tertunda, dan muncul kembali diucapkan Kirana pada bab 21 dengan makna berubah tentang namanya sendiri. Uji cabut: di luar novel, kalimat ini tetap bermakna sebagai kutipan tentang segala hal yang ditunda dan pasti menagih penyelesaian.
+
+### Uji trailer bab 1
+Kejadian bab 1 yang, bila diceritakan, membuat orang menebak seluruh novel: telepon kabel yang sudah enam tahun dinyatakan mati dan tidak terdaftar berdering pukul tiga pagi, dan suara kakek yang sudah meninggal sebelas tahun membenarkan keputusan panen yang diambil cucunya kemarin, lalu menyebut keranjang surat tak terkirim di balik papan nama kedai dan satu surat terlarang yang baru boleh dibuka setelah sang cucu menulis nama aslinya sendiri di buku tamu. Satu kejadian itu menjanjikan pesan orang mati, surat-surat yang tertunda, dan rahasia sebuah nama.

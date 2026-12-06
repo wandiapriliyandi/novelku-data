@@ -4,6 +4,126 @@
       "file": "bab-01.md",
       "judul": "Telepon yang Sudah Tidak Terdaftar",
       "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Keranjang di Balik Papan Nama",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Hujan Barat Tiba Lebih Dulu",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Surat yang Memakai Namaku",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Pertanyaan Mak Cik",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Baca Sampai Selesai",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Nama yang Sudah Tercetak",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Surat Kedua",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Perjanjian Asli",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Perempuan Bernama Sama",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Surat dari Kirana Pertama",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Telepon Berdering di Depan Mereka",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Pengakuan, Bukan Senjata",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Surat yang Akhirnya Sampai",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Amplop Keempat",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Halaman yang Menunggu Namaku",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Surat yang Dibacakan di Makam",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Panen Terakhir Selesai",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Malam Pertemuan",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Pesan Terakhir",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Yang Belum Selesai Akan Kembali",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Untuk Penjaga yang Sudah Menulis Namanya",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Pesanan yang Berubah",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Surat untuk Nama di Samping Namaku",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Musim Baru",
+      "nomor": 25
     }
   ],
   "cover": "sampul.jpg",
@@ -14,13 +134,13 @@
     "Horor"
   ],
   "judul": "Kirana dan Pelanggan Tetapnya",
-  "jumlah_bab": 1,
+  "jumlah_bab": 25,
   "penulis": "nSjxwt",
   "penulis_slug": "redaksi-novelku",
   "rilis": "2026-12-05",
   "sampul": "sampul.jpg",
-  "sinopsis": "Kirana Lubna, barista Kedai Kopi Purnama di Banda Aceh yang hafal pesanan semua pelanggan tetapnya, mewarisi kepekaan kakeknya membaca tanda alam. Dipadukan dengan prakiraan musim BMKG, bacaannya membawanya pada keputusan besar: memanen kopi keluarga di Gayo lebih awal sebelum hujan muson barat tiba. Keputusan itu menyelamatkan panen — tetapi pukul tiga pagi, telepon kedai yang sudah tidak terdaftar berdering, dan suara kakeknya yang telah lama tiada menyebut keranjang berisi surat-surat tak terkirim di balik papan nama kedai, serta satu surat yang belum boleh ia buka. Novel ringan pola miniseri: target 25 bab, berlanjut — baru bab 1 yang terbit.",
+  "sinopsis": "Kirana Lubna, barista Kedai Kopi Purnama di Banda Aceh yang hafal pesanan semua pelanggan tetapnya, mewarisi kepekaan kakeknya membaca tanda alam. Dipadukan dengan prakiraan musim BMKG, bacaannya membawanya pada keputusan besar: memanen kopi keluarga di Gayo lebih awal sebelum hujan muson barat tiba. Keputusan itu menyelamatkan panen ,  tetapi pukul tiga pagi, telepon kedai yang sudah tidak terdaftar berdering, dan suara kakeknya yang telah lama tiada menyebut keranjang berisi surat-surat tak terkirim di balik papan nama kedai, serta satu surat yang belum boleh ia buka. Novel ringan pola miniseri: 25 bab, tamat.",
   "slug": "penjaga-seragam-lama-dari-siaran-terakhir-di-banda-aceh",
-  "status": "berlanjut",
+  "status": "tamat",
   "unggulan": false
 }
