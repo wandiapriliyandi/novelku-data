@@ -1,1 +1,300 @@
-{"bab":[{"file":"bab-01.md","judul":"Catatan dari Tangan Kecil","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Sekolah","Horor"],"judul":"Naskah Lakon Nomor Tujuh","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Aditya Oktaviani, alumni yang kembali sebagai guru di sekolah yang dulu membuangnya, menjalani hari-harinya di basecamp pendakian di Semeru. Konflik pecah ketika keluarganya menuntut ia pulang justru saat tempat itu paling membutuhkannya Di tengah pusaran surat wasiat yang dibacakan bertahap, ia harus mengungkap kebenaran tentang kebakaran lama sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"kembali-ke-semeru-karena-topeng-pertunjukan-dari-wasiat-separuh","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Catatan dari Tangan Kecil",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Koper Kecil Ibu",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Cuaca Malam Itu",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Naskah yang Boleh Dipentaskan",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Tangan yang Gemetar",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Yang Terakhir Keluar",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Satu Pertanyaan",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Babak yang Terlalu Mirip",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Map Merah",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Tawaran di Atas Kertas",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Halaman Terakhir yang Lain",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Tempat Semula yang Kosong",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Saksi yang Ditulis",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Tas yang Terisi Separuh",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Simpul yang Sama",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Kesimpulan yang Tidak Menyenangkan Siapa Pun",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Salinan yang Disimpan Ibu",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Baris Pertama Halaman Terakhir",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Uji Baca Pertama",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Nama yang Dihapus Belum Lama",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Surat Kuasa dan Petak yang Tertutup Lagi",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Bekas Tuas di Lantai",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Uji Baca Kedua",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Nama di Salinan Rumah",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Berkas yang Sama-Sama Bolong",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Satu Halaman Kesaksianku",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Kursi Lipat di Baris Terakhir",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Berhenti Lagi",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Halaman yang Tetap Terlipat",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Satu Kalimat Sesudah Dua Belas Tahun",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Kursi yang Terbuka Sendiri",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Suara di Balik Pintu",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Rumah yang Kosong",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Orang Tua di Dalam Gudang",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Pohon di Jalan Sekolah",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Halaman di Bawah Lampu",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Amplop di Meja Yayasan",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Empat Tali Penopang",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Tanda Tangan pada Perintah Itu",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Kesaksian yang Selesai",
+      "nomor": 40
+    },
+    {
+      "file": "bab-41.md",
+      "judul": "Satu Pesan Lagi",
+      "nomor": 41
+    },
+    {
+      "file": "bab-42.md",
+      "judul": "Gerimis Sebelum Magrib",
+      "nomor": 42
+    },
+    {
+      "file": "bab-43.md",
+      "judul": "Berkas Mengikuti Kejadian",
+      "nomor": 43
+    },
+    {
+      "file": "bab-44.md",
+      "judul": "Suara dari Balik Pintu",
+      "nomor": 44
+    },
+    {
+      "file": "bab-45.md",
+      "judul": "Membaca Sambil Menahan",
+      "nomor": 45
+    },
+    {
+      "file": "bab-46.md",
+      "judul": "Nama yang Kembali",
+      "nomor": 46
+    },
+    {
+      "file": "bab-47.md",
+      "judul": "Pesan Terakhir",
+      "nomor": 47
+    },
+    {
+      "file": "bab-48.md",
+      "judul": "Mengukir Kembali",
+      "nomor": 48
+    },
+    {
+      "file": "bab-49.md",
+      "judul": "Surat yang Dijawab Sampai Baris Terakhir",
+      "nomor": 49
+    },
+    {
+      "file": "bab-50.md",
+      "judul": "Keterangan yang Dibuka",
+      "nomor": 50
+    },
+    {
+      "file": "bab-51.md",
+      "judul": "Tali yang Memberi Kabar",
+      "nomor": 51
+    },
+    {
+      "file": "bab-52.md",
+      "judul": "Hitungan yang Cocok",
+      "nomor": 52
+    },
+    {
+      "file": "bab-53.md",
+      "judul": "Peti Tanpa Label",
+      "nomor": 53
+    },
+    {
+      "file": "bab-54.md",
+      "judul": "Orang yang Datang Siang Hari",
+      "nomor": 54
+    },
+    {
+      "file": "bab-55.md",
+      "judul": "Dicatat Apa Adanya",
+      "nomor": 55
+    },
+    {
+      "file": "bab-56.md",
+      "judul": "Di Tempat Semula",
+      "nomor": 56
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Sekolah",
+    "Horor"
+  ],
+  "judul": "Naskah Lakon Nomor Tujuh",
+  "jumlah_bab": 56,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Aditya Oktaviani, alumni yang kembali sebagai guru di sekolah yang dulu membuangnya, menjalani hari-harinya di basecamp pendakian di Semeru. Konflik pecah ketika keluarganya menuntut ia pulang justru saat tempat itu paling membutuhkannya Di tengah pusaran surat wasiat yang dibacakan bertahap, ia harus mengungkap kebenaran tentang kebakaran lama sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "kembali-ke-semeru-karena-topeng-pertunjukan-dari-wasiat-separuh",
+  "status": "tamat",
+  "unggulan": false
+}
