@@ -1,0 +1,19 @@
+# Bab 42: Dua Jilid di Satu Meja
+
+Pukul 06.30, perpustakaan masih berbau kertas lembap dan minyak kayu, dan untuk pertama kalinya sesudah puluhan tahun, dua jilid jurnal pendiri terbaring berdampingan di satu meja. Jilid pertama bersampul kain yang mulai rapuh. Jilid kedua masih terbungkus kain minyak, ikatan benang jilid merahnya baru dilepas pagi ini dengan izin tertulis Komandan Bimo. Aku mencatat jamnya di buku kecilku, lalu berhenti menulis, karena ada hal-hal yang lebih dulu harus dilihat dengan mata sendiri sebelum dicatat.
+
+Kak Elisa membuka jilid pertama pada lembar terakhirnya. Tulisan pendiri berhenti di tengah kalimat: halaman terakhir lakon ini kami titipkan kepada. Lalu beliau membuka jilid kedua pada lembar pertamanya, dan kalimat itu berlanjut di sana dengan tangan yang sama: tangan yang tercatat terakhir, sebab aturan hanya hidup bila ada orang yang berani menanggungnya. Di bawahnya, dengan tinta hitam tulisan Pak Darma menambahkan: dan penjaga halaman itu tidak kami pilih dari darah kami, melainkan dari siapa yang tetap tinggal ketika semua orang pulang.
+
+Aku membaca dua lembar itu tiga kali. Dua jilid ini ditulis sebagai satu kalimat yang sengaja dipisah ke dua tempat, supaya tidak ada orang yang bisa mengklaim mengerti maksud pendiri hanya dari separuhnya.
+
+Pukul 07.05 Pak Darma tiba dengan kursi roda, didorong petugas piket. Beliau meminta rodanya dihentikan tepat di sisi meja, lalu meletakkan kedua telapak tangannya di atas dua jilid itu bergantian, seperti orang memeriksa denyut dua pergelangan tangan. "Aku menulis separuh dari masing-masing jilid ini," katanya pelan. "Dan aku tidak pernah melihat keduanya berdampingan lagi sesudah malam itu." Beliau menatap Kak Elisa. "Pagi ini, untuk pertama kalinya, kalimat guru kami utuh lagi."
+
+Dari dua jilid yang disatukan itu, petunjuk terakhir menjadi tidak bisa dibantah lagi. Halaman terakhir hanya boleh diturunkan dari tempatnya di atas geladak, di depan semua orang, oleh peminjam terakhir yang tercatat. Bukan oleh keluarga. Bukan oleh yayasan. Bukan oleh siapa pun yang datang membawa salinan.
+
+Pukul 07.50 Komandan Bimo masuk membawa laporan cuaca terbaru dan membacanya tanpa pembuka, seperti biasa. "Front badai tiba pukul 12.00, dua jam lebih awal dari perkiraan kemarin. Musyawarah dibuka pukul 09.00 dan harus selesai sebelum front itu masuk. Papan laporan cuaca diangkat ke geladak pukul 08.30, tersegel, dijaga dua petugas piket. Tidak ada tangan yang menyentuhnya sebelum sidang dibuka." Beliau berhenti pada namaku di daftar saksi. "Saudara Sinta membacakan catatannya sendiri. Yang menulis, yang membacakan."
+
+Kak Elisa menyusun ulang map bukti untuk terakhir kalinya. Urutannya sekarang berubah: dua jilid jurnal diletakkan berdampingan di urutan pertama, surat terakhir Satya Mahesa sesudahnya, lalu buku pinjam. "Buku pinjam terakhir, Komandan," kata Kak Elisa. "Buku itu yang akan menutup, bukan membuka." Komandan Bimo mengangguk satu kali, dan aku paham beliau mengerti maksudnya: perkara ini dimulai oleh sebuah catatan, dan hanya catatan pula yang boleh mengakhirinya.
+
+Pukul 08.30 papan laporan cuaca diangkat dari dinding perpustakaan oleh dua petugas piket dan dibawa ke geladak dalam iringan yang tidak direncanakan siapa pun. Para taruna yang berbaris untuk apel pagi menepi memberi jalan, dan papan tua itu lewat di hadapan mereka seperti jenazah seorang guru yang dihormati. Di geladak, papan itu diletakkan di atas dua bangku kayu, menghadap ke laut, dan tali pengaman dipasang melintang di depannya.
+
+Pukul 08.47, ketika geladak sudah hampir penuh, inspektur yayasan naik ke geladak membawa sebuah amplop cokelat bersegel. Ia menyerahkannya kepada Komandan Bimo di depan semua orang. Komandan Bimo membaca tulisan di sampulnya keras-keras, karena di geladak ini semua yang tercatat memang harus terdengar: "Untuk dibacakan sebelum halaman terakhir disentuh."

@@ -1,1 +1,291 @@
-{"bab":[{"file":"bab-01.md","judul":"Buku Pinjam Terakhir","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Balas Dendam","Keluarga","Sejarah"],"judul":"Elisa dan Halaman Terakhir","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Elisa Wicaksono, perias yang mendengar cerita terakhir setiap orang, menjalani hari-harinya di sekolah pelayaran di Bitung. Konflik pecah ketika aturan lama tempat itu bertabrakan dengan keselamatan orang banyak dan ia harus memilih Di tengah pusaran pegawai bank yang hafal tanda tangan nasabah lama, ia harus mengungkap isi jurnal pendiri yang hilang separuh sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"ketika-elisa-menemukan-payung-hitam-yang-menangis-saat-hujan","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Buku Pinjam Terakhir",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Lelaki yang Menulis Halaman Terakhir",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Dikembalikan Utuh",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Nama yang Akan Dicoret",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Klaim, Alasan, Bukti",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Kunci yang Membuka Semua Pintu",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Buku Pemeriksaan di Meja Komandan",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Subuh di Kapal Latih",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Separuh Jurnal di Tas Kulit",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Kotak Malam",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Latihan Penuh Pertama",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Amplop untuk yang Menanggung",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Musyawarah Para Pewaris",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Tanggal di Atas Kapal",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Dua Panggung",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Tujuh Hari Pembuktian",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Badai Punya Jadwal",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Suara di Saluran Tiga",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Bukan Aku yang Membacakan",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Tawaran Menghapus Nama",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Hari Keempat, Geladak Basah",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Buku Tamu yang Hilang",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Surat Tuduhan",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Orang yang Salah",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Nama Terakhir",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Musyawarah Hari Ketujuh",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Tinta yang Sama",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Malam Itu, Jam demi Jam",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Berhenti di Atas Geladak",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Yang Kulihat Malam Itu",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Tanda Tangan Ayahku",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Yang Tidak Ditandatangani",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Debat di Aula",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Di Bawah Suara yang Tak Mati",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Ayah Galih",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Sekrup yang Lebih Baru",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Empat Orang yang Tahu Laci Itu",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Nama di Balik Coretan",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Yang Dibaca Semua Orang Setiap Hari",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Jurnal Jilid Dua",
+      "nomor": 40
+    },
+    {
+      "file": "bab-41.md",
+      "judul": "Dua Hari Sebelum Berlayar",
+      "nomor": 41
+    },
+    {
+      "file": "bab-42.md",
+      "judul": "Dua Jilid di Satu Meja",
+      "nomor": 42
+    },
+    {
+      "file": "bab-43.md",
+      "judul": "Surat Terakhir Satya Mahesa",
+      "nomor": 43
+    },
+    {
+      "file": "bab-44.md",
+      "judul": "Nama Terakhir",
+      "nomor": 44
+    },
+    {
+      "file": "bab-45.md",
+      "judul": "Badai Selalu Datang pada Pekannya",
+      "nomor": 45
+    },
+    {
+      "file": "bab-46.md",
+      "judul": "Benang Merah",
+      "nomor": 46
+    },
+    {
+      "file": "bab-47.md",
+      "judul": "Pentas di Bawah Geladak",
+      "nomor": 47
+    },
+    {
+      "file": "bab-48.md",
+      "judul": "Geladak Sesudah Badai",
+      "nomor": 48
+    },
+    {
+      "file": "bab-49.md",
+      "judul": "Tinta Hitam di Ruang Kesehatan",
+      "nomor": 49
+    },
+    {
+      "file": "bab-50.md",
+      "judul": "Pendapatku Sendiri",
+      "nomor": 50
+    },
+    {
+      "file": "bab-51.md",
+      "judul": "Pulpen yang Pulang",
+      "nomor": 51
+    },
+    {
+      "file": "bab-52.md",
+      "judul": "Keterangan di Bawah Nama Itu",
+      "nomor": 52
+    },
+    {
+      "file": "bab-53.md",
+      "judul": "Malam Sebelum Apel",
+      "nomor": 53
+    },
+    {
+      "file": "bab-54.md",
+      "judul": "Nama yang Ditulis Kembali",
+      "nomor": 54
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Balas Dendam",
+    "Keluarga",
+    "Sejarah"
+  ],
+  "judul": "Elisa dan Halaman Terakhir",
+  "jumlah_bab": 54,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Elisa Wicaksono, perias yang mendengar cerita terakhir setiap orang, menjalani hari-harinya di sekolah pelayaran di Bitung. Konflik pecah ketika aturan lama tempat itu bertabrakan dengan keselamatan orang banyak dan ia harus memilih Di tengah pusaran pegawai bank yang hafal tanda tangan nasabah lama, ia harus mengungkap isi jurnal pendiri yang hilang separuh sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "ketika-elisa-menemukan-payung-hitam-yang-menangis-saat-hujan",
+  "status": "tamat",
+  "unggulan": false
+}
