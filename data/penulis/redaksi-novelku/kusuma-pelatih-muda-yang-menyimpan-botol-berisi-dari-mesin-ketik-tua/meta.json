@@ -1,1 +1,230 @@
-{"bab":[{"file":"bab-01.md","judul":"Telepon Pukul Tiga Pagi","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Horor","Petualangan"],"judul":"Tuduhan di Pasar Terapung","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Kusuma Erlangga, pelatih muda yang kariernya berhenti karena cedera, menjalani hari-harinya di pasar terapung di Banjarmasin. Konflik pecah ketika ia dituduh melakukan kesalahan yang sebenarnya dilakukan orang yang paling ia lindungi Di tengah pusaran ingatan yang hilang sebagian dan kembali per babak, ia harus mengungkap pelaku kejadian lama yang ditutup-tutupi sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"kusuma-pelatih-muda-yang-menyimpan-botol-berisi-dari-mesin-ketik-tua","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Telepon Pukul Tiga Pagi",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Tiga Hari untuk Mengaku",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Buku dengan Halaman Kosong",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Di Bawah Bangku Jukung",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Hari Ketiga",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Wajah di Dalam Air",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Perempuan dengan Ponsel Tua",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Kunci Kuningan",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Tulisan yang Tertinggal",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Langit Cerah di Foto Lama",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Kunci di Tangkai Lampu",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Gudang Panitia",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Naskah yang Tidak Terbit",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Perintah Kedua",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Karung di Bawah Bangku",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Fotografer Tua",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Hari Evaluasi",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Saksi",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Berkas yang Terbakar",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Utang yang Tidak Tertulis Uang",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Lampu di Jukung Kosong",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Pulang Tanpa Rian",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Tanda Tangan yang Ditunda",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Cincin Batu Hitam",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Pemeriksaan di Kantor Dinas",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Yang Pulang Berbaju Basah",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Tawaran di Bawah Spanduk",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Anak yang Paling Kecil",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Berita yang Ditahan",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Simpul Ganda",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Yang Ditanam Terakhir",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Kertas di Bawah Bangku",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Biar Anak Itu yang Bicara",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Di Tiang Finis",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Halaman yang Akhirnya Ditulis",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Air yang Sama",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Bukan Pengakuan",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Simpul yang Berbicara",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Topi yang Dilepas",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Api yang Mengecil",
+      "nomor": 40
+    },
+    {
+      "file": "bab-41.md",
+      "judul": "Berita yang Akhirnya Terbit",
+      "nomor": 41
+    },
+    {
+      "file": "bab-42.md",
+      "judul": "Telepon Itu Berdering Lagi",
+      "nomor": 42
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Horor",
+    "Petualangan"
+  ],
+  "judul": "Tuduhan di Pasar Terapung",
+  "jumlah_bab": 42,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Kusuma Erlangga, pelatih muda yang kariernya berhenti karena cedera, menjalani hari-harinya di pasar terapung di Banjarmasin. Konflik pecah ketika ia dituduh melakukan kesalahan yang sebenarnya dilakukan orang yang paling ia lindungi Di tengah pusaran ingatan yang hilang sebagian dan kembali per babak, ia harus mengungkap pelaku kejadian lama yang ditutup-tutupi sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "kusuma-pelatih-muda-yang-menyimpan-botol-berisi-dari-mesin-ketik-tua",
+  "status": "tamat",
+  "unggulan": false
+}
