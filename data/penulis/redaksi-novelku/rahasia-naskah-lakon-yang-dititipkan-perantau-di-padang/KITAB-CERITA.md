@@ -92,3 +92,61 @@ Dian Puspita adalah penjaga toko buku yang tidak suka membaca — dan karena sat
 | unsur_ilmu_sisipan | geografi dan alam |
 | nilai_akhlak_diusung | amanah/tanggung jawab |
 | elemen_pendukung_khas | dokumen/surat di dalam cerita |
+
+## Standar Best Seller + Film v2 (dilengkapi 6 Des 2026)
+
+### 1. Logline berharga
+Dian Puspita, penjaga toko buku yang benci membaca, harus menemukan naskah asli perjanjian pendiri kota di bukit tempat perjanjian itu ditandatangani sebelum gedung arsip dibongkar dalam 40 hari, dan harga yang harus ia bayar adalah melakukan satu-satunya hal yang seumur hidup ia hindari: membaca sendiri dokumen itu kata demi kata di hadapan orang banyak, dokumen sejenis yang dulu menggagalkan kuliah sejarahnya.
+
+### 2. Busur tokoh dan luka ganda
+- **Mau:** menyelesaikan inventaris, lalu kembali menjaga toko buku, terserah gedung itu selamat atau tidak.
+- **Butuh:** mengakui bahwa menghindar bukanlah sikap netral; amanah hanya hidup bila dibaca dan dibuktikan.
+- **Luka terlihat:** ia berhenti kuliah sejarah karena gagal di mata kuliah membaca peta kuno, dan merahasiakan hal itu dari semua orang.
+- **Kebiasaan salah yang diulang:** ia menolak membaca teks apa pun sampai tuntas; ia hanya percaya benda, peta, dan petuah orang lain, dan selalu menyerahkan kata-kata terakhir kepada orang lain.
+- **Pilihan klimaks:** di rumah gadang (bab 22), Dian membaca sendiri naskah perjanjian asli itu dengan suara keras, kata demi kata sampai selesai, di hadapan Bundo Yetti dan para saksi, padahal ia bisa menyuruh orang lain membacakannya.
+- **Keadaan akhir:** Dian membuka klub baca pertama di gedung yang terselamatkan, dimulai dari satu peta, dan tidak lagi menyembunyikan kegagalannya.
+
+### 3. Peta taruhan per sepertiga
+- **Awal (bab 1-9): malu dan pekerjaan.** Taruhannya nama baik Dian sebagai arsiparis dan tenggat 40 hari; rahasia kegagalan kuliahnya mulai terancam terbongkar karena hanya peta yang bisa menyelamatkan gedung.
+- **Tengah (bab 10-19): kehilangan.** Pengembang mulai membongkar bagian gedung yang tidak terdaftar, sebagian arsip banjir terancam musnah, dan Dian mempertaruhkan pekerjaannya serta kepercayaan Bundo Yetti yang hanya mau bercerita kepada orang yang datang dengan berjalan kaki.
+- **Akhir (bab 20-28): kehormatan dan warisan kota.** Perjanjian asli atau gedung rata dengan tanah; Dian mempertaruhkan nama baiknya dengan membawa klaim wakaf itu ke hadapan pejabat dan membuktikannya di tempat penandatanganan.
+
+### 4. Dunia khas
+Gedung DPRD lama Padang yang berubah menjadi arsip kota: ruang arsip berbau kertas basah yang dikeringkan, tumpukan arsip banjir yang tersusun terbalik, laci-laci terkunci tanpa kunci, lonceng tangan kuningan milik ketua sidang yang menghilang, dan peta topografi lama yang dibaca dengan garis cokelat dan garis biru. Dunia ini hanya bekerja dengan petuah, peta, dan dokumen asli; salinan tidak mengikat siapa pun.
+
+### 5. Tiga adegan besar visual
+1. **Awal (bab 1):** listrik padam di tengah inventaris malam; dalam gelap total hanya gagang lonceng kuningan yang berpendar dan berdentang sendiri, lalu sebuah peta tua menggelinding dan berhenti tepat di kaki Dian.
+2. **Tengah (bab 13):** di ruang arsip yang setengah dibongkar, Dian mengangkat dokumen arsip banjir satu per satu dari atas mengikuti urutan terbalik sambil berdiri di genangan sisa air, dan lonceng berdentang setiap kali satu dokumen terangkat dengan urutan yang salah.
+3. **Klimaks (bab 22-23):** di rumah gadang di atas bukit timur, Dian membuka naskah perjanjian asli dan membacanya dengan suara keras dari awal sampai akhir di hadapan Bundo Yetti dan warga, sementara gedung tua di kejauhan menunggu nasibnya diputuskan oleh kata-kata yang sedang ia baca.
+- **Gambar poster:** seorang perempuan muda mengangkat lonceng kuningan kecil yang berpendar di ruang arsip yang gelap, sementara di meja di bawahnya terhampar peta tua dengan satu lingkaran pensil di perbukitan timur.
+
+### 6. Suara tokoh
+- **Dian Puspita (ESFJ):** kalimat praktis dan pendek, selalu berangkat dari benda dan orang yang hadir; menyapa "Rud" dan "Pak Haji"; tidak pernah mengatakan ia takut atau malu, dan menghindari kata gagal dengan berkelakar soal novel.
+- **Pak Haji Umar:** petuah satu atau dua kalimat berbentuk perumpamaan garis dan jalan; tidak pernah menjelaskan petuahnya sampai tuntas, selalu berhenti sebelum kesimpulan.
+- **Rudi:** ceplas-ceplos dan tergesa, selalu mengusulkan jalan paling curam dan paling singkat; kalimatnya pendek dan sering memotong pembicaraan.
+- **Bundo Yetti:** register Minangkabau yang lembut dan beradat, menyapa "nak"; hanya bercerita di rumah gadang dan tidak pernah menjawab pertanyaan orang yang datang dengan kendaraan.
+- **Sinta:** berbicara seperti mencatat; menyebut waktu dan urutan kejadian, dan memotret dulu sebelum berani berkomentar.
+
+### 7. Subplot cermin
+Rudi menghadapi versi kecil dari masalah Dian: ia selalu menghindari jalan yang benar karena ingin cepat, sama seperti Dian menghindari membaca karena ingin cepat selesai. Di tengah perjalanan (bab 11), jalan pintas curam pilihan Rudi membuat kendaraan terjebak dan mereka kehilangan satu hari penuh, mengomentari kebiasaan Dian dari arah berlawanan. Di akhir, Rudi sendiri yang mengusulkan pulang lewat rute timur yang landai, membuktikan perubahan itu mungkin, tepat sebelum Dian membuktikan perubahannya yang lebih besar di rumah gadang.
+
+### 8. Tanam dan panen (komposisi v2: 1 aturan + 1 benda + 1 kalimat + 2 bebas)
+1. **Aturan dunia** (tanam bab 1, uji bab 14, panen bab 22-24): salinan dan ringkasan perjanjian tidak berlaku. Di bab 14 sebuah salinan perjanjian yang diajukan ke kantor pertanahan ditolak dan lonceng berdentang; di klimaks hanya naskah asli dari tempat penandatanganan yang membatalkan pembongkaran.
+2. **Benda: lonceng kecil kuningan** (tanam bab 1: berdentang sendiri dan berpendar dalam gelap; pakai tengah bab 13: berdentang setiap dokumen arsip banjir dibaca dengan urutan yang salah; panen bab 27-28: dipajang dengan nama pemiliknya, ketua sidang yang menghilang, yang akhirnya diketahui dari naskah perjanjian).
+3. **Kalimat: kalimat ikonik** (tanam bab 1, panen bab 23): diucapkan Dian sebagai kelakar pembelaan diri di bab 1, lalu kembali di klimaks dengan makna berubah sebagai kesimpulan pembuktiannya di hadapan para saksi.
+4. **Bebas 1: kata BESOK** yang tertulis baru di dalam lingkaran pensil peta (tanam bab 1; panen bab 21): kata itu adalah tanda dari penjaga rumah gadang bahwa tamu yang ditunggu harus tiba besok, dan Dian tiba tepat pada hari yang dimaksud.
+5. **Bebas 2: laci arsip terkunci tanpa kunci** yang hanya terbuka setiap kali satu petuah Pak Haji Umar terbukti benar (tanam bab 3; panen bab 18): laci terakhir berisi daftar isi arsip keluarga perantau yang menunjukkan ruang simpan di rumah gadang, dipakai pada bab 20-21.
+
+### 9. Aturan dunia
+Satu kalimat: perjanjian pendiri hanya berlaku bila naskah aslinya ditemukan dan dibuktikan di tempat ia ditandatangani; salinan, ringkasan, dan cerita turun-temurun tidak mengikat siapa pun.
+Akibat bila dilanggar: siapa pun yang bersandar pada salinan atau cerita akan ditolak, gedung tetap dibongkar sesuai jadwal, dan lonceng arsip berdentang setiap ada dokumen yang dibaca dengan cara yang salah sebagai penanda pelanggaran itu.
+Dipakai dan dilanggar di tiga titik: awal (bab 1, Dian menolak memasukkan peta ke daftar musnah dan bersikeras pada bukti asli), tengah (bab 14, salinan perjanjian diajukan dan ditolak sehingga aturan membuktikan dirinya), klimaks (bab 22-24, naskah asli dibaca dan dibuktikan di tempat penandatanganan, dan aturan yang sama berbalik menyelamatkan gedung).
+
+### 10. Jenis lawan
+Lawan yang dinyatakan untuk novel ini adalah **keadaan-sistem**: konsorsium pengembang dan birokrasi pembongkaran yang bekerja dengan tenggat, daftar tidak terdaftar, dan berkas salinan. Di dalam sistem itu bekerja satu pengkhianat dari dalam gedung yang membocorkan daftar arsip tidak terdaftar kepada pengembang. Dian juga berhadapan dengan dirinya sendiri, tetapi lawan resmi novel ini adalah sistem.
+
+### 11. Kalimat ikonik dan uji trailer bab 1
+- **Kalimat ikonik:** "Peta itu janji yang bisa dibuktikan." Enam kata, lahir dari aturan dunia bahwa sebuah janji hanya berlaku bila dibuktikan. Kemunculan pertama di bab 1 sebagai kalimat biasa, kelakar Dian membela diri di depan Sinta. Kemunculan kedua di bab 23 pada klimaks dengan makna berubah: bukan lagi soal peta, melainkan soal perjanjian itu sendiri dan soal Dian yang akhirnya mau membuktikan, bukan menghindar.
+- **Uji cabut:** tanpa kalimat ini novel kehilangan kesimpulan busurnya, karena seluruh perjalanan Dian adalah perpindahan dari orang yang hanya percaya bukti menuju orang yang berani membaca janji itu sendiri; kalimat ini juga tetap bermakna sebagai kutipan di luar novel.
+- **Uji trailer bab 1:** kejadian bab 1 yang menjadi miniatur seluruh novel adalah malam pemadaman itu sendiri: lonceng berdentang dalam gelap, kata BESOK muncul sendiri di peta, dan Dian membuktikan rute timur dari garis kontur di depan Rudi yang meremehkannya. Siapa pun yang mendengar bab 1 diceritakan akan menebak seluruh novelnya: perempuan yang benci membaca, dokumen yang menjawab dengan caranya sendiri, dan janji lama yang hanya bisa diselamatkan dengan dibuktikan.
+- **Tema 1 kalimat:** amanah tidak cukup disimpan dan diceritakan; ia hanya hidup bila dibaca dan dibuktikan.
