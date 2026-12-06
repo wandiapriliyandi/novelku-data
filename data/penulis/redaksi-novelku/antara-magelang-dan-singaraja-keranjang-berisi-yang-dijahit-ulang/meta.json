@@ -1,1 +1,315 @@
-{"bab":[{"file":"bab-01.md","judul":"Jam yang Berdetak Mundur","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Keluarga","Sejarah"],"judul":"Kania dan Jam Saku","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Kania Wijayanti, pegawai kecamatan yang menemukan berkas ganda, menjalani hari-harinya di bengkel mobil tua di Magelang. Konflik pecah ketika orang yang ia cari selama ini ternyata tinggal paling dekat dengannya Di tengah pusaran nelayan yang tidak pernah melaut hari Jumat, ia harus mengungkap isi buku catatan bersampul kain sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"antara-magelang-dan-singaraja-keranjang-berisi-yang-dijahit-ulang","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Jam yang Berdetak Mundur",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Nomor yang Berubah",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Kopi Tubruk Kedua",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Berkas Ganda",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Tamu yang Terlalu Sopan",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Kalimat yang Sama",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Belanja Orang yang Menunggu",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Dua Amplop",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Nama yang Sudah Tertulis",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Yang Memutuskan Tidak Ditemukan",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Dinding Jadwal Pulang",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Asap dari Dapur Kenanga",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Nama Pena",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Tanggal yang Sama",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Untuk Penjaga Berikutnya",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Jahitan yang Sama",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Tempat Jam Ditutup",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Nama yang Akhirnya Diucapkan",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Keberangkatan yang Belum Ditulis",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Surat Kuasa",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Jadwal Pulang",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Pagar yang Sama",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Sesudah Magrib",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Halaman Keempat",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Muara Berubah",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Empat Saksi",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Memilih Air",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Surat atas Nama Ibu",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Malam Sebelum Gerhana",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Gerhana Pertama",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Jadwal Baru",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Menghitung Gerhana Penentu",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Nama Pena di Katalog",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Tawaran di Atas Meja",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Nama di Baris Terakhir",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Akses Atas Namaku",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Daftar Saksi",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Dua Butir Obat",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Nama di Undangan",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Jam Harus Dibawa",
+      "nomor": 40
+    },
+    {
+      "file": "bab-41.md",
+      "judul": "Malam Sebelum Gerhana",
+      "nomor": 41
+    },
+    {
+      "file": "bab-42.md",
+      "judul": "Sidang pada Hari Gerhana",
+      "nomor": 42
+    },
+    {
+      "file": "bab-43.md",
+      "judul": "Satu Kalimat di Galeri",
+      "nomor": 43
+    },
+    {
+      "file": "bab-44.md",
+      "judul": "Aku yang Memintamu Pulang",
+      "nomor": 44
+    },
+    {
+      "file": "bab-45.md",
+      "judul": "Air yang Turun Lebih Cepat",
+      "nomor": 45
+    },
+    {
+      "file": "bab-46.md",
+      "judul": "Menahan Satu Menit",
+      "nomor": 46
+    },
+    {
+      "file": "bab-47.md",
+      "judul": "Puncak Gerhana",
+      "nomor": 47
+    },
+    {
+      "file": "bab-48.md",
+      "judul": "Perahu Lepas",
+      "nomor": 48
+    },
+    {
+      "file": "bab-49.md",
+      "judul": "Dua Kedip",
+      "nomor": 49
+    },
+    {
+      "file": "bab-50.md",
+      "judul": "Jalan Pulang",
+      "nomor": 50
+    },
+    {
+      "file": "bab-51.md",
+      "judul": "Detak Pertama",
+      "nomor": 51
+    },
+    {
+      "file": "bab-52.md",
+      "judul": "Surat untuk Kakakku",
+      "nomor": 52
+    },
+    {
+      "file": "bab-53.md",
+      "judul": "Perahu di Atas Lumpur",
+      "nomor": 53
+    },
+    {
+      "file": "bab-54.md",
+      "judul": "Tuliskan Aku Pulang",
+      "nomor": 54
+    },
+    {
+      "file": "bab-55.md",
+      "judul": "Dua Kolom untuk Ibu",
+      "nomor": 55
+    },
+    {
+      "file": "bab-56.md",
+      "judul": "Syarat Kecil Terakhir",
+      "nomor": 56
+    },
+    {
+      "file": "bab-57.md",
+      "judul": "Berangkat untuk Pulang",
+      "nomor": 57
+    },
+    {
+      "file": "bab-58.md",
+      "judul": "Dua Tangan Menutup Buku",
+      "nomor": 58
+    },
+    {
+      "file": "bab-59.md",
+      "judul": "Nama yang Baru",
+      "nomor": 59
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Keluarga",
+    "Sejarah"
+  ],
+  "judul": "Kania dan Jam Saku",
+  "jumlah_bab": 59,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Kania Wijayanti, pegawai kecamatan yang menemukan berkas ganda, menjalani hari-harinya di bengkel mobil tua di Magelang. Konflik pecah ketika orang yang ia cari selama ini ternyata tinggal paling dekat dengannya Di tengah pusaran nelayan yang tidak pernah melaut hari Jumat, ia harus mengungkap isi buku catatan bersampul kain sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "antara-magelang-dan-singaraja-keranjang-berisi-yang-dijahit-ulang",
+  "status": "tamat",
+  "unggulan": false
+}
