@@ -1,0 +1,17 @@
+# Bab 17: Menunggu Tulisan Selesai
+
+Aku belajar satu hal dari payung itu: menunggu ternyata pekerjaan paling sulit di bengkel ini.
+
+Sejak surat keputusan datang, hari-hariku berubah bentuk. Pagi untuk tur, siang untuk mobil pelanggan, dan dua kali seminggu aku berkeliling ke bengkel-bengkel kecil di kecamatan, memenuhi permintaan dinas agar Bengkel Sederhana menjadi contoh keselamatan kerja. Di setiap bengkel aku memeriksa hal yang sama: dongkrak, penyangga, ganjal roda, kacamata, sarung tangan. Di satu bengkel di ujung jalan, kutemukan penyangga yang kakinya sudah bengkok dan tetap dipakai menopang mobil setiap hari. Pemiliknya tertawa waktu kutegur. "Sudah bertahun-tahun begitu, Mas, tidak pernah jatuh." Aku menjawab dengan kalimat yang sekarang paling sering kuucapkan: "Tidak pernah jatuh bukan berarti tidak bisa jatuh." Kami mengganti penyangga itu hari itu juga, dari stok bengkelku, dan ia berjanji mencatat setiap pemeriksaan di buku seperti yang kami lakukan.
+
+Di rumah sendiri, perubahan datang dari tangan Pakde. Tanpa banyak bicara, ia membuat etalase dari kayu jati bekas di ruang depan, kacanya ia pesan sendiri ke tukang kaca di pasar. Waktu kutanya untuk apa, ia menggerutu, "Tempat ini sekarang didatangi orang. Benda yang pernah menyelamatkan orang jangan digantung seperti jemuran." Mataku otomatis pindah ke kacamata pelindung berdebu yang masih tergantung di paku dekat pintu, kacamata yang kupaksakan ke wajah Bagus pada pagi besi jatuh itu. Pakde tidak menyebutnya. Ia tidak perlu menyebutnya. Aku tahu etalase itu dibuat untuk benda apa.
+
+Dan setiap malam, sebelum pulang, aku memeriksa gagang payung.
+
+Guratan tipis yang kulihat malam pertama tidur di bengkel itu tumbuh sangat pelan, seperti embun yang memutuskan jadi es. Seminggu pertama hanya bertambah satu huruf. Memasuki Desember, dua kata terbaca jelas: TAHUN INI. Lalu berhenti lama, seolah penulisnya menahan napas. Pernah satu malam huruf berikutnya mulai tampak, dan tanganku bergerak sendiri hendak memutar gagang itu menghadap dinding, kebiasaan lama yang selalu ingin menyembunyikan. Aku berhenti di tengah gerakan. Kuputar gagang itu kembali menghadap cahaya, dan keesokan paginya kuceritakan kepada Pakde sebelum ia sempat bertanya. Aku tidak menebak-nebak lagi kali ini. Yang kulakukan justru hal yang dulu tidak pernah berani kulakukan: kuceritakan semuanya kepada Pakde dan Bagus, apa adanya, termasuk huruf-huruf yang belum selesai itu.
+
+Pakde mendengarkan sambil mengelap kunci pas. "Dulu kamu sembunyikan yang sudah jelas," katanya. "Sekarang yang belum jelas pun kamu ceritakan. Bagus itu." Bagus menimpali dari kolong mobil, "Kalau tulisannya belum selesai, berarti tahunnya juga belum, Bang. Kita tunggu saja ramainya sekalian."
+
+Malam tahun baru, bengkel tidak tutup seperti tahun-tahun lalu. Kelompok warga piket mata air bergantian berjaga, dan Pakde memutuskan menunggu di bengkel, katanya sekalian, padahal aku tahu ia menunggu hal yang sama denganku. Bagus datang membawa kopi tubruk dan gorengan, lalu memeriksa satu per satu penyangga di rak, kebiasaan barunya setiap kali ia gugup. "Biar tahun depan masuk dengan bengkel yang rapi," katanya.
+
+Menjelang tengah malam, jalan di depan bengkel sudah sepi. Suara petasan jauh terdengar dari arah kota. Aku berdiri di dekat etalase yang masih kosong, memegang gagang payung, memperhatikan huruf-huruf terakhir yang masih samar: TAHUN INI. SEM... Lalu dari jalan yang gelap, di luar gerbang yang tertutup, terdengar langkah-langkah kecil. Teratur. Pelan. Dan berhenti tepat di depan gerbang kami.
