@@ -1,1 +1,321 @@
-{"bab":[{"file":"bab-01.md","judul":"Payung yang Terbuka Sendiri","nomor":1}],"cover":"sampul.jpg","gambar":[],"genre":["Romansa","Drama","Fiksi Ilmiah"],"judul":"Payung Hitam untuk Larasati","jumlah_bab":1,"penulis":"nSjxwt","penulis_slug":"redaksi-novelku","rilis":"2026-12-05","sampul":"sampul.jpg","sinopsis":"Larasati Sekarini, apoteker yang meracik sambil bernyanyi, menjalani hari-harinya di gedung pertunjukan lama di Cirebon. Konflik pecah ketika tenggat satu musim menentukan apakah tempat itu bertahan atau dibongkar Di tengah pusaran penjaga gudang arsip banjir, ia harus mengungkap alasan jam kota berhenti di jam yang sama setiap tahun sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.","slug":"kaset-rekaman-yang-wajahnya-disobek-terakhir-di-cirebon","status":"berlanjut","unggulan":false}
+{
+  "bab": [
+    {
+      "file": "bab-01.md",
+      "judul": "Payung yang Terbuka Sendiri",
+      "nomor": 1
+    },
+    {
+      "file": "bab-02.md",
+      "judul": "Buku Arsip Bersampul Kain",
+      "nomor": 2
+    },
+    {
+      "file": "bab-03.md",
+      "judul": "Jam yang Berhenti pada Pukul yang Sama",
+      "nomor": 3
+    },
+    {
+      "file": "bab-04.md",
+      "judul": "Ukur Semua, Catat Semua",
+      "nomor": 4
+    },
+    {
+      "file": "bab-05.md",
+      "judul": "Perempuan yang Pernah Melihatnya Terbuka",
+      "nomor": 5
+    },
+    {
+      "file": "bab-06.md",
+      "judul": "Benda yang Tidak Tercatat",
+      "nomor": 6
+    },
+    {
+      "file": "bab-07.md",
+      "judul": "Laci Meja Pendiri",
+      "nomor": 7
+    },
+    {
+      "file": "bab-08.md",
+      "judul": "Lagu yang Berhenti di Tengah Nada",
+      "nomor": 8
+    },
+    {
+      "file": "bab-09.md",
+      "judul": "Namamu di Atas Kertas Itu",
+      "nomor": 9
+    },
+    {
+      "file": "bab-10.md",
+      "judul": "Perempuan yang Dihapus",
+      "nomor": 10
+    },
+    {
+      "file": "bab-11.md",
+      "judul": "Kaset Tanpa Wajah",
+      "nomor": 11
+    },
+    {
+      "file": "bab-12.md",
+      "judul": "Nama yang Ditulis Pensil",
+      "nomor": 12
+    },
+    {
+      "file": "bab-13.md",
+      "judul": "Tenggat yang Maju",
+      "nomor": 13
+    },
+    {
+      "file": "bab-14.md",
+      "judul": "Berhenti di Nada Tertinggi",
+      "nomor": 14
+    },
+    {
+      "file": "bab-15.md",
+      "judul": "Malam Pertunjukan Pertama",
+      "nomor": 15
+    },
+    {
+      "file": "bab-16.md",
+      "judul": "Ahli Waris Pendiri",
+      "nomor": 16
+    },
+    {
+      "file": "bab-17.md",
+      "judul": "Buku di Bawah Tangan Ratna",
+      "nomor": 17
+    },
+    {
+      "file": "bab-18.md",
+      "judul": "Langkah Pertama Maya",
+      "nomor": 18
+    },
+    {
+      "file": "bab-19.md",
+      "judul": "Mencatat agar Selamat",
+      "nomor": 19
+    },
+    {
+      "file": "bab-20.md",
+      "judul": "Saksi di Seberang Meja",
+      "nomor": 20
+    },
+    {
+      "file": "bab-21.md",
+      "judul": "Nama yang Ditulis Tinta",
+      "nomor": 21
+    },
+    {
+      "file": "bab-22.md",
+      "judul": "Segel untuk yang Tidak Tercatat",
+      "nomor": 22
+    },
+    {
+      "file": "bab-23.md",
+      "judul": "Suara yang Berhenti di Tengah",
+      "nomor": 23
+    },
+    {
+      "file": "bab-24.md",
+      "judul": "Arsip yang Tidak Boleh Dicatat",
+      "nomor": 24
+    },
+    {
+      "file": "bab-25.md",
+      "judul": "Yang Tidak Tercatat",
+      "nomor": 25
+    },
+    {
+      "file": "bab-26.md",
+      "judul": "Paket yang Tidak Pernah Dicatat",
+      "nomor": 26
+    },
+    {
+      "file": "bab-27.md",
+      "judul": "Jejak Cincin di Debu",
+      "nomor": 27
+    },
+    {
+      "file": "bab-28.md",
+      "judul": "Yang Terlalu Tahu",
+      "nomor": 28
+    },
+    {
+      "file": "bab-29.md",
+      "judul": "Terlalu Ringan untuk Sebuah Buku",
+      "nomor": 29
+    },
+    {
+      "file": "bab-30.md",
+      "judul": "Padam",
+      "nomor": 30
+    },
+    {
+      "file": "bab-31.md",
+      "judul": "Dicatat agar Ada",
+      "nomor": 31
+    },
+    {
+      "file": "bab-32.md",
+      "judul": "Label yang Disimpan Diam-Diam",
+      "nomor": 32
+    },
+    {
+      "file": "bab-33.md",
+      "judul": "Perempuan yang Masih Bernyanyi",
+      "nomor": 33
+    },
+    {
+      "file": "bab-34.md",
+      "judul": "Harga Sebuah Kesaksian",
+      "nomor": 34
+    },
+    {
+      "file": "bab-35.md",
+      "judul": "Kaset Kedua",
+      "nomor": 35
+    },
+    {
+      "file": "bab-36.md",
+      "judul": "Yang Datang ke Gudang",
+      "nomor": 36
+    },
+    {
+      "file": "bab-37.md",
+      "judul": "Malam Sebelum Sidang",
+      "nomor": 37
+    },
+    {
+      "file": "bab-38.md",
+      "judul": "Nama yang Ditulis untuk Menyerang",
+      "nomor": 38
+    },
+    {
+      "file": "bab-39.md",
+      "judul": "Suara di Ruang Sidang",
+      "nomor": 39
+    },
+    {
+      "file": "bab-40.md",
+      "judul": "Kertas yang Terlalu Putih",
+      "nomor": 40
+    },
+    {
+      "file": "bab-41.md",
+      "judul": "Gerhana Tidak Perlu Terlihat",
+      "nomor": 41
+    },
+    {
+      "file": "bab-42.md",
+      "judul": "Kertas yang Terlalu Muda",
+      "nomor": 42
+    },
+    {
+      "file": "bab-43.md",
+      "judul": "Kursi Terakhir",
+      "nomor": 43
+    },
+    {
+      "file": "bab-44.md",
+      "judul": "Segel di Pintu Gudang",
+      "nomor": 44
+    },
+    {
+      "file": "bab-45.md",
+      "judul": "Payung di Tanganku",
+      "nomor": 45
+    },
+    {
+      "file": "bab-46.md",
+      "judul": "Pola Tahun Gerhana",
+      "nomor": 46
+    },
+    {
+      "file": "bab-47.md",
+      "judul": "Pulang ke Nama",
+      "nomor": 47
+    },
+    {
+      "file": "bab-48.md",
+      "judul": "Atas Namaku Sendiri",
+      "nomor": 48
+    },
+    {
+      "file": "bab-49.md",
+      "judul": "Yang Tercatat, yang Selamat",
+      "nomor": 49
+    },
+    {
+      "file": "bab-50.md",
+      "judul": "Pukul 19.47",
+      "nomor": 50
+    },
+    {
+      "file": "bab-51.md",
+      "judul": "Nama-Nama yang Kembali",
+      "nomor": 51
+    },
+    {
+      "file": "bab-52.md",
+      "judul": "Tiga Minggu Lagi",
+      "nomor": 52
+    },
+    {
+      "file": "bab-53.md",
+      "judul": "Gambar yang Tidak Diminta",
+      "nomor": 53
+    },
+    {
+      "file": "bab-54.md",
+      "judul": "Gladi Bersih",
+      "nomor": 54
+    },
+    {
+      "file": "bab-55.md",
+      "judul": "Yang Mengajari Napas",
+      "nomor": 55
+    },
+    {
+      "file": "bab-56.md",
+      "judul": "Malam Sebelum Pintu Dibuka",
+      "nomor": 56
+    },
+    {
+      "file": "bab-57.md",
+      "judul": "Malam Pembuka",
+      "nomor": 57
+    },
+    {
+      "file": "bab-58.md",
+      "judul": "Kereta Pagi",
+      "nomor": 58
+    },
+    {
+      "file": "bab-59.md",
+      "judul": "Kolom yang Terisi",
+      "nomor": 59
+    },
+    {
+      "file": "bab-60.md",
+      "judul": "Yang Tercatat, yang Selamat",
+      "nomor": 60
+    }
+  ],
+  "cover": "sampul.jpg",
+  "gambar": [],
+  "genre": [
+    "Romansa",
+    "Drama",
+    "Fiksi Ilmiah"
+  ],
+  "judul": "Payung Hitam untuk Larasati",
+  "jumlah_bab": 60,
+  "penulis": "nSjxwt",
+  "penulis_slug": "redaksi-novelku",
+  "rilis": "2026-12-05",
+  "sampul": "sampul.jpg",
+  "sinopsis": "Larasati Sekarini, apoteker yang meracik sambil bernyanyi, menjalani hari-harinya di gedung pertunjukan lama di Cirebon. Konflik pecah ketika tenggat satu musim menentukan apakah tempat itu bertahan atau dibongkar Di tengah pusaran penjaga gudang arsip banjir, ia harus mengungkap alasan jam kota berhenti di jam yang sama setiap tahun sebelum semuanya terlambat, dengan harga yang belum tentu sanggup ia bayar.",
+  "slug": "kaset-rekaman-yang-wajahnya-disobek-terakhir-di-cirebon",
+  "status": "tamat",
+  "unggulan": false
+}
