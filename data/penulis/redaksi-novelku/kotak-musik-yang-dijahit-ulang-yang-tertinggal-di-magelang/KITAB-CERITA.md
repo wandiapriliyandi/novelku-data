@@ -1,7 +1,7 @@
 # Kitab Cerita — Pemandu yang Takut Tempatnya Sendiri
 
 - **Judul:** Pemandu yang Takut Tempatnya Sendiri
-- **Genre:** Miliarder & CEO; Sekolah; Drama
+- **Genre:** Sekolah; Drama
 - **Penulis:** nSjxwt
 - **Target bab final:** 18 bab (klimaks bab 14–15)
 - **Setting:** Bengkel mobil tua "Bengkel Sederhana" di Magelang, Jawa Tengah, dan rute wisata yang dipandu Lukman di sekitarnya.
@@ -42,7 +42,7 @@ Lukman Yuwono adalah pemandu wisata yang hafal semua legenda Magelang tetapi tak
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Sekolah |
 | genre_pendamping | Sekolah |
 | trope_inti | bayi/anak rahasia |
 | konflik_inti | melawan sistem yang tidak adil |

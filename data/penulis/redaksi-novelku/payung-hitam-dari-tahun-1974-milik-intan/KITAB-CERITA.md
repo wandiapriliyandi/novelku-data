@@ -1,7 +1,7 @@
 # Kitab Cerita — Mengapa Lampunya Tak Pernah Padam?
 
 - **Judul:** Mengapa Lampunya Tak Pernah Padam?
-- **Genre:** Romansa; Miliarder & CEO; Petualangan
+- **Genre:** Romansa; Petualangan
 - **Penulis:** nSjxwt
 - **Target bab final:** 16 bab
 - **Status:** berlanjut, baru bab 1 yang terbit
@@ -51,7 +51,7 @@ Intan Jayanegara, pegawai kecamatan yang pernah menjadi penulis pidato dan kehil
 | Variabel | Nilai |
 |---|---|
 | genre_utama | Romansa |
-| genre_pendamping | Miliarder & CEO |
+| genre_pendamping | Petualangan |
 | trope_inti | sahabat jadi cinta |
 | konflik_inti | melindungi anak |
 | jenis_rahasia_tokoh | kemampuan indigo/supernatural |

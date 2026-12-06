@@ -1,7 +1,7 @@
 # Kitab Cerita — Radio Esok Hari
 
 - **Judul:** Radio Esok Hari
-- **Genre:** Miliarder & CEO; Fantasi; Sejarah
+- **Genre:** Fantasi; Sejarah
 - **Penulis:** nSjxwt
 - **Target bab final:** 55 bab (klimaks bab 41–47)
 - **Status:** berlanjut — baru bab 1 yang terbit
@@ -45,7 +45,7 @@ Fauzi Firmansyah, wartawan magang yang selalu datang paling dulu, ditempatkan me
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Fantasi |
 | genre_pendamping | Fantasi |
 | trope_inti | sahabat jadi cinta |
 | konflik_inti | perebutan warisan/takhta |

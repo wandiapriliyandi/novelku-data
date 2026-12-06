@@ -1,7 +1,7 @@
 # Kitab Cerita — Harga yang Tak Pernah Jujur
 
 - **Judul:** Harga yang Tak Pernah Jujur
-- **Genre:** Miliarder & CEO; Fiksi Ilmiah; Inspiratif
+- **Genre:** Fiksi Ilmiah; Inspiratif
 - **Penulis:** nSjxwt
 - **Target bab final:** 45 bab
 - **Status:** berlanjut, baru bab 1 yang terbit
@@ -50,7 +50,7 @@ Hesti Fadlilah adalah mahasiswa tingkat akhir yang penelitiannya tentang benteng
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Fiksi Ilmiah |
 | genre_pendamping | Fiksi Ilmiah |
 | trope_inti | sahabat jadi cinta |
 | konflik_inti | membuktikan diri |

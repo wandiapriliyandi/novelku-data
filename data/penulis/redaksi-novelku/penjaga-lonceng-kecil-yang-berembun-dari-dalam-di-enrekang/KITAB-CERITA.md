@@ -1,7 +1,7 @@
 # KITAB CERITA — Pelatih Renang yang Takut Air
 
 - **Judul:** Pelatih Renang yang Takut Air
-- **Genre:** Miliarder & CEO, Keluarga, Horor
+- **Genre:** Keluarga, Horor
 - **Penulis:** nSjxwt
 - **Target bab final:** 50 bab (klimaks bab 38–42)
 - **Status:** berlanjut — baru bab 1 yang terbit
@@ -45,7 +45,7 @@ Raka Zahwa, mantan pelatih renang yang kini menjadi penjaga pintu air di Enrekan
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Keluarga |
 | genre_pendamping | Keluarga |
 | trope_inti | musuh jadi cinta |
 | konflik_inti | membalas pengkhianatan |

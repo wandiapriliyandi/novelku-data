@@ -1,7 +1,7 @@
 # Kitab Cerita — Naskah Lakon Nomor Tujuh
 
 - **Judul:** Naskah Lakon Nomor Tujuh
-- **Genre:** Miliarder & CEO; Sekolah; Horor
+- **Genre:** Sekolah; Horor
 - **Penulis:** nSjxwt
 - **Target bab final:** 56 bab
 - **Status:** berlanjut, baru bab 1 yang terbit
@@ -49,7 +49,7 @@ Bram, porter senior di basecamp pendakian Semeru, menjadi saksi kembalinya Adity
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Sekolah |
 | genre_pendamping | Sekolah |
 | trope_inti | sahabat jadi cinta |
 | konflik_inti | menyelamatkan keluarga |

@@ -1,7 +1,7 @@
 Yang Tak Pernah Mengudara
 
 - **Judul:** Yang Tak Pernah Mengudara
-- **Genre:** Miliarder & CEO; Pernikahan Kontrak; Remaja
+- **Genre:** Pernikahan Kontrak; Remaja
 - **Penulis:** nSjxwt
 - **Target bab final:** 24 bab
 - **Status:** berlanjut, baru bab 1 yang terbit
@@ -50,7 +50,7 @@ Elok Yudhistira adalah siswa beasiswa perusahaan yang tinggal di mes pekerja keb
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Pernikahan Kontrak |
 | genre_pendamping | Pernikahan Kontrak |
 | trope_inti | menyamar |
 | konflik_inti | membuktikan diri |

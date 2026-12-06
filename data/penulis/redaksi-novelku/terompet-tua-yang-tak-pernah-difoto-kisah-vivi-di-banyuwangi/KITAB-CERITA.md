@@ -1,7 +1,7 @@
 # Kitab Cerita — Nama yang Sama Setiap Tahun
 
 - **Judul:** Nama yang Sama Setiap Tahun
-- **Genre:** Miliarder & CEO; Horor; Petualangan
+- **Genre:** Horor; Petualangan
 - **Penulis:** nSjxwt
 - **Target bab final:** 19 bab (klimaks bab 14–16)
 - **Status:** berlanjut — baru bab 1 yang terbit
@@ -45,7 +45,7 @@ Vivi Basuki, mantan atlet lari yang kariernya berhenti karena cedera lutut, kini
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Horor |
 | genre_pendamping | Horor |
 | trope_inti | perjodohan |
 | konflik_inti | membuktikan diri |

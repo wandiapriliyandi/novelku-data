@@ -1,7 +1,7 @@
 # Kitab Cerita — Penyelam Barang Hilang
 
 - **Judul:** Penyelam Barang Hilang
-- **Genre:** Miliarder & CEO; Komedi; Drama
+- **Genre:** Komedi; Drama
 - **Penulis:** nSjxwt
 - **Target bab final:** 28 bab (klimaks bab 21–24)
 - **Status:** berlanjut — baru bab 1 yang terbit
@@ -47,7 +47,7 @@ Dalam cerita, pengetahuan inilah yang dipakai Aisyah menyelesaikan konflik nelay
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Komedi |
 | genre_pendamping | Komedi |
 | trope_inti | bayi/anak rahasia |
 | konflik_inti | membalas pengkhianatan |

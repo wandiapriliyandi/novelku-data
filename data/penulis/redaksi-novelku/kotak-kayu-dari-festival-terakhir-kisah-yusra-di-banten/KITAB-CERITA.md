@@ -1,7 +1,7 @@
 # Kitab Cerita — Pintu yang Selalu Dikunci
 
 - **Judul:** Pintu yang Selalu Dikunci
-- **Genre:** Miliarder & CEO; Terlahir Kembali; Sekolah
+- **Genre:** Terlahir Kembali; Sekolah
 - **Penulis:** nSjxwt
 - **Target bab final:** 24 bab (klimaks bab 18–20)
 - **Status:** berlanjut — baru bab 1 yang terbit
@@ -46,7 +46,7 @@ Yusra Yudha, pandai besi terakhir di desanya yang juga masih bersekolah, bekerja
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Terlahir Kembali |
 | genre_pendamping | Terlahir Kembali |
 | trope_inti | pewaris tertukar |
 | konflik_inti | membuktikan diri |

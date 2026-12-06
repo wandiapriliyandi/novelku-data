@@ -1,7 +1,7 @@
 # Kitab Cerita — Piala Tanpa Nama Pemenang
 
 - **Judul:** Piala Tanpa Nama Pemenang
-- **Genre:** ["Miliarder & CEO", "Sekolah", "Inspiratif"]
+- **Genre:** ["Sekolah", "Inspiratif"]
 - **Penulis:** nSjxwt
 - **Target bab final:** 55 bab (klimaks bab 41–47)
 - **Setting:** Kota Kudus, Jawa Tengah — sebuah sekolah kejuruan kecantikan dan gedung Pengadilan Negeri Kudus.
@@ -43,7 +43,7 @@ Candra Indrawati, perias pengantin yang terbiasa mendengar cerita terakhir setia
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Sekolah |
 | genre_pendamping | Sekolah |
 | trope_inti | identitas tersembunyi |
 | konflik_inti | mengejar mimpi/pendidikan |

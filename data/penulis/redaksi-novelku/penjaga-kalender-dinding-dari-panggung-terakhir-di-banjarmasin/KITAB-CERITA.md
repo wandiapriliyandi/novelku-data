@@ -1,7 +1,7 @@
 # Kitab Cerita — Penjaga Mercusuar
 
 - **Judul:** Penjaga Mercusuar
-- **Genre:** Miliarder & CEO; Misteri & Thriller; Komedi
+- **Genre:** Misteri & Thriller; Komedi
 - **Penulis:** nSjxwt
 - **Target bab final:** 37 bab (klimaks bab 28–31)
 - **Status:** berlanjut — baru bab 1 yang terbit
@@ -43,7 +43,7 @@ Puspita Dewantara, penjaga mercusuar yang bertahun-tahun menunggu satu kapal yan
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Misteri & Thriller |
 | genre_pendamping | Misteri & Thriller |
 | trope_inti | sahabat jadi cinta |
 | konflik_inti | menyelamatkan keluarga |

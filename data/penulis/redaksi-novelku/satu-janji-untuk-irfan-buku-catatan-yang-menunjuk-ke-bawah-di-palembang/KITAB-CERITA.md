@@ -1,7 +1,7 @@
 # Kitab Cerita — Pengganti yang Tak Kusukai
 
 - **Judul:** Pengganti yang Tak Kusukai
-- **Genre:** Miliarder & CEO; Terlahir Kembali; Sejarah
+- **Genre:** Terlahir Kembali; Sejarah
 - **Penulis:** nSjxwt
 - **Target bab final:** 23 bab (klimaks bab 17–20)
 - **Setting:** Warung makan 24 jam "Wong Kito" di Palembang dan balai latihan pencak silat di seberangnya.
@@ -43,7 +43,7 @@ Irfan Harini adalah bidan desa yang mencatat semuanya — setiap kelahiran, seti
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Terlahir Kembali |
 | genre_pendamping | Terlahir Kembali |
 | trope_inti | cinta segitiga |
 | konflik_inti | membalas pengkhianatan |

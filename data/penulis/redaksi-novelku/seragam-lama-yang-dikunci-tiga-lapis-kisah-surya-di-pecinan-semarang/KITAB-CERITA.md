@@ -1,7 +1,7 @@
 # KITAB CERITA — Penjahit yang Menyimpan Ukuran Pelanggan Lama
 
 - **Judul:** Penjahit yang Menyimpan Ukuran Pelanggan Lama
-- **Genre:** Miliarder & CEO, Fantasi, Horor
+- **Genre:** Fantasi, Horor
 - **Penulis:** nSjxwt
 - **Target bab final:** 16 bab (klimaks bab 12–14)
 - **Status:** berlanjut — baru bab 1 yang terbit
@@ -45,7 +45,7 @@ Surya Teguh, penjahit tua di Pecinan Semarang yang hafal ukuran semua pelanggan 
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Fantasi |
 | genre_pendamping | Fantasi |
 | trope_inti | sahabat jadi cinta |
 | konflik_inti | bertahan hidup |

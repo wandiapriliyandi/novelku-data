@@ -1,7 +1,7 @@
 # Kitab Cerita — Kania dan Jam Saku
 
 - **Judul:** Kania dan Jam Saku
-- **Genre:** Miliarder & CEO; Keluarga; Sejarah
+- **Genre:** Keluarga; Sejarah
 - **Penulis:** nSjxwt
 - **Target bab final:** 59 bab
 - **Status:** berlanjut, baru bab 1 yang terbit
@@ -53,7 +53,7 @@ Kania Wijayanti, pegawai kecamatan yang menemukan berkas ganda, menjalani hari-h
 
 | Variabel | Nilai |
 |---|---|
-| genre_utama | Miliarder & CEO |
+| genre_utama | Keluarga |
 | genre_pendamping | Keluarga |
 | trope_inti | musuh jadi cinta |
 | konflik_inti | membuktikan diri |
